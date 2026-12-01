@@ -1,0 +1,1108 @@
+{
+  "format": 2,
+  "id": "vibelandia",
+  "name": "Vibelandia · Illumination Coast",
+  "languages": {
+    "default": "en",
+    "others": [
+      "es"
+    ]
+  },
+  "world": {
+    "maps": [
+      "strand",
+      "saltpans",
+      "headland"
+    ],
+    "start": {
+      "map": "strand",
+      "x": 3,
+      "y": 15
+    }
+  },
+  "tilesets": [
+    {
+      "id": "coast",
+      "kinds": [
+        {
+          "key": "sand",
+          "solid": false,
+          "wall": false,
+          "color": [
+            0.9,
+            0.82,
+            0.6
+          ],
+          "accent": [
+            0.8,
+            0.72,
+            0.5
+          ]
+        },
+        {
+          "key": "shingle",
+          "solid": false,
+          "wall": false,
+          "color": [
+            0.62,
+            0.6,
+            0.58
+          ],
+          "accent": [
+            0.76,
+            0.74,
+            0.7
+          ]
+        },
+        {
+          "key": "path",
+          "solid": false,
+          "wall": false,
+          "color": [
+            0.55,
+            0.4,
+            0.26
+          ],
+          "accent": [
+            0.38,
+            0.27,
+            0.17
+          ]
+        },
+        {
+          "key": "tallgrass",
+          "solid": false,
+          "wall": false,
+          "color": [
+            0.32,
+            0.52,
+            0.3
+          ],
+          "accent": [
+            0.52,
+            0.72,
+            0.36
+          ]
+        },
+        {
+          "key": "water",
+          "solid": true,
+          "wall": false,
+          "color": [
+            0.18,
+            0.42,
+            0.7
+          ],
+          "accent": [
+            0.55,
+            0.78,
+            0.92
+          ]
+        },
+        {
+          "key": "rock",
+          "solid": true,
+          "wall": true,
+          "color": [
+            0.38,
+            0.4,
+            0.44
+          ],
+          "accent": [
+            0.6,
+            0.6,
+            0.62
+          ]
+        },
+        {
+          "key": "salt",
+          "solid": false,
+          "wall": false,
+          "color": [
+            0.94,
+            0.93,
+            0.9
+          ],
+          "accent": [
+            0.82,
+            0.84,
+            0.86
+          ]
+        },
+        {
+          "key": "beacon",
+          "solid": false,
+          "wall": false,
+          "color": [
+            0.98,
+            0.8,
+            0.3
+          ],
+          "accent": [
+            0.95,
+            0.4,
+            0.55
+          ]
+        }
+      ]
+    }
+  ],
+  "moves": [
+    {
+      "id": "jostle",
+      "name": "Jostle",
+      "hue": null,
+      "power": 35,
+      "accuracy": 100,
+      "category": "strike",
+      "uses": 35
+    },
+    {
+      "id": "pinch",
+      "name": "Pinch",
+      "hue": 20,
+      "power": 45,
+      "accuracy": 95,
+      "category": "strike",
+      "uses": 25,
+      "effects": [
+        {
+          "kind": "lower",
+          "stat": "guard",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "id": "sprig-jab",
+      "name": "Sprig Jab",
+      "hue": 92,
+      "power": 45,
+      "accuracy": 100,
+      "category": "strike",
+      "uses": 25
+    },
+    {
+      "id": "tide-pull",
+      "name": "Tide Pull",
+      "hue": 164,
+      "power": 45,
+      "accuracy": 90,
+      "category": "surge",
+      "uses": 25,
+      "effects": [
+        {
+          "kind": "lower",
+          "stat": "pace",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "id": "wing-hush",
+      "name": "Wing Hush",
+      "hue": 236,
+      "power": 40,
+      "accuracy": 100,
+      "category": "surge",
+      "uses": 25
+    },
+    {
+      "id": "thrift-burst",
+      "name": "Thrift Burst",
+      "hue": 308,
+      "power": 55,
+      "accuracy": 90,
+      "category": "strike",
+      "uses": 15,
+      "effects": [
+        {
+          "kind": "recoil",
+          "amount": 20
+        }
+      ]
+    },
+    {
+      "id": "shell-up",
+      "name": "Shell Up",
+      "hue": null,
+      "power": 0,
+      "accuracy": 100,
+      "category": "support",
+      "uses": 15,
+      "effects": [
+        {
+          "kind": "raise",
+          "stat": "guard",
+          "amount": 2,
+          "target": "self"
+        }
+      ]
+    },
+    {
+      "id": "kelp-lash",
+      "name": "Kelp Lash",
+      "hue": 128,
+      "power": 50,
+      "accuracy": 95,
+      "category": "strike",
+      "uses": 20
+    }
+  ],
+  "species": [
+    {
+      "id": "pebbit",
+      "name": "Shardling",
+      "hue": 20,
+      "stats": {
+        "vigor": 42,
+        "force": 50,
+        "guard": 52,
+        "pace": 36
+      },
+      "moves": [
+        "jostle",
+        "pinch"
+      ],
+      "learnset": [
+        {
+          "level": 5,
+          "move": "shell-up"
+        }
+      ],
+      "yield": 35
+    },
+    {
+      "id": "samphorn",
+      "name": "Greencoil",
+      "hue": 92,
+      "stats": {
+        "vigor": 40,
+        "force": 44,
+        "guard": 40,
+        "pace": 55
+      },
+      "moves": [
+        "jostle",
+        "sprig-jab"
+      ],
+      "learnset": [
+        {
+          "level": 8,
+          "move": "pinch"
+        }
+      ],
+      "yield": 45
+    },
+    {
+      "id": "skerrel",
+      "name": "Tidecog",
+      "hue": 164,
+      "stats": {
+        "vigor": 44,
+        "force": 40,
+        "guard": 50,
+        "pace": 52
+      },
+      "moves": [
+        "jostle",
+        "tide-pull"
+      ],
+      "learnset": [
+        {
+          "level": 8,
+          "move": "kelp-lash"
+        }
+      ],
+      "yield": 45,
+      "becomes": {
+        "species": "skerrion",
+        "level": 16,
+        "attunement": {
+          "stage": "mono",
+          "share": 0.6
+        }
+      }
+    },
+    {
+      "id": "skerrion",
+      "name": "Tidecrown",
+      "hue": 164,
+      "stats": {
+        "vigor": 62,
+        "force": 55,
+        "guard": 66,
+        "pace": 62
+      },
+      "moves": [
+        "jostle",
+        "tide-pull",
+        "kelp-lash"
+      ],
+      "yield": 70
+    },
+    {
+      "id": "brinewing",
+      "name": "Mistail",
+      "hue": 236,
+      "stats": {
+        "vigor": 38,
+        "force": 42,
+        "guard": 38,
+        "pace": 68
+      },
+      "moves": [
+        "jostle",
+        "wing-hush"
+      ],
+      "learnset": [
+        {
+          "level": 9,
+          "move": "thrift-burst"
+        }
+      ],
+      "yield": 50
+    },
+    {
+      "id": "thriftle",
+      "name": "Thornode",
+      "hue": 308,
+      "stats": {
+        "vigor": 50,
+        "force": 58,
+        "guard": 48,
+        "pace": 40
+      },
+      "moves": [
+        "jostle",
+        "thrift-burst",
+        "shell-up"
+      ],
+      "yield": 55
+    }
+  ],
+  "items": [
+    {
+      "id": "brine-tonic",
+      "name": "Goldilocks Tonic",
+      "kind": "tonic",
+      "amount": 25,
+      "description": "A cup of just-right clarity. Restores 25 vigor."
+    },
+    {
+      "id": "barnacle-stone",
+      "name": "Pattern Stone",
+      "kind": "whetstone",
+      "stat": "force",
+      "amount": 1,
+      "description": "A rough fractal stone. Force up one step for the battle."
+    },
+    {
+      "id": "sluice-key",
+      "name": "Lattice Key",
+      "kind": "key",
+      "description": "Opens the Puerto Reno Lattice Gate toward Goldilocks Awareness."
+    }
+  ],
+  "encounters": [
+    {
+      "zone": 1,
+      "chance": 0.12,
+      "entries": [
+        {
+          "species": "pebbit",
+          "weight": 5,
+          "level": {
+            "min": 2,
+            "max": 3
+          }
+        },
+        {
+          "species": "skerrel",
+          "weight": 4,
+          "level": {
+            "min": 2,
+            "max": 4
+          }
+        },
+        {
+          "species": "samphorn",
+          "weight": 1,
+          "level": {
+            "min": 3,
+            "max": 4
+          }
+        }
+      ]
+    },
+    {
+      "zone": 2,
+      "chance": 0.12,
+      "entries": [
+        {
+          "species": "samphorn",
+          "weight": 5,
+          "level": {
+            "min": 4,
+            "max": 7
+          }
+        },
+        {
+          "species": "brinewing",
+          "weight": 3,
+          "level": {
+            "min": 4,
+            "max": 7
+          }
+        },
+        {
+          "species": "pebbit",
+          "weight": 2,
+          "level": {
+            "min": 4,
+            "max": 6
+          }
+        }
+      ]
+    },
+    {
+      "zone": 3,
+      "chance": 0.14,
+      "entries": [
+        {
+          "species": "thriftle",
+          "weight": 5,
+          "level": {
+            "min": 6,
+            "max": 9
+          }
+        },
+        {
+          "species": "brinewing",
+          "weight": 3,
+          "level": {
+            "min": 6,
+            "max": 8
+          }
+        },
+        {
+          "species": "samphorn",
+          "weight": 2,
+          "level": {
+            "min": 5,
+            "max": 7
+          }
+        }
+      ]
+    }
+  ],
+  "start": {
+    "party": [
+      {
+        "species": "pebbit",
+        "level": 4
+      }
+    ]
+  },
+  "flags": [
+    {
+      "id": "tally",
+      "kind": "counter",
+      "initial": 0
+    },
+    {
+      "id": "stake-a",
+      "kind": "flag"
+    },
+    {
+      "id": "stake-b",
+      "kind": "flag"
+    },
+    {
+      "id": "stake-c",
+      "kind": "flag"
+    },
+    {
+      "id": "key-given",
+      "kind": "flag"
+    },
+    {
+      "id": "sluice-open",
+      "kind": "flag"
+    },
+    {
+      "id": "ketta-beaten",
+      "kind": "flag"
+    },
+    {
+      "id": "orrin-beaten",
+      "kind": "flag"
+    },
+    {
+      "id": "pans-lit",
+      "kind": "flag"
+    },
+    {
+      "id": "head-lit",
+      "kind": "flag"
+    },
+    {
+      "id": "gauge-read",
+      "kind": "flag"
+    },
+    {
+      "id": "line-read",
+      "kind": "flag"
+    },
+    {
+      "id": "coast-awake",
+      "kind": "flag"
+    },
+    {
+      "id": "voyage-open",
+      "kind": "flag"
+    },
+    {
+      "id": "puerto-reno",
+      "kind": "flag"
+    },
+    {
+      "id": "super-self",
+      "kind": "flag"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "tally-the-strand",
+      "name": "Wake Reno",
+      "region": "Reno",
+      "when": {
+        "all": [
+          {
+            "flag": "tally",
+            "op": ">=",
+            "value": 3
+          },
+          {
+            "flag": "ketta-beaten"
+          }
+        ]
+      },
+      "done": [
+        {
+          "do": "deed",
+          "kind": "task",
+          "place": {
+            "x": 10,
+            "y": 10
+          },
+          "radius": 1,
+          "amount": 1
+        },
+        {
+          "do": "say",
+          "pages": [
+            "Reno stirs — ordinary boards, ordinary fog. Soft Story: this is still Reno. Awareness waits east through Lattice Gate."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rake-the-saltpans",
+      "name": "Illuminate Goldilocks Awareness",
+      "region": "Awareness Field",
+      "when": {
+        "all": [
+          {
+            "flag": "orrin-beaten"
+          },
+          {
+            "flag": "pans-lit"
+          }
+        ]
+      },
+      "done": [
+        {
+          "do": "deed",
+          "kind": "task",
+          "place": {
+            "x": 6,
+            "y": 7
+          },
+          "radius": 1,
+          "amount": 1
+        },
+        {
+          "do": "say",
+          "pages": [
+            "SS Vibelandia · Goldilocks Awareness flush with colour, bund to bund. Soft Story discovery lands. Return west: Reno is about to become Puerto Reno — and you, a superhero version of yourself."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "light-the-sea-mark",
+      "name": "Illuminate Goldilocks Earth",
+      "region": "Earth Gate",
+      "when": {
+        "flag": "head-lit"
+      },
+      "done": [
+        {
+          "do": "say",
+          "pages": [
+            "The sea-mark burns steady. Goldilocks Earth answers the superhero self walking out from Puerto Reno."
+          ]
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "id": "voyage-open",
+      "map": "strand",
+      "trigger": {
+        "kind": "enter",
+        "x": 3,
+        "y": 15
+      },
+      "when": {
+        "flag": "voyage-open",
+        "value": false
+      },
+      "steps": [
+        {
+          "do": "set",
+          "flag": "voyage-open"
+        },
+        {
+          "do": "say",
+          "speaker": "Guide",
+          "pages": [
+            "First mission: Who am I? Where am I? Why am I here?",
+            "WHO — You are yourself — ordinary, not yet the superhero Soft Story version. You left Source into the Game.",
+            "WHERE — Reno. Not Puerto Reno yet. Illumination Coast of SS Vibelandia. Fog is unrecognized land; colour is recognition.",
+            "WHY — Discover SS Vibelandia · Goldilocks Awareness. When Awareness lands, Reno becomes Puerto Reno — a Goldilocks version of Reno — and you become the superhero version of yourself. No Source Bell."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pans-marker",
+      "map": "saltpans",
+      "trigger": {
+        "kind": "flag",
+        "flag": "beacon:10,2"
+      },
+      "steps": [
+        {
+          "do": "set",
+          "flag": "pans-lit"
+        },
+        {
+          "do": "say",
+          "pages": [
+            "The north Awareness Beacon catches, and the brine runs gold — Goldilocks Awareness begins to illuminate."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "head-marker",
+      "map": "headland",
+      "trigger": {
+        "kind": "flag",
+        "flag": "beacon:15,11"
+      },
+      "steps": [
+        {
+          "do": "set",
+          "flag": "head-lit"
+        },
+        {
+          "do": "say",
+          "pages": [
+            "The sea-mark wakes, and the far water answers in violet."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gauge-true",
+      "map": "saltpans",
+      "trigger": {
+        "kind": "enter",
+        "x": 8,
+        "y": 12
+      },
+      "when": {
+        "flag": "gauge-read",
+        "value": false
+      },
+      "steps": [
+        {
+          "do": "set",
+          "flag": "gauge-read"
+        },
+        {
+          "do": "deed",
+          "kind": "glimpse",
+          "place": {
+            "x": 10,
+            "y": 2
+          },
+          "radius": 5,
+          "amount": 0.6
+        },
+        {
+          "do": "say",
+          "pages": [
+            "You stand where the tall stake hides the north pan, and somehow it comes clear: the marker, the boards, the gap — a discovery glimpse."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "heron-line",
+      "map": "headland",
+      "trigger": {
+        "kind": "enter",
+        "x": 12,
+        "y": 7
+      },
+      "when": {
+        "flag": "line-read",
+        "value": false
+      },
+      "steps": [
+        {
+          "do": "set",
+          "flag": "line-read"
+        },
+        {
+          "do": "give",
+          "item": "brine-tonic"
+        },
+        {
+          "do": "say",
+          "pages": [
+            "At the end of the planks a flask is wedged in a crack — left by someone who walked the line before you."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "coast-end",
+      "map": "strand",
+      "trigger": {
+        "kind": "enter",
+        "x": 3,
+        "y": 15
+      },
+      "when": {
+        "all": [
+          {
+            "flag": "task:tally-the-strand"
+          },
+          {
+            "flag": "task:rake-the-saltpans"
+          },
+          {
+            "flag": "task:light-the-sea-mark"
+          },
+          {
+            "flag": "puerto-reno"
+          },
+          {
+            "flag": "coast-awake",
+            "value": false
+          }
+        ]
+      },
+      "steps": [
+        {
+          "do": "say",
+          "speaker": "Guide",
+          "pages": [
+            "Puerto Reno holds. You started as yourself in Reno. You discovered Goldilocks Awareness. You became the superhero version of yourself.",
+            "Light answers light across Earth, Awareness, and Puerto Reno. Soft Story recognition — not an exit. No Source Bell."
+          ]
+        },
+        {
+          "do": "set",
+          "flag": "coast-awake"
+        },
+        {
+          "do": "deed",
+          "kind": "task",
+          "place": {
+            "x": 3,
+            "y": 15
+          },
+          "radius": 2,
+          "amount": 1
+        },
+        {
+          "do": "say",
+          "pages": [
+            "The Illumination Coast of SS Vibelandia lights in full colour. Reno → Puerto Reno. Self → superhero self. Soft Story / voyage catalog."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "reno-becomes-puerto",
+      "map": "strand",
+      "trigger": {
+        "kind": "enter",
+        "x": 3,
+        "y": 15
+      },
+      "when": {
+        "all": [
+          {
+            "flag": "task:rake-the-saltpans"
+          },
+          {
+            "flag": "puerto-reno",
+            "value": false
+          }
+        ]
+      },
+      "steps": [
+        {
+          "do": "set",
+          "flag": "puerto-reno"
+        },
+        {
+          "do": "set",
+          "flag": "super-self"
+        },
+        {
+          "do": "say",
+          "speaker": "Guide",
+          "pages": [
+            "Feel that? Soft Story turn.",
+            "Reno has become Puerto Reno — a Goldilocks version of Reno. Hospitable. Coherent. Not too much machine, not too little human.",
+            "And you — the same person — are now the superhero version of yourself. Awareness that energizes. Walk Goldilocks Earth and Net Zero as that self."
+          ]
+        },
+        {
+          "do": "deed",
+          "kind": "glimpse",
+          "place": {
+            "x": 3,
+            "y": 15
+          },
+          "radius": 4,
+          "amount": 0.85
+        }
+      ]
+    }
+  ],
+  "navigator": {
+    "enabled": true,
+    "title": "Guide",
+    "welcome": "Welcome.\n\nYou begin in Reno — ordinary Reno — as yourself.\n\nFirst mission:\n\nWHO AM I? — Yourself. Soft Story: you will become the superhero version of yourself.\nWHERE AM I? — Reno, on the Illumination Coast of SS Vibelandia. Not Puerto Reno yet.\nWHY AM I HERE? — Discover SS Vibelandia · Goldilocks Awareness. When Awareness lands, Reno becomes Puerto Reno (a Goldilocks version of Reno), and you become your superhero self.\n\nSource is named Holographic Goldilocks Superintelligence — hospitable coherence. Soft Story. Not proven metaphysics. No Source Bell.",
+    "grandArc": "GRAND ARC — Reno → Puerto Reno · self → superhero self\n\nYou come from Source (Holographic Goldilocks Superintelligence — Soft Story template, not finished physics).\n\nYou enter the Game in Reno as your ordinary self. Fog covers SS Vibelandia. Soft Story: awareness is observation that energizes.\n\nDiscovery path:\n1. Wake Reno (boards, stakes, honest bout).\n2. Pass Lattice Gate into Goldilocks Awareness — the SS Vibelandia discovery.\n3. Return: Reno becomes Puerto Reno, a Goldilocks version of Reno. You become the superhero version of yourself.\n4. Walk Goldilocks Earth and Net Zero as that self. Illuminate. Recognize. No Source Bell.\n\nSeed opens in Reno. Edge is experience. Return is recognition — generative, not an exit.",
+    "controlsHint": "First: Who / Where / Why. Phone: swipe look · hold walk · double-tap select. Keys: arrows look · Ctrl+arrows move · F talk · V view.",
+    "chapters": [
+      {
+        "id": "strand",
+        "title": "Reno → Puerto Reno",
+        "map": "strand",
+        "region": "Reno",
+        "doneWhen": {
+          "task": "tally-the-strand"
+        }
+      },
+      {
+        "id": "pans",
+        "title": "Goldilocks Awareness",
+        "map": "saltpans",
+        "region": "Awareness Field",
+        "doneWhen": {
+          "task": "rake-the-saltpans"
+        }
+      },
+      {
+        "id": "reach",
+        "title": "Goldilocks Earth",
+        "map": "headland",
+        "region": "Earth Gate",
+        "doneWhen": {
+          "task": "light-the-sea-mark"
+        }
+      }
+    ],
+    "illuminatedWhen": [
+      {
+        "region": "Puerto Reno",
+        "task": "tally-the-strand"
+      },
+      {
+        "region": "Goldilocks Awareness",
+        "task": "rake-the-saltpans"
+      },
+      {
+        "region": "Goldilocks Earth",
+        "task": "light-the-sea-mark"
+      }
+    ],
+    "nextSteps": [
+      {
+        "when": {
+          "all": [
+            {
+              "task": "tally-the-strand"
+            },
+            {
+              "task": "rake-the-saltpans"
+            },
+            {
+              "task": "light-the-sea-mark"
+            },
+            {
+              "flag": "puerto-reno"
+            }
+          ]
+        },
+        "next": "Stand in Puerto Reno as your superhero self — Soft Story recognition completes when the Guide meets you in colour.",
+        "why": "Reno became Puerto Reno. You became yourself, amplified."
+      },
+      {
+        "when": {
+          "all": [
+            {
+              "task": "rake-the-saltpans"
+            },
+            {
+              "flag": "puerto-reno",
+              "value": false
+            }
+          ]
+        },
+        "next": "Return west to Reno. Soft Story turn: Reno becomes Puerto Reno; you become your superhero self.",
+        "why": "Goldilocks Awareness has landed. The Goldilocks version of Reno is waiting."
+      },
+      {
+        "when": {
+          "flag": "puerto-reno"
+        },
+        "next": "As your superhero self, walk east to Goldilocks Earth and Net Zero. Illuminate what you find.",
+        "why": "Puerto Reno holds. The outer coast opens for the Goldilocks hero."
+      },
+      {
+        "when": {
+          "all": [
+            {
+              "flag": "key-given"
+            },
+            {
+              "flag": "ketta-beaten"
+            }
+          ]
+        },
+        "next": "Open Lattice Gate and walk east into SS Vibelandia · Goldilocks Awareness.",
+        "why": "This is the discovery that turns Reno into Puerto Reno."
+      },
+      {
+        "when": {
+          "flag": "tally",
+          "op": ">=",
+          "value": 3
+        },
+        "next": "Talk to the Guide in Reno for the Lattice Key, then bout Scout Ketta at Lattice Gate.",
+        "why": "Three Boardwalk Marks prove ordinary Reno is waking."
+      },
+      {
+        "when": {
+          "map": "saltpans"
+        },
+        "next": "Beat Keeper Orrin, stand on Awareness Beacon (north). Discover Goldilocks Awareness.",
+        "why": "SS Vibelandia Soft Story discovery — the turn before Puerto Reno."
+      },
+      {
+        "when": {
+          "map": "headland"
+        },
+        "next": "Light the sea-mark on Earth Line. Visit Net Zero as balance — not as the old finale myth.",
+        "why": "Goldilocks Earth answers the superhero self from Puerto Reno."
+      },
+      {
+        "when": {
+          "default": true
+        },
+        "next": "You are in Reno as yourself. Answer Who / Where / Why with the Guide, then wake the boards.",
+        "why": "Soft Story starts ordinary. Superhero self comes after Goldilocks Awareness."
+      }
+    ],
+    "places": [
+      {
+        "id": "reno",
+        "label": "Reno → Puerto Reno",
+        "map": "strand",
+        "pin": "Reno",
+        "go": "Start as yourself · becomes Goldilocks Puerto Reno"
+      },
+      {
+        "id": "boardwalk",
+        "label": "Boardwalk Marks",
+        "map": "strand",
+        "pin": "Boardwalk Marks",
+        "go": "Three stakes · wake ordinary Reno"
+      },
+      {
+        "id": "lattice-gate",
+        "label": "Lattice Gate",
+        "map": "strand",
+        "pin": "Lattice Gate",
+        "go": "East into Goldilocks Awareness"
+      },
+      {
+        "id": "awareness-field",
+        "label": "Goldilocks Awareness · Awareness Field",
+        "map": "saltpans",
+        "pin": "Awareness Field",
+        "go": "SS Vibelandia discovery · Soft Story turn"
+      },
+      {
+        "id": "awareness-beacon",
+        "label": "Awareness Beacon",
+        "map": "saltpans",
+        "pin": "Awareness Beacon",
+        "go": "North · light after Orrin"
+      },
+      {
+        "id": "awareness-gauge",
+        "label": "Awareness Gauge",
+        "map": "saltpans",
+        "pin": "Awareness Gauge",
+        "go": "South alcove"
+      },
+      {
+        "id": "earth-gate",
+        "label": "Goldilocks Earth · Earth Gate",
+        "map": "headland",
+        "pin": "Earth Gate",
+        "go": "Walk as superhero self from Puerto Reno"
+      },
+      {
+        "id": "earth-line",
+        "label": "Earth Line",
+        "map": "headland",
+        "pin": "Earth Line",
+        "go": "Planks · sea-mark"
+      },
+      {
+        "id": "net-zero",
+        "label": "Net Zero",
+        "map": "headland",
+        "pin": "Net Zero",
+        "go": "Goldilocks balance pin · not the start myth"
+      }
+    ],
+    "orient": "ORIENT — Soft Story arc\n\n1. WHO — Start as yourself in Reno. After Goldilocks Awareness, you are the superhero version of yourself.\n2. WHERE — Reno → (east) Goldilocks Awareness → return as Puerto Reno → Goldilocks Earth → Net Zero.\n3. WHY — Discover Awareness; let Reno become Puerto Reno; walk the coast as your superhero self.\n\nDiscovery loop: notice → walk → claim → illuminate → become.\nPhone: swipe look · hold walk · double-tap select.\nKeys: arrows look · Ctrl+arrows walk · F talk · V view.",
+    "mission": "First mission — answer these by walking:\n\nWHO AM I?\nYourself — ordinary self in Reno. Soft Story promise: discover Goldilocks Awareness and become the superhero version of yourself.\n\nWHERE AM I?\nReno, Illumination Coast, SS Vibelandia. Fog = unrecognized. Colour = recognition. Puerto Reno is what Reno becomes after Awareness.\n\nWHY AM I HERE?\nDiscover SS Vibelandia · Goldilocks Awareness. Then Reno becomes Puerto Reno (Goldilocks Reno), and you become your superhero self. Illuminate Goldilocks Earth and Net Zero. No Source Bell. Soft Story / voyage catalog — not proven physics."
+  }
+}

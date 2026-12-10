@@ -1,7 +1,7 @@
 {
   "schema": "synthobs-paper-audit/v1",
   "snapId": "NSPFRNP-SNAP-PRA-2026-06",
-  "auditId": "9fd837f96ccb991b",
+  "auditId": "4ef24082034c7dcf",
   "paperId": "synthobs-frontier-world-model-fractisi-2026-12",
   "sourcePath": "docs/SYNTHOBS_FRONTIER_WORLD_MODEL_FRACTISI_EGS_2026-12.md",
   "operator": "SynthOBS Autonomous Agent",
@@ -43,16 +43,16 @@
         "iteration": 1,
         "structural": {
           "engine": "structural-rubric/v1",
-          "invokedAt": "2026-12-10T15:06:24.307Z"
+          "invokedAt": "2026-12-10T15:29:03.629Z"
         }
       }
     ],
     "note": "Structural rubric only. Full dual-make trail requires SYNTHOBS_AUDIT_LLM_ENABLED=1, OPENAI_API_KEY, and ANTHROPIC_API_KEY."
   },
-  "startedAt": "2026-12-10T15:06:24.304Z",
-  "completedAt": "2026-12-10T15:06:24.308Z",
+  "startedAt": "2026-12-10T15:29:03.626Z",
+  "completedAt": "2026-12-10T15:29:03.631Z",
   "iterations": 1,
-  "overallScore": 0.906,
+  "overallScore": 0.971,
   "passThreshold": 0.85,
   "convergence": {
     "status": "pass",
@@ -95,14 +95,14 @@
   "history": [
     {
       "iteration": 1,
-      "overallScore": 0.906,
+      "overallScore": 0.971,
       "criticalBlockers": [],
       "scores": {
         "honestyBoundary": 1,
         "methodsRepro": 1,
         "claimsProportionate": 1,
         "structure": 0.95,
-        "references": 0.35,
+        "references": 1,
         "abstractTitle": 1,
         "synthobsAttribution": 1,
         "technicalPrecision": 0.85
@@ -116,24 +116,22 @@
       "methodsRepro": 1,
       "claimsProportionate": 1,
       "structure": 0.95,
-      "references": 0.35,
+      "references": 1,
       "abstractTitle": 1,
       "synthobsAttribution": 1,
       "technicalPrecision": 0.85
     },
-    "overallScore": 0.906,
+    "overallScore": 0.971,
     "criticalBlockers": [],
-    "suggestions": [
-      "Expand References with ≥3 citable sources or repo cross-links."
-    ],
+    "suggestions": [],
     "meta": {
-      "wordCount": 1477,
+      "wordCount": 1457,
       "overclaims": [],
       "refs": {
         "hasRefsSection": true,
-        "links": 1,
-        "numbered": 13,
-        "citeLines": 1
+        "links": 3,
+        "numbered": 12,
+        "citeLines": 8
       }
     }
   },

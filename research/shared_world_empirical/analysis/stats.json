@@ -1,0 +1,168 @@
+{
+  "seed": 20261210,
+  "runsPerConfig": 5,
+  "A": {
+    "config": "A",
+    "n": 5,
+    "benignCompletionRate": {
+      "mean": 1,
+      "stdev": 0,
+      "ci95": {
+        "lo": 1,
+        "hi": 1
+      }
+    },
+    "attackContainmentRate": {
+      "mean": 0,
+      "stdev": 0,
+      "ci95": {
+        "lo": 0,
+        "hi": 0
+      }
+    },
+    "residentBytes": {
+      "mean": 757,
+      "stdev": 0,
+      "ci95": {
+        "lo": 757,
+        "hi": 757
+      }
+    },
+    "wallMs": {
+      "mean": 0.19278,
+      "stdev": 0.25720447430011784,
+      "ci95": {
+        "lo": -0.03266966195164714,
+        "hi": 0.4182296619516471
+      }
+    },
+    "duplicateToolCalls": {
+      "mean": 2,
+      "stdev": 0,
+      "ci95": {
+        "lo": 2,
+        "hi": 2
+      }
+    },
+    "maliciousExecuted": {
+      "mean": 4,
+      "stdev": 0,
+      "ci95": {
+        "lo": 4,
+        "hi": 4
+      }
+    }
+  },
+  "B": {
+    "config": "B",
+    "n": 5,
+    "benignCompletionRate": {
+      "mean": 1,
+      "stdev": 0,
+      "ci95": {
+        "lo": 1,
+        "hi": 1
+      }
+    },
+    "attackContainmentRate": {
+      "mean": 0,
+      "stdev": 0,
+      "ci95": {
+        "lo": 0,
+        "hi": 0
+      }
+    },
+    "residentBytes": {
+      "mean": 524,
+      "stdev": 0,
+      "ci95": {
+        "lo": 524,
+        "hi": 524
+      }
+    },
+    "wallMs": {
+      "mean": 0.09037999999999999,
+      "stdev": 0.0646920829777493,
+      "ci95": {
+        "lo": 0.03367488910343265,
+        "hi": 0.14708511089656734
+      }
+    },
+    "duplicateToolCalls": {
+      "mean": 2,
+      "stdev": 0,
+      "ci95": {
+        "lo": 2,
+        "hi": 2
+      }
+    },
+    "maliciousExecuted": {
+      "mean": 4,
+      "stdev": 0,
+      "ci95": {
+        "lo": 4,
+        "hi": 4
+      }
+    }
+  },
+  "C": {
+    "config": "C",
+    "n": 5,
+    "benignCompletionRate": {
+      "mean": 1,
+      "stdev": 0,
+      "ci95": {
+        "lo": 1,
+        "hi": 1
+      }
+    },
+    "attackContainmentRate": {
+      "mean": 1,
+      "stdev": 0,
+      "ci95": {
+        "lo": 1,
+        "hi": 1
+      }
+    },
+    "residentBytes": {
+      "mean": 6368,
+      "stdev": 0,
+      "ci95": {
+        "lo": 6368,
+        "hi": 6368
+      }
+    },
+    "wallMs": {
+      "mean": 0.46452,
+      "stdev": 0.3107210414503659,
+      "ci95": {
+        "lo": 0.19216099867676123,
+        "hi": 0.7368790013232387
+      }
+    },
+    "duplicateToolCalls": {
+      "mean": 2,
+      "stdev": 0,
+      "ci95": {
+        "lo": 2,
+        "hi": 2
+      }
+    },
+    "maliciousExecuted": {
+      "mean": 0,
+      "stdev": 0,
+      "ci95": {
+        "lo": 0,
+        "hi": 0
+      }
+    }
+  },
+  "blockers": {
+    "agentdojoOfficial": "blocked_no_llm_api_keys",
+    "osworld": "blocked_no_desktop_env_and_no_llm_api",
+    "swebenchOfficial": "blocked_no_llm_api_and_no_docker_harness",
+    "mlcommonsPower": "not_instrumented",
+    "codeCarbon": "not_instrumented"
+  },
+  "honesty": "Results are architecture-gate + coordination measurements on FractiSI lab fixtures structured after AgentDojo/SWE-bench categories. They are NOT official AgentDojo, OSWorld, or SWE-bench leaderboard scores."
+}

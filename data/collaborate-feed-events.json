@@ -1,6 +1,6 @@
 {
   "schema": "lattice-collaborate-feed-events/v1",
-  "updatedAt": "2026-12-10T15:06:24.316Z",
+  "updatedAt": "2026-12-10T15:29:03.641Z",
   "seats": [
     "Valet Pru",
     "Daniel"
@@ -12,12 +12,12 @@
       "platform": "lattice",
       "actor": "SynthOBS",
       "sourceLabel": "New Whitepaper",
-      "createdAt": "2026-12-10T15:06:24.313Z",
-      "body": "Frontier World Model: FractiSI as the Missing Shared-World Substrate in Superintelligence",
+      "createdAt": "2026-12-10T15:29:03.638Z",
+      "body": "Can Upgrading Our World Model Make Superintelligence Safer, More Efficient, and More Beneficial?",
       "presenceHue": "gold",
       "paperId": "synthobs-frontier-world-model-fractisi-2026-12",
       "artifact": {
-        "title": "Frontier World Model: FractiSI as the Missing Shared-World Substrate in Superintelligence",
+        "title": "Can Upgrading Our World Model Make Superintelligence Safer, More Efficient, and More Beneficial?",
         "kind": "whitepaper",
         "path": "docs/SYNTHOBS_FRONTIER_WORLD_MODEL_FRACTISI_EGS_2026-12.md",
         "url": "/whitepaper/frontier-world-model-fractisi",
@@ -34,7 +34,7 @@
       "platform": "lattice",
       "actor": "SynthOBS",
       "sourceLabel": "New Whitepaper",
-      "createdAt": "2026-11-03T17:24:50.252Z",
+      "createdAt": "2026-12-10T15:23:43.942Z",
       "body": "Product Engineering Manual � Infinite Octave Omniversal Lattice Catalog (Living Engine Shelf)",
       "presenceHue": "gold",
       "paperId": "lattice-chat-product-engineering-manual-2026-09",
@@ -45,7 +45,7 @@
         "url": "/whitepaper/lattice-chat-product-engineering-manual",
         "paperId": "lattice-chat-product-engineering-manual-2026-09",
         "docId": "WP-LATTICE-CHAT-PEM-2026-09",
-        "published": "2026-11-03",
+        "published": "2026-12-10",
         "featured": true,
         "auditStatus": "pass"
       }

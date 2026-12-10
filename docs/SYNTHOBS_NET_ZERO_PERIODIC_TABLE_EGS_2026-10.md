@@ -1,4 +1,6 @@
-# Net Zero Expedition 002 — Periodic Table Complements: Group 13↔15 Electronegativity and Independent Property Survival
+# Do Group 13 and Group 15 Electronegativity Gaps Shrink Down the Table?
+
+**Short answer: Yes.** On Pauling values the gaps run about 1.00, 0.58, 0.37, 0.27 and 0.40 for periods 2 to 6, all positive, with Spearman ρ ≈ −0.70 against period. Period 6 rebounds, so the decline is not monotonic. Allen and Allred–Rochow scales gave the same direction; only five periods were tested.
 
 **The Net Zero Expedition Series · Expedition 002 · application companion (not ENGINE_SHELF) · Infinite Octave / SynthOBS · 31 October 2026**
 
@@ -62,10 +64,10 @@ Expedition 001 established complementary decomposition beyond mirror symmetry, a
 
 ## 2. Research questions
 
-1. Can Group 13↔15 be expressed as a Net Zero complementary grammar (involution + octet accounting)?  
-2. Do Pauling electronegativity differences \(\Delta\chi(p)=\chi_{15}(p)-\chi_{13}(p)\) show a consistent period-dependent pattern?  
-3. Does that pattern survive on independent Allen and Allred–Rochow scales?  
-4. Do independent properties (first ionization energy, covalent radius) show concordant complementary structure?  
+1. Can Group 13↔15 be expressed as a Net Zero complementary grammar (involution + octet accounting)?
+2. Do Pauling electronegativity differences \(\Delta\chi(p)=\chi_{15}(p)-\chi_{13}(p)\) show a consistent period-dependent pattern?
+3. Does that pattern survive on independent Allen and Allred–Rochow scales?
+4. Do independent properties (first ionization energy, covalent radius) show concordant complementary structure?
 5. What novel observations does the Expedition 001 model catalog when applied here?
 
 ---
@@ -122,10 +124,10 @@ Machine-readable: `data/novel_observations.json`. “Novel” = newly framed joi
 
 ## 6. Principal findings
 
-1. Complementary Structure Inference maps cleanly onto period-paired G13↔G15.  
-2. Electronegativity differences exhibit a consistent period-dependent pattern under stated metrics.  
-3. The pattern survives two independent EN scales and tracks ionization-energy differences.  
-4. Radius complements reinforce early periods; heavy-element period 6 remains the soft edge.  
+1. Complementary Structure Inference maps cleanly onto period-paired G13↔G15.
+2. Electronegativity differences exhibit a consistent period-dependent pattern under stated metrics.
+3. The pattern survives two independent EN scales and tracks ionization-energy differences.
+4. Radius complements reinforce early periods; heavy-element period 6 remains the soft edge.
 5. The novel observation catalog records eight supported suite-framed claims.
 
 ---

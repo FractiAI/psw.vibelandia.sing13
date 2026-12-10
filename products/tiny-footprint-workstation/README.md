@@ -1,37 +1,209 @@
-# Tiny Footprint Workstation
+# FractiSI Multi-Agent
 
-### Less Memory. Lower Latency. More AI Performance.
+### One shared world. Many agents. Coordinated work. Composed results.
 
-**FractiAI commercial product kit** · powered by **Tiny Gateway™**
+**FractiSI Multi-Agent** is FractiSI’s flagship coordination platform for agentic engineering. It sits **beside** Cursor, Claude Code, VS Code, and Git — not another coding assistant, and not a model swap. **Tiny Footprint** (powered by **Tiny Gateway™**) keeps the shared world once; layers above coordinate ownership, compose contributions, and optionally publish behind an approval gate.
 
-[![License](https://img.shields.io/badge/edition-Community%20FREE-c9a227)](./docs/PRODUCT.md)
-[![Product hub](https://img.shields.io/badge/hub-ssvibelandia-0b1424)](https://www.ssvibelandiaquestfest24x365.com/tiny-footprint)
+**Problems it solves.** Agent fleets still pay a hidden tax: every agent reprints the same context, exact-text caches only help when the words repeat, gzip shrinks copies without removing them, and parallel work collides at merge time. Teams lose density in scarce DRAM/HBM, miss relationships a flat skim never assembles, and spend cycles reconciling branches instead of shipping composed results.
+
+**Why now.** Coding agents, research swarms, and enterprise copilots are moving from one assistant to many agents on one project — while memory bandwidth, GPU residency, and merge friction are already the bottleneck. The window is the shift to multi-agent workloads, not another chat UI. FractiSI sells **coordination and shared-world infrastructure**: denser fleets, faster architectural convergence, and outcomes flat copies / gzip / exact-cache alone do not deliver.
+
+**FractiSI** · Local **Workstation** kit (Community free) · Server and Cloud share the same engine
+
+[![Product](https://img.shields.io/badge/product-FractiSI%20Multi--Agent-c9a227)](./docs/product/PRODUCT.md)
+[![Edition](https://img.shields.io/badge/edition-Community%20FREE-0b1424)](./docs/product/PRODUCT.md)
+[![Site](https://img.shields.io/badge/site-fractisi.vercel.app-0b1424)](https://fractisi.vercel.app)
+[![Paper](https://img.shields.io/badge/paper-Platform-0b1424)](./docs/product/FRACTISI_MULTI_AGENT_PLATFORM_ARCHITECTURE_2026-11.md)
+[![Lab](https://img.shields.io/badge/lab-empirical%20suite-444)](https://github.com/FractiAI/tiny-oracle-lob-pilot)
 
 ---
 
-## What is Tiny Footprint?
+## Pricing plans
 
-Tiny Footprint is software you install **beside** your existing AI stack. It does **not** replace your GPUs, your inference server, or your applications. It helps that AI use **memory more efficiently** and potentially **respond faster** by sharing reusable organizational patterns once and keeping compact per-session differences.
+**One shared world. Many perspectives. New discoveries. Faster convergence. Better decisions.**
 
-| | Without Tiny Footprint | With Tiny Footprint |
-|--|------------------------|---------------------|
-| Sessions | Each may retain full shared context | Shared representation once |
-| State | Shared info reprinted per session | Compact session deltas |
-| Goal | — | Less resident memory · lower preparation latency |
+| Edition | Price | What you buy |
+|---------|------:|--------------|
+| **Community** | **Free** | Access to the architecture |
+| **Developer Pro** | **$59 / month** | Personal multi-agent intelligence · up to **8** concurrent agents |
+| **Team** | **$299 / month** | Collective discovery and decisions · up to **32** concurrent agents |
+| **Server / Enterprise** | **From $30,000 / year** | Organizational intelligence infrastructure |
+| **Cloud Platform** | **Custom** | Provider-scale intelligence infrastructure |
 
-**One Tiny Gateway engine · three commercial editions**
+Revised November 2026 (was $39 / $149 / $12k). Meter: **concurrent coordinated agents** + edition capability — not model tokens, not per discovery. Deploy optional. Community is genuinely useful today; paid tiers sell when their workflows are operational. Full packaging: [/product/pricing/](./product/pricing/) · [spec](./docs/product/FRACTISI_MULTI_AGENT_PRICING_PACKAGING_2026-11.md)
+
+---
+
+## Lab differentiators
+
+### Why teams visit · full lab differentiators
+
+| Differentiator | Baseline | FractiSI / Tiny Footprint |
+|------|----------|---------------------------|
+| **Sees what flat models miss** (Exp 002 · 100 × 6-hop) | Flat skim **0 / 100** | Guided **100 / 100** |
+| **Converges on answers faster** | 6 rounds · 40 ops | **3 rounds (−50%)** · **6 ops (−85%)** |
+| **Density vs full per-agent copy** | Full copy | Dup cut **89.6%–99.2%** · **36.91×–62.41×** · selective ~**99.5%** |
+| **Still wins after gzip** | Naive per-agent copies + gzip | **~42%+** residual (smaller world); **~98%** when world dominates — compression shrinks copies, does not remove them |
+| **Beats exact-text cache when words differ** | Exact-text cache **22,261 B, 0 hits** (real PDB/Pfam, 48 sessions) · **13,424 B** (calibration) | Rhyme **14,882 B (−33%)** · **7,385 B (−45%)** (exact cache and prefix reuse still win identical text) |
+| **Tiny Gateway · DRAM & materialize** | Full / conventional | Aggregate **84.5%** · GPU alloc proxy **81.4%** · materialize **~9.6×** (H100 rhyme-vs-prefix ~34% = simulation only) |
+
+These are the outcomes multi-agent teams come here for. Digital architectural / structured-state labs — not CapEx guarantees, not an LLM bake-off; “80% DRAM for AI serving” not established as CapEx. Receipts: [`docs/product/expedition-002/`](./docs/product/expedition-002/) · [`docs/benchmarks/RESULTS.md`](./docs/benchmarks/RESULTS.md) · [pricing](./product/pricing/).
+
+| | Without FractiSI Multi-Agent | With FractiSI Multi-Agent |
+|--|------------------------------|---------------------------|
+| Shared context | Reprinted per agent / session | Registered once (Tiny Footprint) |
+| Parallel work | Branch-per-agent / silent overlap | Scoped worktrees + interference checks |
+| Integration | Merge archaeology | Compose → validate → integrate → rollback |
+| Ship | Often “whoever pushes first” | Approval-gated release (**optional** cloud preview) |
+| Goal | — | Denser fleets · less duplicated effort · composed outcomes |
+
+**Empirical companion:** [FractiAI/tiny-oracle-lob-pilot](https://github.com/FractiAI/tiny-oracle-lob-pilot) · `npm run multi-agent` · `npm run shine`  
+**Platform architecture:** [docs/product/FRACTISI_MULTI_AGENT_PLATFORM_ARCHITECTURE_2026-11.md](./docs/product/FRACTISI_MULTI_AGENT_PLATFORM_ARCHITECTURE_2026-11.md)  
+**Tiny Footprint product paper:** [docs/product/TINY_FOOTPRINT_MULTI_AGENT_2026-11.md](./docs/product/TINY_FOOTPRINT_MULTI_AGENT_2026-11.md) · live: [fractisi.vercel.app/library/papers/tiny-footprint-multi-agent](https://fractisi.vercel.app/library/papers/tiny-footprint-multi-agent/)  
+**Expedition 002 · Beyond Memory:** [docs/product/FRACTISI_EXPEDITION_002_BEYOND_MEMORY_2026-11.md](./docs/product/FRACTISI_EXPEDITION_002_BEYOND_MEMORY_2026-11.md) · [library](https://fractisi.vercel.app/library/papers/fractisi-expedition-002-beyond-memory/) · [brochure](https://fractisi.vercel.app/docs/web/expedition-002-brochure.html)
+
+This kit is the **Local / Workstation** edition (Community free). Server and Cloud editions share the same engine.
+
+---
+
+## Platform layers (Workstation 0.2)
+
+| Layer | What it does |
+|-------|----------------|
+| **A · Tiny Footprint execution** | Shared templates, agent deltas, selective reconstruct |
+| **B · Coordination** | Agent registry, task ownership, interference detection |
+| **C · Shared state** | Project / module / contribution representation |
+| **D · Composition** | Evaluate, validate, integrate, rollback contributions |
+| **E · Git awareness** | Inspect repos; scoped workspaces (optional worktrees) |
+| **F · Deploy capability** | Release candidates with mandatory approval — **use only when the workload should publish** |
+
+Architecture: [docs/architecture/FRACTISI_MULTI_AGENT_PLATFORM_ASSESSMENT_2026-11.md](./docs/architecture/FRACTISI_MULTI_AGENT_PLATFORM_ASSESSMENT_2026-11.md) · Install detail: [docs/install/INSTALL.md](./docs/install/INSTALL.md) · API: [docs/reference/platform-api.md](./docs/reference/platform-api.md)
+
+---
+
+## Install and use (start here)
+
+**Requirements**
+
+| Path | Need |
+|------|------|
+| **Real workload** on your project (recommended) | **Git** + Node.js 18+ |
+| **Optional cloud preview** | above + `VERCEL_TOKEN` or `FRACTISI_CLOUD_TOKEN` |
+| **Sandbox demo with live URL** | Git + Node 18+ + cloud token |
+
+No Cursor key, no Claude key, no OpenAI key, no password vault for the platform path.
+
+### Install (clone the kit once)
+
+```bash
+git clone https://github.com/FractiAI/FractiSI-Multi-Agent.git
+cd FractiSI-Multi-Agent
+```
+
+Open in Cursor / VS Code if you want — not required for CLI.
+
+### Path A · Real workload on *your* repo (deploy optional)
+
+Use this when you want FractiSI on an actual agentic project (Cursor / Claude Code sessions, real files). **Cloud deploy is optional** — not every workload should publish.
+
+```bash
+# from YOUR project directory
+node /path/to/FractiSI-Multi-Agent/scripts/tiny.mjs try --workload --repo "$PWD"
+```
+
+What happens (no token):
+
+1. Wires `.fractisi/` into your repo and opens Cursor/Claude-shaped agent worktrees  
+2. Captures dirty files (or edits under `.fractisi/worktrees/<agent>`)  
+3. Composes + validates contributions  
+4. **Git-commits** the integrated result into *your* repository  
+
+Optional — only if this workload should get a preview URL:
+
+```bash
+export VERCEL_TOKEN=…          # or FRACTISI_CLOUD_TOKEN · vercel.com/account/tokens
+node /path/to/FractiSI-Multi-Agent/scripts/tiny.mjs try --workload --deploy --repo "$PWD"
+```
+
+Prepare worktrees before agents edit:
+
+```bash
+node /path/to/FractiSI-Multi-Agent/scripts/tiny.mjs try --workload --prepare --repo "$PWD"
+# Point Cursor / Claude Code at .fractisi/worktrees/<agent>, make real edits, then:
+node /path/to/FractiSI-Multi-Agent/scripts/tiny.mjs try --workload --repo "$PWD"
+```
+
+Guide written into your repo: `.fractisi/REAL_WORKLOAD.md`.
+
+### Path B · Sandbox demo (kit-local)
+
+Quick platform smoke test inside the kit clone (defaults to deploy; skip with `--no-deploy`):
+
+```bash
+export VERCEL_TOKEN=…          # omit if using --no-deploy
+node scripts/tiny.mjs try
+# or: node scripts/tiny.mjs try --no-deploy
+```
+
+Sandbox `try` opens two native agents, composes hello contributions, commits, and (unless `--no-deploy`) publishes a preview with **your** token.
+
+### What to expect
+
+After a real-workload or sandbox try, you get a **coordinated multi-agent workstation** beside the tools you already use:
+
+| You get | Why it matters in real work |
+|---------|-----------------------------|
+| **One shared world, not N full copies** | Tiny Footprint keeps shared context once and stores per-agent deltas — denser fleets on the same machine budget |
+| **Agents that do not trip over each other** | Coordination registers agents, tracks ownership, flags overlapping paths before merge day goes sideways |
+| **Composed results, not a pile of branches** | Composition evaluates, validates, integrates, and can roll back into one coherent outcome |
+| **Git-aware scoped workspaces** | Worktrees / scoped spaces so agents work in parallel without a branch-per-agent chaos tax |
+| **Deploy only when you ask** | Layer F builds an approval-gated release candidate. Real workloads skip cloud by default; pass `--deploy` for a preview |
+| **Beside Cursor / Claude Code / VS Code** | Message adapters normalize those runtimes. Your IDE, remotes, and CI stay yours |
+
+**Day-two commands**
+
+```bash
+node scripts/tiny.mjs status
+node scripts/tiny.mjs agents register worker-1 cursor
+node scripts/tiny.mjs capture --all --repo "$PWD"
+node scripts/tiny.mjs propose <agentId> path/to/file --file ./local
+node scripts/tiny.mjs compose
+node scripts/tiny.mjs repo integrate
+node scripts/tiny.mjs deploy create    # optional
+node scripts/tiny.mjs deploy approve <id>
+node scripts/tiny.mjs deploy run <id>
+node scripts/tiny.mjs doctor
+node scripts/tiny.mjs demo
+node scripts/tiny.mjs benchmark
+node scripts/tiny.mjs report
+```
+
+**Honest limits:** lab receipts are structured-state / in-process unless a receipt says otherwise. Real-workload `try` performs real Git commits on your repo; `--deploy` performs a real Vercel publish when a token is present. Adapters normalize messages — they do not yet auto-drive live Cursor/Claude sessions. Not a GPU HBM CapEx guarantee or frontier LLM bake-off.
+
+Full install guide: [docs/install/INSTALL.md](./docs/install/INSTALL.md) · [QUICKSTART.md](./QUICKSTART.md)
+
+### Transparency
+
+- **Your token stays yours.** Used only for Vercel API calls when you opt into `--deploy` / sandbox deploy. Never committed by `try`.  
+- **Your remotes stay yours.** FractiSI coordinates beside Cursor, Claude Code, VS Code, GitHub/GitLab, and CI.  
+- **Deploy is optional.** Real workloads compose + commit locally by default.  
+- **Tiny Footprint** is Layer A. Layers B–F are the platform around it.
+
+---
+
+## One engine · three commercial editions
 
 | Edition | Who | Where it runs |
 |---------|-----|----------------|
-| **Local (this repo)** | Developers & researchers | Your IDE / workstation |
-| **Server** | Enterprises | Company GPU servers |
+| **Local (this repo)** | Developers & researchers | Your IDE / workstation — Community free |
+| **Server** | Enterprises | Company GPU / agent hosts |
 | **Cloud** | Hyperscale / GPU clouds | Provider infrastructure |
 
-Product story: [docs/PRODUCT.md](./docs/PRODUCT.md) · [docs/SIMPLE.md](./docs/SIMPLE.md) · [docs/TECH.md](./docs/TECH.md)
+Product story: [PRODUCT.md](./docs/product/PRODUCT.md) · [plain language](./docs/product/SIMPLE.md) · [technology](./docs/research/TECH.md) · [whitepaper](./docs/research/TECH_PAPER.md)
+
+Evidence: [results and claim ledger](./docs/benchmarks/RESULTS.md) · [reproducible study (PDF)](./output/pdf/tiny-footprint-workstation_combined.pdf) · [all documentation](./docs/README.md)
 
 ### Brochures & plainspeak (in this repo)
-
-Open in a browser from `docs/web/`:
 
 | Doc | Path |
 |-----|------|
@@ -40,108 +212,157 @@ Open in a browser from `docs/web/`:
 | **Print / PDF brochure** | [docs/web/commercial-brochure-print.html](./docs/web/commercial-brochure-print.html) |
 | **Product hub snapshot** | [docs/web/product-hub.html](./docs/web/product-hub.html) |
 
-Live site: https://www.ssvibelandiaquestfest24x365.com/tiny-footprint · plainspeak: `/tiny-footprint/simple`
+Live site: https://fractisi.vercel.app · product: [/product/](https://fractisi.vercel.app/product/) · Multi-Agent paper: [/library/papers/tiny-footprint-multi-agent/](https://fractisi.vercel.app/library/papers/tiny-footprint-multi-agent/)
 
 ---
 
-## IDE install (5 commands)
+## IDE labs (Tiny Footprint)
 
-**Requirements:** Git · Node.js 18+ · VS Code (or Cursor) · optional NVIDIA GPU + Python for GPU labs
+Local memory/density labs inside the kit (no cloud token):
 
 ```bash
-git clone https://github.com/FractiAI/tiny-footprint-workstation.git
-cd tiny-footprint-workstation
 code .          # or: cursor .
+node scripts/tiny.mjs doctor
+node scripts/tiny.mjs install
+node scripts/tiny.mjs demo
+node scripts/tiny.mjs benchmark
+node scripts/tiny.mjs report
 ```
 
-In the IDE terminal:
+`benchmark` writes results for this machine only. A lab that cannot run here reports `not_run`; verdict reads `incomplete`.
+
+`npm test` runs the Node suite and repository gates without touching your receipts.
+
+VS Code tasks: `.vscode/tasks.json` (Terminal → Run Task → `tiny: …`).
+
+Optional real-model lab: `uv sync --group llm`, then `TINY_FOOTPRINT_FORCE_LLM_LAB=1 node scripts/tiny.mjs benchmark` (CPU, Apple MPS, NVIDIA, DirectML). Windows DirectML pin: `research/synthobs-tiny-gateway-rhyming-templates/requirements-directml.txt`.
+
+---
+
+## Multi-Agent lab (companion suite)
+
+Shared-world vs naive per-agent copies (gzip residual honesty):
 
 ```bash
-node scripts/tiny.mjs doctor      # hardware / deps check
-node scripts/tiny.mjs install     # verify kit
-node scripts/tiny.mjs demo        # multi-session sample
-node scripts/tiny.mjs benchmark   # conventional vs Tiny
-node scripts/tiny.mjs report      # write HTML/JSON receipts
+git clone https://github.com/FractiAI/tiny-oracle-lob-pilot.git
+cd tiny-oracle-lob-pilot
+npm test
+npm run multi-agent
+npm run shine
 ```
 
-VS Code tasks are preconfigured under `.vscode/tasks.json` (Terminal → Run Task → `tiny: …`).
-
-Optional GPU LLM lab (Windows DirectML): see `research/synthobs-tiny-gateway-rhyming-templates/requirements-directml.txt`.
+Labeled highlights: smaller-world packs still show **~42%** residual after gzip vs naive copies; world-dominated sweeps go much higher; selective nested coarse-only tasks cut runtime working-set bytes by **~99.5%**. Keep the after-gzip / lab-proxy qualifier.
 
 ---
 
 ## Join the industry-wide testing initiative
 
-We invite infrastructure teams, cloud operators, accelerator partners, and AI-serving engineers to validate Tiny Footprint on real hardware.
+We invite infrastructure teams, cloud operators, accelerator partners, and AI-serving engineers to validate FractiSI Multi-Agent on real hardware.
 
 ```bash
 node scripts/tiny.mjs join
 ```
 
-You will enter name, email, organization, and hardware interest.
-
 ### Share your results (opt-in)
 
-When you **select share**, the kit packages your latest benchmark receipts and **emails them to `valetpru@gmail.com`** for the validation desk.
+When you **select share**, the kit packages latest benchmark receipts (plus hostname, platform, Node version) and **opens mail to `valetpru@gmail.com`**. Attach the JSON packet path the kit prints (mailto cannot attach files). With SMTP on Windows, the kit can send + attach. Decline → contact details only.
 
 ```bash
-# during join — answer "y" to share results
 node scripts/tiny.mjs join
-
-# or anytime after a benchmark
 node scripts/tiny.mjs report --share
 node scripts/tiny.mjs share
 ```
 
-- Default: opens your system mail client with a prefilled message to **valetpru@gmail.com** (plus a local share packet under `benchmarks/reports/share-packets/`).
-- Optional silent SMTP: set `TINY_FOOTPRINT_SMTP_HOST`, `TINY_FOOTPRINT_SMTP_USER`, `TINY_FOOTPRINT_SMTP_PASS`, `TINY_FOOTPRINT_SMTP_FROM`.
-- Override recipient only if needed: `TINY_FOOTPRINT_SHARE_EMAIL` (default remains `valetpru@gmail.com`).
+- Default recipient: **valetpru@gmail.com** (packet under `benchmarks/reports/share-packets/`)  
+- Optional SMTP (Windows): `TINY_FOOTPRINT_SMTP_HOST`, `TINY_FOOTPRINT_SMTP_USER`, `TINY_FOOTPRINT_SMTP_PASS`, `TINY_FOOTPRINT_SMTP_FROM`  
+- Override: `TINY_FOOTPRINT_SHARE_EMAIL`  
 
-Details: [docs/VALIDATION.md](./docs/VALIDATION.md)
+Details: [docs/product/VALIDATION.md](./docs/product/VALIDATION.md)
 
 ---
 
 ## Repository layout
 
 ```
-tiny-footprint-workstation/
-├── README.md                 ← you are here
-├── QUICKSTART.md
-├── docs/                     ← product · simple · tech · validation
-│   └── web/                  ← plainspeak + tech/commercial brochures (HTML)
-├── media/                    ← product images
-├── scripts/tiny.mjs          ← doctor | install | demo | benchmark | report | join | share
-├── tiny-gateway/             ← engine pointer
-├── tiny-footprint/           ← SDK · adapters · configuration
-├── workloads/                ← demo multi-session app
-├── benchmarks/reports/       ← your receipts + share packets
-└── research/
-    └── synthobs-tiny-gateway-rhyming-templates/   ← proven benchmark suite
+FractiSI-Multi-Agent/          ← GitHub repo · FractiSI Multi-Agent kit (Tiny Footprint core)
+├── src/
+│   ├── core/ engine/ sdk/ experiments/ labs/ benchmarks/
+│   ├── analysis/ manuscript/ pipeline/ verification/ gates/
+│   ├── platform/         ← Multi-Agent layers A–F · try / workload / deploy
+│   ├── cli/ share/ reporting/ workloads/ docs_tools/
+│   └── tiny_footprint_labs/
+├── tests/ scripts/ benchmarks/ output/ docs/
+├── research/synthobs-tiny-gateway-rhyming-templates/
+├── tiny-footprint/ tiny-gateway/ workloads/ media/
+└── index.html, company/, css/, library/, open/, product/, recruit/   ← FractiSI website
 ```
 
----
-
-## Measured local evidence (honesty-bound)
-
-On FractiAI’s developer GeForce class labs (see suite receipts):
-
-- Allocation proxy: large device-memory cuts (e.g. ~81% alloc / ~73% peak in the published configuration)
-- Real tiny-gpt2 path: prefill / generate / train-step speedups with vs without Tiny Footprint
-
-These are **local** results. They are **not** CapEx guarantees, **not** datacenter HBM identity, and **not** hosted frontier-vendor attestations. Your `tiny benchmark` + `tiny report` produce receipts on **your** machine.
+Every folder has a `README.md` for people and an `AGENTS.md` for agents.
 
 ---
 
-## Commercial editions (preview)
+## What the evidence shows
 
-- **Community** — this kit, free  
-- **Developer Pro** — proposed $29–49/mo  
-- **Server / Enterprise** — annual by GPU/server  
-- **Cloud Platform** — negotiated  
+### Multi-Agent product receipts (companion lab)
 
-Hub pricing: https://www.ssvibelandiaquestfest24x365.com/tiny-footprint/local
+From [tiny-oracle-lob-pilot](https://github.com/FractiAI/tiny-oracle-lob-pilot) (`npm run multi-agent` · `npm run shine`):
+
+| Evidence | Number | Meaning |
+|----------|-------:|---------|
+| Smaller-world shared pack vs naive copies | **~42%** residual after gzip | Compression alone leaves a large cross-copy tax |
+| Sweep median when world dominates | **~98%** residual after gzip | World ≫ per-agent state |
+| Selective nested coarse-only task | **~99.5%** less runtime bytes | Nested vectors as DRAM/runtime win |
+| Flagship 256 agents · large world | **~99%** resident proxy · **≫10×** density arithmetic | Lab proxies — not live HBM attestation |
+
+### Workstation serving-memory receipts (this kit)
+
+<!-- BEGIN GENERATED EVIDENCE -->
+**In short:** sharing a prompt prefix across sessions is the one thing here that performs, and production prefix caches already do it. The rhyming engine does not beat a plain object reference in memory, and it is slower to rebuild a session. [The results page](./docs/benchmarks/RESULTS.md) has the short answer with its numbers.
+
+Generated from the receipts in [`output/data/`](./output/data/README.md). Measured values are from **Intel(R) Xeon(R) Processor**. [Full results and the claim ledger](./docs/benchmarks/RESULTS.md).
+
+- **Representation bytes** (deterministic): the published aggregate reproduces at **84.5%**. It is 74.3% with equal weights and 77.0% over lossless workloads, against a target of 80%.
+- **Live memory** (measured, 1,024 sessions sharing a system prompt): JSON predicts 49.5% and the V8 heap falls **32.8%**. A plain object reference reaches 32.9%.
+- **Same shape, different words** (measured): JSON predicts 49.8% and the shipped engine's heap shows **13.2%**. A tighter encoding of the same idea reaches 24.4%, level with a plain reference at 28.9%.
+- **In-process latency** (measured): materializing a session takes 1.01× to 1.62× the time of reading a duplicated store.
+- **Real models** (measured): reusing a shared prefix speeds prefill by **1.34× to 3.50×**, with decode at 0.98× to 1.03×. A production prefix cache provides the same mechanism.
+- **Key-value residency** (measured, `distilgpt2` on MPS): **84.4%** on the device allocator, 27.3% once weights are counted.
+- **Rhymes on real tensors** (measured, `distilgpt2`): with 12.5% of tokens changed, 14.6% of KV cells repeat, and resuming from the other prompt's cache moves logits by 3.72. The simulated 34.3% H100 saving for rhymes has no measurement behind it.
+- **Not established:** a reduction of 80% in DRAM or accelerator memory for AI serving.
+<!-- END GENERATED EVIDENCE -->
+
+Your `tiny benchmark` and `tiny report` produce receipts for **your** machine. These figures are **not** CapEx guarantees, **not** datacenter HBM identity, and **not** hosted frontier-vendor attestations.
+
+**H100 simulation (not live silicon):** when sessions share organization but not exact wording, a production prefix cache cannot share and the Tiny Footprint template+delta residency hypothesis cuts KV about **34%** versus that prefix cache (~**1.52×** materialize bandwidth proxy on the published H100 SXM profile). When the exact prefix is identical, Tiny matches the prefix cache. The real-tensor line above shows what a measurement found.
+
+### Reproduce it
+
+```bash
+uv sync --group dev --group figures --group llm
+npm test && uv run pytest
+
+# Re-derive analysis, figures, manuscript and results from the committed receipts
+node scripts/run_pipeline.mjs --only analysis,figures,hydrate,docs
+node scripts/verify_project.mjs --before-render
+```
+
+Rendering the PDF needs a [docxology/template](https://github.com/docxology/template) checkout in `TINY_TEMPLATE_ROOT`, plus `pandoc`, `pandoc-crossref` and `xelatex`. With those in place, `node scripts/run_pipeline.mjs --rebuild` goes through to the validated PDF. Running `node scripts/run_pipeline.mjs` with no flags measures again and replaces the receipts, so the values become your machine's. It checks what its stages need before it changes anything.
+
+[Running the benchmarks](./docs/benchmarks/running.md) covers each stage and connecting [docxology/template](https://github.com/docxology/template), which renders the PDF.
 
 ---
+
+## Commercial editions · freemium packaging
+
+Pricing plans are at the **[top of this README](#pricing-plans)**. Full page: [/product/pricing/](./product/pricing/) · [spec](./docs/product/FRACTISI_MULTI_AGENT_PRICING_PACKAGING_2026-11.md) · hub https://fractisi.vercel.app/product/pricing/
+
+**Product name lock:** customers hear **FractiSI Multi-Agent**. Tiny Footprint is the Layer A core. DRAM is the engine. SQL/network are later adapters — not separate diluted SKUs. Proposed launch prices — not established market rates; paid tiers sell when features are operational.
+
+---
+
+## Contributing and security
+
+See [CONTRIBUTING.md](./CONTRIBUTING.md) for local checks and change rules. Report vulnerabilities privately using [SECURITY.md](./SECURITY.md).
 
 ## Support
 
@@ -149,3 +370,14 @@ Hub pricing: https://www.ssvibelandiaquestfest24x365.com/tiny-footprint/local
 - SING 13 monorepo mirror: `products/tiny-footprint-workstation/` in [psw.vibelandia.sing13](https://github.com/FractiAI/psw.vibelandia.sing13)
 
 → ∞^∞
+
+---
+
+## FractiSI site
+
+Marketing site for **FractiSI Multi-Agent** — product hub, research, library, open, company, recruit — lives at the repo root and deploys to https://fractisi.vercel.app (also mirrored to [FractiAI/fractisi](https://github.com/FractiAI/fractisi)).
+
+- Product: `/product/`
+- Platform paper: `/library/papers/fractisi-multi-agent-platform/` (when published on site)
+- Multi-Agent / Tiny Footprint paper: `/library/papers/tiny-footprint-multi-agent/`
+- Recruit: `/recruit/`

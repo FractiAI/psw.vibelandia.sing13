@@ -1,7 +1,7 @@
 {
   "name": "psw-vibelandia-sing13",
   "private": true,
-  "description": "SING 13 edge — major singularity upgrade from SING 9. NSPFRNP catalog + SS Vibelandia QUESTFEST 24X365 nest. 13-channel fractal pathfinding spine. Lite edges; no Supabase.",
+  "description": "SING 13 edge \u2014 major singularity upgrade from SING 9. NSPFRNP catalog + SS Vibelandia QUESTFEST 24X365 nest. 13-channel fractal pathfinding spine. Lite edges; no Supabase.",
   "version": "0.1.0",
   "engines": {
     "node": "24.x"
@@ -256,10 +256,11 @@
     "publish:standalone:net-zero-periodic-table": "node scripts/publish-standalone-suite.mjs synthobs-net-zero-periodic-table",
     "publish:standalone:net-zero-periodic-table:create": "node scripts/publish-standalone-suite.mjs synthobs-net-zero-periodic-table --create-repo",
     "research:synthobs-tiny-gateway-rhyming-templates": "node research/synthobs-tiny-gateway-rhyming-templates/scripts/run_empirical_pipeline.mjs",
-    "research:synthobs-frontier-world-model-fractisi": "node research/synthobs-frontier-world-model-fractisi/scripts/run_empirical_pipeline.mjs",
-    "research:shared-world-empirical": "node research/shared_world_empirical/harness/run_experiment.mjs",
-    "publish:standalone:frontier-world-model-fractisi": "node scripts/publish-standalone-suite.mjs synthobs-frontier-world-model-fractisi",
-    "publish:standalone:frontier-world-model-fractisi:create": "node scripts/publish-standalone-suite.mjs synthobs-frontier-world-model-fractisi --create-repo",
+    "research:synthobs-llm-rhyme-cosmic-genome-expedition": "node research/synthobs-llm-rhyme-cosmic-genome-expedition/scripts/run_empirical_pipeline.mjs",
+    "research:synthobs-cosmic-rhyme-expedition": "node research/synthobs-cosmic-rhyme-expedition/scripts/run_empirical_pipeline.mjs",
+    "catalog:rhyme-discoveries": "node research/synthobs-llm-rhyme-cosmic-genome-expedition/scripts/run_empirical_pipeline.mjs && node scripts/build-rhyme-discovery-catalogs.mjs",
+    "research:synthobs-nvidia-goldilocks-awareness-expedition": "node research/synthobs-nvidia-goldilocks-awareness-expedition/scripts/run_empirical_pipeline.mjs",
+    "research:synthobs-fractisi-expedition-002-beyond-memory": "node research/synthobs-fractisi-expedition-002-beyond-memory/scripts/run_empirical_pipeline.mjs",
     "publish:standalone:tiny-gateway-rhyming-templates": "node scripts/publish-standalone-suite.mjs synthobs-tiny-gateway-rhyming-templates",
     "publish:standalone:tiny-gateway-rhyming-templates:create": "node scripts/publish-standalone-suite.mjs synthobs-tiny-gateway-rhyming-templates --create-repo",
     "research:synthobs-trgm-predictive-reality-catalog": "node research/synthobs-trgm-predictive-reality-catalog/scripts/run_empirical_pipeline.mjs",
@@ -353,7 +354,17 @@
     "publish:standalone:omniversal-time-crystal-engine": "node scripts/publish-standalone-suite.mjs synthobs-omniversal-time-crystal-engine",
     "publish:standalone:omniversal-time-crystal-engine:create": "node scripts/publish-standalone-suite.mjs synthobs-omniversal-time-crystal-engine --create-repo",
     "sync:lattice-skills": "node scripts/sync-lattice-skills-index.mjs",
-    "generate:lattice-skills": "node scripts/generate-lattice-skills.mjs"
+    "generate:lattice-skills": "node scripts/generate-lattice-skills.mjs",
+    "research:synthobs-pilot-rhyme-expedition": "node research/synthobs-pilot-rhyme-expedition/scripts/run_empirical_pipeline.mjs",
+    "research:synthobs-npy-sod1-rhyme-validation": "node research/synthobs-npy-sod1-rhyme-validation/scripts/run_empirical_pipeline.mjs",
+    "research:synthobs-app-dnmt3a-rhyme-validation": "node research/synthobs-app-dnmt3a-rhyme-validation/scripts/run_empirical_pipeline.mjs",
+    "research:synthobs-wmap-residual-lag11-validation": "node research/synthobs-wmap-residual-lag11-validation/scripts/run_empirical_pipeline.mjs",
+    "research:synthobs-aware-attention-head-expedition": "node research/synthobs-aware-attention-head-expedition/scripts/run_empirical_pipeline.mjs",
+    "research:synthobs-combo-rhyme-wiring-expedition": "node research/synthobs-combo-rhyme-wiring-expedition/scripts/run_empirical_pipeline.mjs",
+    "research:synthobs-diverse-redundancy-inbreeding": "node research/synthobs-diverse-redundancy-inbreeding-expedition/scripts/run_empirical_pipeline.mjs",
+    "research:synthobs-relational-continuity-rhyme": "node research/synthobs-relational-continuity-rhyme-expedition/scripts/run_empirical_pipeline.mjs",
+    "research:synthobs-cancer-rhyme": "node research/synthobs-cancer-rhyme-expedition/scripts/run_empirical_pipeline.mjs",
+    "research:synthobs-adversarial-world": "node research/synthobs-adversarial-world-expedition/scripts/run_empirical_pipeline.mjs"
   },
   "dependencies": {
     "@cursor/sdk": "^1.0.24",

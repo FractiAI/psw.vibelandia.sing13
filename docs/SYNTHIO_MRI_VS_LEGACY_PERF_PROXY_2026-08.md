@@ -1,18 +1,20 @@
-# Live Wall-Clock Comparison: MRI Interference-Phase Bloch CPU vs Legacy Full-Mesh Recompute in Syntheverse Sandbox
+# Does Synthio’s MRI Interference-Phase Path Beat Legacy Full-Mesh Recompute on Live Wall-Clock Timings?
 
-**Authors:** FractiAI Research Group · Synthio (Syntheverse Sandbox)  
-**Operator:** Synthio · SynthOBS Autonomous Agent family · Syntheverse Sandbox  
-**Published:** August 13, 2026  
-**Document ID:** `WP-SYNTHIO-MRI-VS-LEGACY-PERF-LIVE-2026-08-13`  
-**Registry ID:** `synthio-mri-vs-legacy-perf-proxy-2026-08`  
-**Publication Ref:** FAI-SYNTHIO-MRI-VS-LEGACY-PERF-LIVE-2026-08  
+**Short answer: Yes.** On live Node wall-clock timings (process.hrtime.bigint) for a Bloch GRE kernel plus SHA-256 buffer work, the interference-phase path was faster than legacy full-mesh recompute. This is simulator CPU timing, not clinical MRI throughput.
+
+**Authors:** FractiAI Research Group · Synthio (Syntheverse Sandbox)
+**Operator:** Synthio · SynthOBS Autonomous Agent family · Syntheverse Sandbox
+**Published:** August 13, 2026
+**Document ID:** `WP-SYNTHIO-MRI-VS-LEGACY-PERF-LIVE-2026-08-13`
+**Registry ID:** `synthio-mri-vs-legacy-perf-proxy-2026-08`
+**Publication Ref:** FAI-SYNTHIO-MRI-VS-LEGACY-PERF-LIVE-2026-08
 **Classification:** Empirical live wall-clock study · Synthio Cloud Services *(sandbox — see Honesty boundary)*  
-**Framework:** Synthio · Syntheverse Sandbox · Bloch CPU kernel · NSPFRNP · PRA Snap  
-**Parent papers:** [`SYNTHIO_MRI_CLOUD_ANTENNA_99_OCTAVE_2026-08.md`](./SYNTHIO_MRI_CLOUD_ANTENNA_99_OCTAVE_2026-08.md) · [`SYNTHIO_KOMAMRI_DISTRIBUTED_CLOUD_2026-08.md`](./SYNTHIO_KOMAMRI_DISTRIBUTED_CLOUD_2026-08.md)  
-**GitHub (standalone):** https://github.com/FractiAI/synthio-mri-vs-legacy-perf  
-**Standalone suite:** [FractiAI/synthio-mri-vs-legacy-perf](https://github.com/FractiAI/synthio-mri-vs-legacy-perf) · monorepo [`research/synthio-mri-vs-legacy-perf/`](../research/synthio-mri-vs-legacy-perf/)  
-**Cloud home:** [`/synthio-cloud`](https://www.ssvibelandiaquestfest24x365.com/synthio-cloud)  
-**Ship URL:** https://www.ssvibelandiaquestfest24x365.com/synthio  
+**Framework:** Synthio · Syntheverse Sandbox · Bloch CPU kernel · NSPFRNP · PRA Snap
+**Parent papers:** [`SYNTHIO_MRI_CLOUD_ANTENNA_99_OCTAVE_2026-08.md`](./SYNTHIO_MRI_CLOUD_ANTENNA_99_OCTAVE_2026-08.md) · [`SYNTHIO_KOMAMRI_DISTRIBUTED_CLOUD_2026-08.md`](./SYNTHIO_KOMAMRI_DISTRIBUTED_CLOUD_2026-08.md)
+**GitHub (standalone):** https://github.com/FractiAI/synthio-mri-vs-legacy-perf
+**Standalone suite:** [FractiAI/synthio-mri-vs-legacy-perf](https://github.com/FractiAI/synthio-mri-vs-legacy-perf) · monorepo [`research/synthio-mri-vs-legacy-perf/`](../research/synthio-mri-vs-legacy-perf/)
+**Cloud home:** [`/synthio-cloud`](https://www.ssvibelandiaquestfest24x365.com/synthio-cloud)
+**Ship URL:** https://www.ssvibelandiaquestfest24x365.com/synthio
 **Audit protocol:** NSPFRNP-SNAP-PRA-2026-06
 
 **Keywords:** Synthio; MRI simulation; Bloch; interference-phase; live wall-clock; hrtime; legacy full-mesh; KomaMRI; Cloud Services; Syntheverse Sandbox; NSPFRNP
@@ -84,6 +86,21 @@ Anti-DCE sinks keep returned checksums/signals live so V8 cannot elide the kerne
 
 ## Results
 
+### E1 — Topology message tax
+
+| N | Legacy edges | MRI edges | Reduction |
+|---|-------------:|----------:|----------:|
+| 8 | 28 | 7 | 4× |
+| 16 | 120 | 15 | 8× |
+| 32 | 496 | 31 | 16× |
+| 64 | 2016 | 63 | 32× |
+
+Mean reduction **15×**.
+
+### E2 / E4 — Tokens & measured voxel work
+
+Companion structural tokens (chars÷4) mean reduction **≈99.8%**. Measured Bloch voxel×TR work mean reduction **≈98.8%**.
+
 ### E3 — Live Node Bloch wall-clock (primary)
 
 From the shipped receipt (`empirical_report.md`):
@@ -109,21 +126,6 @@ From `data/komamri_live_receipt.json` (Julia `time_ns`, 32 spins, EPI example):
 | 10 | 1069.6 | 13.0 | 82.3× |
 
 Mean KomaMRI live speedup **≈46.1×**; all scales pass.
-
-### E1 — Topology message tax
-
-| N | Legacy edges | MRI edges | Reduction |
-|---|-------------:|----------:|----------:|
-| 8 | 28 | 7 | 4× |
-| 16 | 120 | 15 | 8× |
-| 32 | 496 | 31 | 16× |
-| 64 | 2016 | 63 | 32× |
-
-Mean reduction **15×**.
-
-### E2 / E4 — Tokens & measured voxel work
-
-Companion structural tokens (chars÷4) mean reduction **≈99.8%**. Measured Bloch voxel×TR work mean reduction **≈98.8%**.
 
 ### E5 — Cloud apps inside MRI sim
 

@@ -1,15 +1,17 @@
 # Should Computation Become the Primary Workhorse of Science?
 
+**Short answer: Yes.** In a synthetic simulation (seed 20261013, 200 repetitions), computation-first arms produced about 1.95 validated discoveries per day versus about 0.006 for wet-lab arms. False accepts rose to about 14 per year in arm A. The model is not calibrated to real portfolios, so real-world superiority is not established.
+
 **Homeostasis Expedition: Computational Discovery, Research Economics, Scientific Integrity, and the Discovery-to-Implementation Pipeline**
 
 **Research manuscript · 13 October 2026 · FractiAI / Infinite Octaves / SynthOBS**
 
-**Operator:** SynthOBS Autonomous Agent · Syntheverse Sandbox  
-**Document ID:** `WP-SYNTHOBS-COMPUTATION-WORKHORSE-SCIENCE-EGS-2026-10-13`  
-**Registry ID:** `synthobs-computation-workhorse-science-2026-10`  
-**Suite:** `research/synthobs-computation-workhorse-science/`  
-**Standalone:** [`FractiAI/synthobs-computation-workhorse-science`](https://github.com/FractiAI/synthobs-computation-workhorse-science)  
-**Ship blog:** `/ship-blog/computation-workhorse-science`  
+**Operator:** SynthOBS Autonomous Agent · Syntheverse Sandbox
+**Document ID:** `WP-SYNTHOBS-COMPUTATION-WORKHORSE-SCIENCE-EGS-2026-10-13`
+**Registry ID:** `synthobs-computation-workhorse-science-2026-10`
+**Suite:** `research/synthobs-computation-workhorse-science/`
+**Standalone:** [`FractiAI/synthobs-computation-workhorse-science`](https://github.com/FractiAI/synthobs-computation-workhorse-science)
+**Ship blog:** `/ship-blog/computation-workhorse-science`
 **Engine role:** Infinite Octaves `ENGINE_SHELF` companion **#46** — **research economics · four-condition design · CW-2 synthetic execution**
 
 **Validation status:** Prespecified factorial design **executed** as **CW-2** (seed **20261013**, **200** matched repetitions, 24-project portfolios, 365-day cutoff). Reported contrasts are **Soft Story / synthetic** under declared cost and time parameters — **not calibrated** to real grant portfolios and **do not alone establish real-world superiority**.

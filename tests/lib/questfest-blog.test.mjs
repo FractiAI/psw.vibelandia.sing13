@@ -43,15 +43,15 @@ describe('QUESTFEST latest-six ship blog', () => {
   it('does not let older notes outrank newer papers', () => {
     const posts = listRecentPaperBlogPosts(6);
     expect(posts[0].published >= posts[posts.length - 1].published).toBe(true);
-    // Newest: Frontier World Model · Tiny Gateway Rhyming · Net Zero 002 · Net Zero 001 · Tiny Gateway lang · TRGM gateway
-    expect(posts[0].id).toBe('synthobs-frontier-world-model-fractisi-2026-12');
+    // Newest: Adversarial world · Cancer rhyme · Relational continuity · Diverse redundancy · Aware head · Bridge
+    expect(posts[0].id).toBe('synthobs-adversarial-world-expedition-2026-11');
     expect(posts.map((p) => p.id)).toEqual([
-      'synthobs-frontier-world-model-fractisi-2026-12',
-      'synthobs-tiny-gateway-rhyming-templates-2026-11',
-      'synthobs-net-zero-periodic-table-2026-10',
-      'synthobs-net-zero-missing-half-2026-10',
-      'synthobs-tiny-gateway-language-radar-2026-10',
-      'synthobs-trgm-gateway-agent-performance-2026-10',
+      'synthobs-adversarial-world-expedition-2026-11',
+      'synthobs-cancer-rhyme-expedition-2026-11',
+      'synthobs-relational-continuity-rhyme-expedition-2026-11',
+      'synthobs-diverse-redundancy-inbreeding-expedition-2026-11',
+      'synthobs-aware-attention-head-expedition-2026-11',
+      'synthobs-wiring-bridge-thickening-2026-11',
     ]);
   });
 });

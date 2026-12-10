@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Enrichment Menu · Holographic Skin · FractiSI</title>
+  <meta name="description" content="Enrichment Menu — top Soft Story game menu. Every daily aspect stays inside the holographic skin you chose." />
+  <link rel="canonical" href="https://fractisi.vercel.app/fractisi/holographic-skin-demonstrationliving/" />
+  <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@400;700&family=Oswald:wght@500;600;700&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/interfaces/holographic-living.css" />
+</head>
+<body class="hl-page hl-game hl-cabin">
+  <div class="hl-game__bg" id="hl-game-bg" aria-hidden="true" style="background-image:url('/interfaces/media/holographic-living/hl-cabin-interior.jpg')"></div>
+  <div class="hl-game__veil" aria-hidden="true"></div>
+
+  <nav class="hl-game__nav" aria-label="FractiSI">
+    <a class="hl-game__mark" href="/fractisi">FractiSI</a>
+    <a href="https://fractisi.vercel.app/product/holographic-skin-demonstration/">Live on FractiSI</a>
+    <a href="/fractisi/holographic-skin-demonstration">Welcome</a>
+    <a href="/fractisi/holographic-auto-session">Auto Session</a>
+    <a href="/fractisi/holographic-skin-create">Create</a>
+  </nav>
+
+  <main class="hl-game__shell">
+    <header class="hl-game__title">
+      <p class="hl-game__kicker">Holographic Skin</p>
+      <h1>Enrichment</h1>
+      <p class="hl-game__tag">The whole board is Enrichment. Choose a scene. Stay inside the story.</p>
+    </header>
+
+    <nav class="hl-menu" id="hl-menu" role="list" aria-label="Enrichment Menu"></nav>
+
+    <footer class="hl-game__foot">
+      <a class="hl-game__cta hl-game__cta--ghost" href="/fractisi/holographic-skin-create">Create yours</a>
+      <p class="honesty">1800s frontier watercolor Soft Story · likeness art, not raw photos · demo only.</p>
+    </footer>
+  </main>
+
+  <div class="hl-panel" id="hl-panel" role="dialog" aria-modal="true" aria-labelledby="hl-panel-title" hidden>
+    <div class="hl-panel__sheet">
+      <div class="hl-panel__head">
+        <h2 id="hl-panel-title">Sirens</h2>
+        <button type="button" class="hl-panel__close" id="hl-panel-close">← Menu</button>
+      </div>
+      <div id="hl-panel-body"></div>
+    </div>
+  </div>
+
+  <div class="hl-stage" id="hl-stage" hidden>
+    <img class="hl-stage__img" id="hl-stage-img" alt="" />
+    <div class="hl-stage__veil" aria-hidden="true"></div>
+    <button type="button" class="hl-stage__close" id="hl-stage-close">← Menu</button>
+    <div class="hl-stage__caption">
+      <h2 id="hl-stage-title"></h2>
+      <p id="hl-stage-blurb"></p>
+    </div>
+    <button type="button" class="hl-stage__return" id="hl-stage-return">Return to menu</button>
+  </div>
+
+  <script>
+(function () {
+  const MEDIA = '/interfaces/media/holographic-living/';
+  const CHANNEL = 'hl-auto-session';
+  const params = new URLSearchParams(location.search);
+  var liveAuto = params.get('auto') === '1';
+  /** Once the user taps a Soft Story picture by hand, Autodetect slideshow is off until Auto Session turns it back on. */
+  var manualPinned = false;
+  const companionPort = Number(params.get('companion') || 18765);
+  const companionBase = 'http://127.0.0.1:' + companionPort;
+  var companionPollTimer = null;
+
+  function pinManualLocal() {
+    manualPinned = true;
+    liveAuto = false;
+    stopCompanionPoll();
+    try {
+      localStorage.setItem('hl-soft-story-manual-pin', String(Date.now()));
+    } catch (e) { /* ignore */ }
+    try {
+      bc && bc.postMessage({ type: 'picture-mode', mode: 'manual', source: 'living-user', ts: Date.now() });
+    } catch (e) { /* ignore */ }
+  }
+
+  function allowAutodetect() {
+    manualPinned = false;
+    liveAuto = true;
+    try {
+      localStorage.removeItem('hl-soft-story-manual-pin');
+    } catch (e) { /* ignore */ }
+    startCompanionPoll();
+  }
+  const bootSceneId = params.get('scene') || '';
+  const bootStage = params.get('stage') === '1';
+  const bootSiren = params.get('siren') || '';
+
+  const scenes = {
+    'clark-kent': { id: 'clark-kent', label: 'Clark Kent', blurb: 'Ordinary day', image: MEDIA + 'hl-clark-kent.jpg' },
+    superhero: { id: 'superhero', label: 'Superhero', blurb: 'Captain of SS Vibelandia', image: MEDIA + 'hl-superhero.jpg' },
+    vibelandia: { id: 'vibelandia', label: 'SS Vibelandia', blurb: 'Goldilocks cruiseship', image: MEDIA + 'hl-vibelandia.jpg?v=no-hat' },
+    'bat-cave': { id: 'bat-cave', label: 'Bat cave', blurb: 'Work-cave', image: MEDIA + 'hl-bat-cave.jpg?v=no-bats' },
+    'frontier-work': { id: 'frontier-work', label: 'Frontier work', blurb: 'Labor at the edge', image: MEDIA + 'hl-frontier-work.jpg' },
+    'duck-hunting': { id: 'duck-hunting', label: 'Duck hunting', blurb: 'Hunt for deliveries', image: MEDIA + 'hl-duck-hunting.jpg' },
+    'big-game-fishing': { id: 'big-game-fishing', label: 'Big game fishing', blurb: 'Tropical marlin · hunt for a sponsor', image: MEDIA + 'hl-big-game-fishing-marlin.jpg?v=fish-cap' },
+    'bottom-fishing': { id: 'bottom-fishing', label: 'Bottom fishing', blurb: 'Lines in deep water', image: MEDIA + 'hl-bottom-fishing.jpg?v=fish-cap' },
+    'whatsapp-root-lab': {
+      id: 'whatsapp-root-lab',
+      label: 'Root Lab',
+      blurb: 'Root talk on the channel',
+      image: MEDIA + 'hl-whatsapp-root-lab.jpg',
+    },
+    'wiring-wet-lab': { id: 'wiring-wet-lab', label: 'Wiring lab', blurb: 'Wires between people', image: MEDIA + 'hl-wiring-wet-lab.jpg' },
+    'el-cortez-lab': { id: 'el-cortez-lab', label: 'El Cortez Lab', blurb: 'Compute in town', image: MEDIA + 'hl-el-cortez-lab.jpg' },
+    'mens-restroom-theater': {
+      id: 'mens-restroom-theater',
+      label: 'Restroom theater',
+      blurb: 'Behavior theater',
+      image: MEDIA + 'hl-mens-restroom-theater.jpg',
+    },
+    'eating-drinking': { id: 'eating-drinking', label: 'Table', blurb: 'Food and drink', image: MEDIA + 'hl-eating-drinking.jpg' },
+    resting: { id: 'resting', label: 'Resting', blurb: 'Quiet between hunts', image: MEDIA + 'hl-resting.jpg' },
+    sleeping: { id: 'sleeping', label: 'Sleeping', blurb: 'Night rest', image: MEDIA + 'hl-sleeping.jpg' },
+    bathroom: { id: 'bathroom', label: 'Bathroom', blurb: 'Wash and water', image: MEDIA + 'hl-bathroom.jpg' },
+    errands: { id: 'errands', label: 'Errands', blurb: 'Town errands', image: MEDIA + 'hl-errands.jpg' },
+  };
+
+  const sirens = [
+    { id: 'dorila', label: 'Dorila', image: MEDIA + 'hl-siren-dorila.jpg' },
+    { id: 'valeria', label: 'Valeria', image: MEDIA + 'hl-siren-valeria.jpg' },
+    { id: 'viviana', label: 'Viviana', image: MEDIA + 'hl-siren-viviana.jpg' },
+    { id: 'yeris', label: 'Yeris', image: MEDIA + 'hl-siren-yeris.jpg' },
+    { id: 'erika', label: 'Erika', image: MEDIA + 'hl-siren-erika.jpg' },
+    { id: 'winni', label: 'Winni', image: MEDIA + 'hl-siren-winni.jpg' },
+    { id: 'fanfan', label: 'Fanfan', image: MEDIA + 'hl-siren-fanfan.jpg' },
+    { id: 'monica', label: 'Monica', image: MEDIA + 'hl-siren-monica.jpg' },
+    { id: 'sarah', label: 'Sarah', image: MEDIA + 'hl-siren-sarah.jpg' },
+    { id: 'yaqui', label: 'Yaqui', image: MEDIA + 'hl-siren-yaqui.jpg' },
+  ];
+
+  const topLevel = [
+    'clark-kent',
+    'superhero',
+    'vibelandia',
+    'bat-cave',
+    'frontier-work',
+    'duck-hunting',
+    'big-game-fishing',
+    'bottom-fishing',
+    'whatsapp-root-lab',
+    'wiring-wet-lab',
+    'el-cortez-lab',
+    'mens-restroom-theater',
+    'sirens',
+    'eating-drinking',
+    'resting',
+    'sleeping',
+    'bathroom',
+    'errands',
+  ];
+
+  const menuEl = document.getElementById('hl-menu');
+  const panel = document.getElementById('hl-panel');
+  const panelTitle = document.getElementById('hl-panel-title');
+  const panelBody = document.getElementById('hl-panel-body');
+  const panelClose = document.getElementById('hl-panel-close');
+  const stage = document.getElementById('hl-stage');
+  const stageImg = document.getElementById('hl-stage-img');
+  const stageTitle = document.getElementById('hl-stage-title');
+  const stageBlurb = document.getElementById('hl-stage-blurb');
+  const stageClose = document.getElementById('hl-stage-close');
+  const stageReturn = document.getElementById('hl-stage-return');
+  const gameBg = document.getElementById('hl-game-bg');
+  const defaultBg = MEDIA + 'hl-cabin-interior.jpg';
+  const bc = typeof BroadcastChannel !== 'undefined' ? new BroadcastChannel(CHANNEL) : null;
+  let lastAutoSceneId = '';
+  let suppressMenuBroadcast = false;
+
+  function setGameBg(url) {
+    if (gameBg && url) gameBg.style.backgroundImage = 'url("' + url + '")';
+  }
+
+  function loadPeopleSkins() {
+    try {
+      var raw = localStorage.getItem('hl-soft-story-people-v1');
+      if (!raw) return [];
+      var parsed = JSON.parse(raw);
+      return Array.isArray(parsed) ? parsed : [];
+    } catch (e) {
+      return [];
+    }
+  }
+
+  function resolveScene(id, imageOverride) {
+    if (imageOverride) {
+      var base = scenes[id] || {};
+      var peopleHit = loadPeopleSkins().find(function (x) { return x.id === id; });
+      return {
+        id: id,
+        label: (peopleHit && peopleHit.label) || base.label || id,
+        blurb: (peopleHit && peopleHit.blurb) || base.blurb || 'Person Soft Story',
+        image: imageOverride,
+      };
+    }
+    if (scenes[id]) return scenes[id];
+    const s = sirens.find(function (x) { return x.id === id; });
+    if (s) return { id: s.id, label: s.label, blurb: 'Mermaid Soft Story', image: s.image };
+    var person = loadPeopleSkins().find(function (x) { return x.id === id; });
+    if (person && person.image) {
+      return {
+        id: person.id,
+        label: person.label || person.id,
+        blurb: person.blurb || 'Person Soft Story',
+        image: person.image,
+      };
+    }
+    return null;
+  }
+
+  function notifyMenuSelection(scene) {
+    if (suppressMenuBroadcast || !scene) return;
+    var payload = {
+      type: 'menu-selection',
+      sceneId: scene.id || '',
+      label: scene.label || '',
+      image: scene.image || '',
+      ts: Date.now(),
+    };
+    try {
+      bc && bc.postMessage(payload);
+    } catch (e) { /* ignore */ }
+    // Do not push Enrichment clicks into the helper slideshow while Autodetect is on —
+    // that used to break the 15‑minute Soft Story hold.
+  }
+
+  function openStage(scene, opts) {
+    if (!scene || !scene.image) return;
+    opts = opts || {};
+    // Any hand tap freezes Soft Story — no Autodetect slideshow afterward.
+    if (!opts.fromAuto) pinManualLocal();
+    stageImg.src = scene.image;
+    stageImg.alt = scene.label || '';
+    stageTitle.textContent = scene.label || '';
+    stageBlurb.textContent = scene.blurb || '';
+    stage.hidden = false;
+    stage.classList.add('is-open');
+    document.body.classList.add('hl-lock');
+    if (!opts.quietFocus) stageClose.focus();
+    if (!opts.fromAuto) notifyMenuSelection(scene);
+  }
+
+  function closeStage() {
+    stage.classList.remove('is-open');
+    stage.hidden = true;
+    stageImg.removeAttribute('src');
+    if (!panel.classList.contains('is-open')) document.body.classList.remove('hl-lock');
+  }
+
+  function openSirens() {
+    panelTitle.textContent = 'Sirens';
+    panelBody.innerHTML = '';
+    const ul = document.createElement('ul');
+    ul.className = 'hl-panel__list';
+    sirens.forEach((s) => {
+      const li = document.createElement('li');
+      const b = document.createElement('button');
+      b.type = 'button';
+      b.textContent = s.label;
+      b.addEventListener('click', () =>
+        openStage({ id: s.id, label: s.label, blurb: 'Mermaid Soft Story', image: s.image }),
+      );
+      li.appendChild(b);
+      ul.appendChild(li);
+    });
+    panelBody.appendChild(ul);
+    panel.hidden = false;
+    panel.classList.add('is-open');
+    document.body.classList.add('hl-lock');
+    panelClose.focus();
+  }
+
+  function closePanel() {
+    panel.classList.remove('is-open');
+    panel.hidden = true;
+    panelBody.innerHTML = '';
+    if (!stage.classList.contains('is-open')) document.body.classList.remove('hl-lock');
+  }
+
+  function applyAutoScene(sceneId, imageOverride) {
+    // Hard stop: manual Soft Story picks never get overwritten by slideshow / helper.
+    if (manualPinned || !liveAuto) return;
+    if (!sceneId) return;
+    var scene = resolveScene(sceneId, imageOverride || null);
+    if (!scene) return;
+    var key = sceneId + '|' + (scene.image || '');
+    if (key === lastAutoSceneId) return;
+    lastAutoSceneId = key;
+    suppressMenuBroadcast = true;
+    closePanel();
+    openStage(scene, { fromAuto: true, quietFocus: true });
+    suppressMenuBroadcast = false;
+  }
+
+  function applyManualScene(sceneId, imageOverride) {
+    if (!sceneId) return;
+    var scene = resolveScene(sceneId, imageOverride || null);
+    if (!scene) return;
+    pinManualLocal();
+    lastAutoSceneId = sceneId + '|' + (scene.image || '');
+    suppressMenuBroadcast = true;
+    closePanel();
+    openStage(scene, { fromAuto: true, quietFocus: true });
+    suppressMenuBroadcast = false;
+  }
+
+  topLevel.forEach((id, index) => {
+    const isSirens = id === 'sirens';
+    const scene = scenes[id];
+    const label = isSirens ? 'Sirens' : scene.label;
+    const thumb = isSirens ? MEDIA + 'hl-siren-dorila.jpg' : scene.image;
+    const blurb = isSirens ? 'Ten mermaids' : scene.blurb;
+
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.className = 'hl-menu__btn';
+    b.setAttribute('role', 'listitem');
+    b.style.setProperty('--hl-thumb', 'url("' + thumb + '")');
+
+    b.innerHTML =
+      '<span class="hl-menu__idx">' +
+      String(index + 1).padStart(2, '0') +
+      '</span><span class="hl-menu__copy"><span class="hl-menu__label">' +
+      label +
+      '</span><small>' +
+      blurb +
+      '</small></span><span class="hl-menu__go" aria-hidden="true">›</span>';
+
+    b.addEventListener('mouseenter', () => setGameBg(thumb));
+    b.addEventListener('focus', () => setGameBg(thumb));
+    b.addEventListener('mouseleave', () => {
+      if (document.activeElement !== b) setGameBg(defaultBg);
+    });
+    b.addEventListener('blur', () => setGameBg(defaultBg));
+    b.addEventListener('click', () => {
+      pinManualLocal();
+      if (isSirens) openSirens();
+      else openStage(scene);
+    });
+    menuEl.appendChild(b);
+  });
+
+  panelClose.addEventListener('click', closePanel);
+  stageClose.addEventListener('click', closeStage);
+  stageReturn.addEventListener('click', closeStage);
+  panel.addEventListener('click', (e) => {
+    if (e.target === panel) closePanel();
+  });
+  document.addEventListener('keydown', (e) => {
+    if (e.key !== 'Escape') return;
+    if (stage.classList.contains('is-open')) closeStage();
+    else if (panel.classList.contains('is-open')) closePanel();
+  });
+
+  function startCompanionPoll() {
+    if (manualPinned || !liveAuto) return;
+    if (companionPollTimer) return;
+    companionPollTimer = setInterval(function () {
+      if (manualPinned || !liveAuto) return;
+      fetch(companionBase + '/state', { cache: 'no-store' })
+        .then(function (r) { return r.ok ? r.json() : null; })
+        .then(function (state) {
+          if (manualPinned || !liveAuto) return;
+          if (state && state.pictureMode === 'manual') {
+            pinManualLocal();
+            return;
+          }
+          if (state && state.sceneId) applyAutoScene(state.sceneId, state.image || null);
+        })
+        .catch(function () {});
+    }, 5000);
+  }
+
+  function stopCompanionPoll() {
+    if (companionPollTimer) {
+      clearInterval(companionPollTimer);
+      companionPollTimer = null;
+    }
+  }
+
+  if (bc) {
+    bc.addEventListener('message', function (ev) {
+      var msg = ev.data;
+      if (!msg) return;
+      if (msg.type === 'picture-mode') {
+        if (msg.mode === 'autodetect' && msg.source !== 'living-user') {
+          allowAutodetect();
+        } else {
+          pinManualLocal();
+        }
+        return;
+      }
+      if (msg.type === 'select-scene' && msg.sceneId) {
+        if (msg.source === 'manual') {
+          applyManualScene(msg.sceneId, msg.image || null);
+          return;
+        }
+        // Autodetect / companion slideshow — never while user has manually pinned.
+        if (!manualPinned && liveAuto) {
+          applyAutoScene(msg.sceneId, msg.image || null);
+        }
+      }
+    });
+  }
+
+  // Honor a prior manual pin from this browser (survives reload with ?auto=1).
+  try {
+    if (localStorage.getItem('hl-soft-story-manual-pin')) pinManualLocal();
+  } catch (e) { /* ignore */ }
+
+  if (liveAuto && !manualPinned) startCompanionPoll();
+
+  if (bootSiren) {
+    var siren = resolveScene(bootSiren);
+    if (siren) openStage(siren, { fromAuto: true });
+  } else if (bootSceneId) {
+    var boot = resolveScene(bootSceneId);
+    if (boot && bootStage) openStage(boot, { fromAuto: liveAuto, quietFocus: liveAuto });
+    else if (boot) setGameBg(boot.image);
+  }
+})();
+  </script>
+</body>
+</html>

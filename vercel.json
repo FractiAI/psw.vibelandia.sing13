@@ -5,6 +5,214 @@
   "framework": null,
   "rewrites": [
     {
+      "source": "/whitepaper/wiring-bridge-thickening/",
+      "destination": "/api/whitepaper?id=synthobs-wiring-bridge-thickening-2026-11"
+    },
+    {
+      "source": "/whitepaper/wiring-bridge-thickening",
+      "destination": "/api/whitepaper?id=synthobs-wiring-bridge-thickening-2026-11"
+    },
+    {
+      "source": "/ship-blog/wiring-bridge-thickening/",
+      "destination": "/interfaces/blog-wiring-bridge-thickening-2026-11.html"
+    },
+    {
+      "source": "/ship-blog/wiring-bridge-thickening",
+      "destination": "/interfaces/blog-wiring-bridge-thickening-2026-11.html"
+    },
+    {
+      "source": "/whitepaper/wiring-discoveries/",
+      "destination": "/api/whitepaper?id=synthobs-wiring-discoveries-rhyming-world-model-2026-11"
+    },
+    {
+      "source": "/whitepaper/wiring-discoveries",
+      "destination": "/api/whitepaper?id=synthobs-wiring-discoveries-rhyming-world-model-2026-11"
+    },
+    {
+      "source": "/ship-blog/wiring-discoveries/",
+      "destination": "/interfaces/blog-wiring-discoveries-2026-11.html"
+    },
+    {
+      "source": "/ship-blog/wiring-discoveries",
+      "destination": "/interfaces/blog-wiring-discoveries-2026-11.html"
+    },
+    {
+      "source": "/whitepaper/adversarial-world/",
+      "destination": "/api/whitepaper?id=synthobs-adversarial-world-expedition-2026-11"
+    },
+    {
+      "source": "/whitepaper/adversarial-world",
+      "destination": "/api/whitepaper?id=synthobs-adversarial-world-expedition-2026-11"
+    },
+    {
+      "source": "/ship-blog/adversarial-world/",
+      "destination": "/interfaces/blog-adversarial-world-2026-11.html"
+    },
+    {
+      "source": "/ship-blog/adversarial-world",
+      "destination": "/interfaces/blog-adversarial-world-2026-11.html"
+    },
+    {
+      "source": "/whitepaper/cancer-rhyme-expedition/",
+      "destination": "/api/whitepaper?id=synthobs-cancer-rhyme-expedition-2026-11"
+    },
+    {
+      "source": "/whitepaper/cancer-rhyme-expedition",
+      "destination": "/api/whitepaper?id=synthobs-cancer-rhyme-expedition-2026-11"
+    },
+    {
+      "source": "/ship-blog/cancer-rhyme-expedition/",
+      "destination": "/interfaces/blog-cancer-rhyme-expedition-2026-11.html"
+    },
+    {
+      "source": "/ship-blog/cancer-rhyme-expedition",
+      "destination": "/interfaces/blog-cancer-rhyme-expedition-2026-11.html"
+    },
+    {
+      "source": "/whitepaper/relational-continuity-rhyme/",
+      "destination": "/api/whitepaper?id=synthobs-relational-continuity-rhyme-expedition-2026-11"
+    },
+    {
+      "source": "/whitepaper/relational-continuity-rhyme",
+      "destination": "/api/whitepaper?id=synthobs-relational-continuity-rhyme-expedition-2026-11"
+    },
+    {
+      "source": "/ship-blog/relational-continuity-rhyme/",
+      "destination": "/interfaces/blog-relational-continuity-rhyme-2026-11.html"
+    },
+    {
+      "source": "/ship-blog/relational-continuity-rhyme",
+      "destination": "/interfaces/blog-relational-continuity-rhyme-2026-11.html"
+    },
+    {
+      "source": "/whitepaper/diverse-redundancy-inbreeding/",
+      "destination": "/api/whitepaper?id=synthobs-diverse-redundancy-inbreeding-expedition-2026-11"
+    },
+    {
+      "source": "/whitepaper/diverse-redundancy-inbreeding",
+      "destination": "/api/whitepaper?id=synthobs-diverse-redundancy-inbreeding-expedition-2026-11"
+    },
+    {
+      "source": "/ship-blog/diverse-redundancy-inbreeding/",
+      "destination": "/interfaces/blog-diverse-redundancy-inbreeding-2026-11.html"
+    },
+    {
+      "source": "/ship-blog/diverse-redundancy-inbreeding",
+      "destination": "/interfaces/blog-diverse-redundancy-inbreeding-2026-11.html"
+    },
+    {
+      "source": "/whitepaper/aware-attention-head/",
+      "destination": "/api/whitepaper?id=synthobs-aware-attention-head-expedition-2026-11"
+    },
+    {
+      "source": "/whitepaper/aware-attention-head",
+      "destination": "/api/whitepaper?id=synthobs-aware-attention-head-expedition-2026-11"
+    },
+    {
+      "source": "/ship-blog/aware-attention-head/",
+      "destination": "/interfaces/blog-aware-attention-head-2026-11.html"
+    },
+    {
+      "source": "/ship-blog/aware-attention-head",
+      "destination": "/interfaces/blog-aware-attention-head-2026-11.html"
+    },
+    {
+      "source": "/whitepaper/combo-rhyme-wiring/",
+      "destination": "/api/whitepaper?id=synthobs-combo-rhyme-wiring-expedition-2026-11"
+    },
+    {
+      "source": "/whitepaper/combo-rhyme-wiring",
+      "destination": "/api/whitepaper?id=synthobs-combo-rhyme-wiring-expedition-2026-11"
+    },
+    {
+      "source": "/ship-blog/combo-rhyme-wiring/",
+      "destination": "/interfaces/blog-combo-rhyme-wiring-2026-11.html"
+    },
+    {
+      "source": "/ship-blog/combo-rhyme-wiring",
+      "destination": "/interfaces/blog-combo-rhyme-wiring-2026-11.html"
+    },
+    {
+      "source": "/whitepaper/npy-sod1-rhyme-validation/",
+      "destination": "/api/whitepaper?id=synthobs-npy-sod1-rhyme-validation-2026-11"
+    },
+    {
+      "source": "/whitepaper/npy-sod1-rhyme-validation",
+      "destination": "/api/whitepaper?id=synthobs-npy-sod1-rhyme-validation-2026-11"
+    },
+    {
+      "source": "/ship-blog/npy-sod1-rhyme-validation/",
+      "destination": "/interfaces/blog-npy-sod1-rhyme-validation-2026-11.html"
+    },
+    {
+      "source": "/ship-blog/npy-sod1-rhyme-validation",
+      "destination": "/interfaces/blog-npy-sod1-rhyme-validation-2026-11.html"
+    },
+    {
+      "source": "/whitepaper/app-dnmt3a-rhyme-validation/",
+      "destination": "/api/whitepaper?id=synthobs-app-dnmt3a-rhyme-validation-2026-11"
+    },
+    {
+      "source": "/whitepaper/app-dnmt3a-rhyme-validation",
+      "destination": "/api/whitepaper?id=synthobs-app-dnmt3a-rhyme-validation-2026-11"
+    },
+    {
+      "source": "/ship-blog/app-dnmt3a-rhyme-validation/",
+      "destination": "/interfaces/blog-app-dnmt3a-rhyme-validation-2026-11.html"
+    },
+    {
+      "source": "/ship-blog/app-dnmt3a-rhyme-validation",
+      "destination": "/interfaces/blog-app-dnmt3a-rhyme-validation-2026-11.html"
+    },
+    {
+      "source": "/whitepaper/wmap-residual-lag11-validation/",
+      "destination": "/api/whitepaper?id=synthobs-wmap-residual-lag11-validation-2026-11"
+    },
+    {
+      "source": "/whitepaper/wmap-residual-lag11-validation",
+      "destination": "/api/whitepaper?id=synthobs-wmap-residual-lag11-validation-2026-11"
+    },
+    {
+      "source": "/ship-blog/wmap-residual-lag11-validation/",
+      "destination": "/interfaces/blog-wmap-residual-lag11-validation-2026-11.html"
+    },
+    {
+      "source": "/ship-blog/wmap-residual-lag11-validation",
+      "destination": "/interfaces/blog-wmap-residual-lag11-validation-2026-11.html"
+    },
+    {
+      "source": "/whitepaper/pilot-rhyme-expedition/",
+      "destination": "/api/whitepaper?id=synthobs-pilot-rhyme-expedition-2026-11"
+    },
+    {
+      "source": "/whitepaper/pilot-rhyme-expedition",
+      "destination": "/api/whitepaper?id=synthobs-pilot-rhyme-expedition-2026-11"
+    },
+    {
+      "source": "/ship-blog/pilot-rhyme-expedition/",
+      "destination": "/interfaces/blog-pilot-rhyme-expedition-2026-11.html"
+    },
+    {
+      "source": "/ship-blog/pilot-rhyme-expedition",
+      "destination": "/interfaces/blog-pilot-rhyme-expedition-2026-11.html"
+    },
+    {
+      "source": "/ship-blog/shared-world-collective-intelligence",
+      "destination": "/interfaces/blog-shared-world-collective-intelligence-2026-11.html"
+    },
+    {
+      "source": "/ship-blog/shared-world-collective-intelligence/",
+      "destination": "/interfaces/blog-shared-world-collective-intelligence-2026-11.html"
+    },
+    {
+      "source": "/whitepaper/shared-world-collective-intelligence",
+      "destination": "/api/whitepaper?id=synthobs-shared-world-collective-intelligence-2026-11"
+    },
+    {
+      "source": "/whitepaper/shared-world-collective-intelligence/",
+      "destination": "/api/whitepaper?id=synthobs-shared-world-collective-intelligence-2026-11"
+    },
+    {
       "source": "/",
       "destination": "/interfaces/omniverse-canvas.html"
     },
@@ -1669,20 +1877,84 @@
       "destination": "/interfaces/tiny-footprint-brochure.html"
     },
     {
-      "source": "/ship-blog/frontier-world-model-fractisi",
-      "destination": "/interfaces/blog-frontier-world-model-fractisi-2026-12.html"
+      "source": "/ship-blog/fractisi-multi-agent-platform",
+      "destination": "/interfaces/blog-fractisi-multi-agent-platform-2026-11.html"
     },
     {
-      "source": "/ship-blog/frontier-world-model-fractisi/",
-      "destination": "/interfaces/blog-frontier-world-model-fractisi-2026-12.html"
+      "source": "/ship-blog/fractisi-multi-agent-platform/",
+      "destination": "/interfaces/blog-fractisi-multi-agent-platform-2026-11.html"
     },
     {
-      "source": "/whitepaper/frontier-world-model-fractisi",
-      "destination": "/interfaces/whitepaper-surface.html?id=synthobs-frontier-world-model-fractisi-2026-12"
+      "source": "/whitepaper/fractisi-multi-agent-platform",
+      "destination": "/interfaces/whitepaper-surface.html?id=synthobs-fractisi-multi-agent-platform-2026-11"
     },
     {
-      "source": "/whitepaper/frontier-world-model-fractisi/",
-      "destination": "/interfaces/whitepaper-surface.html?id=synthobs-frontier-world-model-fractisi-2026-12"
+      "source": "/whitepaper/fractisi-multi-agent-platform/",
+      "destination": "/interfaces/whitepaper-surface.html?id=synthobs-fractisi-multi-agent-platform-2026-11"
+    },
+    {
+      "source": "/ship-blog/llm-rhyme-cosmic-genome",
+      "destination": "/interfaces/blog-llm-rhyme-cosmic-genome-2026-11.html"
+    },
+    {
+      "source": "/ship-blog/llm-rhyme-cosmic-genome/",
+      "destination": "/interfaces/blog-llm-rhyme-cosmic-genome-2026-11.html"
+    },
+    {
+      "source": "/whitepaper/llm-rhyme-cosmic-genome",
+      "destination": "/interfaces/whitepaper-surface.html?id=synthobs-llm-rhyme-cosmic-genome-expedition-2026-11"
+    },
+    {
+      "source": "/whitepaper/llm-rhyme-cosmic-genome/",
+      "destination": "/interfaces/whitepaper-surface.html?id=synthobs-llm-rhyme-cosmic-genome-expedition-2026-11"
+    },
+    {
+      "source": "/ship-blog/cosmic-rhyme-expedition",
+      "destination": "/interfaces/blog-cosmic-rhyme-expedition-2026-11.html"
+    },
+    {
+      "source": "/ship-blog/cosmic-rhyme-expedition/",
+      "destination": "/interfaces/blog-cosmic-rhyme-expedition-2026-11.html"
+    },
+    {
+      "source": "/whitepaper/cosmic-rhyme-expedition",
+      "destination": "/interfaces/whitepaper-surface.html?id=synthobs-cosmic-rhyme-expedition-2026-11"
+    },
+    {
+      "source": "/whitepaper/cosmic-rhyme-expedition/",
+      "destination": "/interfaces/whitepaper-surface.html?id=synthobs-cosmic-rhyme-expedition-2026-11"
+    },
+    {
+      "source": "/ship-blog/nvidia-goldilocks-moment",
+      "destination": "/interfaces/blog-nvidia-goldilocks-moment-2026-11.html"
+    },
+    {
+      "source": "/ship-blog/nvidia-goldilocks-moment/",
+      "destination": "/interfaces/blog-nvidia-goldilocks-moment-2026-11.html"
+    },
+    {
+      "source": "/whitepaper/nvidia-goldilocks-awareness-expedition",
+      "destination": "/interfaces/whitepaper-surface.html?id=synthobs-nvidia-goldilocks-awareness-expedition-2026-11"
+    },
+    {
+      "source": "/whitepaper/nvidia-goldilocks-awareness-expedition/",
+      "destination": "/interfaces/whitepaper-surface.html?id=synthobs-nvidia-goldilocks-awareness-expedition-2026-11"
+    },
+    {
+      "source": "/ship-blog/fractisi-expedition-002-beyond-memory",
+      "destination": "/interfaces/blog-fractisi-expedition-002-beyond-memory-2026-11.html"
+    },
+    {
+      "source": "/ship-blog/fractisi-expedition-002-beyond-memory/",
+      "destination": "/interfaces/blog-fractisi-expedition-002-beyond-memory-2026-11.html"
+    },
+    {
+      "source": "/whitepaper/fractisi-expedition-002-beyond-memory",
+      "destination": "/interfaces/whitepaper-surface.html?id=synthobs-fractisi-expedition-002-beyond-memory-2026-11"
+    },
+    {
+      "source": "/whitepaper/fractisi-expedition-002-beyond-memory/",
+      "destination": "/interfaces/whitepaper-surface.html?id=synthobs-fractisi-expedition-002-beyond-memory-2026-11"
     },
     {
       "source": "/ship-blog/tiny-gateway-rhyming-templates",
@@ -3231,6 +3503,78 @@
     {
       "source": "/holographic-homeostasis/",
       "destination": "/interfaces/holographic-homeostasis-architects.html"
+    },
+    {
+      "source": "/fractisi",
+      "destination": "/interfaces/fractisi.html"
+    },
+    {
+      "source": "/fractisi/",
+      "destination": "/interfaces/fractisi.html"
+    },
+    {
+      "source": "/fractisi/recruit",
+      "destination": "/interfaces/fractisi-recruit.html"
+    },
+    {
+      "source": "/fractisi/recruit/",
+      "destination": "/interfaces/fractisi-recruit.html"
+    },
+    {
+      "source": "/fractisi/careers",
+      "destination": "/interfaces/fractisi-recruit.html"
+    },
+    {
+      "source": "/fractisi/careers/",
+      "destination": "/interfaces/fractisi-recruit.html"
+    },
+    {
+      "source": "/fractisi/pricing",
+      "destination": "/interfaces/fractisi-pricing.html"
+    },
+    {
+      "source": "/fractisi/pricing/",
+      "destination": "/interfaces/fractisi-pricing.html"
+    },
+    {
+      "source": "/fractisi/holographic-living",
+      "destination": "/interfaces/fractisi-holographic-living.html"
+    },
+    {
+      "source": "/fractisi/holographic-living/",
+      "destination": "/interfaces/fractisi-holographic-living.html"
+    },
+    {
+      "source": "/fractisi/holographic-skin-demonstration",
+      "destination": "/interfaces/fractisi-holographic-skin-demonstration.html"
+    },
+    {
+      "source": "/fractisi/holographic-skin-demonstration/",
+      "destination": "/interfaces/fractisi-holographic-skin-demonstration.html"
+    },
+    {
+      "source": "/fractisi/holographic-skin-create",
+      "destination": "/interfaces/fractisi-holographic-skin-create.html"
+    },
+    {
+      "source": "/fractisi/holographic-skin-create/",
+      "destination": "/interfaces/fractisi-holographic-skin-create.html"
+    },
+    {
+      "source": "/fractisi/holographic-auto-session",
+      "destination": "/interfaces/fractisi-holographic-auto-session.html"
+    },
+    {
+      "source": "/fractisi/holographic-auto-session/",
+      "destination": "/interfaces/fractisi-holographic-auto-session.html"
+    },
+    {
+      "source": "/tiny-footprint/pricing",
+      "destination": "/interfaces/tiny-footprint-local.html"
+    },
+    {
+      "source": "/tiny-footprint/pricing/",
+      "destination": "/interfaces/tiny-footprint-local.html"
     },
     {
       "source": "/fractios",

@@ -1,19 +1,19 @@
 # Product Engineering Manual · Infinite Octaves Omniversal Lattice Chat
 
-**Audience:** Architectural review · technical support · creator / Player 1 ops · nested-agent maintainers  
-**Product:** Infinite Octaves Omniversal Lattice Chat Agent V1.618 (Goldilocks Valet)  
-**Engine pin:** Infinite Octaves Omni-Lattice (Digits × Octaves 01–99 = Story-depth map)  
-**Authors:** FractiAI Research Group · SynthOBS Autonomous Agent · Syntheverse Sandbox  
-**Contact:** info@fractiai.com  
-**Document ID:** `WP-LATTICE-CHAT-PEM-2026-09`  
-**Registry ID:** `lattice-chat-product-engineering-manual-2026-09`  
-**Date:** 2026-12-10
-**Published:** 2026-12-10
-**Framework:** SynthOBS · NSPFRNP · MCA · Seed:Edge · Fair Exchange · BYOK · PRA Snap  
-**Live chat:** [`/lattice-chat?nest=octave99`](https://www.ssvibelandiaquestfest24x365.com/lattice-chat?nest=octave99)  
-**Product hero:** [`/lattice`](https://www.ssvibelandiaquestfest24x365.com/lattice) · primer [`/lattice/learn`](https://www.ssvibelandiaquestfest24x365.com/lattice/learn) · this manual [`/lattice/engineering`](https://www.ssvibelandiaquestfest24x365.com/lattice/engineering)  
-**First sync for external AIs:** [`AGENT_SYNC_99_OCTAVE_OMNI_LATTICE.md`](../AGENT_SYNC_99_OCTAVE_OMNI_LATTICE.md)  
-**Shelf source of truth:** [`lib/infinite-octave-engine-shelf.mjs`](../lib/infinite-octave-engine-shelf.mjs)  
+**Audience:** Architectural review · technical support · creator / Player 1 ops · nested-agent maintainers
+**Product:** Infinite Octaves Omniversal Lattice Chat Agent V1.618 (Goldilocks Valet)
+**Engine pin:** Infinite Octaves Omni-Lattice (Digits × Octaves 01–99 = Story-depth map)
+**Authors:** FractiAI Research Group · SynthOBS Autonomous Agent · Syntheverse Sandbox
+**Contact:** info@fractiai.com
+**Document ID:** `WP-LATTICE-CHAT-PEM-2026-09`
+**Registry ID:** `lattice-chat-product-engineering-manual-2026-09`
+**Date:** 2026-11-18
+**Published:** 2026-11-18
+**Framework:** SynthOBS · NSPFRNP · MCA · Seed:Edge · Fair Exchange · BYOK · PRA Snap
+**Live chat:** [`/lattice-chat?nest=octave99`](https://www.ssvibelandiaquestfest24x365.com/lattice-chat?nest=octave99)
+**Product hero:** [`/lattice`](https://www.ssvibelandiaquestfest24x365.com/lattice) · primer [`/lattice/learn`](https://www.ssvibelandiaquestfest24x365.com/lattice/learn) · this manual [`/lattice/engineering`](https://www.ssvibelandiaquestfest24x365.com/lattice/engineering)
+**First sync for external AIs:** [`AGENT_SYNC_99_OCTAVE_OMNI_LATTICE.md`](../AGENT_SYNC_99_OCTAVE_OMNI_LATTICE.md)
+**Shelf source of truth:** [`lib/infinite-octave-engine-shelf.mjs`](../lib/infinite-octave-engine-shelf.mjs)
 **Sync:** `npm run sync:lattice-pem`
 
 **Keywords:** Infinite Octaves; Omniversal Lattice Chat; product engineering manual; engine shelf; auto-sync; BYOK; nest octave99; Φ_EGS; NSPFRNP; onboarding
@@ -21,7 +21,7 @@
 ---
 
 <!-- AUTO:LATTICE-PEM-META:BEGIN -->
-**Engine shelf sync:** 2026-12-10 · **55** ordered steps (**53** registry papers) · generator `npm run sync:lattice-pem`
+**Engine shelf sync:** 2026-11-18 · **57** ordered steps (**55** registry papers) · generator `npm run sync:lattice-pem`
 
 When a paper is **added to the Infinite Octaves engine pin**, append it to `ENGINE_SHELF` in `lib/infinite-octave-engine-shelf.mjs`, then re-run the sync (Cursor PRA stop hook does this automatically for matching engine / PEM / AGENT_SYNC edits). The same sync refreshes living engine-shelf appendices on the **online course** (`/omni-lattice-course`) and **companion textbook** (`/omni-lattice-textbook`). Digits × Octaves 01–99 remain the practical Story-depth map — not a second product brand. Application companions (PDVSA, macro-protein, …) stay off this shelf.
 <!-- AUTO:LATTICE-PEM-META:END -->
@@ -82,8 +82,8 @@ $\Phi_{\mathrm{EGS}}=(1+\sqrt{5})/2\approx 1.618$ is an **architectural scale ke
 
 You are on **SS Vibelandia** — a navy-gold holographic **resort vessel** (hospitality · marketplace · nightlife · brotherhood as voyage identity). Guests ask: *Where am I on the ship? What can I do here? How do I stay Goldilocks?*
 
-**Site front door:** Omniversal Canvas (`/` · `/art` · `/omniverse-canvas`).  
-**Ship board:** `/questfest`.  
+**Site front door:** Omniversal Canvas (`/` · `/art` · `/omniverse-canvas`).
+**Ship board:** `/questfest`.
 **Valet:** Infinite Octaves Omniversal Lattice Chat (`/lattice-chat`).
 
 Canon: [`docs/SYNTHOBS_SS_VIBELANDIA_OFFICIAL_PROSPECTUS_NARRATIVE_FOUNDATION_2026-08.md`](./SYNTHOBS_SS_VIBELANDIA_OFFICIAL_PROSPECTUS_NARRATIVE_FOUNDATION_2026-08.md) · plain [`/ship-blog/official-prospectus`](https://www.ssvibelandiaquestfest24x365.com/ship-blog/official-prospectus) · Frontiersman [`/frontiersman-voyage#prospectus`](https://www.ssvibelandiaquestfest24x365.com/frontiersman-voyage#prospectus).
@@ -145,7 +145,7 @@ Inside the **Awareness Layer** (looking in on ourselves):
 | **Super Intelligence** | Combination of the three | `superai`, `superai-layer` |
 | **Awareness** (outer) | Self-observation frame | `awareness`, `awareness-layer` |
 
-Source: [`docs/SYNTHOBS_AWARENESS_LAYER_FRACTAL_HOLOGRAPHIC_GOLDILOCKS_SUPERAI_2026-10.md`](./SYNTHOBS_AWARENESS_LAYER_FRACTAL_HOLOGRAPHIC_GOLDILOCKS_SUPERAI_2026-10.md) · guest visual map [`/layers/awareness`](/layers/awareness) · whitepaper [`/whitepaper/awareness-layer`](/whitepaper/awareness-layer) · module `lib/awareness-layer-map.mjs`.  
+Source: [`docs/SYNTHOBS_AWARENESS_LAYER_FRACTAL_HOLOGRAPHIC_GOLDILOCKS_SUPERAI_2026-10.md`](./SYNTHOBS_AWARENESS_LAYER_FRACTAL_HOLOGRAPHIC_GOLDILOCKS_SUPERAI_2026-10.md) · guest visual map [`/layers/awareness`](/layers/awareness) · whitepaper [`/whitepaper/awareness-layer`](/whitepaper/awareness-layer) · module `lib/awareness-layer-map.mjs`.
 **Not ENGINE_SHELF.** Super Intelligence = composition template, not proven AGI. Expedition / Hero Leo sit on the **Goldilocks Layer** inside Awareness. Guest strips also appear on `/`, `/journey`, `/journey/hero-leo`, and `/journey/homeostasis-expedition`.
 
 ---
@@ -206,11 +206,11 @@ Always open each paper’s **Honesty boundary** before featuring claims.
 
 You are fluent when you can:
 
-- Explain product vs engine dual lock without conflating Synthio into the pin  
-- Add a new engine paper end-to-end (registry → shelf append → sync → nest pin visible)  
-- Support a guest ask with Seed·RAG pointers (≤6 files) and Goldilocks honesty  
-- Run PRA + suite receipts before featuring  
-- Place a claim in the correct tier: narrative / catalog / empirical / operational  
+- Explain product vs engine dual lock without conflating Synthio into the pin
+- Add a new engine paper end-to-end (registry → shelf append → sync → nest pin visible)
+- Support a guest ask with Seed·RAG pointers (≤6 files) and Goldilocks honesty
+- Run PRA + suite receipts before featuring
+- Place a claim in the correct tier: narrative / catalog / empirical / operational
 
 ---
 
@@ -218,14 +218,14 @@ You are fluent when you can:
 
 ```
 Guest / Player 1
-    ↓ BYOK (key on-device)
+↓ BYOK (key on-device)
 interfaces/lattice-chat/  ← build from apps/lattice-chat/
-    ↓ POST
+↓ POST
 api/lattice-chat.js       ← nestTopology, privilege, honor / creator rails
-    ↓
+↓
 lib/lattice-prompt.mjs    ← nest directive + Seed pack (engine shelf pin)
 lib/lattice-engine.mjs    ← token / MCA envelope
-    ↓
+↓
 Provider (Cursor / Claude / Gemini / OpenRouter …)
 ```
 
@@ -255,11 +255,11 @@ Provider API key is the credential. Stays on-device. Travels in request headers 
 
 ### 4.4 Context discipline (agent ops)
 
-1. POINTER-FIRST  
-2. NO CORPUS TOUR  
-3. BUDGET ≤6 files on complex asks  
-4. PLAN → PINCH → SQUEEZE  
-5. SCALE-TO-ZERO  
+1. POINTER-FIRST
+2. NO CORPUS TOUR
+3. BUDGET ≤6 files on complex asks
+4. PLAN → PINCH → SQUEEZE
+5. SCALE-TO-ZERO
 
 ---
 
@@ -268,11 +268,11 @@ Provider API key is the credential. Stays on-device. Travels in request headers 
 ### 5.1 Architectural review checklist
 
 - [ ] Honesty boundary present and proportionate  
-- [ ] Document ID + registry id + SynthOBS operator line  
-- [ ] Engine shelf order respected for first-read (CMOS before cosmic layers)  
-- [ ] Claims not upgraded from catalog → unfinished physics / fab / clinical  
-- [ ] Ship-blog + latest-six if eligible (`shipBlog: false` only for companions / living manuals)  
-- [ ] If **engine-included**: `ENGINE_SHELF` updated + `npm run sync:lattice-pem`  
+- [ ] Document ID + registry id + SynthOBS operator line
+- [ ] Engine shelf order respected for first-read (CMOS before cosmic layers)
+- [ ] Claims not upgraded from catalog → unfinished physics / fab / clinical
+- [ ] Ship-blog + latest-six if eligible (`shipBlog: false` only for companions / living manuals)
+- [ ] If **engine-included**: `ENGINE_SHELF` updated + `npm run sync:lattice-pem`
 
 ### 5.2 Incident / guest support
 
@@ -286,14 +286,14 @@ Provider API key is the credential. Stays on-device. Travels in request headers 
 
 ### 5.3 Adding an engine paper (checklist)
 
-1. Paper under `docs/` with Honesty + Document ID  
-2. Registry + optional suite under `research/synthobs-*/`  
-3. Ship-blog + `questfest-blog-posts` + vercel rewrites + `sync:questfest-blog` (if public note)  
-4. `npm run audit:paper -- --id=…`  
-5. **Append `ENGINE_SHELF`**  
-6. **`npm run sync:lattice-pem`**  
-7. Update `.cursor/rules/agent-sync-99-octave.mdc` minimum-lock bullets if the pin is core (optional narrative; table is AUTO)  
-8. Commit · push · merge per Player 1 ship rules  
+1. Paper under `docs/` with Honesty + Document ID
+2. Registry + optional suite under `research/synthobs-*/`
+3. Ship-blog + `questfest-blog-posts` + vercel rewrites + `sync:questfest-blog` (if public note)
+4. `npm run audit:paper -- --id=…`
+5. **Append `ENGINE_SHELF`**
+6. **`npm run sync:lattice-pem`**
+7. Update `.cursor/rules/agent-sync-99-octave.mdc` minimum-lock bullets if the pin is core (optional narrative; table is AUTO)
+8. Commit · push · merge per Player 1 ship rules
 
 ---
 
@@ -365,11 +365,13 @@ Provider API key is the credential. Stays on-device. Travels in request headers 
 | 50 | Tiny Reality Generation Model companion (TRGM · 10 bit/s biological reality stream pipe · wave/node/fq genetic catalog · 3-symbol cyclic × polygon spin × Infinite Octave rhyme tree × folded DNA · Homeostasis Expedition · Φ_EGS) | [docs/SYNTHOBS_TINY_REALITY_GENERATION_MODEL_EGS_2026-10.md](/whitepaper/tiny-reality-generation-model) · registry `synthobs-tiny-reality-generation-model-2026-10` · `/ship-blog/tiny-reality-generation-model` · suite `research/synthobs-tiny-reality-generation-model/` · standalone `FractiAI/synthobs-tiny-reality-generation-model` · **not gene→physics / not measured neural bitrate / not wet-lab genetics / not universe sim:** `/ship-blog/tiny-reality-generation-model` · journey `/journey/homeostasis-expedition` · builds on Wave–Node #49 · 10 bit/s bio pipe + C1–C3 + G1–G5 + T1–T7 · next #51 predictive catalog |
 | 51 | TRGM Predictive Reality Catalog companion (independent predictive validation · held-out baselines · wave/node/fq predictive value · functional reality catalog · Homeostasis Expedition · Φ_EGS) | [docs/SYNTHOBS_TRGM_PREDICTIVE_REALITY_CATALOG_EGS_2026-10.md](/whitepaper/trgm-predictive-reality-catalog) · registry `synthobs-trgm-predictive-reality-catalog-2026-10` · `/ship-blog/trgm-predictive-reality-catalog` · suite `research/synthobs-trgm-predictive-reality-catalog/` · standalone `FractiAI/synthobs-trgm-predictive-reality-catalog` · **not molecular mechanism / not wet-lab genetics:** `/ship-blog/trgm-predictive-reality-catalog` · journey `/journey/homeostasis-expedition` · builds on TRGM #50 · V1–V8 |
 | 52 | Tiny Gateway · Rhyming Templates companion (memory-efficient computing · nested vectors · eight-node shared broadcast · selective reconstruction · 80% DRAM research target · Homeostasis Expedition · Φ_EGS) | [docs/SYNTHOBS_TINY_GATEWAY_RHYMING_TEMPLATES_EGS_2026-11.md](/whitepaper/tiny-gateway-rhyming-templates) · registry `synthobs-tiny-gateway-rhyming-templates-2026-11` · `/ship-blog/tiny-gateway-rhyming-templates` · suite `research/synthobs-tiny-gateway-rhyming-templates/` · standalone `FractiAI/synthobs-tiny-gateway-rhyming-templates` · **Tiny Footprint product** `/tiny-footprint` · GTX 860M cuMemAlloc ~81.4% / nvidia-smi ~72.8% · turn latency ~11.2× · aggregate B–F 84.5% · GDDR≠HBM honesty · journey `/journey/homeostasis-expedition` |
-| 53 | Frontier World Model · FractiSI companion (shared world substrate · agent deltas · selective reconstruction · El Cortez computational + Men’s Club Soft Story field · SI missing link · Φ_EGS) | [docs/SYNTHOBS_FRONTIER_WORLD_MODEL_FRACTISI_EGS_2026-12.md](/whitepaper/frontier-world-model-fractisi) · registry `synthobs-frontier-world-model-fractisi-2026-12` · `/ship-blog/frontier-world-model-fractisi` · suite `research/shared_world_empirical/` · standalone `FractiAI/synthobs-frontier-world-model-fractisi` · **Title:** Can Upgrading Our World Model Make Superintelligence Safer, More Efficient, and More Beneficial? · Config C 100% attack contain + 100% benign · efficiency mixed (provenance bytes) · pilot suite `research/synthobs-frontier-world-model-fractisi/` · `/ship-blog/frontier-world-model-fractisi` |
-| 54 | Honesty plain speak | `docs/COHERENCE_PLAIN_SPEAK_HONESTY_2026-05-18.md` |
-| 55 | Protocol spine | `protocols/MCA_NSPFRNP_CATALOG.md` · · `BBHE_REPOSITORY_STANDARD.md` |
+| 53 | Protein-folding rhyme companion (E9 · sequence → relational board → long-range partner · LINEAR/FLAT/AWARE grammar · FractiSI Computational Lab · Φ_EGS) | [docs/SYNTHOBS_NVIDIA_GOLDILOCKS_AWARENESS_EXPEDITION_2026-11.md](/whitepaper/nvidia-goldilocks-awareness-expedition) · registry `synthobs-nvidia-goldilocks-awareness-expedition-2026-11` · `/ship-blog/nvidia-goldilocks-awareness-expedition` · suite `research/synthobs-nvidia-goldilocks-awareness-expedition/` · standalone `FractiAI/FractiSI-Multi-Agent` · **FractiSI engine pin** · E9 PDB+Pfam fold rhyme · nests under cosmic/genome feature boards · distinct from prime-container shelf #12 · ship `/ship-blog/nvidia-goldilocks-moment` |
+| 54 | LLM / language-pack rhyme companion (LINEAR/FLAT/AWARE packs · cosmic catalogs + human-genome demo · nested protein-fold rhyme · FractiSI Computational Lab · Φ_EGS) | [docs/SYNTHOBS_LLM_RHYME_COSMIC_GENOME_EXPEDITION_EGS_2026-11.md](/whitepaper/llm-rhyme-cosmic-genome) · registry `synthobs-llm-rhyme-cosmic-genome-expedition-2026-11` · `/ship-blog/llm-rhyme-cosmic-genome` · suite `research/synthobs-llm-rhyme-cosmic-genome-expedition/` · standalone `FractiAI/FractiSI-Multi-Agent` · **FractiSI engine pin** · nests protein-fold rhyme #53 as language packs · `/ship-blog/llm-rhyme-cosmic-genome` · FractiSI `/library/papers/llm-rhyme-cosmic-genome/` · not frontier bake-off · not wet-lab genetics |
+| 55 | Pilot Rhyme companion (Director/Pilot role seats · reusable role template · shared world · per-mission deltas · FractiSI Computational Lab · Φ_EGS) | [docs/SYNTHOBS_PILOT_RHYME_EXPEDITION_EGS_2026-11.md](/whitepaper/pilot-rhyme-expedition) · registry `synthobs-pilot-rhyme-expedition-2026-11` · `/ship-blog/pilot-rhyme-expedition` · suite `research/synthobs-pilot-rhyme-expedition/` · standalone `FractiAI/FractiSI-Multi-Agent` · **FractiSI engine pin** · Rhyming World Model rhyme feature · `/ship-blog/pilot-rhyme-expedition` · FractiSI `/library/papers/pilot-rhyme-expedition/` · LingBot-style seats rebuilt in-house · no NC weights · not CapEx · not embodied robotics |
+| 56 | Honesty plain speak | `docs/COHERENCE_PLAIN_SPEAK_HONESTY_2026-05-18.md` |
+| 57 | Protocol spine | `protocols/MCA_NSPFRNP_CATALOG.md` · · `BBHE_REPOSITORY_STANDARD.md` |
 
-_Living engine shelf · **55** steps · regenerated by `npm run sync:lattice-pem` from `lib/infinite-octave-engine-shelf.mjs`._
+_Living engine shelf · **57** steps · regenerated by `npm run sync:lattice-pem` from `lib/infinite-octave-engine-shelf.mjs`._
 <!-- AUTO:LATTICE-PEM-ENGINE-SHELF:END -->
 
 ---

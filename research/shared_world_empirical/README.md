@@ -17,4 +17,4 @@ node research/shared_world_empirical/harness/run_experiment.mjs
 | `paper/paper.md` | Full paper |
 | `reproducibility/` | Environment + run instructions |
 
-**ENGINE_SHELF #53** · seed `20261210`
+**ENGINE_SHELF #56** · seed `20261210`

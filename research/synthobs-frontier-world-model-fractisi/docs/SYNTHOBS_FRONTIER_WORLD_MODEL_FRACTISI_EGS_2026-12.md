@@ -7,7 +7,7 @@
 | **Document ID** | `WP-SYNTHOBS-FRONTIER-WORLD-MODEL-FRACTISI-EGS-2026-12-10` |
 | **Registry ID** | `synthobs-frontier-world-model-fractisi-2026-12` |
 | **Suite** | `research/shared_world_empirical/` · companion pilot `research/synthobs-frontier-world-model-fractisi/` |
-| **ENGINE_SHELF** | **#53** |
+| **ENGINE_SHELF** | **#56** |
 | **Seed** | `20261210` · runs per config: **5** |
 
 ---

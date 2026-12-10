@@ -1,6 +1,6 @@
 # FractiSI Frontier World Model · SynthOBS suite
 
-**ENGINE_SHELF #53** · Registry `synthobs-frontier-world-model-fractisi-2026-12`
+**ENGINE_SHELF #56** · Registry `synthobs-frontier-world-model-fractisi-2026-12`
 
 Shared computational world substrate vs private multi-agent full-world copies.
 

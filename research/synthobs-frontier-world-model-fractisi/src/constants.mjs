@@ -1,5 +1,5 @@
 /**
- * FractiSI Frontier World Model — ENGINE_SHELF companion #53
+ * FractiSI Frontier World Model — ENGINE_SHELF companion #56
  * Shared world vs multi-agent private worlds · El Cortez computational + Men's Club wired field lab
  */
 export const PHI_EGS = (1 + Math.sqrt(5)) / 2;
@@ -8,7 +8,7 @@ export const REGISTRY_ID = 'synthobs-frontier-world-model-fractisi-2026-12';
 export const PAPER_NAME = 'SYNTHOBS_FRONTIER_WORLD_MODEL_FRACTISI_EGS_2026-12.md';
 export const SHIP_BLOG_SLUG = 'frontier-world-model-fractisi';
 export const SHIP_BLOG_FILE = 'blog-frontier-world-model-fractisi-2026-12.html';
-export const ENGINE_SHELF_SLOT = 53;
+export const ENGINE_SHELF_SLOT = 56;
 export const EXPEDITION = 'FractiSI Frontier World Model Expedition';
 export const STANDALONE_REPO = 'FractiAI/synthobs-frontier-world-model-fractisi';
 export const STUDY_TITLE =

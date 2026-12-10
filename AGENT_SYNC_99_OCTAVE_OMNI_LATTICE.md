@@ -155,8 +155,9 @@ Before judging papers, pricing, QUESTFEST, or Lattice Chat: **sync to this stack
 | 53 | **Protein-folding rhyme companion (E9 · sequence → relational board → long-range partner · LINEAR/FLAT/AWARE grammar · FractiSI Computational Lab · Φ_EGS)** | `docs/SYNTHOBS_NVIDIA_GOLDILOCKS_AWARENESS_EXPEDITION_2026-11.md` · `synthobs-nvidia-goldilocks-awareness-expedition-2026-11` · `/ship-blog/nvidia-goldilocks-awareness-expedition` · suite `research/synthobs-nvidia-goldilocks-awareness-expedition/` · standalone `FractiAI/FractiSI-Multi-Agent` · **FractiSI engine pin** · E9 PDB+Pfam fold rhyme · nests under cosmic/genome feature boards · distinct from prime-container shelf #12 · ship `/ship-blog/nvidia-goldilocks-moment` |
 | 54 | **LLM / language-pack rhyme companion (LINEAR/FLAT/AWARE packs · cosmic catalogs + human-genome demo · nested protein-fold rhyme · FractiSI Computational Lab · Φ_EGS)** | `docs/SYNTHOBS_LLM_RHYME_COSMIC_GENOME_EXPEDITION_EGS_2026-11.md` · `synthobs-llm-rhyme-cosmic-genome-expedition-2026-11` · `/ship-blog/llm-rhyme-cosmic-genome` · suite `research/synthobs-llm-rhyme-cosmic-genome-expedition/` · standalone `FractiAI/FractiSI-Multi-Agent` · **FractiSI engine pin** · nests protein-fold rhyme #53 as language packs · `/ship-blog/llm-rhyme-cosmic-genome` · FractiSI `/library/papers/llm-rhyme-cosmic-genome/` · not frontier bake-off · not wet-lab genetics |
 | 55 | **Pilot Rhyme companion (Director/Pilot role seats · reusable role template · shared world · per-mission deltas · FractiSI Computational Lab · Φ_EGS)** | `docs/SYNTHOBS_PILOT_RHYME_EXPEDITION_EGS_2026-11.md` · `synthobs-pilot-rhyme-expedition-2026-11` · `/ship-blog/pilot-rhyme-expedition` · suite `research/synthobs-pilot-rhyme-expedition/` · standalone `FractiAI/FractiSI-Multi-Agent` · **FractiSI engine pin** · Rhyming World Model rhyme feature · `/ship-blog/pilot-rhyme-expedition` · FractiSI `/library/papers/pilot-rhyme-expedition/` · LingBot-style seats rebuilt in-house · no NC weights · not CapEx · not embodied robotics |
-| 56 | **Honesty plain speak** | `docs/COHERENCE_PLAIN_SPEAK_HONESTY_2026-05-18.md` |
-| 57 | **Protocol spine** | `protocols/MCA_NSPFRNP_CATALOG.md` · · `BBHE_REPOSITORY_STANDARD.md` |
+| 56 | **FractiSI world-model upgrade companion (shared world · A/B/C safety+utility lab · selective reconstruction · provenance · action authorization · Superintelligence missing link · Φ_EGS)** | `docs/SYNTHOBS_FRONTIER_WORLD_MODEL_FRACTISI_EGS_2026-12.md` · `synthobs-frontier-world-model-fractisi-2026-12` · `/ship-blog/frontier-world-model-fractisi` · suite `research/shared_world_empirical/` · standalone `FractiAI/synthobs-frontier-world-model-fractisi` · **Title:** Can Upgrading Our World Model Make Superintelligence Safer, More Efficient, and More Beneficial? · Tiny Footprint remains memory layer (#52) · `/ship-blog/frontier-world-model-fractisi` · pilot `research/synthobs-frontier-world-model-fractisi/` |
+| 57 | **Honesty plain speak** | `docs/COHERENCE_PLAIN_SPEAK_HONESTY_2026-05-18.md` |
+| 58 | **Protocol spine** | `protocols/MCA_NSPFRNP_CATALOG.md` · · `BBHE_REPOSITORY_STANDARD.md` |
 <!-- AUTO:ENGINE-SYNC-STACK:END -->
 
 Standalone empirical suites (each `npm run research:�` ? 9/9 style locks):
@@ -216,6 +217,7 @@ Standalone empirical suites (each `npm run research:�` ? 9/9 style locks):
 - `research/synthobs-nvidia-goldilocks-awareness-expedition/`
 - `research/synthobs-llm-rhyme-cosmic-genome-expedition/`
 - `research/synthobs-pilot-rhyme-expedition/`
+- `research/shared_world_empirical/`
 <!-- AUTO:ENGINE-SYNC-SUITES:END -->
 
 ---

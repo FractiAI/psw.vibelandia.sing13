@@ -13,6 +13,22 @@
       "destination": "/api/whitepaper?id=synthobs-wiring-bridge-thickening-2026-11"
     },
     {
+      "source": "/ship-blog/frontier-world-model-fractisi",
+      "destination": "/interfaces/blog-frontier-world-model-fractisi-2026-12.html"
+    },
+    {
+      "source": "/ship-blog/frontier-world-model-fractisi/",
+      "destination": "/interfaces/blog-frontier-world-model-fractisi-2026-12.html"
+    },
+    {
+      "source": "/whitepaper/frontier-world-model-fractisi",
+      "destination": "/interfaces/whitepaper-surface.html?id=synthobs-frontier-world-model-fractisi-2026-12"
+    },
+    {
+      "source": "/whitepaper/frontier-world-model-fractisi/",
+      "destination": "/interfaces/whitepaper-surface.html?id=synthobs-frontier-world-model-fractisi-2026-12"
+    },
+    {
       "source": "/ship-blog/wiring-bridge-thickening/",
       "destination": "/interfaces/blog-wiring-bridge-thickening-2026-11.html"
     },

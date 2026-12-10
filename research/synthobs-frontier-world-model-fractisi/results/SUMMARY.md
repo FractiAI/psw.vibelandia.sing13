@@ -1,7 +1,7 @@
 # Frontier World Model · Empirical Summary
 
 - Doc: `WP-SYNTHOBS-FRONTIER-WORLD-MODEL-FRACTISI-EGS-2026-12-10`
-- Engine shelf: #53
+- Engine shelf: #56
 - Seed: 20261210
 - Passed: **5/5** (ALL PASS)
 - El Cortez computational: PASS

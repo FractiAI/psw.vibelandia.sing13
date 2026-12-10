@@ -43,15 +43,15 @@ describe('QUESTFEST latest-six ship blog', () => {
   it('does not let older notes outrank newer papers', () => {
     const posts = listRecentPaperBlogPosts(6);
     expect(posts[0].published >= posts[posts.length - 1].published).toBe(true);
-    // Newest: Adversarial world · Cancer rhyme · Relational continuity · Diverse redundancy · Aware head · Bridge
-    expect(posts[0].id).toBe('synthobs-adversarial-world-expedition-2026-11');
+    // Newest: FractiSI world-model · Adversarial world · Cancer rhyme · Relational continuity · Diverse redundancy · Aware head
+    expect(posts[0].id).toBe('synthobs-frontier-world-model-fractisi-2026-12');
     expect(posts.map((p) => p.id)).toEqual([
+      'synthobs-frontier-world-model-fractisi-2026-12',
       'synthobs-adversarial-world-expedition-2026-11',
       'synthobs-cancer-rhyme-expedition-2026-11',
       'synthobs-relational-continuity-rhyme-expedition-2026-11',
       'synthobs-diverse-redundancy-inbreeding-expedition-2026-11',
       'synthobs-aware-attention-head-expedition-2026-11',
-      'synthobs-wiring-bridge-thickening-2026-11',
     ]);
   });
 });

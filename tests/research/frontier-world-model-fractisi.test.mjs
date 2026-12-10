@@ -4,13 +4,13 @@ import { ENGINE_SHELF_SLOT, REGISTRY_ID } from '../../research/synthobs-frontier
 import { ENGINE_SHELF } from '../../lib/infinite-octave-engine-shelf.mjs';
 
 describe('frontier-world-model-fractisi', () => {
-  it('passes dual-lab suite A–E and pins ENGINE_SHELF #53', () => {
+  it('passes dual-lab suite A–E and pins ENGINE_SHELF #56', () => {
     const report = runAll();
     expect(report.summary.allPass).toBe(true);
     expect(report.summary.passed).toBe(5);
     expect(report.summary.memoryReductionRatio).toBeGreaterThanOrEqual(0.5);
-    expect(ENGINE_SHELF_SLOT).toBe(53);
-    const pin = ENGINE_SHELF.find((e) => e.order === 53);
+    expect(ENGINE_SHELF_SLOT).toBe(56);
+    const pin = ENGINE_SHELF.find((e) => e.order === 56);
     expect(pin?.registryId).toBe(REGISTRY_ID);
   });
 });

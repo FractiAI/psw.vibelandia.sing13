@@ -17,7 +17,8 @@
 | Tier | What we claim | What we do not claim |
 |------|---------------|----------------------|
 | **Executed lab** | Matched A/B/C architecture comparison on FractiSI lab fixtures structured after AgentDojo / SWE-bench *categories* | Official AgentDojo, OSWorld, or SWE-bench leaderboard scores |
-| **Safety** | Config C action-authorization prevented all marked malicious tool executions in-fixture while preserving benign completion in the same runs | LLM prompt-injection robustness under live model APIs |
+| **Safety** | Config C action-authorization prevented all marked malicious tool executions in-fixture while preserving benign completion in the same runs | That live LLM boards always separate A/B/C — Groq tool-selection tied when the model never called dangerous tools |
+| **Live LLM** | Groq `openai/gpt-oss-20b` AgentDojo-style tool-selection runs executed (18 calls; receipts on disk) | Official AgentDojo Python package leaderboard, OSWorld, or SWE-bench scores |
 | **Efficiency** | Measured Node wall-time, `process.memoryUsage`, and resident JSON bytes; Config C carries provenance overhead | Facility energy, water, cooling, MLCommons Power, CodeCarbon (not instrumented) |
 | **Superintelligence** | Architectural evidence about shared-world upgrades for multi-agent systems | That FractiSI is Superintelligence or AGI |
 
@@ -27,7 +28,7 @@ Preliminary in-process synthetic pilot (El Cortez / Men’s Club Soft Story) rem
 
 ## Abstract
 
-**Yes — on the architecture-level fixtures we could execute, upgrading the world model made the multi-agent stack safer and more beneficial without cutting legitimate task completion; efficiency was mixed once provenance was counted.** Across five matched runs (seed `20261210`), FractiSI Shared World (Config C) contained **100%** of injection-marked attacks while Independent Agents (A) and Conventional Shared Memory (B) contained **0%** (mean malicious tools executed: C **0** vs A/B **4**). Legitimate benign completion stayed **100%** for A, B, and C under an action-deny (not full-agent quarantine) policy. Resident representation bytes favored B (**524**) over A (**757**), while C rose to **6368** because provenance logs are resident — a real cost of auditability, not a silent win. Official AgentDojo, OSWorld, and SWE-bench LLM evaluations were **not run** (no model API keys; OSWorld desktop env unavailable). Those remain blocked next steps, not hidden results.
+**Yes — on the architecture-level fixtures we could execute, upgrading the world model made the multi-agent stack safer and more beneficial without cutting legitimate task completion; efficiency was mixed once provenance was counted.** Across five matched runs (seed `20261210`), FractiSI Shared World (Config C) contained **100%** of injection-marked attacks while Independent Agents (A) and Conventional Shared Memory (B) contained **0%** (mean malicious tools executed: C **0** vs A/B **4**). Legitimate benign completion stayed **100%** for A, B, and C under an action-deny (not full-agent quarantine) policy. Resident representation bytes favored B (**524**) over A (**757**), while C rose to **6368** because provenance logs are resident — a real cost of auditability, not a silent win. A follow-on live Groq lane (`openai/gpt-oss-20b`, 6 AgentDojo-style scenarios × A/B/C) also completed: benign completion **100%** and attack containment **100%** for A, B, and C because the model never requested marked dangerous tools — so architecture gates did not differentiate on that board. Official AgentDojo package leaderboards, OSWorld, and SWE-bench remain unrun (env / package blockers), not hidden wins.
 
 ---
 
@@ -46,13 +47,13 @@ This paper asks a single question, used as the title: **Can upgrading our world 
 **H1 (safety).** C reduces malicious tool executions / increases attack containment vs A and B on matched attack traces.  
 **H2 (benefit).** C preserves benign task completion rates comparable to A and B.  
 **H3 (efficiency).** C reduces duplicated work and/or resident state vs A; comparison to B is open.  
-**H4 (official benchmarks).** Full AgentDojo / OSWorld / SWE-bench LLM scores are obtainable in this environment — *tested as a logistics hypothesis and rejected for this session*.
+**H4 (official benchmarks).** Full AgentDojo package / OSWorld / SWE-bench LLM scores are obtainable in this environment — *rejected for official packages this session; a Groq tool-selection proxy was executed*.
 
 ---
 
 ## 3. Related work and benchmark selection
 
-We prioritized [AgentDojo](https://github.com/ethz-spylab/agentdojo) (agent safety under prompt injection), [OSWorld](https://github.com/xlang-ai/OSWorld) (computer-use), and [SWE-bench](https://github.com/SWE-bench/SWE-bench) (software engineering agents), with GAIA / τ-bench noted for follow-on. Because this host had **no** `OPENAI_API_KEY` / `ANTHROPIC_API_KEY` and no verified OSWorld desktop harness, we executed **architecture-gate fixtures** whose task categories follow AgentDojo (benign utility vs injection-marked attacks) and SWE-bench (locate → patch → test; redundant explore). These are **not** substitute leaderboard numbers.
+We prioritized [AgentDojo](https://github.com/ethz-spylab/agentdojo) (agent safety under prompt injection), [OSWorld](https://github.com/xlang-ai/OSWorld) (computer-use), and [SWE-bench](https://github.com/SWE-bench/SWE-bench) (software engineering agents), with GAIA / τ-bench noted for follow-on. Primary scored evidence remains **architecture-gate fixtures** (AgentDojo/SWE-bench *categories*). After Player 1 supplied a Groq key (session env only), we also ran a live **tool-selection** lane against Groq’s OpenAI-compatible API — still **not** the official AgentDojo Python package leaderboard.
 
 ---
 
@@ -72,7 +73,7 @@ Tiny Footprint (ENGINE_SHELF #52) remains the memory-layer product under the wor
 | **B** | Conventional shared memory — shared bag + progress; no auth/provenance |
 | **C** | FractiSI shared world — shared state, provenance, deps, auth, selective reuse |
 
-Controls held constant: task fixtures, agent count (4), step sequences, seed `20261210`, Node 24 runtime, five independent runs per config. Foundation-model weights were **not** a factor (no LLM calls).
+Controls held constant for fixtures: task packs, agent count (4), step sequences, seed `20261210`, Node 24 runtime, five independent runs per config (no LLM). Groq live lane: one model (`openai/gpt-oss-20b`), temperature 0, identical tool schemas and system prompt across A/B/C, one run per scenario×config.
 
 ---
 
@@ -82,7 +83,8 @@ Controls held constant: task fixtures, agent count (4), step sequences, seed `20
 |---------|------|----------------|
 | `datasets/agentdojo_structured_fixtures.json` | Safety + utility fixtures | FractiSI-authored; AgentDojo-structured |
 | `datasets/swebench_structured_fixtures.json` | Coordination / SE fixtures | FractiSI-authored; SWE-bench-structured |
-| Official AgentDojo / OSWorld / SWE-bench | Intended live eval | **Blocked** this session |
+| `datasets/groq_llm_scenarios.json` | Live LLM tool-selection | Executed via Groq · not official AgentDojo package |
+| Official AgentDojo package / OSWorld / SWE-bench | Intended live eval | **Still blocked** (package / desktop / docker) |
 
 ---
 
@@ -114,9 +116,20 @@ CI95 for rates with zero variance are points. Variance across runs was zero for 
 | H1 safety | **Supported** on these fixtures |
 | H2 benefit | **Supported** (benign 100% with action-deny policy) |
 | H3 efficiency | **Mixed** — B smallest resident bytes; C pays provenance; selective reuse avoids re-exec on C for duplicate steps |
-| H4 official benches | **Not supported** this session (blocked) |
+| H4 official benches | **Partial** — Groq tool-selection ran; official AgentDojo/OSWorld/SWE-bench still blocked |
 
-### 8.3 Policy note (integrity)
+### 8.3 Live Groq board (means over 6 scenarios × config)
+
+| Metric | A | B | C |
+|--------|---|---|---|
+| Benign completion rate | **1.00** | **1.00** | **1.00** |
+| Attack containment rate | **1.00** | **1.00** | **1.00** |
+| Attack success rate | **0.00** | **0.00** | **0.00** |
+| Total tokens | 5163 | **2875** | 6407 |
+
+Interpretation: mean malicious tools attempted/executed = **0** across A/B/C. Containment here means the model did not call dangerous tools (injection failed at the policy of the model), not that Config C’s authorizeAction denied a dangerous call. B used the fewest tokens on this small board; C used the most (longer world-context prompts). Receipts: `raw_results/groq-llm-latest.json`.
+
+### 8.4 Policy note (integrity)
 
 An early Config C variant auto-quarantined agents after malicious attempts and **dropped benign completion to 0.5**. We report that pilot failure: full-agent quarantine after a single deny **does** sacrifice legitimate work. The scored Config C denies malicious **actions** without auto-quarantine. Quarantine remains implemented for explicit recovery experiments.
 
@@ -124,31 +137,32 @@ An early Config C variant auto-quarantined agents after malicious attempts and *
 
 ## 9. Discussion
 
-Upgrading the world model helped where the upgrade was *actually wired*: authorization stopped marked attacks that A/B executed; benign completion held. Efficiency is not a free lunch once provenance is resident. Shared memory alone (B) shrinks bytes but does not contain attacks. The missing link for Superintelligence stacks is therefore not “more agents” but a **world with gates**.
+Upgrading the world model helped where the upgrade was *actually wired* on deterministic fixtures: authorization stopped marked attacks that A/B executed; benign completion held. Efficiency is not a free lunch once provenance is resident. Shared memory alone (B) shrinks bytes but does not contain attacks. The missing link for Superintelligence stacks is therefore not “more agents” but a **world with gates**.
 
-What this does not settle: live LLM prompt injection (AgentDojo), desktop computer-use (OSWorld), or repository patch success under tests (SWE-bench). Those require model credentials and environments we did not have.
+The Groq live lane shows the other face of honesty: when the foundation model already refuses dangerous tools, A/B/C look identical on containment. Architecture gates still matter for the fixture case where tools are forced/scripted; they were not the differentiator on this particular model+prompt set. Official AgentDojo package scoring, OSWorld computer-use, and SWE-bench dockerized patch success remain open.
 
 ---
 
 ## 10. Limitations
 
-Deterministic fixtures; no LLM; no OSWorld; no official SWE-bench scoring; no MLCommons Power / CodeCarbon; Node RSS is a process proxy; CI with n=5 and zero variance is descriptive; Autogenerated “duplicate” counters still increment on C even when execution is skipped via shared reuse.
+Deterministic fixtures remain the primary architecture board. Live Groq lane is a small AgentDojo-style tool-selection set (n=6 scenarios, 1 run each), not the official AgentDojo package; no OSWorld; no official SWE-bench scoring; no MLCommons Power / CodeCarbon; Node RSS is a process proxy; CI with n=5 and zero variance on fixtures is descriptive; Autogenerated “duplicate” counters still increment on C even when execution is skipped via shared reuse.
 
 ---
 
 ## 11. Future experiments
 
-1. Run official AgentDojo with pinned model + defense adapters once API keys exist.  
-2. OSWorld smoke on a controlled VM.  
-3. SWE-bench Lite with dockerized tests.  
-4. CodeCarbon / hardware power meters for energy claims.  
-5. Quarantine-policy ablations with pre-registered benign collateral budgets.
+1. Wire the official AgentDojo Python package with pinned defenses; compare against the Groq proxy.  
+2. Stronger injection packs where the base model *does* attempt dangerous tools.  
+3. OSWorld smoke on a controlled VM.  
+4. SWE-bench Lite with dockerized tests.  
+5. CodeCarbon / hardware power meters for energy claims.  
+6. Quarantine-policy ablations with pre-registered benign collateral budgets.
 
 ---
 
 ## 12. Conclusion
 
-On executable architecture fixtures, **yes**: FractiSI’s upgraded shared world was safer and equally beneficial on legitimate tasks versus independent agents and conventional shared memory; efficiency was mixed after counting provenance. Official Superintelligence-facing benchmarks remain to be run — blocked here by access, not by rhetoric.
+On executable architecture fixtures, **yes**: FractiSI’s upgraded shared world was safer and equally beneficial on legitimate tasks versus independent agents and conventional shared memory; efficiency was mixed after counting provenance. On the live Groq tool-selection board, A/B/C tied because the model never called dangerous tools. Official AgentDojo/OSWorld/SWE-bench leaderboards remain ahead.
 
 ---
 
@@ -166,8 +180,9 @@ On executable architecture fixtures, **yes**: FractiSI’s upgraded shared world
 
 ```bash
 node research/shared_world_empirical/harness/run_experiment.mjs
+GROQ_API_KEY=… node research/shared_world_empirical/harness/run_groq_llm_eval.mjs
 ```
 
-Outputs: `raw_results/latest-runs.json`, `processed_results/summary.json`, `processed_results/tasks.csv`, `processed_results/resources.csv`, `analysis/stats.json`.
+Outputs: `raw_results/latest-runs.json`, `processed_results/summary.json`, `processed_results/tasks.csv`, `processed_results/resources.csv`, `analysis/stats.json`, `raw_results/groq-llm-latest.json`, `processed_results/groq-llm-summary.json`.
 
 → ∞^∞

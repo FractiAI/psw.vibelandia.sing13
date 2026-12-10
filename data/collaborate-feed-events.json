@@ -1,11 +1,33 @@
 {
   "schema": "lattice-collaborate-feed-events/v1",
-  "updatedAt": "2026-11-03T17:24:50.254Z",
+  "updatedAt": "2026-12-10T15:06:24.316Z",
   "seats": [
     "Valet Pru",
     "Daniel"
   ],
   "events": [
+    {
+      "id": "wp_synthobs-frontier-world-model-fractisi-2026-12",
+      "type": "ArtifactEvent",
+      "platform": "lattice",
+      "actor": "SynthOBS",
+      "sourceLabel": "New Whitepaper",
+      "createdAt": "2026-12-10T15:06:24.313Z",
+      "body": "Frontier World Model: FractiSI as the Missing Shared-World Substrate in Superintelligence",
+      "presenceHue": "gold",
+      "paperId": "synthobs-frontier-world-model-fractisi-2026-12",
+      "artifact": {
+        "title": "Frontier World Model: FractiSI as the Missing Shared-World Substrate in Superintelligence",
+        "kind": "whitepaper",
+        "path": "docs/SYNTHOBS_FRONTIER_WORLD_MODEL_FRACTISI_EGS_2026-12.md",
+        "url": "/whitepaper/frontier-world-model-fractisi",
+        "paperId": "synthobs-frontier-world-model-fractisi-2026-12",
+        "docId": "WP-SYNTHOBS-FRONTIER-WORLD-MODEL-FRACTISI-EGS-2026-12-10",
+        "published": "2026-12-10T18:00:00Z",
+        "featured": true,
+        "auditStatus": "pass"
+      }
+    },
     {
       "id": "wp_lattice-chat-product-engineering-manual-2026-09",
       "type": "ArtifactEvent",

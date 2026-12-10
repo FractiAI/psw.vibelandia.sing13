@@ -1,8 +1,20 @@
 {
   "schema": "standalone-suite-manifest/v1",
   "owner": "FractiAI",
-  "updatedAt": "2026-11-03",
+  "updatedAt": "2026-12-10",
   "suites": [
+    {
+      "id": "synthobs-frontier-world-model-fractisi",
+      "path": "research/synthobs-frontier-world-model-fractisi",
+      "github": "https://github.com/FractiAI/synthobs-frontier-world-model-fractisi",
+      "description": "Frontier World Model · FractiSI · shared world substrate · El Cortez + Men’s Club Soft Story · ENGINE_SHELF #53",
+      "paperIds": [
+        "synthobs-frontier-world-model-fractisi-2026-12"
+      ],
+      "extraDocs": [
+        "docs/SYNTHOBS_FRONTIER_WORLD_MODEL_FRACTISI_EGS_2026-12.md"
+      ]
+    },
     {
       "id": "synthobs-tiny-gateway-rhyming-templates",
       "path": "research/synthobs-tiny-gateway-rhyming-templates",

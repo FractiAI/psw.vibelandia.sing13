@@ -30,6 +30,7 @@ describe('standalone-suite-manifest', () => {
       'synthobs-fractios-holographic-os',
       'synthobs-fractiskills-portable-agent-skills',
       'synthobs-frontier-agent-convergence',
+      'synthobs-frontier-world-model-fractisi',
       'synthobs-galactosphere-hypothesis',
       'synthobs-generative-matrix-phi-egs',
       'synthobs-geometry-host-dependent-relationship',

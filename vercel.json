@@ -1669,6 +1669,22 @@
       "destination": "/interfaces/tiny-footprint-brochure.html"
     },
     {
+      "source": "/ship-blog/frontier-world-model-fractisi",
+      "destination": "/interfaces/blog-frontier-world-model-fractisi-2026-12.html"
+    },
+    {
+      "source": "/ship-blog/frontier-world-model-fractisi/",
+      "destination": "/interfaces/blog-frontier-world-model-fractisi-2026-12.html"
+    },
+    {
+      "source": "/whitepaper/frontier-world-model-fractisi",
+      "destination": "/interfaces/whitepaper-surface.html?id=synthobs-frontier-world-model-fractisi-2026-12"
+    },
+    {
+      "source": "/whitepaper/frontier-world-model-fractisi/",
+      "destination": "/interfaces/whitepaper-surface.html?id=synthobs-frontier-world-model-fractisi-2026-12"
+    },
+    {
       "source": "/ship-blog/tiny-gateway-rhyming-templates",
       "destination": "/interfaces/blog-tiny-gateway-rhyming-templates-2026-11.html"
     },

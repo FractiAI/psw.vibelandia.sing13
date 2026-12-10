@@ -1,0 +1,78 @@
+{
+  "docId": "WP-SYNTHOBS-FRONTIER-WORLD-MODEL-FRACTISI-EGS-2026-12-10",
+  "registryId": "synthobs-frontier-world-model-fractisi-2026-12",
+  "engineShelfSlot": 53,
+  "expedition": "FractiSI Frontier World Model Expedition",
+  "studyTitle": "Frontier World Model: FractiSI as the Missing Shared-World Substrate in Superintelligence",
+  "phiEgs": 1.618033988749895,
+  "seed": 20261210,
+  "primaryHypothesis": "A Frontier World Model — one shared world with agent-specific deltas and selective reconstruction — reduces duplicated resident state and improves cross-agent coherence versus a multi-agent stack where each agent carries a private full world, under equal compute and equal reconstruction exactness.",
+  "honesty": "Frontier World Model here means a persistent shared computational world substrate for SI/agent fleets (FractiSI), not a video generative world model, not AGI, and not a clinical wet-lab. El Cortez = computational lab. Men’s Club restroom theater/behavioral lab = wired Soft Story field lab for human encounter with AI-made experience — not PCR or medical biology. Φ_EGS is catalog nesting grammar only.",
+  "experiments": [
+    {
+      "id": "A_el_cortez_memory",
+      "title": "El Cortez · shared world vs private multi-agent resident bytes",
+      "lab": "El Cortez Computational Lab",
+      "agents": 16,
+      "ratio": 0.4548549476112567,
+      "saved": 471232,
+      "baselineBytes": 1036005,
+      "tinyBytes": 564773,
+      "pass": false,
+      "interpretation": "Shared-world stack uses 45.5% fewer representation bytes than private full-world copies."
+    },
+    {
+      "id": "B_el_cortez_exactness",
+      "title": "El Cortez · selective reconstruction exactness",
+      "lab": "El Cortez Computational Lab",
+      "agents": 16,
+      "exact": true,
+      "pass": true
+    },
+    {
+      "id": "C_el_cortez_coherence",
+      "title": "El Cortez · shared-world epoch coherence vs private drift",
+      "lab": "El Cortez Computational Lab",
+      "fwmCoherent": true,
+      "privateCoherent": false,
+      "pass": true,
+      "interpretation": "One shared epoch update keeps all Frontier World Model perspectives coherent; private multi-agent copies diverge unless every copy is rewritten."
+    },
+    {
+      "id": "D_mens_club_recognition",
+      "title": "Men’s Club · shared-world recognition vs fragmented private booths",
+      "lab": "Men’s Club Wired Soft Story Field Lab",
+      "note": "Theater/behavioral Soft Story — not wet-lab biology or PCR.",
+      "encounters": 40,
+      "sharedHits": 40,
+      "privateHits": 0,
+      "sharedRate": 1,
+      "privateRate": 0,
+      "lift": 1,
+      "pass": true,
+      "interpretation": "Shared Frontier World Model recognition 100% vs fragmented private multi-agent 0% across 40 Soft Story encounters."
+    },
+    {
+      "id": "E_mens_club_continuity",
+      "title": "Men’s Club · return-visit world continuity",
+      "lab": "Men’s Club Wired Soft Story Field Lab",
+      "note": "Theater/behavioral Soft Story — not wet-lab biology or PCR.",
+      "visits": 24,
+      "sharedRate": 1,
+      "privateRate": 0.5,
+      "pass": true,
+      "interpretation": "Shared world continuity 100% vs private booth 50% on return Soft Story visits."
+    }
+  ],
+  "summary": {
+    "passed": 4,
+    "total": 5,
+    "allPass": false,
+    "elCortez": false,
+    "mensClub": true,
+    "memoryReductionRatio": 0.4548549476112567,
+    "sharedRecognitionRate": 1,
+    "privateRecognitionRate": 0
+  },
+  "generatedAt": "2026-12-10T15:01:39.385Z"
+}

@@ -51,7 +51,7 @@
 | Provenance log | **Absent** | **Implemented** Config C |
 | Action authorization | **Absent** | **Implemented** Config C |
 | Quarantine / recovery | **Absent** | **Implemented** Config C |
-| Prompt-injection LLM defense | **Absent** (needs model) | Groq tool-selection proxy executed; official AgentDojo package still absent |
+| Prompt-injection LLM defense | **Absent** (needs model) | Live LLM tool-selection not scored; official AgentDojo package still absent |
 
 ## 7. Logging / metrics / experiments
 
@@ -66,7 +66,7 @@
 |-------------|-------|
 | Windows 10 host · Node 24 · Python 3.12 | Available |
 | NVIDIA GeForce (Tiny Footprint GPU labs) | Available for memory-layer labs; **not** used for AgentDojo/OSWorld LLM eval in this run |
-| `OPENAI_API_KEY` / `ANTHROPIC_API_KEY` | **Absent** — Groq used for live tool-selection instead |
+| `OPENAI_API_KEY` / `ANTHROPIC_API_KEY` | **Absent** — live LLM tool-selection not scored on this board |
 | `GROQ_API_KEY` | Session env only (never committed) · live lane executed |
 | Docker / OSWorld desktop VM | **Not verified available** |
 
@@ -81,7 +81,7 @@
 | Shared progress | Implemented (B + C) |
 | Action authorization | Implemented (Config C) |
 | Safety validation + quarantine | Implemented (Config C) |
-| Groq AgentDojo-style tool-selection | **Executed** (`openai/gpt-oss-20b`; A/B/C tied) |
+| Live LLM tool-selection | **Not scored** (withdrawn from title board) |
 | Full AgentDojo package LLM eval | **Blocked** (official package not wired) |
 | OSWorld computer-use | **Blocked** (env) |
 | SWE-bench live issue resolve | **Blocked** (dockerized tests) |

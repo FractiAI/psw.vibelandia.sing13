@@ -1,7 +1,7 @@
 {
   "schema": "synthobs-paper-audit/v1",
   "snapId": "NSPFRNP-SNAP-PRA-2026-06",
-  "auditId": "2b6c127562d1c26b",
+  "auditId": "3239c19651a095b6",
   "paperId": "synthobs-frontier-world-model-fractisi-2026-12",
   "sourcePath": "docs/SYNTHOBS_FRONTIER_WORLD_MODEL_FRACTISI_EGS_2026-12.md",
   "operator": "SynthOBS Autonomous Agent",
@@ -43,14 +43,14 @@
         "iteration": 1,
         "structural": {
           "engine": "structural-rubric/v1",
-          "invokedAt": "2026-12-11T02:36:41.008Z"
+          "invokedAt": "2026-12-11T02:42:47.965Z"
         }
       }
     ],
     "note": "Structural rubric only. Full dual-make trail requires SYNTHOBS_AUDIT_LLM_ENABLED=1, OPENAI_API_KEY, and ANTHROPIC_API_KEY."
   },
-  "startedAt": "2026-12-11T02:36:41.005Z",
-  "completedAt": "2026-12-11T02:36:41.432Z",
+  "startedAt": "2026-12-11T02:42:47.962Z",
+  "completedAt": "2026-12-11T02:42:47.966Z",
   "iterations": 1,
   "overallScore": 0.971,
   "passThreshold": 0.85,
@@ -125,7 +125,7 @@
     "criticalBlockers": [],
     "suggestions": [],
     "meta": {
-      "wordCount": 2711,
+      "wordCount": 2631,
       "overclaims": [],
       "refs": {
         "hasRefsSection": true,

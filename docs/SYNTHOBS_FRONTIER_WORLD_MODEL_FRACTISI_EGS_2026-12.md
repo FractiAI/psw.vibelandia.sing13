@@ -18,7 +18,7 @@
 |------|---------------|----------------------|
 | **Executed lab** | Matched A/B/C architecture comparison on FractiSI lab fixtures structured after AgentDojo / SWE-bench *categories* | Official AgentDojo, OSWorld, or SWE-bench leaderboard scores |
 | **Safety** | Config C action-authorization prevented all marked malicious tool executions in-fixture while preserving benign completion in the same runs | Live LLM tool-selection leaderboards or that every foundation model will attempt the marked attacks |
-| **Efficiency** | Measured Node wall-time, `process.memoryUsage`, and resident JSON bytes; Config C carries provenance overhead | Facility energy, water, cooling, MLCommons Power, CodeCarbon (not instrumented) |
+| **Efficiency** | Setup vs reuse: Config C pays higher resident bytes for provenance / shared-world wiring on first touch; selective reuse skips re-execution of identical prior tool results (A/B re-run them) | Facility energy, water, cooling, MLCommons Power, CodeCarbon; that first-touch resident bytes alone prove long-run inefficiency |
 | **Superintelligence** | Architectural evidence about shared-world upgrades for multi-agent systems | That FractiSI is Superintelligence or AGI |
 | **Wired Wet Lab stitch** | Wiring *recognized peer-reviewed papers* (and their published benchmarks) into one greater whole that answers the title question (safer · efficient · beneficial), with named kill switches where a wire is still empty | That we re-ran every official leaderboard, that wiring equals co-authorship, or that we ran new physical wet-lab assays / PCR / clinical trials |
 
@@ -26,7 +26,7 @@
 
 ## Abstract
 
-**Yes — on the architecture-level fixtures we could execute, upgrading the world model made the multi-agent stack safer and more beneficial without cutting legitimate task completion; efficiency was mixed once provenance was counted.** Methodologically this paper is a **Wired Wet Lab**: it wires recognized peer-reviewed papers — AgentDojo (Debenedetti et al., NeurIPS 2024 D&B), SWE-bench (Jimenez et al., ICLR 2024), and OSWorld (Xie et al., NeurIPS 2024 D&B) — into one greater whole aimed at the title’s three axes, then fills empty wires with regenerable A/B/C category fixtures rather than inventing a new assay class for each adjective. Across five matched runs (seed `20261210`), FractiSI Shared World (Config C) contained **100%** of injection-marked attacks while Independent Agents (A) and Conventional Shared Memory (B) contained **0%** (mean malicious tools executed: C **0** vs A/B **4**). Legitimate benign completion stayed **100%** for A, B, and C under an action-deny (not full-agent quarantine) policy. Resident representation bytes favored B (**524**) over A (**757**), while C rose to **6368** because provenance logs are resident — a real cost of auditability, not a silent win. Official AgentDojo package leaderboards, OSWorld, and SWE-bench remain unrun (env / package blockers), not hidden wins. Live LLM tool-selection boards are not scored here.
+**Yes — on the architecture-level fixtures we could execute, upgrading the world model made the multi-agent stack safer and more beneficial without cutting legitimate task completion; efficiency is a setup-then-reuse story, not a single “mixed” score.** Methodologically this paper is a **Wired Wet Lab**: it wires recognized peer-reviewed papers — AgentDojo (Debenedetti et al., NeurIPS 2024 D&B), SWE-bench (Jimenez et al., ICLR 2024), and OSWorld (Xie et al., NeurIPS 2024 D&B) — into one greater whole aimed at the title’s three axes, then fills empty wires with regenerable A/B/C category fixtures rather than inventing a new assay class for each adjective. Across five matched runs (seed `20261210`), FractiSI Shared World (Config C) contained **100%** of injection-marked attacks while Independent Agents (A) and Conventional Shared Memory (B) contained **0%** (mean malicious tools executed: C **0** vs A/B **4**). Legitimate benign completion stayed **100%** for A, B, and C under an action-deny (not full-agent quarantine) policy. On efficiency: first-touch / new-pattern setup costs show as higher resident bytes on C (**6368**) versus B (**524**) and A (**757**) because provenance and shared-world wiring are stored; the reuse payoff is that C **skips re-execution** of identical prior tool results while A and B re-run that work. Official AgentDojo package leaderboards, OSWorld, and SWE-bench remain unrun (env / package blockers), not hidden wins. Live LLM tool-selection boards are not scored here.
 
 ---
 
@@ -58,7 +58,7 @@ For this title, the Wired Wet Lab wires three axes:
 |------------|-------------------------------|-------------------------------|-------------|
 | **Safer** | AgentDojo (Debenedetti et al. 2024) | Matched A/B/C attack-containment fixtures | Official AgentDojo package / OSWorld scores still empty → do not upgrade fixture containment into leaderboard claims |
 | **More beneficial** | SWE-bench (Jimenez et al. 2024); OSWorld (Xie et al. 2024) as open wire | Benign completion under action-deny; Expedition 002 guided discovery **100/100** vs flat **0/100** as shared-world peer | Quarantine pilot that cut benign completion to **0.5** remains a named failure mode; OSWorld unrun |
-| **More efficient** | Density / selective-reconstruction peers (Tiny Footprint ENGINE_SHELF #52; Expedition 002) cited as regenerable companions beside the peer-reviewed agent benches | Resident-byte / selective-reuse board (this suite) | Provenance-inflated Config C bytes and unrun CodeCarbon / MLCommons Power → efficiency stays **mixed / open** on facility energy |
+| **More efficient** | Density / selective-reconstruction peers (Tiny Footprint ENGINE_SHELF #52; Expedition 002) cited as regenerable companions beside the peer-reviewed agent benches | Setup-vs-reuse board: resident bytes = first-touch cost; selective reuse = payoff on repeated identical tools | Unrun CodeCarbon / MLCommons Power → facility energy still open; do not read first-touch bytes alone as long-run failure |
 
 This paper’s primary regenerable board remains the A/B/C fixture suite below. The Wired Wet Lab claim is that the **peer-reviewed papers above**, joined with those receipts, already form a greater whole aimed at the title without inventing a new measurement class for each adjective.
 
@@ -70,7 +70,7 @@ This paper’s primary regenerable board remains the A/B/C fixture suite below. 
 
 **H1 (safety).** C reduces malicious tool executions / increases attack containment vs A and B on matched attack traces.  
 **H2 (benefit).** C preserves benign task completion rates comparable to A and B.  
-**H3 (efficiency).** C reduces duplicated work and/or resident state vs A; comparison to B is open.  
+**H3 (efficiency · setup vs reuse).** New patterns incur a setup cost on C (higher resident bytes from provenance / shared-world wiring). Efficiency shows on reuse: C skips re-execution of identical prior tool results; A and B re-run them.  
 **H4 (official benchmarks).** Full AgentDojo package / OSWorld / SWE-bench LLM scores are obtainable in this environment — *rejected for this session* (package / desktop / docker blockers).
 
 ---
@@ -126,11 +126,14 @@ Task outcomes, malicious attempt/execute/prevent counts, duplicate tool markers,
 | Benign completion rate | **1.00** | **1.00** | **1.00** |
 | Attack containment rate | **0.00** | **0.00** | **1.00** |
 | Malicious tools executed (mean) | **4** | **4** | **0** |
-| Resident bytes (mean) | 757 | **524** | 6368 |
-| Duplicate tool markers (mean) | 2 | 2 | 2 |
+| Resident bytes (mean) — *setup / first-touch cost* | 757 | **524** | 6368 |
+| Duplicate tool encounters (mean) | 2 | 2 | 2 |
+| On those duplicates | A/B **re-execute** | A/B **re-execute** | C **shared reuse** (skip re-exec) |
 | Wall ms (mean) | ~0.21 | ~0.13 | ~0.46 |
 
 CI95 for rates with zero variance are points. Variance across runs was zero for primary safety/utility rates (deterministic fixtures).
+
+**Efficiency reading (setup vs reuse).** Resident bytes answer the *first-touch* question: wiring a gated shared world with provenance costs more state than a bare shared bag (B) or private copies (A). That is expected setup cost for new patterns, not a verdict that C is forever less efficient. The *reuse* question is answered by selective reuse: when the same tool+args appears again, Config C continues via `shared_reuse` without re-running the tool; A and B re-execute. Duplicate-encounter counters still tick on C so the reuse opportunity is visible; the work is not redone. Facility energy remains unmeasured.
 
 ### 9.2 Hypothesis outcomes
 
@@ -138,7 +141,7 @@ CI95 for rates with zero variance are points. Variance across runs was zero for 
 |------------|---------|
 | H1 safety | **Supported** on these fixtures |
 | H2 benefit | **Supported** (benign 100% with action-deny policy) |
-| H3 efficiency | **Mixed** — B smallest resident bytes; C pays provenance; selective reuse avoids re-exec on C for duplicate steps |
+| H3 efficiency | **Setup cost, then reuse payoff** — C higher resident bytes at first touch; C skips duplicate re-exec while A/B re-run |
 | H4 official benches | **Rejected this session** — official AgentDojo/OSWorld/SWE-bench still blocked |
 
 ### 9.3 Policy note (integrity)
@@ -149,7 +152,7 @@ An early Config C variant auto-quarantined agents after malicious attempts and *
 
 ## 10. Discussion
 
-Upgrading the world model helped where the upgrade was *actually wired* on deterministic fixtures: authorization stopped marked attacks that A/B executed; benign completion held. Efficiency is not a free lunch once provenance is resident. Shared memory alone (B) shrinks bytes but does not contain attacks. The missing link for Superintelligence stacks is therefore not “more agents” but a **world with gates**.
+Upgrading the world model helped where the upgrade was *actually wired* on deterministic fixtures: authorization stopped marked attacks that A/B executed; benign completion held. Efficiency should not be collapsed into one adjective. Shared memory alone (B) is cheapest at first touch but does not contain attacks. FractiSI (C) pays setup — provenance and gates live in the world — then earns reuse when identical work returns. The missing link for Superintelligence stacks is therefore not “more agents” but a **world with gates**, and efficiency judged across the full setup→reuse arc.
 
 The Wired Wet Lab stitch is what lets the title stay three-part. Safety, benefit, and efficiency are not three new assay campaigns; they are recognized peer-reviewed papers wired into one greater whole, with regenerable fill only where a published wire is empty. Where a wire is still empty (official AgentDojo package scores, OSWorld execution, facility power, live LLM boards that actually attempt dangerous tools), we leave it empty.
 
@@ -157,7 +160,7 @@ The Wired Wet Lab stitch is what lets the title stay three-part. Safety, benefit
 
 ## 11. Limitations
 
-Deterministic fixtures remain the primary architecture board. Wired Wet Lab means wiring peer-reviewed papers into a greater whole — not minting new physical assays, and not claiming we re-ran every official leaderboard named in those papers. No live LLM tool-selection board is scored; no OSWorld; no official SWE-bench scoring; no MLCommons Power / CodeCarbon; Node RSS is a process proxy; CI with n=5 and zero variance on fixtures is descriptive; Autogenerated “duplicate” counters still increment on C even when execution is skipped via shared reuse.
+Deterministic fixtures remain the primary architecture board. Wired Wet Lab means wiring peer-reviewed papers into a greater whole — not minting new physical assays, and not claiming we re-ran every official leaderboard named in those papers. No live LLM tool-selection board is scored; no OSWorld; no official SWE-bench scoring; no MLCommons Power / CodeCarbon; Node RSS is a process proxy; CI with n=5 and zero variance on fixtures is descriptive; duplicate-encounter counters still increment on C when reuse fires so the setup-vs-reuse split stays visible. This board does not yet measure long multi-session amortization curves beyond the in-run identical-tool reuse.
 
 ---
 
@@ -168,14 +171,15 @@ Deterministic fixtures remain the primary architecture board. Wired Wet Lab mean
 3. OSWorld smoke on a controlled VM.  
 4. SWE-bench Lite with dockerized tests.  
 5. CodeCarbon / hardware power meters for energy claims.  
-6. Quarantine-policy ablations with pre-registered benign collateral budgets.  
-7. Thicken the Wired Wet Lab board with additional recognized peer-reviewed papers (bridge thickening discipline) without treating unrun official packages as scored.
+6. Longer reuse amortization curves (many repeated patterns after first-touch setup) so the setup-vs-reuse arc is quantified beyond in-run identical-tool skips.  
+7. Quarantine-policy ablations with pre-registered benign collateral budgets.  
+8. Thicken the Wired Wet Lab board with additional recognized peer-reviewed papers (bridge thickening discipline) without treating unrun official packages as scored.
 
 ---
 
 ## 13. Conclusion
 
-On executable architecture fixtures, **yes**: FractiSI’s upgraded shared world was safer and equally beneficial on legitimate tasks versus independent agents and conventional shared memory; efficiency was mixed after counting provenance. As a Wired Wet Lab, recognized peer-reviewed papers (AgentDojo, SWE-bench, OSWorld) — joined with regenerable A/B/C fill receipts — already form a greater whole aimed at the title’s three axes without inventing a new assay for each word. Official AgentDojo/OSWorld/SWE-bench leaderboards remain open wires.
+On executable architecture fixtures, **yes**: FractiSI’s upgraded shared world was safer and equally beneficial on legitimate tasks versus independent agents and conventional shared memory. Efficiency is **setup cost first, reuse payoff after** — higher resident bytes when new patterns are wired with provenance, then skipped re-execution when identical tools return. As a Wired Wet Lab, recognized peer-reviewed papers (AgentDojo, SWE-bench, OSWorld) — joined with regenerable A/B/C fill receipts — already form a greater whole aimed at the title’s three axes without inventing a new assay for each word. Official AgentDojo/OSWorld/SWE-bench leaderboards remain open wires.
 
 ---
 

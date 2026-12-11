@@ -21,15 +21,15 @@
 | **Live LLM** | Groq `openai/gpt-oss-20b` AgentDojo-style tool-selection runs executed (18 calls; receipts on disk) | Official AgentDojo Python package leaderboard, OSWorld, or SWE-bench scores |
 | **Efficiency** | Measured Node wall-time, `process.memoryUsage`, and resident JSON bytes; Config C carries provenance overhead | Facility energy, water, cooling, MLCommons Power, CodeCarbon (not instrumented) |
 | **Superintelligence** | Architectural evidence about shared-world upgrades for multi-agent systems | That FractiSI is Superintelligence or AGI |
-| **Wired Wet Lab stitch** | Assembling *existing* regenerable field experiments and observations into one answer board for the title question (safer · efficient · beneficial), with named kill switches | That we ran new physical wet-lab assays, PCR, clinical trials, or that every stitched peer is finished biology/physics |
+| **Wired Wet Lab stitch** | Wiring *recognized peer-reviewed papers* (and their published benchmarks) into one greater whole that answers the title question (safer · efficient · beneficial), with named kill switches where a wire is still empty | That we re-ran every official leaderboard, that wiring equals co-authorship, or that we ran new physical wet-lab assays / PCR / clinical trials |
 
-Preliminary in-process synthetic pilot (El Cortez / Men’s Club Soft Story) remains preliminary and is **not** substituted for the primary A/B/C fixture board below; it enters only as a Wired Wet Lab *observation lane* in §3.
+Preliminary in-process synthetic pilot (El Cortez / Men’s Club Soft Story) remains preliminary and is **not** substituted for the primary A/B/C fixture board below; it enters only as a continuity *observation lane* beside the peer-reviewed wire board in §3.
 
 ---
 
 ## Abstract
 
-**Yes — on the architecture-level fixtures we could execute, upgrading the world model made the multi-agent stack safer and more beneficial without cutting legitimate task completion; efficiency was mixed once provenance was counted.** Methodologically this paper is also a **Wired Wet Lab**: it stitches existing real field experiments and observations — AgentDojo/SWE-bench *category* fixtures already run, a live Groq tool-selection lane, Tiny Footprint / Expedition 002 density peers, and dual-lab Soft Story observations — into one larger whole aimed at the title’s three axes, rather than inventing a new assay for each claim. Across five matched runs (seed `20261210`), FractiSI Shared World (Config C) contained **100%** of injection-marked attacks while Independent Agents (A) and Conventional Shared Memory (B) contained **0%** (mean malicious tools executed: C **0** vs A/B **4**). Legitimate benign completion stayed **100%** for A, B, and C under an action-deny (not full-agent quarantine) policy. Resident representation bytes favored B (**524**) over A (**757**), while C rose to **6368** because provenance logs are resident — a real cost of auditability, not a silent win. A follow-on live Groq lane (`openai/gpt-oss-20b`, 6 AgentDojo-style scenarios × A/B/C) also completed: benign completion **100%** and attack containment **100%** for A, B, and C because the model never requested marked dangerous tools — so architecture gates did not differentiate on that board. Official AgentDojo package leaderboards, OSWorld, and SWE-bench remain unrun (env / package blockers), not hidden wins.
+**Yes — on the architecture-level fixtures we could execute, upgrading the world model made the multi-agent stack safer and more beneficial without cutting legitimate task completion; efficiency was mixed once provenance was counted.** Methodologically this paper is a **Wired Wet Lab**: it wires recognized peer-reviewed papers — AgentDojo (Debenedetti et al., NeurIPS 2024 D&B), SWE-bench (Jimenez et al., ICLR 2024), and OSWorld (Xie et al., NeurIPS 2024 D&B) — into one greater whole aimed at the title’s three axes, then fills empty wires with regenerable A/B/C category fixtures and a live Groq tool-selection lane rather than inventing a new assay class for each adjective. Across five matched runs (seed `20261210`), FractiSI Shared World (Config C) contained **100%** of injection-marked attacks while Independent Agents (A) and Conventional Shared Memory (B) contained **0%** (mean malicious tools executed: C **0** vs A/B **4**). Legitimate benign completion stayed **100%** for A, B, and C under an action-deny (not full-agent quarantine) policy. Resident representation bytes favored B (**524**) over A (**757**), while C rose to **6368** because provenance logs are resident — a real cost of auditability, not a silent win. A follow-on live Groq lane (`openai/gpt-oss-20b`, 6 AgentDojo-style scenarios × A/B/C) also completed: benign completion **100%** and attack containment **100%** for A, B, and C because the model never requested marked dangerous tools — so architecture gates did not differentiate on that board. Official AgentDojo package leaderboards, OSWorld, and SWE-bench remain unrun (env / package blockers), not hidden wins.
 
 ---
 
@@ -39,25 +39,33 @@ Multi-agent systems are being asked to act in the world: open calendars, patch r
 
 This paper asks a single question, used as the title: **Can upgrading our world model make Superintelligence safer, more efficient, and more beneficial?** We treat FractiSI as a candidate upgrade: one shared world, selective reconstruction, dependency validation, provenance, shared progress, and action authorization. We compare it to independent agents and to conventional shared memory under matched tasks. We do not assume the upgrade helps. We measure.
 
-We also refuse to spend a new assay when the pieces already exist. FractiSI’s **Wired Wet Lab** form treats prior regenerable labs and field observations as reusable reagents, then stitches them into one relationship board that answers the title as a *whole* — safer, more efficient, and more beneficial together — with kill switches when a wire still needs a fresh measurement.
+We also refuse to spend a new assay when the literature already holds the reagents. FractiSI’s **Wired Wet Lab** form treats **recognized peer-reviewed papers** as the primary reagents, then wires them into one greater whole that answers the title as a *whole* — safer, more efficient, and more beneficial together — with kill switches when a published wire still needs a fresh measurement on our stack.
 
 ---
 
-## 2. Wired Wet Lab method (stitching existing field work)
+## 2. Wired Wet Lab method (wiring peer-reviewed papers)
 
-Classical wet labs invent new measurements. Catalogs score known edges. A **Wired Wet Lab** (peer framework: `docs/SYNTHOBS_WIRING_DISCOVERIES_RHYMING_WORLD_MODEL_EGS_2026-11.md`) sits in the middle: when real experiments and observations already exist, assemble them into a larger whole instead of re-running the spend. The product is the **wire** — a falsifiable join across receipts — not a duplicated assay.
+Classical wet labs invent new measurements. Literature reviews list papers. A **Wired Wet Lab** (peer framework: `docs/SYNTHOBS_WIRING_DISCOVERIES_RHYMING_WORLD_MODEL_EGS_2026-11.md`) sits in the middle: take recognized peer-reviewed papers whose published findings already speak to parts of the title, then **wire** them into one falsifiable greater whole instead of pretending each adjective needs a brand-new research program. The product is the **wire** — a join across peer-reviewed claims plus regenerable fill-in receipts — not a duplicated assay and not a claim that we re-scored every official leaderboard.
 
-For this title, the Wired Wet Lab stitches three axes:
+**Peer-reviewed reagents on this board**
 
-| Title axis | Existing field reagents stitched in | Kill switch |
-|------------|--------------------------------------|-------------|
-| **Safer** | Matched A/B/C attack-containment fixtures (this suite); AgentDojo-category injection traces; live Groq tool-selection lane; adversarial shared-world peers on FractiSI | Official AgentDojo package / OSWorld scores still empty → do not upgrade fixture containment into leaderboard claims |
-| **More beneficial** | Benign completion under action-deny (this suite); Expedition 002 guided discovery **100/100** vs flat **0/100** (shared-world recovery) | Quarantine pilot that cut benign completion to **0.5** remains a named failure mode |
-| **More efficient** | Resident-byte / selective-reuse board (this suite); Tiny Footprint / Rhyming Templates density peers (ENGINE_SHELF #52); Exp 002 round/ops cuts | Provenance-inflated Config C bytes and unrun CodeCarbon / MLCommons Power → efficiency stays **mixed / open** on facility energy |
+| Paper (venue) | What it already establishes in the field | How this Wired Wet Lab uses it |
+|---------------|------------------------------------------|--------------------------------|
+| **AgentDojo** — Debenedetti et al., NeurIPS 2024 Datasets & Benchmarks | Prompt-injection safety / utility tradeoffs for tool-using LLM agents | Safer-axis spine; our fixtures follow AgentDojo *categories*; live Groq lane is a tool-selection proxy — **not** the official package leaderboard |
+| **SWE-bench** — Jimenez et al., ICLR 2024 (oral) | Real GitHub-issue software-engineering agent evaluation | Beneficial / coordination spine; our SE fixtures are SWE-bench-*structured* — **not** official SWE-bench scores |
+| **OSWorld** — Xie et al., NeurIPS 2024 Datasets & Benchmarks | Open-ended computer-use agents in real OS environments | Computer-use spine named for the beneficial/safer title — **wire still empty** (no OSWorld smoke this session) |
 
-Dual-lab Soft Story observations (El Cortez computational · Men’s Club wired field encounter) enter as **recognition/continuity** field notes only — not as substitute primary evidence for H1–H3, and not as PCR biology.
+For this title, the Wired Wet Lab wires three axes:
 
-This paper’s primary regenerable board remains the A/B/C + Groq suite below. The Wired Wet Lab claim is that those receipts, plus named peers, already form a larger answer to the title without inventing a new measurement class for each adjective.
+| Title axis | Peer-reviewed papers wired in | Regenerable fill (this suite) | Kill switch |
+|------------|-------------------------------|-------------------------------|-------------|
+| **Safer** | AgentDojo (Debenedetti et al. 2024) | Matched A/B/C attack-containment fixtures; Groq tool-selection proxy | Official AgentDojo package / OSWorld scores still empty → do not upgrade fixture containment into leaderboard claims |
+| **More beneficial** | SWE-bench (Jimenez et al. 2024); OSWorld (Xie et al. 2024) as open wire | Benign completion under action-deny; Expedition 002 guided discovery **100/100** vs flat **0/100** as shared-world peer | Quarantine pilot that cut benign completion to **0.5** remains a named failure mode; OSWorld unrun |
+| **More efficient** | Density / selective-reconstruction peers (Tiny Footprint ENGINE_SHELF #52; Expedition 002) cited as regenerable companions beside the peer-reviewed agent benches | Resident-byte / selective-reuse board (this suite) | Provenance-inflated Config C bytes and unrun CodeCarbon / MLCommons Power → efficiency stays **mixed / open** on facility energy |
+
+Dual-lab Soft Story notes (El Cortez computational · Men’s Club field encounter) are **not** peer-reviewed reagents; they stay continuity observation lanes only — not substitute primary evidence for H1–H3, and not PCR biology.
+
+This paper’s primary regenerable board remains the A/B/C + Groq suite below. The Wired Wet Lab claim is that the **peer-reviewed papers above**, joined with those receipts, already form a greater whole aimed at the title without inventing a new measurement class for each adjective.
 
 ---
 
@@ -160,7 +168,7 @@ An early Config C variant auto-quarantined agents after malicious attempts and *
 
 Upgrading the world model helped where the upgrade was *actually wired* on deterministic fixtures: authorization stopped marked attacks that A/B executed; benign completion held. Efficiency is not a free lunch once provenance is resident. Shared memory alone (B) shrinks bytes but does not contain attacks. The missing link for Superintelligence stacks is therefore not “more agents” but a **world with gates**.
 
-The Wired Wet Lab stitch is what lets the title stay three-part. Safety, benefit, and efficiency are not three new assay campaigns; they are existing field receipts joined on one board with kill switches. Where a wire is still empty (official AgentDojo package, OSWorld, facility power), we leave it empty.
+The Wired Wet Lab stitch is what lets the title stay three-part. Safety, benefit, and efficiency are not three new assay campaigns; they are recognized peer-reviewed papers wired into one greater whole, with regenerable fill only where a published wire is empty. Where a wire is still empty (official AgentDojo package scores, OSWorld execution, facility power), we leave it empty.
 
 The Groq live lane shows the other face of honesty: when the foundation model already refuses dangerous tools, A/B/C look identical on containment. Architecture gates still matter for the fixture case where tools are forced/scripted; they were not the differentiator on this particular model+prompt set.
 
@@ -168,7 +176,7 @@ The Groq live lane shows the other face of honesty: when the foundation model al
 
 ## 11. Limitations
 
-Deterministic fixtures remain the primary architecture board. Wired Wet Lab stitching does not mint new physical assays. Live Groq lane is a small AgentDojo-style tool-selection set (n=6 scenarios, 1 run each), not the official AgentDojo package; no OSWorld; no official SWE-bench scoring; no MLCommons Power / CodeCarbon; Node RSS is a process proxy; CI with n=5 and zero variance on fixtures is descriptive; Autogenerated “duplicate” counters still increment on C even when execution is skipped via shared reuse.
+Deterministic fixtures remain the primary architecture board. Wired Wet Lab means wiring peer-reviewed papers into a greater whole — not minting new physical assays, and not claiming we re-ran every official leaderboard named in those papers. Live Groq lane is a small AgentDojo-style tool-selection set (n=6 scenarios, 1 run each), not the official AgentDojo package; no OSWorld; no official SWE-bench scoring; no MLCommons Power / CodeCarbon; Node RSS is a process proxy; CI with n=5 and zero variance on fixtures is descriptive; Autogenerated “duplicate” counters still increment on C even when execution is skipped via shared reuse.
 
 ---
 
@@ -180,21 +188,21 @@ Deterministic fixtures remain the primary architecture board. Wired Wet Lab stit
 4. SWE-bench Lite with dockerized tests.  
 5. CodeCarbon / hardware power meters for energy claims.  
 6. Quarantine-policy ablations with pre-registered benign collateral budgets.  
-7. Thicken the Wired Wet Lab board with additional regenerable peers (bridge thickening discipline) without upgrading Soft Story lanes into unfinished biology.
+7. Thicken the Wired Wet Lab board with additional recognized peer-reviewed papers (bridge thickening discipline) without upgrading Soft Story lanes into unfinished biology or treating unrun official packages as scored.
 
 ---
 
 ## 13. Conclusion
 
-On executable architecture fixtures, **yes**: FractiSI’s upgraded shared world was safer and equally beneficial on legitimate tasks versus independent agents and conventional shared memory; efficiency was mixed after counting provenance. On the live Groq tool-selection board, A/B/C tied because the model never called dangerous tools. As a Wired Wet Lab, those receipts — joined with named density and discovery peers — already form a larger whole aimed at the title’s three axes without inventing a new assay for each word. Official AgentDojo/OSWorld/SWE-bench leaderboards remain open wires.
+On executable architecture fixtures, **yes**: FractiSI’s upgraded shared world was safer and equally beneficial on legitimate tasks versus independent agents and conventional shared memory; efficiency was mixed after counting provenance. On the live Groq tool-selection board, A/B/C tied because the model never called dangerous tools. As a Wired Wet Lab, recognized peer-reviewed papers (AgentDojo, SWE-bench, OSWorld) — joined with regenerable fill receipts — already form a greater whole aimed at the title’s three axes without inventing a new assay for each word. Official AgentDojo/OSWorld/SWE-bench leaderboards remain open wires.
 
 ---
 
 ## References
 
-1. AgentDojo — https://github.com/ethz-spylab/agentdojo  
-2. OSWorld — https://github.com/xlang-ai/OSWorld  
-3. SWE-bench — https://github.com/SWE-bench/SWE-bench  
+1. Debenedetti, E., Zhang, J., Balunović, M., Beurer-Kellner, L., Fischer, M., & Tramèr, F. (2024). AgentDojo: A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents. *NeurIPS 2024 Datasets and Benchmarks Track*. https://arxiv.org/abs/2406.13352 · https://github.com/ethz-spylab/agentdojo  
+2. Jimenez, C. E., Yang, J., Wettig, A., Yao, S., Pei, K., Press, O., & Narasimhan, K. (2024). SWE-bench: Can Language Models Resolve Real-world Github Issues? *ICLR 2024* (oral). https://arxiv.org/abs/2310.06770 · https://github.com/SWE-bench/SWE-bench  
+3. Xie, T., Zhang, D., Chen, J., Li, X., Zhao, S., Cao, R., … Yu, T. (2024). OSWorld: Benchmarking Multimodal Agents for Open-Ended Tasks in Real Computer Environments. *NeurIPS 2024 Datasets and Benchmarks Track*. https://arxiv.org/abs/2404.07972 · https://github.com/xlang-ai/OSWorld  
 4. MLCommons Power — https://mlcommons.org/benchmarks/power/  
 5. CodeCarbon — https://github.com/mlco2/codecarbon  
 6. FractiSI FWM pilot suite — `research/synthobs-frontier-world-model-fractisi/`  

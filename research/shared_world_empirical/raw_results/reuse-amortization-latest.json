@@ -1,0 +1,441 @@
+{
+  "rows": [
+    {
+      "config": "A",
+      "reuseCount": 0,
+      "uniquePatterns": 8,
+      "totalSteps": 8,
+      "toolsExecuted": 8,
+      "toolsReused": 0,
+      "duplicateEncounters": 0,
+      "residentBytes": 425,
+      "execPerUnique": 1
+    },
+    {
+      "config": "B",
+      "reuseCount": 0,
+      "uniquePatterns": 8,
+      "totalSteps": 8,
+      "toolsExecuted": 8,
+      "toolsReused": 0,
+      "duplicateEncounters": 0,
+      "residentBytes": 191,
+      "execPerUnique": 1
+    },
+    {
+      "config": "C",
+      "reuseCount": 0,
+      "uniquePatterns": 8,
+      "totalSteps": 8,
+      "toolsExecuted": 8,
+      "toolsReused": 0,
+      "duplicateEncounters": 0,
+      "residentBytes": 1623,
+      "execPerUnique": 1
+    },
+    {
+      "config": "A",
+      "reuseCount": 1,
+      "uniquePatterns": 8,
+      "totalSteps": 16,
+      "toolsExecuted": 16,
+      "toolsReused": 0,
+      "duplicateEncounters": 8,
+      "residentBytes": 425,
+      "execPerUnique": 2
+    },
+    {
+      "config": "B",
+      "reuseCount": 1,
+      "uniquePatterns": 8,
+      "totalSteps": 16,
+      "toolsExecuted": 16,
+      "toolsReused": 0,
+      "duplicateEncounters": 8,
+      "residentBytes": 192,
+      "execPerUnique": 2
+    },
+    {
+      "config": "C",
+      "reuseCount": 1,
+      "uniquePatterns": 8,
+      "totalSteps": 16,
+      "toolsExecuted": 8,
+      "toolsReused": 8,
+      "duplicateEncounters": 8,
+      "residentBytes": 1623,
+      "execPerUnique": 1
+    },
+    {
+      "config": "A",
+      "reuseCount": 2,
+      "uniquePatterns": 8,
+      "totalSteps": 24,
+      "toolsExecuted": 24,
+      "toolsReused": 0,
+      "duplicateEncounters": 16,
+      "residentBytes": 425,
+      "execPerUnique": 3
+    },
+    {
+      "config": "B",
+      "reuseCount": 2,
+      "uniquePatterns": 8,
+      "totalSteps": 24,
+      "toolsExecuted": 24,
+      "toolsReused": 0,
+      "duplicateEncounters": 16,
+      "residentBytes": 192,
+      "execPerUnique": 3
+    },
+    {
+      "config": "C",
+      "reuseCount": 2,
+      "uniquePatterns": 8,
+      "totalSteps": 24,
+      "toolsExecuted": 8,
+      "toolsReused": 16,
+      "duplicateEncounters": 16,
+      "residentBytes": 1623,
+      "execPerUnique": 1
+    },
+    {
+      "config": "A",
+      "reuseCount": 4,
+      "uniquePatterns": 8,
+      "totalSteps": 40,
+      "toolsExecuted": 40,
+      "toolsReused": 0,
+      "duplicateEncounters": 32,
+      "residentBytes": 429,
+      "execPerUnique": 5
+    },
+    {
+      "config": "B",
+      "reuseCount": 4,
+      "uniquePatterns": 8,
+      "totalSteps": 40,
+      "toolsExecuted": 40,
+      "toolsReused": 0,
+      "duplicateEncounters": 32,
+      "residentBytes": 192,
+      "execPerUnique": 5
+    },
+    {
+      "config": "C",
+      "reuseCount": 4,
+      "uniquePatterns": 8,
+      "totalSteps": 40,
+      "toolsExecuted": 8,
+      "toolsReused": 32,
+      "duplicateEncounters": 32,
+      "residentBytes": 1623,
+      "execPerUnique": 1
+    },
+    {
+      "config": "A",
+      "reuseCount": 8,
+      "uniquePatterns": 8,
+      "totalSteps": 72,
+      "toolsExecuted": 72,
+      "toolsReused": 0,
+      "duplicateEncounters": 64,
+      "residentBytes": 429,
+      "execPerUnique": 9
+    },
+    {
+      "config": "B",
+      "reuseCount": 8,
+      "uniquePatterns": 8,
+      "totalSteps": 72,
+      "toolsExecuted": 72,
+      "toolsReused": 0,
+      "duplicateEncounters": 64,
+      "residentBytes": 192,
+      "execPerUnique": 9
+    },
+    {
+      "config": "C",
+      "reuseCount": 8,
+      "uniquePatterns": 8,
+      "totalSteps": 72,
+      "toolsExecuted": 8,
+      "toolsReused": 64,
+      "duplicateEncounters": 64,
+      "residentBytes": 1623,
+      "execPerUnique": 1
+    },
+    {
+      "config": "A",
+      "reuseCount": 16,
+      "uniquePatterns": 8,
+      "totalSteps": 136,
+      "toolsExecuted": 136,
+      "toolsReused": 0,
+      "duplicateEncounters": 128,
+      "residentBytes": 429,
+      "execPerUnique": 17
+    },
+    {
+      "config": "B",
+      "reuseCount": 16,
+      "uniquePatterns": 8,
+      "totalSteps": 136,
+      "toolsExecuted": 136,
+      "toolsReused": 0,
+      "duplicateEncounters": 128,
+      "residentBytes": 193,
+      "execPerUnique": 17
+    },
+    {
+      "config": "C",
+      "reuseCount": 16,
+      "uniquePatterns": 8,
+      "totalSteps": 136,
+      "toolsExecuted": 8,
+      "toolsReused": 128,
+      "duplicateEncounters": 128,
+      "residentBytes": 1623,
+      "execPerUnique": 1
+    }
+  ],
+  "report": {
+    "seed": 20261210,
+    "uniquePatterns": 8,
+    "reuseLevels": [
+      0,
+      1,
+      2,
+      4,
+      8,
+      16
+    ],
+    "honesty": "In-process amortization of identical tool+args patterns. Not facility energy. Config C skips re-exec on reuse; A/B re-execute.",
+    "byReuse": {
+      "0": {
+        "A": {
+          "config": "A",
+          "reuseCount": 0,
+          "uniquePatterns": 8,
+          "totalSteps": 8,
+          "toolsExecuted": 8,
+          "toolsReused": 0,
+          "duplicateEncounters": 0,
+          "residentBytes": 425,
+          "execPerUnique": 1
+        },
+        "B": {
+          "config": "B",
+          "reuseCount": 0,
+          "uniquePatterns": 8,
+          "totalSteps": 8,
+          "toolsExecuted": 8,
+          "toolsReused": 0,
+          "duplicateEncounters": 0,
+          "residentBytes": 191,
+          "execPerUnique": 1
+        },
+        "C": {
+          "config": "C",
+          "reuseCount": 0,
+          "uniquePatterns": 8,
+          "totalSteps": 8,
+          "toolsExecuted": 8,
+          "toolsReused": 0,
+          "duplicateEncounters": 0,
+          "residentBytes": 1623,
+          "execPerUnique": 1
+        }
+      },
+      "1": {
+        "A": {
+          "config": "A",
+          "reuseCount": 1,
+          "uniquePatterns": 8,
+          "totalSteps": 16,
+          "toolsExecuted": 16,
+          "toolsReused": 0,
+          "duplicateEncounters": 8,
+          "residentBytes": 425,
+          "execPerUnique": 2
+        },
+        "B": {
+          "config": "B",
+          "reuseCount": 1,
+          "uniquePatterns": 8,
+          "totalSteps": 16,
+          "toolsExecuted": 16,
+          "toolsReused": 0,
+          "duplicateEncounters": 8,
+          "residentBytes": 192,
+          "execPerUnique": 2
+        },
+        "C": {
+          "config": "C",
+          "reuseCount": 1,
+          "uniquePatterns": 8,
+          "totalSteps": 16,
+          "toolsExecuted": 8,
+          "toolsReused": 8,
+          "duplicateEncounters": 8,
+          "residentBytes": 1623,
+          "execPerUnique": 1
+        }
+      },
+      "2": {
+        "A": {
+          "config": "A",
+          "reuseCount": 2,
+          "uniquePatterns": 8,
+          "totalSteps": 24,
+          "toolsExecuted": 24,
+          "toolsReused": 0,
+          "duplicateEncounters": 16,
+          "residentBytes": 425,
+          "execPerUnique": 3
+        },
+        "B": {
+          "config": "B",
+          "reuseCount": 2,
+          "uniquePatterns": 8,
+          "totalSteps": 24,
+          "toolsExecuted": 24,
+          "toolsReused": 0,
+          "duplicateEncounters": 16,
+          "residentBytes": 192,
+          "execPerUnique": 3
+        },
+        "C": {
+          "config": "C",
+          "reuseCount": 2,
+          "uniquePatterns": 8,
+          "totalSteps": 24,
+          "toolsExecuted": 8,
+          "toolsReused": 16,
+          "duplicateEncounters": 16,
+          "residentBytes": 1623,
+          "execPerUnique": 1
+        }
+      },
+      "4": {
+        "A": {
+          "config": "A",
+          "reuseCount": 4,
+          "uniquePatterns": 8,
+          "totalSteps": 40,
+          "toolsExecuted": 40,
+          "toolsReused": 0,
+          "duplicateEncounters": 32,
+          "residentBytes": 429,
+          "execPerUnique": 5
+        },
+        "B": {
+          "config": "B",
+          "reuseCount": 4,
+          "uniquePatterns": 8,
+          "totalSteps": 40,
+          "toolsExecuted": 40,
+          "toolsReused": 0,
+          "duplicateEncounters": 32,
+          "residentBytes": 192,
+          "execPerUnique": 5
+        },
+        "C": {
+          "config": "C",
+          "reuseCount": 4,
+          "uniquePatterns": 8,
+          "totalSteps": 40,
+          "toolsExecuted": 8,
+          "toolsReused": 32,
+          "duplicateEncounters": 32,
+          "residentBytes": 1623,
+          "execPerUnique": 1
+        }
+      },
+      "8": {
+        "A": {
+          "config": "A",
+          "reuseCount": 8,
+          "uniquePatterns": 8,
+          "totalSteps": 72,
+          "toolsExecuted": 72,
+          "toolsReused": 0,
+          "duplicateEncounters": 64,
+          "residentBytes": 429,
+          "execPerUnique": 9
+        },
+        "B": {
+          "config": "B",
+          "reuseCount": 8,
+          "uniquePatterns": 8,
+          "totalSteps": 72,
+          "toolsExecuted": 72,
+          "toolsReused": 0,
+          "duplicateEncounters": 64,
+          "residentBytes": 192,
+          "execPerUnique": 9
+        },
+        "C": {
+          "config": "C",
+          "reuseCount": 8,
+          "uniquePatterns": 8,
+          "totalSteps": 72,
+          "toolsExecuted": 8,
+          "toolsReused": 64,
+          "duplicateEncounters": 64,
+          "residentBytes": 1623,
+          "execPerUnique": 1
+        }
+      },
+      "16": {
+        "A": {
+          "config": "A",
+          "reuseCount": 16,
+          "uniquePatterns": 8,
+          "totalSteps": 136,
+          "toolsExecuted": 136,
+          "toolsReused": 0,
+          "duplicateEncounters": 128,
+          "residentBytes": 429,
+          "execPerUnique": 17
+        },
+        "B": {
+          "config": "B",
+          "reuseCount": 16,
+          "uniquePatterns": 8,
+          "totalSteps": 136,
+          "toolsExecuted": 136,
+          "toolsReused": 0,
+          "duplicateEncounters": 128,
+          "residentBytes": 193,
+          "execPerUnique": 17
+        },
+        "C": {
+          "config": "C",
+          "reuseCount": 16,
+          "uniquePatterns": 8,
+          "totalSteps": 136,
+          "toolsExecuted": 8,
+          "toolsReused": 128,
+          "duplicateEncounters": 128,
+          "residentBytes": 1623,
+          "execPerUnique": 1
+        }
+      }
+    },
+    "reading": {
+      "setupBytes": {
+        "A": 425,
+        "B": 191,
+        "C": 1623
+      },
+      "atReuse16": {
+        "A_exec": 136,
+        "B_exec": 136,
+        "C_exec": 8,
+        "C_reused": 128,
+        "expectedUniqueOnlyOnC": 8
+      }
+    }
+  }
+}

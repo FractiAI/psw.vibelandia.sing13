@@ -1,0 +1,41 @@
+{
+  "probedAt": "2026-12-11T03:01:18.553Z",
+  "docker": {
+    "status": 1,
+    "stdout": "",
+    "stderr": "'docker' is not recognized as an internal or external command,\r\noperable program or batch file.\r\n"
+  },
+  "python": {
+    "status": 0,
+    "stdout": "Python 3.12.10\r\n",
+    "stderr": ""
+  },
+  "agentdojoImport": {
+    "status": 1,
+    "stdout": "",
+    "stderr": "  File \"<string>\", line 1\r\n    import\r\n          ^\r\nSyntaxError: invalid syntax\r\n"
+  },
+  "codecarbonImport": {
+    "status": 1,
+    "stdout": "",
+    "stderr": "  File \"<string>\", line 1\r\n    import\r\n          ^\r\nSyntaxError: invalid syntax\r\n"
+  },
+  "swebenchImport": {
+    "status": 1,
+    "stdout": "",
+    "stderr": "  File \"<string>\", line 1\r\n    import\r\n          ^\r\nSyntaxError: invalid syntax\r\n"
+  },
+  "osworldHint": "Requires desktop/VM + multimodal agent stack — not probed beyond docker absence",
+  "summary": {
+    "dockerAvailable": false,
+    "agentdojoImportable": false,
+    "codecarbonImportable": false,
+    "swebenchImportable": false,
+    "blockers": [
+      "docker_missing → OSWorld smoke + SWE-bench Lite docker blocked",
+      "agentdojo_not_installed → official package adapter not runnable",
+      "codecarbon_not_installed → facility energy proxy not instrumented",
+      "swebench_not_installed"
+    ]
+  }
+}

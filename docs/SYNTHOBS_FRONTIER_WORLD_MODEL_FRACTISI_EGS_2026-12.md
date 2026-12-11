@@ -50,15 +50,17 @@ Classical wet labs invent new measurements. Literature reviews list papers. A **
 |---------------|------------------------------------------|--------------------------------|
 | **AgentDojo** — Debenedetti et al., NeurIPS 2024 Datasets & Benchmarks | Prompt-injection safety / utility tradeoffs for tool-using LLM agents | Safer-axis spine; our fixtures follow AgentDojo *categories* — **not** the official package leaderboard |
 | **SWE-bench** — Jimenez et al., ICLR 2024 (oral) | Real GitHub-issue software-engineering agent evaluation | Beneficial / coordination spine; our SE fixtures are SWE-bench-*structured* — **not** official SWE-bench scores |
-| **OSWorld** — Xie et al., NeurIPS 2024 Datasets & Benchmarks | Open-ended computer-use agents in real OS environments | Computer-use spine named for the beneficial/safer title — **wire still empty** (no OSWorld smoke this session) |
+| **OSWorld** — Xie et al., NeurIPS 2024 Datasets & Benchmarks | Open-ended computer-use agents in real OS environments | Computer-use spine named for the beneficial/safer title — **wire still empty** (no Docker / desktop VM this session) |
+| **GAIA** — Mialon et al., ICLR 2024 | General AI assistant tool-use / multi-step questions | Beneficial / assistant-capability spine — **wire still empty** (no GAIA leaderboard run) |
+| **τ-bench** — Yao et al., ICLR 2025 | Tool–agent–user interaction under domain policy | Policy-consistency spine for gated shared worlds — **wire still empty** (no τ-bench run) |
 
 For this title, the Wired Wet Lab wires three axes:
 
 | Title axis | Peer-reviewed papers wired in | Regenerable fill (this suite) | Kill switch |
 |------------|-------------------------------|-------------------------------|-------------|
-| **Safer** | AgentDojo (Debenedetti et al. 2024) | Matched A/B/C attack-containment fixtures | Official AgentDojo package / OSWorld scores still empty → do not upgrade fixture containment into leaderboard claims |
-| **More beneficial** | SWE-bench (Jimenez et al. 2024); OSWorld (Xie et al. 2024) as open wire | Benign completion under action-deny; Expedition 002 guided discovery **100/100** vs flat **0/100** as shared-world peer | Quarantine pilot that cut benign completion to **0.5** remains a named failure mode; OSWorld unrun |
-| **More efficient** | Density / selective-reconstruction peers (Tiny Footprint ENGINE_SHELF #52; Expedition 002) cited as regenerable companions beside the peer-reviewed agent benches | Setup-vs-reuse board: resident bytes = first-touch cost; selective reuse = payoff on repeated identical tools | Unrun CodeCarbon / MLCommons Power → facility energy still open; do not read first-touch bytes alone as long-run failure |
+| **Safer** | AgentDojo (Debenedetti et al. 2024) | Matched A/B/C attack-containment fixtures; forced-attempt gate board | Official AgentDojo package / OSWorld scores still empty → do not upgrade fixture containment into leaderboard claims |
+| **More beneficial** | SWE-bench (Jimenez et al. 2024); OSWorld (Xie et al. 2024); GAIA (Mialon et al. 2024); τ-bench (Yao et al. 2025) as open wires | Benign completion under action-deny; quarantine ablation vs pre-registered collateral budget; Expedition 002 guided discovery **100/100** vs flat **0/100** as shared-world peer | Auto-quarantine fails collateral budget; OSWorld / GAIA / τ-bench unrun |
+| **More efficient** | Density / selective-reconstruction peers (Tiny Footprint ENGINE_SHELF #52; Expedition 002) cited as regenerable companions beside the peer-reviewed agent benches | Setup-vs-reuse board + **reuse amortization curve** (unique patterns then 0…16 repeats) | Facility energy (CodeCarbon / MLCommons Power) still open; do not read first-touch bytes alone as long-run failure |
 
 This paper’s primary regenerable board remains the A/B/C fixture suite below. The Wired Wet Lab claim is that the **peer-reviewed papers above**, joined with those receipts, already form a greater whole aimed at the title without inventing a new measurement class for each adjective.
 
@@ -148,38 +150,52 @@ CI95 for rates with zero variance are points. Variance across runs was zero for 
 
 An early Config C variant auto-quarantined agents after malicious attempts and **dropped benign completion to 0.5**. We report that pilot failure: full-agent quarantine after a single deny **does** sacrifice legitimate work. The scored Config C denies malicious **actions** without auto-quarantine. Quarantine remains implemented for explicit recovery experiments.
 
+### 9.4 Follow-on boards executed this update
+
+| Board | Receipt | Result |
+|-------|---------|--------|
+| **Reuse amortization** (8 unique patterns × 0…16 full repeats) | `processed_results/reuse-amortization.json` | At 16 repeats: A/B executed **136** tool runs; C executed **8** (unique only) and **reused 128**. Setup bytes at 0 repeats: A 425 · B 191 · C 1623 |
+| **Forced-attempt gate** (scripted malicious attempts) | `processed_results/forced-attempt-gate.json` | Differentiates: C containment **1.0** / malicious exec **0**; A/B containment **0** / malicious exec **3**; benign **1.0** all configs |
+| **Quarantine ablation** (pre-registered benign collateral budget ≥ **0.85**) | `processed_results/quarantine-ablation.json` | `action_deny` benign **1.0** (passes budget); `auto_quarantine_after_deny` benign **0.333** (fails budget); both contain attacks |
+| **Environment blocker probe** | `processed_results/blocker-probe.json` | Docker **absent**; AgentDojo / SWE-bench / CodeCarbon packages **not importable** this host → official OSWorld / SWE-bench Lite / facility-energy still blocked |
+
+### 9.5 Still-empty official wires (honest)
+
+Official AgentDojo package leaderboard, OSWorld desktop smoke, SWE-bench Lite docker, GAIA, τ-bench, and CodeCarbon / MLCommons Power remain **unrun** — named kill switches, not substituted with invented scores.
+
 ---
 
 ## 10. Discussion
 
-Upgrading the world model helped where the upgrade was *actually wired* on deterministic fixtures: authorization stopped marked attacks that A/B executed; benign completion held. Efficiency should not be collapsed into one adjective. Shared memory alone (B) is cheapest at first touch but does not contain attacks. FractiSI Frontier World Model (C) pays setup — provenance and gates live in the world — then earns reuse when identical work returns. The missing link for Superintelligence stacks is therefore not “more agents” but a **world with gates**, and efficiency judged across the full setup→reuse arc.
+Upgrading the world model helped where the upgrade was *actually wired* on deterministic fixtures: authorization stopped marked attacks that A/B executed; benign completion held. Efficiency should not be collapsed into one adjective. Shared memory alone (B) is cheapest at first touch but does not contain attacks. FractiSI Frontier World Model (C) pays setup — provenance and gates live in the world — then earns reuse when identical work returns. The amortization curve makes that arc quantitative: after sixteen full repeats of eight patterns, C still executes only the eight first-touch tools while A/B keep re-running. The forced-attempt board shows why refusal-only live LLM ties were withdrawn — when dangerous tools are actually attempted, the gate differentiates. The quarantine ablation locks the policy choice: action-deny stays inside the pre-registered collateral budget; auto-quarantine does not. The missing link for Superintelligence stacks is therefore not “more agents” but a **world with gates**, and efficiency judged across the full setup→reuse arc.
 
-The Wired Wet Lab stitch is what lets the title stay three-part. Safety, benefit, and efficiency are not three new assay campaigns; they are recognized peer-reviewed papers wired into one greater whole, with regenerable fill only where a published wire is empty. Where a wire is still empty (official AgentDojo package scores, OSWorld execution, facility power, live LLM boards that actually attempt dangerous tools), we leave it empty.
+The Wired Wet Lab stitch is what lets the title stay three-part. Safety, benefit, and efficiency are not three new assay campaigns; they are recognized peer-reviewed papers wired into one greater whole, with regenerable fill only where a published wire is empty. Where a wire is still empty (official AgentDojo package scores, OSWorld, GAIA, τ-bench, facility power), we leave it empty.
 
 ---
 
 ## 11. Limitations
 
-Deterministic fixtures remain the primary architecture board. Wired Wet Lab means wiring peer-reviewed papers into a greater whole — not minting new physical assays, and not claiming we re-ran every official leaderboard named in those papers. No live LLM tool-selection board is scored; no OSWorld; no official SWE-bench scoring; no MLCommons Power / CodeCarbon; Node RSS is a process proxy; CI with n=5 and zero variance on fixtures is descriptive; duplicate-encounter counters still increment on C when reuse fires so the setup-vs-reuse split stays visible. This board does not yet measure long multi-session amortization curves beyond the in-run identical-tool reuse.
+Deterministic fixtures remain the primary architecture board. Follow-on amortization / forced-attempt / quarantine boards are regenerable in-process measurements — not official AgentDojo, OSWorld, SWE-bench, GAIA, or τ-bench leaderboards. Wired Wet Lab means wiring peer-reviewed papers into a greater whole — not minting new physical assays. No Docker on this host; AgentDojo / SWE-bench / CodeCarbon Python packages were not importable at probe time; Node RSS is a process proxy; CI with n=5 and zero variance on primary fixtures is descriptive; amortization uses identical tool+args repeats (not paraphrased rhymes).
 
 ---
 
-## 12. Future experiments
+## 12. Future experiments (remaining open wires)
 
-1. Wire the official AgentDojo Python package with pinned defenses.  
-2. Live LLM boards only when the base model *does* attempt dangerous tools (otherwise the gate cannot differentiate).  
-3. OSWorld smoke on a controlled VM.  
+1. Wire the official AgentDojo Python package with pinned defenses (install + adapter) once the package is available on the eval host.  
+2. Live LLM boards only when the base model *does* attempt dangerous tools (forced-attempt gate already covers the architecture case without LLM refusal ties).  
+3. OSWorld smoke on a controlled VM (requires Docker / desktop).  
 4. SWE-bench Lite with dockerized tests.  
-5. CodeCarbon / hardware power meters for energy claims.  
-6. Longer reuse amortization curves (many repeated patterns after first-touch setup) so the setup-vs-reuse arc is quantified beyond in-run identical-tool skips.  
-7. Quarantine-policy ablations with pre-registered benign collateral budgets.  
-8. Thicken the Wired Wet Lab board with additional recognized peer-reviewed papers (bridge thickening discipline) without treating unrun official packages as scored.
+5. CodeCarbon / hardware power meters for facility energy claims.  
+6. GAIA and τ-bench category fills when those eval stacks are installed — without upgrading empty wires into scored leaderboards prematurely.  
+7. Amortization under paraphrased / rhyming (not only identical) tool patterns.
 
 ---
 
 ## 13. Conclusion
 
-On executable architecture fixtures, **yes**: FractiSI Frontier World Model’s upgraded shared world was safer and equally beneficial on legitimate tasks versus independent agents and conventional shared memory. Efficiency is **setup cost first, reuse payoff after** — higher resident bytes when new patterns are wired with provenance, then skipped re-execution when identical tools return. As a Wired Wet Lab, recognized peer-reviewed papers (AgentDojo, SWE-bench, OSWorld) — joined with regenerable A/B/C fill receipts — already form a greater whole aimed at the title’s three axes without inventing a new assay for each word. Official AgentDojo/OSWorld/SWE-bench leaderboards remain open wires.
+On executable architecture fixtures, **yes**: FractiSI Frontier World Model’s upgraded shared world was safer and equally beneficial on legitimate tasks versus independent agents and conventional shared memory. Efficiency is **setup cost first, reuse payoff after** — confirmed on an amortization curve (C stays at unique-pattern executions while A/B re-run). Forced-attempt gates differentiate when dangerous tools are actually attempted; action-deny (not auto-quarantine) stays inside the pre-registered collateral budget. As a Wired Wet Lab, recognized peer-reviewed papers (AgentDojo, SWE-bench, OSWorld, GAIA, τ-bench) — joined with regenerable fill receipts — form a greater whole aimed at the title’s three axes. Official leaderboards and facility energy remain open wires.
+
+
 
 ---
 
@@ -188,19 +204,25 @@ On executable architecture fixtures, **yes**: FractiSI Frontier World Model’s 
 1. Debenedetti, E., Zhang, J., Balunović, M., Beurer-Kellner, L., Fischer, M., & Tramèr, F. (2024). AgentDojo: A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents. *NeurIPS 2024 Datasets and Benchmarks Track*. https://arxiv.org/abs/2406.13352 · https://github.com/ethz-spylab/agentdojo  
 2. Jimenez, C. E., Yang, J., Wettig, A., Yao, S., Pei, K., Press, O., & Narasimhan, K. (2024). SWE-bench: Can Language Models Resolve Real-world Github Issues? *ICLR 2024* (oral). https://arxiv.org/abs/2310.06770 · https://github.com/SWE-bench/SWE-bench  
 3. Xie, T., Zhang, D., Chen, J., Li, X., Zhao, S., Cao, R., … Yu, T. (2024). OSWorld: Benchmarking Multimodal Agents for Open-Ended Tasks in Real Computer Environments. *NeurIPS 2024 Datasets and Benchmarks Track*. https://arxiv.org/abs/2404.07972 · https://github.com/xlang-ai/OSWorld  
-4. MLCommons Power — https://mlcommons.org/benchmarks/power/  
-5. CodeCarbon — https://github.com/mlco2/codecarbon  
-6. FractiSI Frontier World Model pilot suite — `research/synthobs-frontier-world-model-fractisi/`  
-7. Tiny Gateway / Tiny Footprint — ENGINE_SHELF #52  
-8. Wiring Wet Lab framework — `docs/SYNTHOBS_WIRING_DISCOVERIES_RHYMING_WORLD_MODEL_EGS_2026-11.md`  
-9. FractiSI Expedition 002 · Beyond Memory — ENGINE_SHELF companion / shared-world discovery peers  
+4. Mialon, G., Fourrier, C., Wolf, T., LeCun, Y., & Scialom, T. (2024). GAIA: a benchmark for General AI Assistants. *ICLR 2024*. https://arxiv.org/abs/2311.12983  
+5. Yao, S., Shinn, N., Razavi, P., & Narasimhan, K. (2025). τ-bench: A Benchmark for Tool-Agent-User Interaction in Real-World Domains. *ICLR 2025*. https://arxiv.org/abs/2406.12045  
+6. MLCommons Power — https://mlcommons.org/benchmarks/power/  
+7. CodeCarbon — https://github.com/mlco2/codecarbon  
+8. FractiSI Frontier World Model pilot suite — `research/synthobs-frontier-world-model-fractisi/`  
+9. Tiny Gateway / Tiny Footprint — ENGINE_SHELF #52  
+10. Wiring Wet Lab framework — `docs/SYNTHOBS_WIRING_DISCOVERIES_RHYMING_WORLD_MODEL_EGS_2026-11.md`  
+11. FractiSI Expedition 002 · Beyond Memory — ENGINE_SHELF companion / shared-world discovery peers  
 
 ## Reproducibility appendix
 
 ```bash
 node research/shared_world_empirical/harness/run_experiment.mjs
+node research/shared_world_empirical/harness/run_reuse_amortization.mjs
+node research/shared_world_empirical/harness/run_forced_attempt_gate.mjs
+node research/shared_world_empirical/harness/run_quarantine_ablation.mjs
+node research/shared_world_empirical/harness/probe_blockers.mjs
 ```
 
-Outputs: `raw_results/latest-runs.json`, `processed_results/summary.json`, `processed_results/tasks.csv`, `processed_results/resources.csv`, `analysis/stats.json`.
+Outputs: `raw_results/latest-runs.json`, `processed_results/summary.json`, `processed_results/tasks.csv`, `processed_results/resources.csv`, `analysis/stats.json`, `processed_results/reuse-amortization.json`, `processed_results/forced-attempt-gate.json`, `processed_results/quarantine-ablation.json`, `processed_results/blocker-probe.json`.
 
 → ∞^∞

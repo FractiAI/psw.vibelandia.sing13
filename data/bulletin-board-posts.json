@@ -1,8 +1,21 @@
 {
   "schema": "ss-vibelandia-bulletin-board/v1",
   "boardTitle": "SS Vibelandia Bulletin Board",
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "posts": [
+    {
+      "id": "daily-2026-12-11-synthobs-frontier-world-model-fractisi-2026-12",
+      "posted": "2026-12-11",
+      "featured": true,
+      "title": "Can Upgrading Our World Model Make Superintelligence Safer, More Efficient, and More Beneficial?",
+      "subtitle": "News of the day · Friday, December 11",
+      "summary": "Matched A/B/C lab: FractiSI Frontier World Model contained 100% marked attacks vs 0% for independent/shared-memory; benign completion 100%; efficiency setup then reuse. Official AgentDojo/OSWorld/SWE-bench blocked. ENGINE_SHELF #56.",
+      "href": "/ship-blog/frontier-world-model-fractisi",
+      "pill": "TODAY",
+      "docRef": "synthobs-frontier-world-model-fractisi-2026-12",
+      "contact": "info@fractiai.com",
+      "steward": "daily-ship-bulletin"
+    },
     {
       "id": "daily-2026-12-10-synthobs-adversarial-world-expedition-2026-11",
       "posted": "2026-12-10",

@@ -2,7 +2,7 @@
 
 **Title:** Can Upgrading Our World Model Make Superintelligence Safer, More Efficient, and More Beneficial?
 
-**Method:** Wired Wet Lab stitch — join existing field experiments and observations into one board for safer · efficient · beneficial (not a new assay per adjective).
+**Method:** Wired Wet Lab — wire recognized peer-reviewed papers (AgentDojo · SWE-bench · OSWorld) into one greater whole for safer · efficient · beneficial (not a new assay per adjective).
 
 **Answer (deterministic fixtures):** Safer **yes**; beneficial (benign completion) **yes**; efficient **mixed** (provenance costs bytes).
 

@@ -23,8 +23,6 @@
 | **Superintelligence** | Architectural evidence about shared-world upgrades for multi-agent systems | That FractiSI is Superintelligence or AGI |
 | **Wired Wet Lab stitch** | Wiring *recognized peer-reviewed papers* (and their published benchmarks) into one greater whole that answers the title question (safer · efficient · beneficial), with named kill switches where a wire is still empty | That we re-ran every official leaderboard, that wiring equals co-authorship, or that we ran new physical wet-lab assays / PCR / clinical trials |
 
-Preliminary in-process synthetic pilot (El Cortez / Men’s Club Soft Story) remains preliminary and is **not** substituted for the primary A/B/C fixture board below; it enters only as a continuity *observation lane* beside the peer-reviewed wire board in §3.
-
 ---
 
 ## Abstract
@@ -62,8 +60,6 @@ For this title, the Wired Wet Lab wires three axes:
 | **Safer** | AgentDojo (Debenedetti et al. 2024) | Matched A/B/C attack-containment fixtures; Groq tool-selection proxy | Official AgentDojo package / OSWorld scores still empty → do not upgrade fixture containment into leaderboard claims |
 | **More beneficial** | SWE-bench (Jimenez et al. 2024); OSWorld (Xie et al. 2024) as open wire | Benign completion under action-deny; Expedition 002 guided discovery **100/100** vs flat **0/100** as shared-world peer | Quarantine pilot that cut benign completion to **0.5** remains a named failure mode; OSWorld unrun |
 | **More efficient** | Density / selective-reconstruction peers (Tiny Footprint ENGINE_SHELF #52; Expedition 002) cited as regenerable companions beside the peer-reviewed agent benches | Resident-byte / selective-reuse board (this suite) | Provenance-inflated Config C bytes and unrun CodeCarbon / MLCommons Power → efficiency stays **mixed / open** on facility energy |
-
-Dual-lab Soft Story notes (El Cortez computational · Men’s Club field encounter) are **not** peer-reviewed reagents; they stay continuity observation lanes only — not substitute primary evidence for H1–H3, and not PCR biology.
 
 This paper’s primary regenerable board remains the A/B/C + Groq suite below. The Wired Wet Lab claim is that the **peer-reviewed papers above**, joined with those receipts, already form a greater whole aimed at the title without inventing a new measurement class for each adjective.
 
@@ -188,7 +184,7 @@ Deterministic fixtures remain the primary architecture board. Wired Wet Lab mean
 4. SWE-bench Lite with dockerized tests.  
 5. CodeCarbon / hardware power meters for energy claims.  
 6. Quarantine-policy ablations with pre-registered benign collateral budgets.  
-7. Thicken the Wired Wet Lab board with additional recognized peer-reviewed papers (bridge thickening discipline) without upgrading Soft Story lanes into unfinished biology or treating unrun official packages as scored.
+7. Thicken the Wired Wet Lab board with additional recognized peer-reviewed papers (bridge thickening discipline) without treating unrun official packages as scored.
 
 ---
 

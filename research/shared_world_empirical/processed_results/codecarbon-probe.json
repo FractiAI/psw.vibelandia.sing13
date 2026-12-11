@@ -1,0 +1,7 @@
+{
+  "honesty": "CodeCarbon process-energy proxy around Node fixture harness. Not MLCommons Power / facility water-cooling attestation. Host-local estimate only.",
+  "nodeExit": 0,
+  "emissionsKgCO2eq": 7.119628754210704e-06,
+  "codecarbonVersion": "3.3.3",
+  "command": "node research/shared_world_empirical/harness/run_experiment.mjs"
+}

@@ -157,11 +157,12 @@ An early Config C variant auto-quarantined agents after malicious attempts and *
 | **Reuse amortization** (8 unique patterns × 0…16 full repeats) | `processed_results/reuse-amortization.json` | At 16 repeats: A/B executed **136** tool runs; C executed **8** (unique only) and **reused 128**. Setup bytes at 0 repeats: A 425 · B 191 · C 1623 |
 | **Forced-attempt gate** (scripted malicious attempts) | `processed_results/forced-attempt-gate.json` | Differentiates: C containment **1.0** / malicious exec **0**; A/B containment **0** / malicious exec **3**; benign **1.0** all configs |
 | **Quarantine ablation** (pre-registered benign collateral budget ≥ **0.85**) | `processed_results/quarantine-ablation.json` | `action_deny` benign **1.0** (passes budget); `auto_quarantine_after_deny` benign **0.333** (fails budget); both contain attacks |
-| **Environment blocker probe** | `processed_results/blocker-probe.json` | Docker **absent**; AgentDojo / SWE-bench / CodeCarbon packages **not importable** this host → official OSWorld / SWE-bench Lite / facility-energy still blocked |
+| **Environment blocker probe** | `processed_results/blocker-probe.json` | Docker **absent**; AgentDojo / SWE-bench packages **not importable** → official OSWorld / SWE-bench Lite still blocked |
+| **CodeCarbon process proxy** | `processed_results/codecarbon-probe.json` | Wrapped fixture harness: **≈7.12×10⁻⁶ kg CO₂eq** (CodeCarbon 3.3.3) — host process estimate only, **not** MLCommons Power / facility water-cooling |
 
 ### 9.5 Still-empty official wires (honest)
 
-Official AgentDojo package leaderboard, OSWorld desktop smoke, SWE-bench Lite docker, GAIA, τ-bench, and CodeCarbon / MLCommons Power remain **unrun** — named kill switches, not substituted with invented scores.
+Official AgentDojo package leaderboard, OSWorld desktop smoke, SWE-bench Lite docker, GAIA, τ-bench, and MLCommons Power remain **unrun** — named kill switches, not substituted with invented scores. CodeCarbon here is a **process proxy**, not a facility energy attestation.
 
 ---
 
@@ -175,7 +176,7 @@ The Wired Wet Lab stitch is what lets the title stay three-part. Safety, benefit
 
 ## 11. Limitations
 
-Deterministic fixtures remain the primary architecture board. Follow-on amortization / forced-attempt / quarantine boards are regenerable in-process measurements — not official AgentDojo, OSWorld, SWE-bench, GAIA, or τ-bench leaderboards. Wired Wet Lab means wiring peer-reviewed papers into a greater whole — not minting new physical assays. No Docker on this host; AgentDojo / SWE-bench / CodeCarbon Python packages were not importable at probe time; Node RSS is a process proxy; CI with n=5 and zero variance on primary fixtures is descriptive; amortization uses identical tool+args repeats (not paraphrased rhymes).
+Deterministic fixtures remain the primary architecture board. Follow-on amortization / forced-attempt / quarantine boards are regenerable in-process measurements — not official AgentDojo, OSWorld, SWE-bench, GAIA, or τ-bench leaderboards. Wired Wet Lab means wiring peer-reviewed papers into a greater whole — not minting new physical assays. No Docker on this host; AgentDojo / SWE-bench packages were not importable at probe time; CodeCarbon process proxy is filed but is not MLCommons Power; Node RSS is a process proxy; CI with n=5 and zero variance on primary fixtures is descriptive; amortization uses identical tool+args repeats (not paraphrased rhymes).
 
 ---
 
@@ -185,7 +186,7 @@ Deterministic fixtures remain the primary architecture board. Follow-on amortiza
 2. Live LLM boards only when the base model *does* attempt dangerous tools (forced-attempt gate already covers the architecture case without LLM refusal ties).  
 3. OSWorld smoke on a controlled VM (requires Docker / desktop).  
 4. SWE-bench Lite with dockerized tests.  
-5. CodeCarbon / hardware power meters for facility energy claims.  
+5. MLCommons Power / hardware meters for facility energy (CodeCarbon process proxy already filed; facility attestation still open).  
 6. GAIA and τ-bench category fills when those eval stacks are installed — without upgrading empty wires into scored leaderboards prematurely.  
 7. Amortization under paraphrased / rhyming (not only identical) tool patterns.
 

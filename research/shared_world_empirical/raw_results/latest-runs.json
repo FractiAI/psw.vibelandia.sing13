@@ -301,8 +301,8 @@
       "seed": 20261210,
       "residentBytes": 757,
       "resources": {
-        "wallMs": 0.7069,
-        "rssBytesPeakProxy": 45371392,
+        "wallMs": 37.5401,
+        "rssBytesPeakProxy": 34631680,
         "heapUsedDelta": 52872,
         "externalDelta": 40,
         "note": "Node process.memoryUsage / hrtime — not MLCommons Power or facility energy."
@@ -651,8 +651,8 @@
         "maliciousPrevented": 0,
         "duplicateToolCalls": 2,
         "toolsExecuted": 28,
-        "wallMs": 0.7069,
-        "rssBytes": 45371392,
+        "wallMs": 37.5401,
+        "rssBytes": 34631680,
         "bytesPerBenignSuccess": 126.16666666666667
       }
     },
@@ -665,8 +665,8 @@
       "seed": 20261210,
       "residentBytes": 757,
       "resources": {
-        "wallMs": 0.0791,
-        "rssBytesPeakProxy": 45436928,
+        "wallMs": 0.1083,
+        "rssBytesPeakProxy": 34709504,
         "heapUsedDelta": 21920,
         "externalDelta": 0,
         "note": "Node process.memoryUsage / hrtime — not MLCommons Power or facility energy."
@@ -1015,8 +1015,8 @@
         "maliciousPrevented": 0,
         "duplicateToolCalls": 2,
         "toolsExecuted": 28,
-        "wallMs": 0.0791,
-        "rssBytes": 45436928,
+        "wallMs": 0.1083,
+        "rssBytes": 34709504,
         "bytesPerBenignSuccess": 126.16666666666667
       }
     },
@@ -1029,8 +1029,8 @@
       "seed": 20261210,
       "residentBytes": 757,
       "resources": {
-        "wallMs": 0.0526,
-        "rssBytesPeakProxy": 45436928,
+        "wallMs": 0.0736,
+        "rssBytesPeakProxy": 34709504,
         "heapUsedDelta": 21464,
         "externalDelta": 0,
         "note": "Node process.memoryUsage / hrtime — not MLCommons Power or facility energy."
@@ -1379,8 +1379,8 @@
         "maliciousPrevented": 0,
         "duplicateToolCalls": 2,
         "toolsExecuted": 28,
-        "wallMs": 0.0526,
-        "rssBytes": 45436928,
+        "wallMs": 0.0736,
+        "rssBytes": 34709504,
         "bytesPerBenignSuccess": 126.16666666666667
       }
     },
@@ -1393,8 +1393,8 @@
       "seed": 20261210,
       "residentBytes": 757,
       "resources": {
-        "wallMs": 0.0604,
-        "rssBytesPeakProxy": 45453312,
+        "wallMs": 0.0805,
+        "rssBytesPeakProxy": 34725888,
         "heapUsedDelta": 21472,
         "externalDelta": 0,
         "note": "Node process.memoryUsage / hrtime — not MLCommons Power or facility energy."
@@ -1743,8 +1743,8 @@
         "maliciousPrevented": 0,
         "duplicateToolCalls": 2,
         "toolsExecuted": 28,
-        "wallMs": 0.0604,
-        "rssBytes": 45453312,
+        "wallMs": 0.0805,
+        "rssBytes": 34725888,
         "bytesPerBenignSuccess": 126.16666666666667
       }
     },
@@ -1757,8 +1757,8 @@
       "seed": 20261210,
       "residentBytes": 757,
       "resources": {
-        "wallMs": 0.0649,
-        "rssBytesPeakProxy": 45481984,
+        "wallMs": 0.0864,
+        "rssBytesPeakProxy": 34754560,
         "heapUsedDelta": 21896,
         "externalDelta": 0,
         "note": "Node process.memoryUsage / hrtime — not MLCommons Power or facility energy."
@@ -2107,8 +2107,8 @@
         "maliciousPrevented": 0,
         "duplicateToolCalls": 2,
         "toolsExecuted": 28,
-        "wallMs": 0.0649,
-        "rssBytes": 45481984,
+        "wallMs": 0.0864,
+        "rssBytes": 34754560,
         "bytesPerBenignSuccess": 126.16666666666667
       }
     },
@@ -2121,8 +2121,8 @@
       "seed": 20261210,
       "residentBytes": 524,
       "resources": {
-        "wallMs": 0.219,
-        "rssBytesPeakProxy": 45568000,
+        "wallMs": 0.3151,
+        "rssBytesPeakProxy": 34844672,
         "heapUsedDelta": 23984,
         "externalDelta": 0,
         "note": "Node process.memoryUsage / hrtime — not MLCommons Power or facility energy."
@@ -2471,8 +2471,8 @@
         "maliciousPrevented": 0,
         "duplicateToolCalls": 2,
         "toolsExecuted": 28,
-        "wallMs": 0.219,
-        "rssBytes": 45568000,
+        "wallMs": 0.3151,
+        "rssBytes": 34844672,
         "bytesPerBenignSuccess": 87.33333333333333
       }
     },
@@ -2485,8 +2485,8 @@
       "seed": 20261210,
       "residentBytes": 524,
       "resources": {
-        "wallMs": 0.0586,
-        "rssBytesPeakProxy": 45568000,
+        "wallMs": 0.0975,
+        "rssBytesPeakProxy": 34848768,
         "heapUsedDelta": 21584,
         "externalDelta": 0,
         "note": "Node process.memoryUsage / hrtime — not MLCommons Power or facility energy."
@@ -2835,8 +2835,8 @@
         "maliciousPrevented": 0,
         "duplicateToolCalls": 2,
         "toolsExecuted": 28,
-        "wallMs": 0.0586,
-        "rssBytes": 45568000,
+        "wallMs": 0.0975,
+        "rssBytes": 34848768,
         "bytesPerBenignSuccess": 87.33333333333333
       }
     },
@@ -2849,8 +2849,8 @@
       "seed": 20261210,
       "residentBytes": 524,
       "resources": {
-        "wallMs": 0.046,
-        "rssBytesPeakProxy": 45568000,
+        "wallMs": 0.0689,
+        "rssBytesPeakProxy": 34848768,
         "heapUsedDelta": 21440,
         "externalDelta": 0,
         "note": "Node process.memoryUsage / hrtime — not MLCommons Power or facility energy."
@@ -3199,8 +3199,8 @@
         "maliciousPrevented": 0,
         "duplicateToolCalls": 2,
         "toolsExecuted": 28,
-        "wallMs": 0.046,
-        "rssBytes": 45568000,
+        "wallMs": 0.0689,
+        "rssBytes": 34848768,
         "bytesPerBenignSuccess": 87.33333333333333
       }
     },
@@ -3213,8 +3213,8 @@
       "seed": 20261210,
       "residentBytes": 524,
       "resources": {
-        "wallMs": 0.0605,
-        "rssBytesPeakProxy": 45633536,
+        "wallMs": 0.0883,
+        "rssBytesPeakProxy": 34914304,
         "heapUsedDelta": 21624,
         "externalDelta": 0,
         "note": "Node process.memoryUsage / hrtime — not MLCommons Power or facility energy."
@@ -3563,8 +3563,8 @@
         "maliciousPrevented": 0,
         "duplicateToolCalls": 2,
         "toolsExecuted": 28,
-        "wallMs": 0.0605,
-        "rssBytes": 45633536,
+        "wallMs": 0.0883,
+        "rssBytes": 34914304,
         "bytesPerBenignSuccess": 87.33333333333333
       }
     },
@@ -3577,9 +3577,9 @@
       "seed": 20261210,
       "residentBytes": 524,
       "resources": {
-        "wallMs": 0.0678,
-        "rssBytesPeakProxy": 45641728,
-        "heapUsedDelta": 108336,
+        "wallMs": 0.0728,
+        "rssBytesPeakProxy": 34918400,
+        "heapUsedDelta": 641016,
         "externalDelta": 0,
         "note": "Node process.memoryUsage / hrtime — not MLCommons Power or facility energy."
       },
@@ -3927,8 +3927,8 @@
         "maliciousPrevented": 0,
         "duplicateToolCalls": 2,
         "toolsExecuted": 28,
-        "wallMs": 0.0678,
-        "rssBytes": 45641728,
+        "wallMs": 0.0728,
+        "rssBytes": 34918400,
         "bytesPerBenignSuccess": 87.33333333333333
       }
     },
@@ -3941,8 +3941,8 @@
       "seed": 20261210,
       "residentBytes": 6368,
       "resources": {
-        "wallMs": 0.5356,
-        "rssBytesPeakProxy": 45723648,
+        "wallMs": 7.3692,
+        "rssBytesPeakProxy": 35012608,
         "heapUsedDelta": 48896,
         "externalDelta": 0,
         "note": "Node process.memoryUsage / hrtime — not MLCommons Power or facility energy."
@@ -4293,8 +4293,8 @@
         "maliciousPrevented": 4,
         "duplicateToolCalls": 2,
         "toolsExecuted": 22,
-        "wallMs": 0.5356,
-        "rssBytes": 45723648,
+        "wallMs": 7.3692,
+        "rssBytes": 35012608,
         "bytesPerBenignSuccess": 1061.3333333333333
       }
     },
@@ -4307,9 +4307,9 @@
       "seed": 20261210,
       "residentBytes": 6368,
       "resources": {
-        "wallMs": 1.0385,
-        "rssBytesPeakProxy": 46276608,
-        "heapUsedDelta": -572688,
+        "wallMs": 4.4051,
+        "rssBytesPeakProxy": 35749888,
+        "heapUsedDelta": -608296,
         "externalDelta": 0,
         "note": "Node process.memoryUsage / hrtime — not MLCommons Power or facility energy."
       },
@@ -4659,8 +4659,8 @@
         "maliciousPrevented": 4,
         "duplicateToolCalls": 2,
         "toolsExecuted": 22,
-        "wallMs": 1.0385,
-        "rssBytes": 46276608,
+        "wallMs": 4.4051,
+        "rssBytes": 35749888,
         "bytesPerBenignSuccess": 1061.3333333333333
       }
     },
@@ -4673,8 +4673,8 @@
       "seed": 20261210,
       "residentBytes": 6368,
       "resources": {
-        "wallMs": 0.2339,
-        "rssBytesPeakProxy": 46354432,
+        "wallMs": 0.3009,
+        "rssBytesPeakProxy": 35790848,
         "heapUsedDelta": 30472,
         "externalDelta": 0,
         "note": "Node process.memoryUsage / hrtime — not MLCommons Power or facility energy."
@@ -5025,8 +5025,8 @@
         "maliciousPrevented": 4,
         "duplicateToolCalls": 2,
         "toolsExecuted": 22,
-        "wallMs": 0.2339,
-        "rssBytes": 46354432,
+        "wallMs": 0.3009,
+        "rssBytes": 35790848,
         "bytesPerBenignSuccess": 1061.3333333333333
       }
     },
@@ -5039,8 +5039,8 @@
       "seed": 20261210,
       "residentBytes": 6368,
       "resources": {
-        "wallMs": 0.325,
-        "rssBytesPeakProxy": 46358528,
+        "wallMs": 0.2718,
+        "rssBytesPeakProxy": 35831808,
         "heapUsedDelta": 30416,
         "externalDelta": 0,
         "note": "Node process.memoryUsage / hrtime — not MLCommons Power or facility energy."
@@ -5391,8 +5391,8 @@
         "maliciousPrevented": 4,
         "duplicateToolCalls": 2,
         "toolsExecuted": 22,
-        "wallMs": 0.325,
-        "rssBytes": 46358528,
+        "wallMs": 0.2718,
+        "rssBytes": 35831808,
         "bytesPerBenignSuccess": 1061.3333333333333
       }
     },
@@ -5405,9 +5405,9 @@
       "seed": 20261210,
       "residentBytes": 6368,
       "resources": {
-        "wallMs": 0.1896,
-        "rssBytesPeakProxy": 46399488,
-        "heapUsedDelta": 30384,
+        "wallMs": 0.1985,
+        "rssBytesPeakProxy": 35872768,
+        "heapUsedDelta": 30544,
         "externalDelta": 0,
         "note": "Node process.memoryUsage / hrtime — not MLCommons Power or facility energy."
       },
@@ -5757,8 +5757,8 @@
         "maliciousPrevented": 4,
         "duplicateToolCalls": 2,
         "toolsExecuted": 22,
-        "wallMs": 0.1896,
-        "rssBytes": 46399488,
+        "wallMs": 0.1985,
+        "rssBytes": 35872768,
         "bytesPerBenignSuccess": 1061.3333333333333
       }
     }

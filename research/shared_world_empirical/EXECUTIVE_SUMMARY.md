@@ -14,7 +14,8 @@
 | Reuse amortization (8 patterns × 0…16 repeats) | At 16 repeats: A/B **136** exec · C **8** exec + **128** reuse |
 | Forced-attempt gate | C contain **1.0** · A/B **0** · benign **1.0** all |
 | Quarantine ablation (budget ≥ 0.85) | action_deny **pass** (benign 1.0) · auto_quarantine **fail** (benign 0.333) |
-| Blocker probe | No Docker · AgentDojo/SWE-bench/CodeCarbon not importable |
+| Blocker probe | No Docker · AgentDojo/SWE-bench not importable |
+| CodeCarbon process proxy | ≈7.12×10⁻⁶ kg CO₂eq around fixture run (not facility Power) |
 
 Official AgentDojo package / OSWorld / SWE-bench / GAIA / τ-bench / facility energy still **not** leaderboard-scored.
 

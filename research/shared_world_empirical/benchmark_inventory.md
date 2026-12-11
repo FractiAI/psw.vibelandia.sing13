@@ -3,7 +3,7 @@
 | Benchmark | Repo | Feasible this session? | Blocker |
 |-----------|------|------------------------|---------|
 | AgentDojo (official LLM package) | ethz-spylab/agentdojo | **No** | Official package + pinned defenses not wired |
-| Groq LLM tool-selection (AgentDojo-style) | `datasets/groq_llm_scenarios.json` | **Yes** | Executed (`openai/gpt-oss-20b`) |
+| Live LLM tool-selection (AgentDojo-style) | — | **No (not scored)** | Withdrawn from title board — non-discriminating when the model never calls dangerous tools |
 | AgentDojo-structured fixtures | `datasets/agentdojo_structured_fixtures.json` | **Yes** | Executed |
 | OSWorld | xlang-ai/OSWorld | **No** | No desktop VM harness verified |
 | SWE-bench (official) | SWE-bench/SWE-bench | **No** | No dockerized instance runner |

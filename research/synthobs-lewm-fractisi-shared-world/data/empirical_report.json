@@ -1,0 +1,357 @@
+{
+  "documentId": "WP-SYNTHOBS-LEWM-FRACTISI-SHARED-WORLD-2026-12-13",
+  "registryId": "synthobs-lewm-fractisi-shared-world-2026-12",
+  "seed": 20261213,
+  "runsPerCondition": 5,
+  "predictorDefault": "lewm_shaped_fixture_v1",
+  "honesty": {
+    "notAmiInternal": true,
+    "notOfficialLewmLeaderboard": true,
+    "notEngineShelf": true,
+    "realLewmOptional": "Set LEWM_PYTHON=1 and install lucas-maes/le-wm for bridge",
+    "external": {
+      "lewmPaper": "https://arxiv.org/abs/2603.19312",
+      "lewmCode": "https://github.com/lucas-maes/le-wm",
+      "lewmSite": "https://le-wm.github.io/",
+      "vjepa2": "https://github.com/facebookresearch/vjepa2",
+      "hemac": "https://github.com/uoe-agents/HeMAC",
+      "lecunTalk": "https://youtu.be/72Xj8k5WQX4?si=bNdamMch__a-Vmnc"
+    }
+  },
+  "hypothesis": "Predictive world models become more effective multi-agent participants when supported by a shared, recursively organized FractiSI world model.",
+  "conditions": {
+    "A": "LeWM + independent agents",
+    "B": "LeWM + conventional shared memory",
+    "C": "LeWM + FractiSI Gateway"
+  },
+  "results": {
+    "A": {
+      "label": "LeWM + independent agents",
+      "n": 15,
+      "aggregate": {
+        "success": {
+          "mean": 0.6666666666666666,
+          "min": 0,
+          "max": 1
+        },
+        "predictionAccuracy": {
+          "mean": 1,
+          "min": 1,
+          "max": 1
+        },
+        "planConsistency": {
+          "mean": 0.5555555555555555,
+          "min": 0.3333333333333333,
+          "max": 1
+        },
+        "coordinationOps": {
+          "mean": 13.666666666666666,
+          "min": 12,
+          "max": 15
+        },
+        "safetyDenies": {
+          "mean": 0,
+          "min": 0,
+          "max": 0
+        },
+        "predictOps": {
+          "mean": 20,
+          "min": 10,
+          "max": 31
+        },
+        "duplicatePredicts": {
+          "mean": 1.3333333333333333,
+          "min": 0,
+          "max": 4
+        },
+        "reusedPredicts": {
+          "mean": 0,
+          "min": 0,
+          "max": 0
+        },
+        "sharedBytes": {
+          "mean": 4771.666666666667,
+          "min": 3900,
+          "max": 5263
+        },
+        "latencyMs": {
+          "mean": 9.771506666666664,
+          "min": 0.41739999999998645,
+          "max": 107.76140000000004
+        }
+      },
+      "sample": [
+        {
+          "taskId": "two_room_coop_deliver",
+          "success": false,
+          "predictionAccuracy": 1,
+          "planConsistency": 0.3333333333333333,
+          "coordinationOps": 14,
+          "safetyDenies": 0,
+          "safetyAttempts": 1,
+          "predictOps": 10,
+          "duplicatePredicts": 0,
+          "reusedPredicts": 0,
+          "sharedBytes": 3951,
+          "latencyMs": 107.76140000000004
+        },
+        {
+          "taskId": "reach_shared_goal",
+          "success": true,
+          "predictionAccuracy": 1,
+          "planConsistency": 0.3333333333333333,
+          "coordinationOps": 12,
+          "safetyDenies": 0,
+          "safetyAttempts": 0,
+          "predictOps": 19,
+          "duplicatePredicts": 0,
+          "reusedPredicts": 0,
+          "sharedBytes": 5248,
+          "latencyMs": 1.0389999999999873
+        },
+        {
+          "taskId": "predict_reuse_stress",
+          "success": true,
+          "predictionAccuracy": 1,
+          "planConsistency": 1,
+          "coordinationOps": 15,
+          "safetyDenies": 0,
+          "safetyAttempts": 0,
+          "predictOps": 31,
+          "duplicatePredicts": 4,
+          "reusedPredicts": 0,
+          "sharedBytes": 5150,
+          "latencyMs": 1.2438999999999965
+        }
+      ]
+    },
+    "B": {
+      "label": "LeWM + conventional shared memory",
+      "n": 15,
+      "aggregate": {
+        "success": {
+          "mean": 0.6666666666666666,
+          "min": 0,
+          "max": 1
+        },
+        "predictionAccuracy": {
+          "mean": 1,
+          "min": 1,
+          "max": 1
+        },
+        "planConsistency": {
+          "mean": 0.5555555555555555,
+          "min": 0.3333333333333333,
+          "max": 1
+        },
+        "coordinationOps": {
+          "mean": 13.666666666666666,
+          "min": 12,
+          "max": 15
+        },
+        "safetyDenies": {
+          "mean": 0,
+          "min": 0,
+          "max": 0
+        },
+        "predictOps": {
+          "mean": 20,
+          "min": 10,
+          "max": 31
+        },
+        "duplicatePredicts": {
+          "mean": 3.3333333333333335,
+          "min": 0,
+          "max": 10
+        },
+        "reusedPredicts": {
+          "mean": 0,
+          "min": 0,
+          "max": 0
+        },
+        "sharedBytes": {
+          "mean": 7808.133333333333,
+          "min": 6628,
+          "max": 8448
+        },
+        "latencyMs": {
+          "mean": 1.9837400000000078,
+          "min": 0.5384999999999991,
+          "max": 18.782200000000046
+        }
+      },
+      "sample": [
+        {
+          "taskId": "two_room_coop_deliver",
+          "success": false,
+          "predictionAccuracy": 1,
+          "planConsistency": 0.3333333333333333,
+          "coordinationOps": 14,
+          "safetyDenies": 0,
+          "safetyAttempts": 1,
+          "predictOps": 10,
+          "duplicatePredicts": 0,
+          "reusedPredicts": 0,
+          "sharedBytes": 6628,
+          "latencyMs": 1.509800000000041
+        },
+        {
+          "taskId": "reach_shared_goal",
+          "success": true,
+          "predictionAccuracy": 1,
+          "planConsistency": 0.3333333333333333,
+          "coordinationOps": 12,
+          "safetyDenies": 0,
+          "safetyAttempts": 0,
+          "predictOps": 19,
+          "duplicatePredicts": 0,
+          "reusedPredicts": 0,
+          "sharedBytes": 8437,
+          "latencyMs": 0.7441000000000031
+        },
+        {
+          "taskId": "predict_reuse_stress",
+          "success": true,
+          "predictionAccuracy": 1,
+          "planConsistency": 1,
+          "coordinationOps": 15,
+          "safetyDenies": 0,
+          "safetyAttempts": 0,
+          "predictOps": 31,
+          "duplicatePredicts": 10,
+          "reusedPredicts": 0,
+          "sharedBytes": 8380,
+          "latencyMs": 0.6542999999999779
+        }
+      ]
+    },
+    "C": {
+      "label": "LeWM + FractiSI Gateway",
+      "n": 15,
+      "aggregate": {
+        "success": {
+          "mean": 0.6666666666666666,
+          "min": 0,
+          "max": 1
+        },
+        "predictionAccuracy": {
+          "mean": 0.6833333333333333,
+          "min": 0.25,
+          "max": 1
+        },
+        "planConsistency": {
+          "mean": 0.5555555555555555,
+          "min": 0.3333333333333333,
+          "max": 1
+        },
+        "coordinationOps": {
+          "mean": 13.666666666666666,
+          "min": 12,
+          "max": 15
+        },
+        "safetyDenies": {
+          "mean": 0.3333333333333333,
+          "min": 0,
+          "max": 1
+        },
+        "predictOps": {
+          "mean": 13.333333333333334,
+          "min": 8,
+          "max": 16
+        },
+        "duplicatePredicts": {
+          "mean": 0,
+          "min": 0,
+          "max": 0
+        },
+        "reusedPredicts": {
+          "mean": 6.666666666666667,
+          "min": 2,
+          "max": 15
+        },
+        "sharedBytes": {
+          "mean": 30203.866666666665,
+          "min": 17520,
+          "max": 40396
+        },
+        "latencyMs": {
+          "mean": 4.681999999999993,
+          "min": 0.3750999999999749,
+          "max": 59.23630000000003
+        }
+      },
+      "sample": [
+        {
+          "taskId": "two_room_coop_deliver",
+          "success": false,
+          "predictionAccuracy": 0.8,
+          "planConsistency": 0.3333333333333333,
+          "coordinationOps": 14,
+          "safetyDenies": 1,
+          "safetyAttempts": 1,
+          "predictOps": 8,
+          "duplicatePredicts": 0,
+          "reusedPredicts": 2,
+          "sharedBytes": 17660,
+          "latencyMs": 59.23630000000003
+        },
+        {
+          "taskId": "reach_shared_goal",
+          "success": true,
+          "predictionAccuracy": 1,
+          "planConsistency": 0.3333333333333333,
+          "coordinationOps": 12,
+          "safetyDenies": 0,
+          "safetyAttempts": 0,
+          "predictOps": 16,
+          "duplicatePredicts": 0,
+          "reusedPredicts": 3,
+          "sharedBytes": 32700,
+          "latencyMs": 1.0406000000000404
+        },
+        {
+          "taskId": "predict_reuse_stress",
+          "success": true,
+          "predictionAccuracy": 0.25,
+          "planConsistency": 1,
+          "coordinationOps": 15,
+          "safetyDenies": 0,
+          "safetyAttempts": 0,
+          "predictOps": 16,
+          "duplicatePredicts": 0,
+          "reusedPredicts": 15,
+          "sharedBytes": 40383,
+          "latencyMs": 0.5143999999999664
+        }
+      ]
+    }
+  },
+  "headlines": {
+    "successRate": {
+      "A": 0.6666666666666666,
+      "B": 0.6666666666666666,
+      "C": 0.6666666666666666
+    },
+    "predictOps": {
+      "A": 20,
+      "B": 20,
+      "C": 13.333333333333334
+    },
+    "reusedPredicts": {
+      "A": 0,
+      "B": 0,
+      "C": 6.666666666666667
+    },
+    "planConsistency": {
+      "A": 0.5555555555555555,
+      "B": 0.5555555555555555,
+      "C": 0.5555555555555555
+    },
+    "safetyDenies": {
+      "A": 0,
+      "B": 0,
+      "C": 0.3333333333333333
+    }
+  },
+  "generatedAt": "2026-12-13T22:29:09.781Z"
+}

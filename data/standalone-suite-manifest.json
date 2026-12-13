@@ -1,8 +1,23 @@
 {
   "schema": "standalone-suite-manifest/v1",
   "owner": "FractiAI",
-  "updatedAt": "2026-12-10",
+  "updatedAt": "2026-12-13",
   "suites": [
+    {
+      "id": "synthobs-lewm-fractisi-shared-world",
+      "path": "research/synthobs-lewm-fractisi-shared-world",
+      "github": "https://github.com/FractiAI/synthobs-lewm-fractisi-shared-world",
+      "description": "LeWM-shaped predictive agents × FractiSI Gateway A/B/C · application companion (not ENGINE_SHELF)",
+      "paperIds": [
+        "synthobs-lewm-fractisi-shared-world-2026-12"
+      ],
+      "extraDocs": [
+        "docs/SYNTHOBS_LEWM_FRACTISI_SHARED_WORLD_2026-12.md",
+        "research/synthobs-lewm-fractisi-shared-world/README.md",
+        "research/synthobs-lewm-fractisi-shared-world/STATUS.md",
+        "research/synthobs-lewm-fractisi-shared-world/BLOG.md"
+      ]
+    },
     {
       "id": "synthobs-frontier-world-model-fractisi",
       "path": "research/shared_world_empirical",

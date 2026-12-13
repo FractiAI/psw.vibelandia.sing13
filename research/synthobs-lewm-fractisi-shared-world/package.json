@@ -1,0 +1,14 @@
+{
+  "name": "synthobs-lewm-fractisi-shared-world",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "LeWorldModel-shaped predictive engine × FractiSI shared-world A/B/C experiment (application companion · not ENGINE_SHELF)",
+  "scripts": {
+    "research": "node scripts/run_empirical_pipeline.mjs",
+    "test": "node scripts/run_empirical_pipeline.mjs --assert"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

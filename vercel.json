@@ -13,6 +13,22 @@
       "destination": "/api/whitepaper?id=synthobs-wiring-bridge-thickening-2026-11"
     },
     {
+      "source": "/ship-blog/neutron-world-model",
+      "destination": "/interfaces/blog-neutron-world-model-2026-12.html"
+    },
+    {
+      "source": "/ship-blog/neutron-world-model/",
+      "destination": "/interfaces/blog-neutron-world-model-2026-12.html"
+    },
+    {
+      "source": "/whitepaper/neutron-world-model",
+      "destination": "/interfaces/whitepaper-surface.html?id=synthobs-neutron-world-model-2026-12"
+    },
+    {
+      "source": "/whitepaper/neutron-world-model/",
+      "destination": "/interfaces/whitepaper-surface.html?id=synthobs-neutron-world-model-2026-12"
+    },
+    {
       "source": "/ship-blog/fractisi-xray-expedition",
       "destination": "/interfaces/blog-fractisi-xray-expedition-2026-12.html"
     },

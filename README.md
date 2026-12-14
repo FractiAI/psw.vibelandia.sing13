@@ -296,7 +296,7 @@ Listing of ship UI HTML entry points under `interfaces/`.
 
 <!-- interfaces-index:start -->
 
-> Auto-generated **2026-12-14** · **430** HTML pages under `interfaces/`.
+> Auto-generated **2026-12-14** · **431** HTML pages under `interfaces/`.
 > Regenerate: `npm run sync:interfaces-index` (also runs from the Cursor interfaces-index hook when interfaces HTML changes).
 > Skips `assets/`, `partials/`, and `node_modules/`. Live page: [`/interfaces/`](/interfaces/).
 
@@ -347,7 +347,7 @@ Listing of ship UI HTML entry points under `interfaces/`.
 | [`/interfaces/blog-fractios-holographic-os-2026-10.html`](/interfaces/blog-fractios-holographic-os-2026-10.html) | When Recursive Tools Keep Changing Themselves, Does a Six-Stage Fail-Closed Overlay Keep Identity Intact? · Ship blog ·  |
 | [`/interfaces/blog-fractisi-expedition-002-beyond-memory-2026-11.html`](/interfaces/blog-fractisi-expedition-002-beyond-memory-2026-11.html) | If Agents Share One World, Can They Discover What Flat Memory Misses? · Ship blog · SS Vibelandia |
 | [`/interfaces/blog-fractisi-multi-agent-platform-2026-11.html`](/interfaces/blog-fractisi-multi-agent-platform-2026-11.html) | When Many Coding Agents Share One Repo, Can Coordination Beat More Branches? · Ship blog · SS Vibelandia |
-| [`/interfaces/blog-fractisi-xray-expedition-2026-12.html`](/interfaces/blog-fractisi-xray-expedition-2026-12.html) | Can FractiSI X-Ray How AI Models Work? · Ship blog · SS Vibelandia |
+| [`/interfaces/blog-fractisi-xray-expedition-2026-12.html`](/interfaces/blog-fractisi-xray-expedition-2026-12.html) | Amodei Says We Don't Know What's Going On Inside AI Models — Is That Really the Case? · Ship blog · SS Vibelandia |
 | [`/interfaces/blog-fractiskills-portable-agent-skills-2026-09.html`](/interfaces/blog-fractiskills-portable-agent-skills-2026-09.html) | Do Portable SKILL.md Packages Let Nested Agents Carry Surface Context Without Pasting the Whole Catalog? · Ship blog · S |
 | [`/interfaces/blog-frontier-agent-convergence-2026-10.html`](/interfaces/blog-frontier-agent-convergence-2026-10.html) | If You Ask Five AIs Whether They Agree with You, Did You Measure Assent Rather Than Truth? · Ship blog · SS Vibelandia |
 | [`/interfaces/blog-frontier-world-model-fractisi-2026-12.html`](/interfaces/blog-frontier-world-model-fractisi-2026-12.html) | Can Upgrading Our World Model Make Superintelligence Safer, More Efficient, and More Beneficial? · Ship blog · SS Vibela |
@@ -406,6 +406,7 @@ Listing of ship UI HTML entry points under `interfaces/`.
 | [`/interfaces/blog-navier-stokes-unforced-phi-egs-2026-09.html`](/interfaces/blog-navier-stokes-unforced-phi-egs-2026-09.html) | After the Forced Blowup, Does Unforced Fluid Still Stay Regular? · Ship blog · SS Vibelandia |
 | [`/interfaces/blog-net-zero-missing-half-2026-10.html`](/interfaces/blog-net-zero-missing-half-2026-10.html) | When You See Only Half of a Structure, Does a Complementary Relationship Complete the Whole? · Ship blog · SS Vibelandia |
 | [`/interfaces/blog-net-zero-periodic-table-2026-10.html`](/interfaces/blog-net-zero-periodic-table-2026-10.html) | Do Group 13 and Group 15 Electronegativity Gaps Shrink Down the Table? · Ship blog · SS Vibelandia |
+| [`/interfaces/blog-neutron-world-model-2026-12.html`](/interfaces/blog-neutron-world-model-2026-12.html) | Can the Neutron Function as a World Model for Predicting Proton–Electron–Field Relationships Across Nuclear, Atomic, and |
 | [`/interfaces/blog-nine-digits-ninety-nine-octaves-2026-08.html`](/interfaces/blog-nine-digits-ninety-nine-octaves-2026-08.html) | Can Nine Digits Map Onto Ninety-Nine Octave Bands as One Shared Coordinate Grammar? · Ship blog · SS Vibelandia |
 | [`/interfaces/blog-npy-sod1-rhyme-validation-2026-11.html`](/interfaces/blog-npy-sod1-rhyme-validation-2026-11.html) | When Existing ALS Wet Labs Wire NPY to SOD1, Is That a New Discovery? · Ship blog · SS Vibelandia |
 | [`/interfaces/blog-nspfrnp-snap-peer-review-audit.html`](/interfaces/blog-nspfrnp-snap-peer-review-audit.html) | Does NSPFRNP Snap Peer-Review Audit Keep Paper Claims Honest Before Featuring? · Ship blog · SS Vibelandia |

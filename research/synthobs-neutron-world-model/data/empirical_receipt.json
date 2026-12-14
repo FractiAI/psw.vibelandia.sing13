@@ -1,0 +1,99 @@
+{
+  "expedition": "Neutron as World Model Expedition",
+  "engine_shelf": 57,
+  "docId": "WP-SYNTHOBS-NEUTRON-WORLD-MODEL-EGS-2026-12-14",
+  "registryId": "synthobs-neutron-world-model-2026-12",
+  "ranAt": "2026-12-14T18:00:00.923Z",
+  "honesty": "ENGINE_SHELF #57 expedition charter + Bridge-One reduced-mass / isotope board on public nuclear masses and published water isotopologue frequencies. Not new wet-lab neutron scattering. Not a claim that a neutron contains a proton+electron. K_EGS / φ hypotheses are subordinate and not required for Bridge One. Φ_EGS is catalog nesting grammar only.",
+  "results": {
+    "neutron_baseline": {
+      "board": "neutron_baseline_established",
+      "facts": [
+        "n = udd composite baryon (QCD)",
+        "zero net charge; nonzero magnetic moment",
+        "m_n > m_p",
+        "free n → p + e⁻ + ν̄_e (weak / beta-minus)",
+        "nuclear neutron number → isotopic mass → molecular μ"
+      ],
+      "world_model_posture": "Relational representation under test — not literal containment of p+e inside n."
+    },
+    "bridge_one": {
+      "board": "bridge_one_water_isotopologues",
+      "seed": 20261214,
+      "inputs": {
+        "ATOMIC_MASS_U": {
+          "H1": 1.00782503224,
+          "H2": 2.01410177811,
+          "H3": 3.01604928199,
+          "O16": 15.99491461957,
+          "C12": 12,
+          "C13": 13.00335483507
+        },
+        "WATER_STRETCH_CM1": {
+          "H2O": 3657.05,
+          "HDO": 2723.66,
+          "D2O": 2671.61
+        }
+      },
+      "rows": [
+        {
+          "key": "H2O",
+          "observed_cm1": 3657.05,
+          "predicted_cm1": 3657.05,
+          "relative_error": 0
+        },
+        {
+          "key": "HDO",
+          "observed_cm1": 2723.66,
+          "predicted_cm1": 2662.3694,
+          "relative_error": 0.022503
+        },
+        {
+          "key": "D2O",
+          "observed_cm1": 2671.61,
+          "predicted_cm1": 2662.3694,
+          "relative_error": 0.003459
+        }
+      ],
+      "mean_relative_error": 0.008654,
+      "mechanisms": {
+        "H2O_vs_D2O_stretch": "molecular_reduced_mass",
+        "H2O_vs_HDO_stretch": "molecular_reduced_mass",
+        "note": "Nuclear-size and hyperfine are out of scope for this stretch board; mass channel only."
+      },
+      "relational": {
+        "z_mass_D_over_H": 0.69237875,
+        "z_freq_D2O_over_H2O": -0.31397552,
+        "transfer_scalar": -0.45347366,
+        "K_candidate_local": 0.45347366,
+        "phi_egs": 1.618033988749895,
+        "H_phi_supported": false,
+        "note": "Local scalar ≠ universal K_EGS; φ hypothesis not tested as claim on this board."
+      },
+      "baseline": "harmonic_reduced_mass_diatomic_proxy",
+      "fractisi_status": "reproduction_of_established_mass_channel",
+      "new_physics_claimed": false,
+      "pass_criteria_notes": [
+        "Reproduces established isotope stretch direction via reduced mass.",
+        "Does not claim new physics beyond unified relational ledger + mechanism labels.",
+        "Held-out C/O isotope boards reserved for next pipeline stages."
+      ]
+    },
+    "remaining": [
+      "E2 neutron–proton comparative",
+      "E3 free-neutron beta decay ledger",
+      "E4 bound-neutron nuclear placement",
+      "E5 atomic isotope / hyperfine",
+      "E6 extended molecular families",
+      "E7 cross-scale transfer holdouts",
+      "E8 Origin→Neutral Coupling→Strain/Release→Propagation grammar",
+      "E9 K_EGS estimation (subordinate)"
+    ]
+  },
+  "verdict": {
+    "neutron_as_starting_point": "YES",
+    "bridge_one_mass_channel_reproduced": "reproduction_of_established_mass_channel",
+    "new_physics_demonstrated": false,
+    "k_egs_universal": "not_tested"
+  }
+}

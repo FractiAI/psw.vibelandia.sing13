@@ -296,7 +296,7 @@ Listing of ship UI HTML entry points under `interfaces/`.
 
 <!-- interfaces-index:start -->
 
-> Auto-generated **2026-12-11** · **428** HTML pages under `interfaces/`.
+> Auto-generated **2026-12-14** · **429** HTML pages under `interfaces/`.
 > Regenerate: `npm run sync:interfaces-index` (also runs from the Cursor interfaces-index hook when interfaces HTML changes).
 > Skips `assets/`, `partials/`, and `node_modules/`. Live page: [`/interfaces/`](/interfaces/).
 
@@ -387,6 +387,7 @@ Listing of ship UI HTML entry points under `interfaces/`.
 | [`/interfaces/blog-komamri-on-a-cluster-2026-08.html`](/interfaces/blog-komamri-on-a-cluster-2026-08.html) | Can Distributed Memory and Cloud Networking Be Integrated into KomaMRI.jl for Production Workloads? · Ship blog · SS Vib |
 | [`/interfaces/blog-lattice-noahs-ark-metaphor.html`](/interfaces/blog-lattice-noahs-ark-metaphor.html) | Does Nested Agent Lattice Processing Carry Less Context Than Flat Dump-Everything Agents? · Ship blog · SS Vibelandia |
 | [`/interfaces/blog-lattice-vs-vibe-coding-2026-09.html`](/interfaces/blog-lattice-vs-vibe-coding-2026-09.html) | Does Lattice Coding Beat Vibe Coding on Regenerable Receipts? · Ship blog · SS Vibelandia |
+| [`/interfaces/blog-lewm-fractisi-shared-world-2026-12.html`](/interfaces/blog-lewm-fractisi-shared-world-2026-12.html) | When Predictive Agents Share a World, Do They Waste Fewer Forward Passes? · Ship blog · SS Vibelandia |
 | [`/interfaces/blog-linear-horsepower-collapse-2026-09.html`](/interfaces/blog-linear-horsepower-collapse-2026-09.html) | Has Linear AI Horsepower Stopped Buying Livelihoods, Leaving a Nesting Ratio Near φ as the Remaining Dial? · Ship blog · |
 | [`/interfaces/blog-linear-shadow-fractal-2026-09-old.html`](/interfaces/blog-linear-shadow-fractal-2026-09-old.html) | The Scoreboard Is Not the Whole Game · Ship blog · SS Vibelandia |
 | [`/interfaces/blog-linear-shadow-fractal-2026-09.html`](/interfaces/blog-linear-shadow-fractal-2026-09.html) | When Progress Is Measured on One Axis, Does the Linear Shadow Miss Nested Coherence and Human Agency? · Ship blog · SS V |
@@ -555,7 +556,7 @@ Listing of ship UI HTML entry points under `interfaces/`.
 | [`/interfaces/fractisi-holographic-skin-demonstration.html`](/interfaces/fractisi-holographic-skin-demonstration.html) | Holographic Skin · FractiSI |
 | [`/interfaces/fractisi-pricing.html`](/interfaces/fractisi-pricing.html) | FractiSI Multi-Agent · Freemium Pricing & Packaging |
 | [`/interfaces/fractisi-recruit.html`](/interfaces/fractisi-recruit.html) | Founding CEO / commercial builder · FractiSI recruit |
-| [`/interfaces/fractisi.html`](/interfaces/fractisi.html) | FractiSI · FractiSI Multi-Agent · Shared-world intelligence |
+| [`/interfaces/fractisi.html`](/interfaces/fractisi.html) | FractiSI Frontier World Model · Shared-world intelligence |
 | [`/interfaces/front-desk-check-in-program.html`](/interfaces/front-desk-check-in-program.html) | Front Desk Check-In Program · J.S. Bach · SS Vibelandia |
 | [`/interfaces/front-desk.html`](/interfaces/front-desk.html) | Front Desk · SS Vibelandia check-in |
 | [`/interfaces/frontiersman-voyage-brochure.html`](/interfaces/frontiersman-voyage-brochure.html) | Frontiersman Voyage Brochure · SS Vibelandia |

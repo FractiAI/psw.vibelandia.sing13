@@ -1,8 +1,21 @@
 {
   "schema": "ss-vibelandia-bulletin-board/v1",
   "boardTitle": "SS Vibelandia Bulletin Board",
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "posts": [
+    {
+      "id": "daily-2026-12-14-synthobs-lewm-fractisi-shared-world-2026-12",
+      "posted": "2026-12-14",
+      "featured": true,
+      "title": "When Predictive Agents Share a World, Do They Waste Fewer Forward Passes?",
+      "subtitle": "News of the day · Monday, December 14",
+      "summary": "Real LeWM PushT weights + live PushT pixels: FractiSI Gateway cut predict ops 36→24, reused 12, denied 1 probe; Pred L2 tied. Not ENGINE_SHELF.",
+      "href": "/ship-blog/lewm-fractisi-shared-world",
+      "pill": "TODAY",
+      "docRef": "synthobs-lewm-fractisi-shared-world-2026-12",
+      "contact": "info@fractiai.com",
+      "steward": "daily-ship-bulletin"
+    },
     {
       "id": "daily-2026-12-13-synthobs-frontier-world-model-fractisi-2026-12",
       "posted": "2026-12-13",

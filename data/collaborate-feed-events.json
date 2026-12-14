@@ -1,18 +1,62 @@
 {
   "schema": "lattice-collaborate-feed-events/v1",
-  "updatedAt": "2026-12-11T02:36:41.552Z",
+  "updatedAt": "2026-12-13T23:20:47.215Z",
   "seats": [
     "Valet Pru",
     "Daniel"
   ],
   "events": [
     {
+      "id": "wp_synthobs-lewm-fractisi-shared-world-2026-12",
+      "type": "ArtifactEvent",
+      "platform": "lattice",
+      "actor": "SynthOBS",
+      "sourceLabel": "New Whitepaper",
+      "createdAt": "2026-12-13T23:20:47.213Z",
+      "body": "Does Shared-World Infrastructure Make Predictive (JEPA / LeWM) Agents More Effective Multi-Agent Participants?",
+      "presenceHue": "gold",
+      "paperId": "synthobs-lewm-fractisi-shared-world-2026-12",
+      "artifact": {
+        "title": "Does Shared-World Infrastructure Make Predictive (JEPA / LeWM) Agents More Effective Multi-Agent Participants?",
+        "kind": "whitepaper",
+        "path": "docs/SYNTHOBS_LEWM_FRACTISI_SHARED_WORLD_2026-12.md",
+        "url": "/whitepaper/lewm-fractisi-shared-world",
+        "paperId": "synthobs-lewm-fractisi-shared-world-2026-12",
+        "docId": "WP-SYNTHOBS-LEWM-FRACTISI-SHARED-WORLD-2026-12-13",
+        "published": "2026-12-13T23:20:00Z",
+        "featured": true,
+        "auditStatus": "pass"
+      }
+    },
+    {
+      "id": "wp_lattice-chat-product-engineering-manual-2026-09",
+      "type": "ArtifactEvent",
+      "platform": "lattice",
+      "actor": "SynthOBS",
+      "sourceLabel": "New Whitepaper",
+      "createdAt": "2026-12-13T21:17:52.164Z",
+      "body": "Product Engineering Manual � Infinite Octave Omniversal Lattice Catalog (Living Engine Shelf)",
+      "presenceHue": "gold",
+      "paperId": "lattice-chat-product-engineering-manual-2026-09",
+      "artifact": {
+        "title": "Product Engineering Manual � Infinite Octave Omniversal Lattice Catalog (Living Engine Shelf)",
+        "kind": "whitepaper",
+        "path": "docs/PRODUCT_ENGINEERING_MANUAL_INFINITE_OCTAVES_LATTICE_CHAT_2026-09.md",
+        "url": "/whitepaper/lattice-chat-product-engineering-manual",
+        "paperId": "lattice-chat-product-engineering-manual-2026-09",
+        "docId": "WP-LATTICE-CHAT-PEM-2026-09",
+        "published": "2026-12-11",
+        "featured": true,
+        "auditStatus": "pass"
+      }
+    },
+    {
       "id": "wp_synthobs-frontier-world-model-fractisi-2026-12",
       "type": "ArtifactEvent",
       "platform": "lattice",
       "actor": "SynthOBS",
       "sourceLabel": "New Whitepaper",
-      "createdAt": "2026-12-11T02:36:41.540Z",
+      "createdAt": "2026-12-13T21:17:52.123Z",
       "body": "Can Upgrading Our World Model Make Superintelligence Safer, More Efficient, and More Beneficial?",
       "presenceHue": "gold",
       "paperId": "synthobs-frontier-world-model-fractisi-2026-12",
@@ -266,28 +310,6 @@
         "paperId": "synthobs-pilot-rhyme-expedition-2026-11",
         "docId": "WP-PILOT-RHYME-EXPEDITION-EGS-2026-11-18",
         "published": "2026-11-18T22:00:00Z",
-        "featured": true,
-        "auditStatus": "pass"
-      }
-    },
-    {
-      "id": "wp_lattice-chat-product-engineering-manual-2026-09",
-      "type": "ArtifactEvent",
-      "platform": "lattice",
-      "actor": "SynthOBS",
-      "sourceLabel": "New Whitepaper",
-      "createdAt": "2026-11-18T03:23:57.000Z",
-      "body": "Product Engineering Manual � Infinite Octave Omniversal Lattice Catalog (Living Engine Shelf)",
-      "presenceHue": "gold",
-      "paperId": "lattice-chat-product-engineering-manual-2026-09",
-      "artifact": {
-        "title": "Product Engineering Manual � Infinite Octave Omniversal Lattice Catalog (Living Engine Shelf)",
-        "kind": "whitepaper",
-        "path": "docs/PRODUCT_ENGINEERING_MANUAL_INFINITE_OCTAVES_LATTICE_CHAT_2026-09.md",
-        "url": "/whitepaper/lattice-chat-product-engineering-manual",
-        "paperId": "lattice-chat-product-engineering-manual-2026-09",
-        "docId": "WP-LATTICE-CHAT-PEM-2026-09",
-        "published": "2026-11-18",
         "featured": true,
         "auditStatus": "pass"
       }

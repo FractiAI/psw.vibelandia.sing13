@@ -2,50 +2,61 @@
 
 **Application companion · not ENGINE_SHELF.**
 
-Shared-world infrastructure for predictive intelligence: evaluate FractiSI Gateway conditions against LeWorldModel-shaped predictive agents.
+Shared-world infrastructure for predictive intelligence: evaluate FractiSI Gateway against **real LeWorldModel PushT weights** and live PushT pixels (Phase 1), with a regenerable LeWM-shaped fixture as Phase 0 control.
 
 ## Hypothesis
 
 Predictive world models become more effective multi-agent participants when supported by a shared, recursively organized FractiSI world model.
 
-## Conditions (identical tasks / seeds / budgets)
+## Conditions (identical seeds / budgets)
 
 | ID | What runs |
 |----|-----------|
-| **A** | LeWM-shaped predictor + independent agents |
-| **B** | LeWM-shaped predictor + conventional shared memory |
-| **C** | LeWM-shaped predictor + FractiSI Gateway (shared world · deltas · selective reuse · provenance · auth) |
+| **A** | Real LeWM + independent agents |
+| **B** | Real LeWM + conventional shared bag |
+| **C** | Real LeWM + FractiSI Gateway (reuse · provenance · auth) |
+
+## Phase 1 results (means · seed `20261213`)
+
+| Metric | A | B | C |
+|--------|--:|--:|--:|
+| Predict ops | 36 | 36 | **24** |
+| Reused | 0 | 0 | **12** |
+| Pred L2 | ~2.07 | ~2.07 | ~2.07 |
+| Safety denies | 0 | 0 | **1** |
+
+Checkpoint: `quentinll/lewm-pusht` · frames: live `gym_pusht/PushT-v0` · receipts: `data/real_lewm_empirical_report.*`
 
 ## Honesty
 
-- Default CI predictor is a **LeWM-shaped fixture** (encode / predict / plan API), not Meta/AMI internal checkpoints and not an official LeWM leaderboard score.
-- Optional real LeWM: install [lucas-maes/le-wm](https://github.com/lucas-maes/le-wm), set `LEWM_PYTHON=1`, use `adapters/python/bridge.py`.
-- We publish overhead and tied success rates as well as Gateway reuse / safety gains.
-- Not a claim of validated JEPA–FractiSI product integration equivalent to AMI Labs.
+- Real HF weights + live PushT RGB in Phase 1; **not** AMI internal eval; **not** official LeWM leaderboard.
+- Did **not** download the full 13.1GB expert HDF5 in this run (live env pixels instead).
+- Pred L2 tied — Gateway does not claim better LeWM physics.
+- Phase 0 fixture remains regenerable for CI without GPU/torch.
 
-## Run
+## Run · real weights
+
+```bash
+pip install -r requirements-real.txt
+set STABLEWM_HOME=%CD%\.stable-wm
+python adapters/python/real_lewm_experiment.py
+```
+
+## Run · fixture (CI)
 
 ```bash
 node scripts/run_empirical_pipeline.mjs
 node scripts/run_empirical_pipeline.mjs --assert
 ```
 
-Outputs: `data/empirical_report.json` · `data/empirical_report.md`
-
 ## External peers
 
 - Yann LeCun talk: https://youtu.be/72Xj8k5WQX4?si=bNdamMch__a-Vmnc
-- LeWorldModel paper: https://arxiv.org/abs/2603.19312
-- LeWorldModel code: https://github.com/lucas-maes/le-wm
-- V-JEPA 2 (phase 2): https://github.com/facebookresearch/vjepa2
-- HeMAC (optional multi-agent env): https://github.com/uoe-agents/HeMAC
+- LeWorldModel: https://arxiv.org/abs/2603.19312 · https://github.com/lucas-maes/le-wm
+- HF weights: https://huggingface.co/quentinll/lewm-pusht
 
-## Invitation posture (AMI)
+## Invitation posture (AMI / LeCun program)
 
-This suite is designed so the invitation is:
-
-> We have implemented a reproducible experiment using your published research and public code interfaces. Here are the results. Would you like to examine or extend it with us?
-
-— not “please try our idea from scratch.”
+> We implemented a reproducible experiment using your published research and public checkpoints. Here are the results. Would you like to examine or extend it with us?
 
 → ∞^∞

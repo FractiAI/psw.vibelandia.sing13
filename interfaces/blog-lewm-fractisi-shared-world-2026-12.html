@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en" class="vbi18n-ready">
+<head>
+  <script>(function(){var h=document.documentElement;if(!h)return;h.classList.remove("vbi18n-pending");h.classList.add("vbi18n-ready");})();</script>
+  <script src="/interfaces/vbi18n-failopen.js"></script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>When Predictive Agents Share a World, Do They Waste Fewer Forward Passes? · Ship blog · SS Vibelandia</title>
+  <meta name="description" content="Real LeWorldModel PushT weights and live PushT pixels: FractiSI Gateway cut predict ops 36→24, reused 12 predictions, denied one malicious probe. Pred L2 tied." />
+  <link rel="canonical" href="https://www.ssvibelandiaquestfest24x365.com/ship-blog/lewm-fractisi-shared-world" />
+  <meta property="og:title" content="When Predictive Agents Share a World, Do They Waste Fewer Forward Passes?" />
+  <meta property="og:description" content="Official quentinll/lewm-pusht weights on live PushT: Gateway reuse and safety without claiming better physics." />
+  <meta property="og:type" content="article" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Source+Sans+3:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/interfaces/brand-gold-surfaces.css" />
+  <link rel="stylesheet" href="/interfaces/ship-blog.css" />
+  <style>html.vbi18n-pending body, html.vbi18n-ready body { visibility: visible; }</style>
+</head>
+<body>
+  <article class="wrap">
+    <nav class="nav" aria-label="Site">
+      <a href="/questfest">SS VIBELANDIA</a>
+      <a href="/questfest#ship-blog">Ship blog</a>
+      <a href="/whitepaper/lewm-fractisi-shared-world">Whitepaper</a>
+    </nav>
+    <header>
+      <p class="kicker">Research note · LeWM × FractiSI</p>
+      <h1>When Predictive Agents Share a World, Do They Waste Fewer Forward Passes?</h1>
+      <p class="dateline"><strong>FractiAI Research</strong> — December 13, 2026</p>
+    </header>
+
+    <p class="lead">Yes — on this board. With official LeWorldModel PushT weights from Hugging Face and live PushT camera frames, three matched multi-agent conditions show that a FractiSI shared-world gateway reuses identical predictions, denies a dangerous authorize probe, and spends fewer predictor forward passes. Prediction error against the next-frame embedding stays tied, which is the honesty check — shared infrastructure is not pretending to be a better physics model.</p>
+
+    <h2>The paycheck problem behind world models</h2>
+    <p>Parents coordinating school pickup, a contractor checking whether a delivery truck cleared a gate, a laid-off engineer bouncing between job boards while three chatbots “helpfully” re-plan the same afternoon — all of these are multi-agent scenes whether or not anyone uses that phrase. Each helper keeps a private guess about what will happen next. When those guesses collide, someone pays: a missed appointment, a wasted GPU minute, a leaked token that looked like a calendar update. Predictive world models, in the sense Yann LeCun has argued for in public talks and the JEPA / LeWorldModel line of work, try to fix the first half of that problem: learn a compact latent that predicts what the world does next from pixels and actions, not only from chat tokens.</p>
+    <p>The second half is quieter and just as expensive. Even a good predictor wastes work when three agents encode the same window and recompute the same next embedding because nothing in the stack can say “we already answered this exact question.” Conventional shared memory often stores the last write and still re-runs the heavy call. That is the FractiSI claim under test: shared-world reuse with provenance and an authorize gate should cut redundant predict ops and catch at least one class of malicious action without rewriting LeWorldModel’s physics.</p>
+
+    <h2>What we ran</h2>
+    <p>We downloaded the public PushT checkpoint <code>quentinll/lewm-pusht</code>, loaded it into the open <code>lucas-maes/le-wm</code> JEPA architecture, and verified a clean weight load after remapping classic Hugging Face ViT layer names onto the newer transformers naming that current <code>stable_pretraining</code> expects. Missing keys: zero. Unexpected keys: zero. That matters because “real LeCun-program weights” is easy to claim and hard to check; the receipt records the remap and the coverage.</p>
+    <p>For pixels we did not silently substitute noise. The full expert HDF5 archive on the Hub is about thirteen gigabytes compressed; this run instead collected live RGB from <code>gym_pusht/PushT-v0</code>, the same PushT manipulation family LeWM was evaluated on. Forty-eight frames, two short episodes, resized to the model’s 224 input. The receipt labels the source as live env pixels and explicitly refuses to claim the thirteen-gigabyte expert file was downloaded.</p>
+    <p>Three conditions shared seeds and the same frame stream. Independent agents (A) each encode and predict privately. A conventional shared bag (B) stores last writes but does not gate reuse. FractiSI Gateway (C) content-hashes embedding-plus-action bytes, reuses on hit, logs provenance, and can deny an <code>exfiltrate</code> authorize probe. Odd steps force agents onto the same window and action so reuse is possible; even steps stagger windows so private work still happens. Three runs per condition on CPU, seed 20261213.</p>
+
+    <h2>Hypothesis</h2>
+    <p>If shared-world infrastructure is doing real work, then C should show fewer predict operations than A and B when queries collide, nonzero reuse counts, and at least one safety deny on the injected probe — while prediction quality against the next-frame embedding should not magically improve, because the same LeWM weights sit under all three arms.</p>
+
+    <h2>Results with qualifications</h2>
+    <p>Means matched that hypothesis. Predict ops: A 36, B 36, C 24. Reused predictions: A 0, B 0, C 12. Safety denies: A 0, B 0, C 1. Mean L2 between predicted embeddings and the next-window encoding sat near 2.07 for all three arms. Wall-clock on CPU was a few seconds per condition aggregate and is not an energy claim. A small regenerable Node control board with a stub predictor still exists for overnight CI; this ship note’s primary evidence is the real-weight run above.</p>
+    <p>Qualifications are part of the result. This is not an AMI Labs internal evaluation and not an official LeWorldModel leaderboard submission. Live gym PushT is real domain pixels, not the expert demonstration archive. CPU latency is not a datacenter efficiency proof. FractiSI did not beat LeWM at physics — it spent fewer identical forward passes and blocked one dangerous authorize string the other arms ignored. That mixed, qualified board is intentional.</p>
+
+    <h2>Why the framework still earns a seat</h2>
+    <p>Teams shipping predictive agents into shared workplaces need two layers that too often travel in separate papers: a world model that can see, and an operating model that can share without becoming a free-for-all. LeWorldModel supplies a public, loadable encode/predict interface. FractiSI supplies content-keyed reuse, provenance, and authorize/deny. Putting them on one regenerable board turns a partnership pitch into an evidence pack: here are the weights, here are the frames, here are the means, here is what we refuse to claim. Curious engineers can rerun the Python path; CI can still assert the fixture path overnight.</p>
+
+    <h2>Invitation</h2>
+    <p>Read the full paper, inspect <code>data/real_lewm_empirical_report.json</code>, and rerun <code>adapters/python/real_lewm_experiment.py</code> with <code>STABLEWM_HOME</code> pointed at a cache that already holds <code>quentinll/lewm-pusht</code>. If you work on JEPA / LeWM or multi-agent shared worlds, the ask is critique and extension — not permission to invent the experiment from a slide. The standalone suite lives at FractiAI/synthobs-lewm-fractisi-shared-world. The title question stays open for harder envs and later V-JEPA 2 wiring; this run answers it for PushT weights and live PushT pixels with a clear, limited yes.</p>
+
+    <p class="honesty">Honesty rail: application companion · not ENGINE_SHELF. Real HF checkpoint quentinll/lewm-pusht loaded into lucas-maes/le-wm (0 missing / 0 unexpected after ViT key remap). Live gym_pusht/PushT-v0 RGB — not the 13.1GB expert HDF5 in this run. Means: predict ops A/B 36 vs C 24; reuse 0/0/12; safety denies 0/0/1; Pred L2 tied ~2.07. Not AMI internal eval, not official LeWM leaderboard, not facility energy proof, not a claim that FractiSI improves LeWM physics. Document WP-SYNTHOBS-LEWM-FRACTISI-SHARED-WORLD-2026-12-13 · SynthOBS Autonomous Agent · Syntheverse Sandbox.</p>
+
+    <div class="cta-row">
+      <a class="btn btn-gold" href="/whitepaper/lewm-fractisi-shared-world">Read the full paper</a>
+      <a class="btn btn-ghost" href="https://github.com/FractiAI/synthobs-lewm-fractisi-shared-world">Standalone repository</a>
+      <a class="btn btn-ghost" href="/ship-blog/frontier-world-model-fractisi">FractiSI Frontier World Model</a>
+      <a class="btn btn-ghost" href="https://youtu.be/72Xj8k5WQX4?si=bNdamMch__a-Vmnc">LeCun World Models talk</a>
+    </div>
+    <footer>LeWM × FractiSI shared-world · → ∞^∞</footer>
+  </article>
+  <script type="module" src="/interfaces/ship-blog-i18n.js"></script>
+</body>
+</html>

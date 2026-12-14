@@ -1,0 +1,13 @@
+# Real LeWM × FractiSI Phase-1 experiment (CPU-capable)
+torch>=2.2
+numpy>=1.26
+einops>=0.7
+transformers>=4.40
+huggingface_hub>=0.23
+stable-pretraining>=0.1
+gymnasium>=1.0
+gym-pusht>=0.1.5
+pymunk>=6.4
+pygame>=2.5
+opencv-python>=4.8
+h5py>=3.10

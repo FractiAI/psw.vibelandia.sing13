@@ -101,7 +101,7 @@ async function main() {
   const label = `<span class="host-dispatch__news-label" id="host-news-label">${payload.newsLabel}</span>`;
   const body = `\n          ${label}\n          <span id="host-news-body">${payload.htmlBody}</span>\n        `;
   const reNews =
-    /<p class="host-dispatch__news"[^>]*>[\s\S]*?<\/p>\n        <p class="host-dispatch__sign">/;
+    /<p class="host-dispatch__news"[^>]*>[\s\S]*?<\/p>\r?\n\s*<p class="host-dispatch__sign">/;
   if (!reNews.test(html)) {
     throw new Error('host-dispatch__news block not found');
   }

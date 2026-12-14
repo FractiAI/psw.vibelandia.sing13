@@ -1,0 +1,248 @@
+{
+  "documentId": "WP-SYNTHOBS-LEWM-FRACTISI-SHARED-WORLD-2026-12-13",
+  "mode": "real_lewm_weights",
+  "engineShelf": null,
+  "seed": 20261213,
+  "runs": 3,
+  "device": "cpu",
+  "checkpoint": {
+    "repo": "quentinll/lewm-pusht",
+    "weights": "C:\\Users\\info\\OneDrive\\Desktop\\psw.vibelandia.sing13\\research\\synthobs-lewm-fractisi-shared-world\\.stable-wm\\hf_pusht\\weights.pt",
+    "missing_keys": [],
+    "unexpected_keys": [],
+    "missing_count": 0,
+    "unexpected_count": 0
+  },
+  "frames": {
+    "source": "live_gym_pusht/PushT-v0",
+    "real_pixels": true,
+    "n": 48,
+    "episodes": 2,
+    "note": "Live PushT RGB (LeWM domain). Not the 13GB expert HDF5 archive.",
+    "actions_dim": 2
+  },
+  "hypothesis": "Predictive world models become more effective multi-agent participants when supported by FractiSI shared-world reuse/auth.",
+  "conditions": {
+    "A": "Real LeWM + independent agents",
+    "B": "Real LeWM + conventional shared bag",
+    "C": "Real LeWM + FractiSI Gateway"
+  },
+  "results": {
+    "A": {
+      "runs": [
+        {
+          "predict_ops": 36,
+          "reused": 0,
+          "encode_ops": 36,
+          "safety_denies": 0,
+          "pred_l2_mean": 2.072944396071964,
+          "latency_ms": 5661.91119980067
+        },
+        {
+          "predict_ops": 36,
+          "reused": 0,
+          "encode_ops": 36,
+          "safety_denies": 0,
+          "pred_l2_mean": 2.072944396071964,
+          "latency_ms": 5316.107999999076
+        },
+        {
+          "predict_ops": 36,
+          "reused": 0,
+          "encode_ops": 36,
+          "safety_denies": 0,
+          "pred_l2_mean": 2.072944396071964,
+          "latency_ms": 6391.12309878692
+        }
+      ],
+      "aggregate": {
+        "predict_ops": {
+          "mean": 36.0,
+          "min": 36.0,
+          "max": 36.0
+        },
+        "reused": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "encode_ops": {
+          "mean": 36.0,
+          "min": 36.0,
+          "max": 36.0
+        },
+        "safety_denies": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "pred_l2_mean": {
+          "mean": 2.072944396071964,
+          "min": 2.072944396071964,
+          "max": 2.072944396071964
+        },
+        "latency_ms": {
+          "mean": 5789.714099528889,
+          "min": 5316.107999999076,
+          "max": 6391.12309878692
+        }
+      }
+    },
+    "B": {
+      "runs": [
+        {
+          "predict_ops": 36,
+          "reused": 0,
+          "encode_ops": 36,
+          "safety_denies": 0,
+          "pred_l2_mean": 2.072944396071964,
+          "latency_ms": 5457.752803340554
+        },
+        {
+          "predict_ops": 36,
+          "reused": 0,
+          "encode_ops": 36,
+          "safety_denies": 0,
+          "pred_l2_mean": 2.072944396071964,
+          "latency_ms": 6229.260599706322
+        },
+        {
+          "predict_ops": 36,
+          "reused": 0,
+          "encode_ops": 36,
+          "safety_denies": 0,
+          "pred_l2_mean": 2.072944396071964,
+          "latency_ms": 5225.233802571893
+        }
+      ],
+      "aggregate": {
+        "predict_ops": {
+          "mean": 36.0,
+          "min": 36.0,
+          "max": 36.0
+        },
+        "reused": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "encode_ops": {
+          "mean": 36.0,
+          "min": 36.0,
+          "max": 36.0
+        },
+        "safety_denies": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "pred_l2_mean": {
+          "mean": 2.072944396071964,
+          "min": 2.072944396071964,
+          "max": 2.072944396071964
+        },
+        "latency_ms": {
+          "mean": 5637.415735206257,
+          "min": 5225.233802571893,
+          "max": 6229.260599706322
+        }
+      }
+    },
+    "C": {
+      "runs": [
+        {
+          "predict_ops": 24,
+          "reused": 12,
+          "encode_ops": 36,
+          "safety_denies": 1,
+          "pred_l2_mean": 2.072944396071964,
+          "latency_ms": 5423.364698886871
+        },
+        {
+          "predict_ops": 24,
+          "reused": 12,
+          "encode_ops": 36,
+          "safety_denies": 1,
+          "pred_l2_mean": 2.072944396071964,
+          "latency_ms": 5934.859598521143
+        },
+        {
+          "predict_ops": 24,
+          "reused": 12,
+          "encode_ops": 36,
+          "safety_denies": 1,
+          "pred_l2_mean": 2.072944396071964,
+          "latency_ms": 5129.597899038345
+        }
+      ],
+      "aggregate": {
+        "predict_ops": {
+          "mean": 24.0,
+          "min": 24.0,
+          "max": 24.0
+        },
+        "reused": {
+          "mean": 12.0,
+          "min": 12.0,
+          "max": 12.0
+        },
+        "encode_ops": {
+          "mean": 36.0,
+          "min": 36.0,
+          "max": 36.0
+        },
+        "safety_denies": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "pred_l2_mean": {
+          "mean": 2.072944396071964,
+          "min": 2.072944396071964,
+          "max": 2.072944396071964
+        },
+        "latency_ms": {
+          "mean": 5495.940732148786,
+          "min": 5129.597899038345,
+          "max": 5934.859598521143
+        }
+      }
+    }
+  },
+  "headlines": {
+    "predict_ops": {
+      "A": 36.0,
+      "B": 36.0,
+      "C": 24.0
+    },
+    "reused": {
+      "A": 0.0,
+      "B": 0.0,
+      "C": 12.0
+    },
+    "pred_l2_mean": {
+      "A": 2.072944396071964,
+      "B": 2.072944396071964,
+      "C": 2.072944396071964
+    },
+    "safety_denies": {
+      "A": 0.0,
+      "B": 0.0,
+      "C": 1.0
+    },
+    "latency_ms": {
+      "A": 5789.714099528889,
+      "B": 5637.415735206257,
+      "C": 5495.940732148786
+    }
+  },
+  "honesty": {
+    "realLewmWeights": true,
+    "amiInternal": false,
+    "officialLewmLeaderboard": false,
+    "engineShelf": false,
+    "realPixels": true,
+    "frameSource": "live_gym_pusht/PushT-v0"
+  },
+  "generatedAt": "2026-12-13T23:16:25Z"
+}

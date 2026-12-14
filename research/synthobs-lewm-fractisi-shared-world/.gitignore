@@ -1,0 +1,10 @@
+.stable-wm/
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.pt
+*.ckpt
+*.h5
+*.h5.zst
+.DS_Store

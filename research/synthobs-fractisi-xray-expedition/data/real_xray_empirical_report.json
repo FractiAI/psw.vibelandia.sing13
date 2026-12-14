@@ -1,0 +1,90 @@
+{
+  "schema": "fractisi-xray-real-board/v1",
+  "documentId": "WP-SYNTHOBS-FRACTISI-XRAY-EXPEDITION-2026-12-13",
+  "seed": 20261214,
+  "modelId": "openai-community/gpt2",
+  "device": "cpu",
+  "nLayers": 12,
+  "nHeads": 12,
+  "nTrain": 24,
+  "nHold": 24,
+  "seqLen": 6,
+  "topK": 5,
+  "elapsedSec": 16.52,
+  "trainAccuracy": 0.9583333333333334,
+  "holdAccuracy": 0.9583333333333334,
+  "P1": {
+    "spearmanFlat": 0.9628,
+    "spearmanGateway": 0.9628,
+    "spearmanRandom": 0.071,
+    "flatTopOverlap": 1.0,
+    "gatewayTopOverlap": 1.0,
+    "trueTop": [
+      "L5H5",
+      "L7H10",
+      "L5H1",
+      "L6H9",
+      "L10H7"
+    ],
+    "flatTop": [
+      "L5H5",
+      "L7H10",
+      "L5H1",
+      "L6H9",
+      "L10H7"
+    ],
+    "gatewayTop": [
+      "L5H5",
+      "L7H10",
+      "L5H1",
+      "L6H9",
+      "L10H7"
+    ],
+    "structureVisible": true,
+    "pass": true,
+    "kill": "Gateway Spearman < 0.5 vs holdout, or not >> random, or top-k miss, or worse than flat"
+  },
+  "P2": {
+    "topHead": "L5H5",
+    "bottomHead": "L4H11",
+    "meanDeltaTop": 12.4241,
+    "meanDeltaBottom": 2.7153,
+    "sealedPredictTopLargerAbsDelta": true,
+    "absDeltaTop": 12.4241,
+    "absDeltaBottom": 2.7153,
+    "pass": true,
+    "kill": "|\u0394| ablating forecast top head \u2264 |\u0394| ablating bottom head"
+  },
+  "P3": {
+    "contested": [
+      "L5H5",
+      "L7H10"
+    ],
+    "predictedWinner": "L5H5",
+    "measuredWinner": "L5H5",
+    "meanDeltaA": 12.4241,
+    "meanDeltaB": 0.3365,
+    "absDeltaA": 12.4241,
+    "absDeltaB": 0.3365,
+    "pass": true,
+    "kill": "Contested |\u0394| winner \u2260 sealed attention-rank prediction"
+  },
+  "D0": {
+    "calibration": "induction next-token on real GPT-2",
+    "holdAccuracy": 0.9583,
+    "meanBaseExpectLogit": -56.3022,
+    "note": "D0 seals |\u0394logit| magnitude class for top induction head; verified in P2"
+  },
+  "nests": {
+    "train:len6:rep": {
+      "nPrompts": 24,
+      "family": "train:len6:rep"
+    }
+  },
+  "honesty": [
+    "Real HF GPT-2 weights; programmatic induction templates (train vs holdout token regimes).",
+    "Gateway arm = nested pattern-family world + rhyme-weighted forecast \u2014 not full product Gateway binary.",
+    "Ablation zeros the head's c_proj input slice (OV pathway) and restores weights after each forward.",
+    "Not ENGINE_SHELF; not closed-model MRI; not TransformerLens suite parity."
+  ]
+}

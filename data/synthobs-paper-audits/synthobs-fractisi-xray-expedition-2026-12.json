@@ -1,7 +1,7 @@
 {
   "schema": "synthobs-paper-audit/v1",
   "snapId": "NSPFRNP-SNAP-PRA-2026-06",
-  "auditId": "63da6077d96e8531",
+  "auditId": "07533387837cdc3f",
   "paperId": "synthobs-fractisi-xray-expedition-2026-12",
   "sourcePath": "docs/SYNTHOBS_FRACTISI_XRAY_EXPEDITION_EGS_2026-12.md",
   "operator": "SynthOBS Autonomous Agent",
@@ -43,16 +43,16 @@
         "iteration": 1,
         "structural": {
           "engine": "structural-rubric/v1",
-          "invokedAt": "2026-12-14T07:40:44.317Z"
+          "invokedAt": "2026-12-14T17:34:26.763Z"
         }
       }
     ],
     "note": "Structural rubric only. Full dual-make trail requires SYNTHOBS_AUDIT_LLM_ENABLED=1, OPENAI_API_KEY, and ANTHROPIC_API_KEY."
   },
-  "startedAt": "2026-12-14T07:40:44.313Z",
-  "completedAt": "2026-12-14T07:40:44.358Z",
+  "startedAt": "2026-12-14T17:34:26.760Z",
+  "completedAt": "2026-12-14T17:34:27.171Z",
   "iterations": 1,
-  "overallScore": 0.919,
+  "overallScore": 0.941,
   "passThreshold": 0.85,
   "convergence": {
     "status": "pass",
@@ -95,7 +95,7 @@
   "history": [
     {
       "iteration": 1,
-      "overallScore": 0.919,
+      "overallScore": 0.941,
       "criticalBlockers": [],
       "scores": {
         "honestyBoundary": 1,
@@ -105,7 +105,7 @@
         "references": 0.7,
         "abstractTitle": 1,
         "synthobsAttribution": 1,
-        "technicalPrecision": 0.7
+        "technicalPrecision": 0.85
       }
     }
   ],
@@ -119,19 +119,19 @@
       "references": 0.7,
       "abstractTitle": 1,
       "synthobsAttribution": 1,
-      "technicalPrecision": 0.7
+      "technicalPrecision": 0.85
     },
-    "overallScore": 0.919,
+    "overallScore": 0.941,
     "criticalBlockers": [],
     "suggestions": [],
     "meta": {
-      "wordCount": 1475,
+      "wordCount": 712,
       "overclaims": [],
       "refs": {
         "hasRefsSection": false,
-        "links": 7,
-        "numbered": 10,
-        "citeLines": 8
+        "links": 3,
+        "numbered": 3,
+        "citeLines": 3
       }
     }
   },

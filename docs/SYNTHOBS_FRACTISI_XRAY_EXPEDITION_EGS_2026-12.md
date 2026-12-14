@@ -1,6 +1,6 @@
-# Can FractiSI X-Ray How AI Models Work? · The FractiSI X-Ray Expedition
+# Anthropic CEO Amodei Says We Don't Know What's Going On Inside AI Models — Is That Really the Case, or Is He Unaware of Frontier Abilities Demonstrated in FractiSI Frontier World Model Gateway?
 
-**Short answer: Yes — on a real GPT-2 board for sealed held-out head ranking and intervention |Δlogit| magnitude (P1–P3 / D0).** Application companion · **not ENGINE_SHELF**. Suite: `research/synthobs-fractisi-xray-expedition/`.
+**Short answer: No — not as a blanket.** Amodei’s public gap is real for much of the industry, but it is not the whole story: FractiSI Frontier World Model Gateway has demonstrated sealed predictive visibility into real GPT-2 internals (held-out head ranking + intervention |Δlogit|, P1–P3 / D0) that a pure “we don’t know what’s going on” shrug misses. Application companion · **not ENGINE_SHELF**. Suite: `research/synthobs-fractisi-xray-expedition/`.
 
 | Field | Value |
 |-------|--------|
@@ -16,7 +16,7 @@
 
 | Tier | Claim | Do not claim |
 |------|-------|--------------|
-| Trigger | Public Amodei / CBS framing ([YouTube](https://youtu.be/S3NO9K2mSmU?si=XoABH79EpAdFm--k)) | Anthropic endorsement |
+| Trigger | Public Amodei / CBS framing ([YouTube](https://youtu.be/S3NO9K2mSmU?si=XoABH79EpAdFm--k)); title asks whether that blanket still holds given FractiSI Gateway demos | Anthropic endorsement; claim about Amodei’s personal reading list |
 | Measured board | Official HF `openai-community/gpt2` weights; sealed forecasts; OV-path head ablation | Closed frontier model MRI |
 | P1–P3 | Held-out induction-head ranking Spearman **0.963** vs random **0.071**; top-5 overlap **1.0**; sealed \|Δ\| forecasts pass | That Gateway nested world *beats* flat on this single-family board (they **tied**) |
 | Ablation | Zero head slice into `c_proj` (OV); restores weights | TransformerLens / NNsight feature-parity |

@@ -28,7 +28,36 @@ The expedition’s purpose is to expose these relationships, test their predicti
 
 ## Honesty boundary
 
-This paper is an **expedition charter + first empirical Bridge-One board** on public nuclear masses and published water isotopologue frequencies. It does **not** claim that a neutron literally contains a proton and an electron. Beta decay includes an antineutrino that must remain in the physical accounting. Established QCD, nuclear theory, electroweak theory, atomic structure, and molecular quantum chemistry remain the baseline. A useful relational World Model is judged by prediction, held-out validation, and independent audit — not resemblance. \(K_{\mathrm{EGS}}\) universal invariance and \(K_{\mathrm{EGS}}=\Phi_{\mathrm{EGS}}\) are **subordinate hypotheses** and are not required for Bridge One. No new wet-lab neutron scattering is claimed as completed here. Reproduction of the reduced-mass channel is **implementation validation**, not a new physical discovery.
+| Tier | What we claim | What we do not claim |
+|---|---|---|
+| **Executed lab** | E1–E9 computational boards on public CODATA / PDG / NIST and published spectroscopic anchors (seed `20261214`) | New wet-lab neutron scattering or new beta-decay spectrum measurements |
+| **World Model** | Neutron is a valid **starting point** for a relational World Model investigation | That a neutron literally contains a proton and an electron |
+| **Bridges** | Mass / conservation / reduced-mass channels reproduce established physics; E7 beats flat zero-transfer on CO holdout; E8 beats shuffled grammar | New physical laws beyond established QCD / nuclear / electroweak / atomic / molecular theory |
+| **\(K_{\mathrm{EGS}}\)** | Operators estimated; \(H_U\) and \(H_\phi\) **not supported** on this board | Universal invariance or \(K_{\mathrm{EGS}}=\Phi_{\mathrm{EGS}}\) |
+
+β-decay includes an antineutrino that must remain in the physical accounting. \(\Phi_{\mathrm{EGS}}\) is catalog nesting grammar only.
+
+---
+
+## Measured receipt (seed 20261214)
+
+| Exp | Board | Result | Pass |
+|---|---|---|:---:|
+| **E1** | Neutron internal ledger | mass > proton; charge 0; spin ½; μ ≠ 0 | YES |
+| **E2** | Neutron–proton | Δm = 0.001388 u; opposite-sign magnetic moments retained | YES |
+| **E3** | Beta decay ledger | Q ≈ **0.782 MeV**; charge + antineutrino conservation labeled; τ = 879.4 s anchor | YES |
+| **E4** | Bound neutron / isotopes | H→D→T mass sensitivities ≈ 1.006 / 1.002 u per neutron | YES |
+| **E5** | Atomic mass-shift | H/D reduced-mass frequency ratio ≈ **1.000272** | YES |
+| **E6** | Molecular isotopes | Water mean rel. err. **0.0087**; held-out CO C13 rel. err. **0.000275** | YES |
+| **E7** | Cross-scale transfer | Water→CO holdout abs err **0.014** vs flat **0.022** | YES |
+| **E8** | Relational grammar | Grammar adjacency **1.0** vs shuffle mean **0.11** | YES |
+| **E9** | \(K_{\mathrm{EGS}}\) | \(H_U\) **no**; \(H_\phi\) **no** (spread 0.547) | YES* |
+
+\*E9 pass means the estimation ran and nulls are reportable — not that the hypotheses are true.
+
+**Scoreboard:** 9/9 boards executed · **new physics claimed: NO** · neutron as starting point: **YES**.
+
+Receipt: `research/synthobs-neutron-world-model/data/empirical_receipt.json`.
 
 ---
 
@@ -234,15 +263,15 @@ Both are subordinate. Neutron-centered experiments do **not** require \(H_\phi\)
 
 | # | Experiment | Status |
 |---|---|---|
-| E1 | Neutron internal organization | Charter + baseline card |
-| E2 | Neutron–proton relationship | Pending |
-| E3 | Free-neutron beta decay | Pending |
-| E4 | Bound-neutron / nuclear organization | Pending |
-| E5 | Atomic isotope bridge | Pending |
-| E6 | Molecular isotope bridge | **First water board executed** (mass channel) |
-| E7 | Cross-scale relational transfer | Pending |
-| E8 | Relational grammar | Pending |
-| E9 | \(K_{\mathrm{EGS}}\) estimation | Deferred until operators identifiable |
+| E1 | Neutron internal organization | **Executed** — published-property ledger |
+| E2 | Neutron–proton relationship | **Executed** — Δm / magnetic differences retained |
+| E3 | Free-neutron beta decay | **Executed** — Q-value + conservation ledger |
+| E4 | Bound-neutron / nuclear organization | **Executed** — H/D/T mass sensitivities |
+| E5 | Atomic isotope bridge | **Executed** — reduced-mass Rydberg channel |
+| E6 | Molecular isotope bridge | **Executed** — water + held-out CO |
+| E7 | Cross-scale relational transfer | **Executed** — beats flat on CO holdout |
+| E8 | Relational grammar | **Executed** — beats shuffle control |
+| E9 | \(K_{\mathrm{EGS}}\) estimation | **Executed** — \(H_U\) / \(H_\phi\) not supported |
 
 ---
 

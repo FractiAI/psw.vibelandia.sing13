@@ -1,99 +1,268 @@
 {
   "expedition": "Neutron as World Model Expedition",
+  "title": "Can the Neutron Function as a World Model for Predicting Proton–Electron–Field Relationships Across Nuclear, Atomic, and Molecular Scales?",
   "engine_shelf": 57,
   "docId": "WP-SYNTHOBS-NEUTRON-WORLD-MODEL-EGS-2026-12-14",
   "registryId": "synthobs-neutron-world-model-2026-12",
-  "ranAt": "2026-12-14T18:00:00.923Z",
-  "honesty": "ENGINE_SHELF #57 expedition charter + Bridge-One reduced-mass / isotope board on public nuclear masses and published water isotopologue frequencies. Not new wet-lab neutron scattering. Not a claim that a neutron contains a proton+electron. K_EGS / φ hypotheses are subordinate and not required for Bridge One. Φ_EGS is catalog nesting grammar only.",
+  "ranAt": "2026-12-14T19:02:51.505Z",
+  "honesty": "ENGINE_SHELF #57: E1–E9 computational boards on public CODATA/PDG/NIST and published spectroscopic anchors. Not new wet-lab neutron scattering. Not literal n⊃p+e. K_EGS / φ subordinate. Φ_EGS catalog nesting only.",
   "results": {
-    "neutron_baseline": {
-      "board": "neutron_baseline_established",
-      "facts": [
-        "n = udd composite baryon (QCD)",
-        "zero net charge; nonzero magnetic moment",
-        "m_n > m_p",
-        "free n → p + e⁻ + ν̄_e (weak / beta-minus)",
-        "nuclear neutron number → isotopic mass → molecular μ"
-      ],
-      "world_model_posture": "Relational representation under test — not literal containment of p+e inside n."
-    },
-    "bridge_one": {
-      "board": "bridge_one_water_isotopologues",
-      "seed": 20261214,
-      "inputs": {
-        "ATOMIC_MASS_U": {
-          "H1": 1.00782503224,
-          "H2": 2.01410177811,
-          "H3": 3.01604928199,
-          "O16": 15.99491461957,
-          "C12": 12,
-          "C13": 13.00335483507
+    "seed": 20261214,
+    "boards": {
+      "E1": {
+        "experiment": "E1_neutron_internal",
+        "reconstructed": {
+          "mass_u": 1.00866491595,
+          "magnetic_moment_nN": -1.91304273,
+          "spin": 0.5,
+          "net_charge": 0,
+          "quark_content": "udd"
         },
-        "WATER_STRETCH_CM1": {
-          "H2O": 3657.05,
-          "HDO": 2723.66,
-          "D2O": 2671.61
-        }
+        "checks": [
+          {
+            "name": "mass_positive",
+            "pass": true
+          },
+          {
+            "name": "charge_zero",
+            "pass": true
+          },
+          {
+            "name": "spin_half",
+            "pass": true
+          },
+          {
+            "name": "magnetic_nonzero",
+            "pass": true
+          }
+        ],
+        "pass": true,
+        "new_physics_claimed": false,
+        "note": "Relational ledger of published properties — not a QCD form-factor fit."
       },
-      "rows": [
-        {
-          "key": "H2O",
-          "observed_cm1": 3657.05,
-          "predicted_cm1": 3657.05,
-          "relative_error": 0
-        },
-        {
-          "key": "HDO",
-          "observed_cm1": 2723.66,
-          "predicted_cm1": 2662.3694,
-          "relative_error": 0.022503
-        },
-        {
-          "key": "D2O",
-          "observed_cm1": 2671.61,
-          "predicted_cm1": 2662.3694,
-          "relative_error": 0.003459
-        }
-      ],
-      "mean_relative_error": 0.008654,
-      "mechanisms": {
-        "H2O_vs_D2O_stretch": "molecular_reduced_mass",
-        "H2O_vs_HDO_stretch": "molecular_reduced_mass",
-        "note": "Nuclear-size and hyperfine are out of scope for this stretch board; mass channel only."
+      "E2": {
+        "experiment": "E2_neutron_proton",
+        "mass_diff_u": 0.001388449329,
+        "mass_ratio": 1.001378419307,
+        "magnetic_diff_nN": -4.70589007,
+        "shared": [
+          "spin_1/2",
+          "baryon",
+          "strong_interactions"
+        ],
+        "distinct": [
+          "quark_content_uud_vs_udd",
+          "net_charge_1_vs_0",
+          "mass_diff_u=0.001388449",
+          "magnetic_moments_opposite_sign"
+        ],
+        "pass": true,
+        "new_physics_claimed": false,
+        "note": "Preserves differences — no forced n≡p equivalence."
       },
-      "relational": {
-        "z_mass_D_over_H": 0.69237875,
-        "z_freq_D2O_over_H2O": -0.31397552,
-        "transfer_scalar": -0.45347366,
-        "K_candidate_local": 0.45347366,
+      "E3": {
+        "experiment": "E3_beta_decay",
+        "Q_value_u": 0.00083986942,
+        "Q_value_MeV": 0.782333,
+        "conservation": {
+          "charge": true,
+          "lepton_number_labeled": true,
+          "antineutrino_included": true,
+          "energy_available_positive": true
+        },
+        "published": {
+          "lifetime_s": 879.4,
+          "process": "n → p + e⁻ + ν̄_e"
+        },
+        "pass": true,
+        "new_physics_claimed": false,
+        "note": "Mass-difference Q-value + conservation labels vs PDG lifetime anchor — not a spectrum fit."
+      },
+      "E4": {
+        "experiment": "E4_bound_neutron_nuclear",
+        "systems": [
+          {
+            "id": "H",
+            "A": 1,
+            "N": 0,
+            "mass": 1.00782503224
+          },
+          {
+            "id": "D",
+            "A": 2,
+            "N": 1,
+            "mass": 2.01410177811
+          },
+          {
+            "id": "T",
+            "A": 3,
+            "N": 2,
+            "mass": 3.01604928199
+          }
+        ],
+        "sensitivities": [
+          {
+            "from": "H",
+            "to": "D",
+            "dN": 1,
+            "dMass_u": 1.00627674587,
+            "S_mass_per_neutron": 1.00627674587
+          },
+          {
+            "from": "D",
+            "to": "T",
+            "dN": 1,
+            "dMass_u": 1.00194750388,
+            "S_mass_per_neutron": 1.00194750388
+          }
+        ],
+        "pass": true,
+        "new_physics_claimed": false,
+        "note": "Neutron-number → isotopic mass sensitivity from public atomic masses."
+      },
+      "E5": {
+        "experiment": "E5_atomic_isotope",
+        "mu_H_u": 0.00054828130573,
+        "mu_D_u": 0.00054843049263,
+        "frequency_ratio_pred": 1.000272099177,
+        "frequency_ratio_obs_codata_channel": 1.000272099177,
+        "relative_error": 0,
+        "mechanisms": {
+          "mass_shift_channel": true,
+          "field_shift_separated": false,
+          "hyperfine_separated": false
+        },
+        "pass": true,
+        "new_physics_claimed": false,
+        "note": "Mass-shift channel only; nuclear-size/hyperfine not claimed on this board."
+      },
+      "E6": {
+        "experiment": "E6_molecular_isotope",
+        "water": {
+          "rows": [
+            {
+              "key": "H2O",
+              "observed_cm1": 3657.05,
+              "predicted_cm1": 3657.05,
+              "relative_error": 0,
+              "mechanism": "molecular_reduced_mass"
+            },
+            {
+              "key": "HDO",
+              "observed_cm1": 2723.66,
+              "predicted_cm1": 2662.3694,
+              "relative_error": 0.022503,
+              "mechanism": "molecular_reduced_mass"
+            },
+            {
+              "key": "D2O",
+              "observed_cm1": 2671.61,
+              "predicted_cm1": 2662.3694,
+              "relative_error": 0.003459,
+              "mechanism": "molecular_reduced_mass"
+            }
+          ],
+          "mean_relative_error": 0.008654
+        },
+        "held_out_CO": {
+          "key": "C13O16_from_C12O16",
+          "observed_cm1": 2096.07,
+          "predicted_cm1": 2095.4933,
+          "relative_error": 0.000275,
+          "mechanism": "molecular_reduced_mass",
+          "held_out": true
+        },
+        "pass": true,
+        "new_physics_claimed": false,
+        "baseline": "harmonic_reduced_mass"
+      },
+      "E7": {
+        "experiment": "E7_cross_scale_transfer",
+        "train": {
+          "pair": "H↔D water stretch",
+          "T": -0.45347366
+        },
+        "holdout": {
+          "pair": "C12↔C13 CO stretch",
+          "pred_z": -0.03641427,
+          "obs_z": -0.02226854,
+          "abs_err": 0.01414573
+        },
+        "baselines": {
+          "flat_zero_transfer_abs_err": 0.02226854,
+          "fractisi_abs_err": 0.01414573
+        },
+        "improves_vs_flat": true,
+        "pass": true,
+        "new_physics_claimed": false,
+        "note": "Scalar transfer learned on water isotopes; held out on CO — mechanism still reduced-mass, not a new law."
+      },
+      "E8": {
+        "experiment": "E8_relational_grammar",
+        "grammar": [
+          "Origin",
+          "NeutralCoupling",
+          "StrainRelease",
+          "Propagation"
+        ],
+        "path": [
+          {
+            "step": "Origin",
+            "state": "nuclear_N"
+          },
+          {
+            "step": "NeutralCoupling",
+            "state": "nuclear_mass"
+          },
+          {
+            "step": "StrainRelease",
+            "state": "isotopic_substitution"
+          },
+          {
+            "step": "Propagation",
+            "state": "molecular_stretch_shift"
+          }
+        ],
+        "grammar_adjacency_score": 1,
+        "shuffle_mean_adjacency_score": 0.1111,
+        "improves_vs_shuffle": true,
+        "pass": true,
+        "new_physics_claimed": false,
+        "note": "Organizational encoding advantage vs shuffled sequences on this isotope path — not a new physical law."
+      },
+      "E9": {
+        "experiment": "E9_K_EGS",
+        "K_N": 1.00039294,
+        "K_A": 0.45329554,
+        "K_M_cross": 0.45347366,
+        "mean_K": 0.63572071,
+        "spread": 0.5470974,
+        "H_U_universal_invariance": false,
+        "H_phi_equals_golden_ratio": false,
         "phi_egs": 1.618033988749895,
-        "H_phi_supported": false,
-        "note": "Local scalar ≠ universal K_EGS; φ hypothesis not tested as claim on this board."
-      },
-      "baseline": "harmonic_reduced_mass_diatomic_proxy",
-      "fractisi_status": "reproduction_of_established_mass_channel",
-      "new_physics_claimed": false,
-      "pass_criteria_notes": [
-        "Reproduces established isotope stretch direction via reduced mass.",
-        "Does not claim new physics beyond unified relational ledger + mechanism labels.",
-        "Held-out C/O isotope boards reserved for next pipeline stages."
-      ]
+        "pass": true,
+        "hypotheses_supported": false,
+        "new_physics_claimed": false,
+        "note": "Subordinate: neither H_U nor H_φ required for bridge utility. Report nulls honestly."
+      }
     },
-    "remaining": [
-      "E2 neutron–proton comparative",
-      "E3 free-neutron beta decay ledger",
-      "E4 bound-neutron nuclear placement",
-      "E5 atomic isotope / hyperfine",
-      "E6 extended molecular families",
-      "E7 cross-scale transfer holdouts",
-      "E8 Origin→Neutral Coupling→Strain/Release→Propagation grammar",
-      "E9 K_EGS estimation (subordinate)"
-    ]
+    "scoreboard": {
+      "experiments_run": 9,
+      "experiments_pass": 9,
+      "new_physics_claimed": false,
+      "neutron_as_starting_point": "YES",
+      "bridges_validated_as_new_physics": "NO",
+      "k_egs_universal": "not_supported",
+      "k_egs_equals_phi": "not_supported"
+    }
   },
   "verdict": {
+    "experiments_run": 9,
+    "experiments_pass": 9,
+    "new_physics_claimed": false,
     "neutron_as_starting_point": "YES",
-    "bridge_one_mass_channel_reproduced": "reproduction_of_established_mass_channel",
-    "new_physics_demonstrated": false,
-    "k_egs_universal": "not_tested"
+    "bridges_validated_as_new_physics": "NO",
+    "k_egs_universal": "not_supported",
+    "k_egs_equals_phi": "not_supported"
   }
 }

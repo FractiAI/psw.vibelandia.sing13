@@ -9,6 +9,7 @@ import {
   ENGINE_SHELF_SLOT,
   EXPEDITION,
   HONESTY,
+  STUDY_TITLE,
 } from '../src/constants.mjs';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
@@ -18,18 +19,14 @@ mkdirSync(dataDir, { recursive: true });
 const results = runAllBoards();
 const receipt = {
   expedition: EXPEDITION,
+  title: STUDY_TITLE,
   engine_shelf: ENGINE_SHELF_SLOT,
   docId: DOC_ID,
   registryId: REGISTRY_ID,
   ranAt: new Date().toISOString(),
   honesty: HONESTY,
   results,
-  verdict: {
-    neutron_as_starting_point: 'YES',
-    bridge_one_mass_channel_reproduced: results.bridge_one.fractisi_status,
-    new_physics_demonstrated: false,
-    k_egs_universal: 'not_tested',
-  },
+  verdict: results.scoreboard,
 };
 
 const out = join(dataDir, 'empirical_receipt.json');

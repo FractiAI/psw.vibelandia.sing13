@@ -1,7 +1,7 @@
 {
   "schema": "synthobs-paper-audit/v1",
   "snapId": "NSPFRNP-SNAP-PRA-2026-06",
-  "auditId": "33a2aa8b1c3aa243",
+  "auditId": "913523429705809c",
   "paperId": "synthobs-neutron-world-model-2026-12",
   "sourcePath": "docs/SYNTHOBS_NEUTRON_WORLD_MODEL_EGS_2026-12.md",
   "operator": "SynthOBS Autonomous Agent",
@@ -43,14 +43,14 @@
         "iteration": 1,
         "structural": {
           "engine": "structural-rubric/v1",
-          "invokedAt": "2026-12-14T18:01:30.110Z"
+          "invokedAt": "2026-12-14T19:04:16.921Z"
         }
       }
     ],
     "note": "Structural rubric only. Full dual-make trail requires SYNTHOBS_AUDIT_LLM_ENABLED=1, OPENAI_API_KEY, and ANTHROPIC_API_KEY."
   },
-  "startedAt": "2026-12-14T18:01:30.014Z",
-  "completedAt": "2026-12-14T18:01:31.120Z",
+  "startedAt": "2026-12-14T19:04:16.903Z",
+  "completedAt": "2026-12-14T19:04:16.972Z",
   "iterations": 1,
   "overallScore": 0.906,
   "passThreshold": 0.85,
@@ -127,7 +127,7 @@
       "Expand References with ≥3 citable sources or repo cross-links."
     ],
     "meta": {
-      "wordCount": 2258,
+      "wordCount": 2536,
       "overclaims": [],
       "refs": {
         "hasRefsSection": false,

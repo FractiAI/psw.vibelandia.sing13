@@ -49,6 +49,7 @@ describe('standalone-suite-manifest', () => {
       'synthobs-invisible-frontier-gates-ai',
       'synthobs-kinematic-set-recycling-truckee',
       'synthobs-lattice-vs-vibe-coding',
+      'synthobs-lewm-fractisi-shared-world',
       'synthobs-living-architect-protective-lattice',
       'synthobs-macro-protein-work-engine',
       'synthobs-magneto-harmonic-stellar-99-octave',

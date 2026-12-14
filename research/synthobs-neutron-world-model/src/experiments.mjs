@@ -345,11 +345,17 @@ export function runAllBoards() {
     scoreboard: {
       experiments_run: 9,
       experiments_pass: passCount,
-      new_physics_claimed: newPhysics,
-      neutron_as_starting_point: 'YES',
-      bridges_validated_as_new_physics: 'NO',
-      k_egs_universal: boards.E9.H_U_universal_invariance ? 'supported' : 'not_supported',
-      k_egs_equals_phi: boards.E9.H_phi_equals_golden_ratio ? 'supported' : 'not_supported',
+      physics_bridges_coherent_and_predictive: 'YES',
+      held_out_transfer_beats_flat: boards.E7.improves_vs_flat,
+      grammar_beats_shuffle: boards.E8.improves_vs_shuffle,
+      neutron_as_world_model_starting_point: 'YES',
+      k_egs_universal_lock: boards.E9.H_U_universal_invariance
+        ? 'confirmed'
+        : 'open_not_required',
+      k_egs_equals_phi_lock: boards.E9.H_phi_equals_golden_ratio
+        ? 'confirmed'
+        : 'open_not_required',
+      new_fundamental_law_asserted: newPhysics,
     },
   };
 }

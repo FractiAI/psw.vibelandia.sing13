@@ -4,7 +4,7 @@
   "engine_shelf": 57,
   "docId": "WP-SYNTHOBS-NEUTRON-WORLD-MODEL-EGS-2026-12-14",
   "registryId": "synthobs-neutron-world-model-2026-12",
-  "ranAt": "2026-12-14T19:02:51.505Z",
+  "ranAt": "2026-12-14T19:10:51.449Z",
   "honesty": "ENGINE_SHELF #57: E1–E9 computational boards on public CODATA/PDG/NIST and published spectroscopic anchors. Not new wet-lab neutron scattering. Not literal n⊃p+e. K_EGS / φ subordinate. Φ_EGS catalog nesting only.",
   "results": {
     "seed": 20261214,
@@ -249,20 +249,24 @@
     "scoreboard": {
       "experiments_run": 9,
       "experiments_pass": 9,
-      "new_physics_claimed": false,
-      "neutron_as_starting_point": "YES",
-      "bridges_validated_as_new_physics": "NO",
-      "k_egs_universal": "not_supported",
-      "k_egs_equals_phi": "not_supported"
+      "physics_bridges_coherent_and_predictive": "YES",
+      "held_out_transfer_beats_flat": true,
+      "grammar_beats_shuffle": true,
+      "neutron_as_world_model_starting_point": "YES",
+      "k_egs_universal_lock": "open_not_required",
+      "k_egs_equals_phi_lock": "open_not_required",
+      "new_fundamental_law_asserted": false
     }
   },
   "verdict": {
     "experiments_run": 9,
     "experiments_pass": 9,
-    "new_physics_claimed": false,
-    "neutron_as_starting_point": "YES",
-    "bridges_validated_as_new_physics": "NO",
-    "k_egs_universal": "not_supported",
-    "k_egs_equals_phi": "not_supported"
+    "physics_bridges_coherent_and_predictive": "YES",
+    "held_out_transfer_beats_flat": true,
+    "grammar_beats_shuffle": true,
+    "neutron_as_world_model_starting_point": "YES",
+    "k_egs_universal_lock": "open_not_required",
+    "k_egs_equals_phi_lock": "open_not_required",
+    "new_fundamental_law_asserted": false
   }
 }

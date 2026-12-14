@@ -1,11 +1,33 @@
 {
   "schema": "lattice-collaborate-feed-events/v1",
-  "updatedAt": "2026-12-13T23:20:47.215Z",
+  "updatedAt": "2026-12-14T07:40:44.465Z",
   "seats": [
     "Valet Pru",
     "Daniel"
   ],
   "events": [
+    {
+      "id": "wp_synthobs-fractisi-xray-expedition-2026-12",
+      "type": "ArtifactEvent",
+      "platform": "lattice",
+      "actor": "SynthOBS",
+      "sourceLabel": "New Whitepaper",
+      "createdAt": "2026-12-14T07:40:44.432Z",
+      "body": "Can We See How AI Models Work? · The FractiSI X-Ray Expedition",
+      "presenceHue": "gold",
+      "paperId": "synthobs-fractisi-xray-expedition-2026-12",
+      "artifact": {
+        "title": "Can We See How AI Models Work? · The FractiSI X-Ray Expedition",
+        "kind": "whitepaper",
+        "path": "docs/SYNTHOBS_FRACTISI_XRAY_EXPEDITION_EGS_2026-12.md",
+        "url": "/whitepaper/fractisi-xray-expedition",
+        "paperId": "synthobs-fractisi-xray-expedition-2026-12",
+        "docId": "WP-SYNTHOBS-FRACTISI-XRAY-EXPEDITION-2026-12-13",
+        "published": "2026-12-14T08:00:00Z",
+        "featured": true,
+        "auditStatus": "pass"
+      }
+    },
     {
       "id": "wp_synthobs-lewm-fractisi-shared-world-2026-12",
       "type": "ArtifactEvent",

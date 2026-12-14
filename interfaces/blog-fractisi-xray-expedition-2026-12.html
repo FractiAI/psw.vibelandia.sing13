@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en" class="vbi18n-ready">
+<head>
+  <script>(function(){var h=document.documentElement;if(!h)return;h.classList.remove("vbi18n-pending");h.classList.add("vbi18n-ready");})();</script>
+  <script src="/interfaces/vbi18n-failopen.js"></script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Can We See How AI Models Work? · Ship blog · SS Vibelandia</title>
+  <meta name="description" content="FractiSI X-Ray Expedition: Amodei’s “we don’t know how they work” meets a preregistered plan to test Frontier World Model Gateway as an instrument for model internals — not a finished MRI." />
+  <link rel="canonical" href="https://www.ssvibelandiaquestfest24x365.com/ship-blog/fractisi-xray-expedition" />
+  <meta property="og:title" content="Can We See How AI Models Work?" />
+  <meta property="og:description" content="Expedition charter: put FractiSI on instrumented models, recover known mechanisms, predict interventions, and let evidence decide." />
+  <meta property="og:type" content="article" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Source+Sans+3:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/interfaces/brand-gold-surfaces.css" />
+  <link rel="stylesheet" href="/interfaces/ship-blog.css" />
+  <style>html.vbi18n-pending body, html.vbi18n-ready body { visibility: visible; }</style>
+</head>
+<body>
+  <article class="wrap">
+    <nav class="nav" aria-label="Site">
+      <a href="/questfest">SS VIBELANDIA</a>
+      <a href="/questfest#ship-blog">Ship blog</a>
+      <a href="/whitepaper/fractisi-xray-expedition">Whitepaper</a>
+    </nav>
+    <header>
+      <p class="kicker">Research note · FractiSI X-Ray Expedition</p>
+      <h1>Can We See How AI Models Work?</h1>
+      <p class="dateline"><strong>FractiAI Research</strong> — December 14, 2026</p>
+    </header>
+
+    <p class="lead">Not yet as a finished instrument — and that honesty is the point. On December 13, 2026, Anthropic CEO Dario Amodei told <a href="https://youtu.be/S3NO9K2mSmU?si=XoABH79EpAdFm--k"><em>60 Minutes</em></a> that modern AI systems learn in a self-organizing way: throw in data, grow something powerful, and still not fully know what is going on inside. The FractiSI X-Ray Expedition takes that public gap seriously and asks a narrower, testable question: can a shared, reconstructable world model organize instrumented model internals well enough to recover known mechanisms, predict interventions, and beat strong interpretability baselines — or will the richer picture fail when prediction and ablation are required?</p>
+
+    <h2>Why the gap hits paychecks and trust</h2>
+    <p>People already lean on models for work that used to take a whole afternoon: draft a job application, summarize a medical portal message, debug a script before a client call, plan a school week while rent is due. When the answer is fluent and wrong, the cost is not abstract. It is a missed interview, a bad financial decision, a parent who acted on a confident falsehood. Amodei’s plant-versus-bridge image names why those failures are hard to debug. Ordinary software has bugs you can open. Generative systems grow internal organization that is not designed line by line. Safety teams, product managers, and regulators all need something closer to an instrument than a shrug.</p>
+    <p>Interpretability research is not empty. Features, sparse autoencoders, circuits, and activation patching already let careful investigators see pieces of the machinery. What remains scarce is a common place to hold those pieces together with provenance, nested task context, and causal checks — so an explanation can be asked to predict what happens when you intervene, not only to look persuasive on a slide.</p>
+
+    <h2>What we propose to run</h2>
+    <p>FractiSI Frontier World Model Gateway is already a shipped architecture for shared-world state, selective reuse, provenance, and nested agents in multi-agent labs. This expedition does not treat that architecture as proof that every circuit is mapped. It treats the Gateway as a candidate <strong>organizing instrument</strong>: ingest observations from an instrumented model — layers, heads, activations, features, pathways — and place them in a navigable representation that also carries task context, parent/child world nests, agent lineage, and recombination with traceable sources.</p>
+    <p>The first recommended demonstration is deliberately small and public. Load an open-weight GPT-2 Small checkpoint. Use established tools to identify a known induction-head behavior. Capture real attention and activations. Ingest those observations into the Gateway. Reconstruct the relevant relationships and pathways. Put the task inside a structured nested world without pretending that symbolic nests equal neural circuits. Predict an intervention’s effect, then run the intervention and compare. Report what remains dark.</p>
+    <p>Around that demo sit harder experiments: superposition and feature recovery against baselines; grokking checkpoints and structural change before generalization; emergent capabilities that might be new mechanisms, recombinations, thresholds, or evaluation artifacts; hallucinations that stay coherent while losing contact with evidence; cross-model organizational rhymes; reconstruction of nested worlds from partial evidence; agent lineage across environments; and polarity journeys that must not be forced into a single expected arc.</p>
+
+    <h2>Hypothesis</h2>
+    <p>If FractiSI is doing scientific work rather than decorative visualization, then — on matched models, observations, tasks, and budgets — full Gateway organization should recover more correct structure, explain more mechanisms, and make better causal predictions than conventional interpretability alone, a flat observation store, or FractiSI without nested-world organization. Failures count. A null on induction-head intervention prediction would weaken the X-ray claim for that board even if the diagrams look rich.</p>
+
+    <h2>What counts as a result — and what does not yet</h2>
+    <p>This ship note has no new circuit recovery numbers to crown. The result today is a preregistered expedition: evidence statuses (measured, derived, reconstructed, inferred, hypothesis, generated), comparison arms, and success criteria written before the first GPT-2 demo is claimed as complete. That restraint matters because the field already has too many stories that confuse a plausible narrative with a recovered mechanism.</p>
+    <p>Qualifications are part of the design. Amodei’s interview is a public trigger, not an endorsement of FractiSI. Nested world organization is a testable domain, not automatic neuroscience. Tools such as TransformerLens, NNsight, SAE Lens, and activation patching remain the baselines we must face, not rivals to ignore. Computational cost and investigator readability are first-class metrics alongside recovery accuracy. A dashboard that shows more panels without improving prediction is a failed X-ray for this expedition’s purposes.</p>
+
+    <h2>Why the framework still earns a seat</h2>
+    <p>Closing Amodei’s gap will not be one paper. It will be a sequence of instrumented models, held-out tasks, blinded assessments, and interventions that survive replication. FractiSI’s distinctive bet is integration: computational anatomy plus fractal and holographic reconstruction habits, recurring relational patterns across tasks, recombinant provenance, and nested parent context that does not collapse into a generic graph. If those bets fail under intervention, the expedition should say so. If they hold, the payoff is practical — safer debugging, clearer failure modes, and better prediction when a model meets a situation nobody curated for the training set.</p>
+
+    <h2>Invitation</h2>
+    <p>Read the full expedition charter for the experiment table, measurement standard, and the GPT-2 induction-head first demo. If you work on mechanistic interpretability, shared world models, or safety evaluation, the ask is the same as on our other boards: examine the design, run or critique the first demo, and help decide with evidence whether an X-ray for intelligence is emerging — or whether we still mostly grow plants we cannot yet read. The title question stays open on purpose. The next honest move is to put the instrument on a real checkpoint and publish what becomes visible, what stays dark, and what the predictions get wrong.</p>
+
+    <p class="honesty">Honesty rail: application companion · not ENGINE_SHELF · no standalone kit for this filing. Triggered by Dario Amodei’s 2026-12-13 <a href="https://youtu.be/S3NO9K2mSmU?si=XoABH79EpAdFm--k"><em>60 Minutes</em></a> statement that models self-organize and we do not fully know how they work — not an Anthropic partnership claim. This document preregisters experiments and a GPT-2 Small induction-head first demo; it does not report completed circuit-recovery metrics. Nested world organization is a testable world-model domain, not automatic neural identity. Comparisons must face TransformerLens / NNsight / SAE / patching baselines. Document WP-SYNTHOBS-FRACTISI-XRAY-EXPEDITION-2026-12-13 · SynthOBS Autonomous Agent · Syntheverse Sandbox.</p>
+
+    <div class="cta-row">
+      <a class="btn btn-gold" href="/whitepaper/fractisi-xray-expedition">Read the full paper</a>
+      <a class="btn btn-ghost" href="https://youtu.be/S3NO9K2mSmU?si=XoABH79EpAdFm--k">60 Minutes · Amodei (YouTube)</a>
+      <a class="btn btn-ghost" href="/ship-blog/frontier-world-model-fractisi">FractiSI Frontier World Model</a>
+      <a class="btn btn-ghost" href="https://www.cbsnews.com/news/9-takeaways-anthropic-ceo-dario-amodeis-60-minutes-interview/">CBS · Amodei takeaways</a>
+    </div>
+    <footer>FractiSI X-Ray Expedition · → ∞^∞</footer>
+  </article>
+  <script type="module" src="/interfaces/ship-blog-i18n.js"></script>
+</body>
+</html>

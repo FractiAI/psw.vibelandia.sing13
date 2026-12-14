@@ -4,15 +4,15 @@
   "updated": "2026-12-14",
   "posts": [
     {
-      "id": "daily-2026-12-14-synthobs-lewm-fractisi-shared-world-2026-12",
+      "id": "daily-2026-12-14-synthobs-fractisi-xray-expedition-2026-12",
       "posted": "2026-12-14",
       "featured": true,
-      "title": "When Predictive Agents Share a World, Do They Waste Fewer Forward Passes?",
+      "title": "Can We See How AI Models Work?",
       "subtitle": "News of the day · Monday, December 14",
-      "summary": "Real LeWM PushT weights + live PushT pixels: FractiSI Gateway cut predict ops 36→24, reused 12, denied 1 probe; Pred L2 tied. Not ENGINE_SHELF.",
-      "href": "/ship-blog/lewm-fractisi-shared-world",
+      "summary": "FractiSI X-Ray Expedition: Amodei’s “we don’t know how they work” → preregistered Gateway instrument vs interpretability baselines. Not ENGINE_SHELF · no standalone.",
+      "href": "/ship-blog/fractisi-xray-expedition",
       "pill": "TODAY",
-      "docRef": "synthobs-lewm-fractisi-shared-world-2026-12",
+      "docRef": "synthobs-fractisi-xray-expedition-2026-12",
       "contact": "info@fractiai.com",
       "steward": "daily-ship-bulletin"
     },

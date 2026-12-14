@@ -13,6 +13,22 @@
       "destination": "/api/whitepaper?id=synthobs-wiring-bridge-thickening-2026-11"
     },
     {
+      "source": "/ship-blog/fractisi-xray-expedition",
+      "destination": "/interfaces/blog-fractisi-xray-expedition-2026-12.html"
+    },
+    {
+      "source": "/ship-blog/fractisi-xray-expedition/",
+      "destination": "/interfaces/blog-fractisi-xray-expedition-2026-12.html"
+    },
+    {
+      "source": "/whitepaper/fractisi-xray-expedition",
+      "destination": "/interfaces/whitepaper-surface.html?id=synthobs-fractisi-xray-expedition-2026-12"
+    },
+    {
+      "source": "/whitepaper/fractisi-xray-expedition/",
+      "destination": "/interfaces/whitepaper-surface.html?id=synthobs-fractisi-xray-expedition-2026-12"
+    },
+    {
       "source": "/ship-blog/lewm-fractisi-shared-world",
       "destination": "/interfaces/blog-lewm-fractisi-shared-world-2026-12.html"
     },

@@ -15,8 +15,15 @@
   "honesty": "Guest hospitality copy generated from featured catalog items. Not space-weather advice, demography prophecy, or Core physics claims.",
   "cloudBadge": "Monday board · December 14 · Puerto Reno",
   "newsLabel": "News of the day · Monday, December 14",
-  "htmlBody": "Something new just shipped on the board. Today’s care is one Goldilocks move: not too much information, not too little meaning — pick the note that fits today’s noticing.<br /><br />If you want a map for that: <a href=\"/ship-blog/lewm-fractisi-shared-world\">When Predictive Agents Share a World, Do They Waste Fewer Forward Passes?</a>. Also new on the board: <a href=\"/ship-blog/frontier-world-model-fractisi\">Can Upgrading Our World Model Make Superintelligence Safer, More Efficient, and More Beneficial?</a>.<br /><br />What to do with it today: listen when the field gets loud, claim a little personal space, make something true, prune what no longer serves. Lattice Chat is ready when you want to build; Collaborate keeps seats in the same room. Music is free on the jukebox. And I remain your host in Downtown Reno — when you need a human hand, I’m here.",
+  "htmlBody": "Something new just shipped on the board. Today’s care is one Goldilocks move: not too much information, not too little meaning — pick the note that fits today’s noticing.<br /><br />If you want a map for that: <a href=\"/ship-blog/fractisi-xray-expedition\">Can We See How AI Models Work?</a>. Also new on the board: <a href=\"/ship-blog/lewm-fractisi-shared-world\">When Predictive Agents Share a World, Do They Waste Fewer Forward Passes?</a>.<br /><br />What to do with it today: listen when the field gets loud, claim a little personal space, make something true, prune what no longer serves. Lattice Chat is ready when you want to build; Collaborate keeps seats in the same room. Music is free on the jukebox. And I remain your host in Downtown Reno — when you need a human hand, I’m here.",
   "highlights": [
+    {
+      "id": "synthobs-fractisi-xray-expedition-2026-12",
+      "title": "Can We See How AI Models Work?",
+      "href": "/ship-blog/fractisi-xray-expedition",
+      "paperHref": "/interfaces/whitepaper-surface.html?id=synthobs-fractisi-xray-expedition-2026-12",
+      "blurb": "FractiSI X-Ray Expedition: Amodei’s “we don’t know how they work” → preregistered Gateway instrument vs interpretability baselines. Not ENGINE_SHELF · no standalone."
+    },
     {
       "id": "synthobs-lewm-fractisi-shared-world-2026-12",
       "title": "When Predictive Agents Share a World, Do They Waste Fewer Forward Passes?",
@@ -30,13 +37,6 @@
       "href": "/ship-blog/frontier-world-model-fractisi",
       "paperHref": "/interfaces/whitepaper-surface.html?id=synthobs-frontier-world-model-fractisi-2026-12",
       "blurb": "Matched A/B/C lab: FractiSI Frontier World Model contained 100% marked attacks vs 0% for independent/shared-memory; benign completion 100%; efficiency setup then reuse. Official AgentDojo/OSWorld/SWE-bench blocked. ENGINE_SHELF #56."
-    },
-    {
-      "id": "synthobs-adversarial-world-expedition-2026-11",
-      "title": "Can Relational Rhyme Detect and Contain Malicious Agents in a Shared World?",
-      "href": "/ship-blog/adversarial-world",
-      "paperHref": "/interfaces/whitepaper-surface.html?id=synthobs-adversarial-world-expedition-2026-11",
-      "blurb": "Rhyming Expedition arm: shared-world deltas + relational rhyme vs simulated malicious agents — containment vs majority/naive without crushing disagreement."
     }
   ],
   "leadBoard": {
@@ -44,5 +44,5 @@
     "title": "When Predictive Agents Share a World, Do They Waste Fewer Forward Passes?",
     "href": "/ship-blog/lewm-fractisi-shared-world"
   },
-  "generatedAt": "2026-12-14T07:24:49.854Z"
+  "generatedAt": "2026-12-14T07:35:14.492Z"
 }

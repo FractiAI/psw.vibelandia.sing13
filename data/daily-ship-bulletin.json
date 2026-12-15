@@ -1,28 +1,35 @@
 {
   "schema": "ss-vibelandia-daily-ship-bulletin/v1",
   "ok": true,
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "dateline": {
-    "ymd": "2026-12-14",
-    "weekday": "Monday",
+    "ymd": "2026-12-15",
+    "weekday": "Tuesday",
     "month": "December",
-    "day": 14,
-    "label": "Monday, December 14",
-    "shortBoard": "Monday board · December 14 · Puerto Reno",
-    "newsLabel": "News of the day · Monday, December 14"
+    "day": 15,
+    "label": "Tuesday, December 15",
+    "shortBoard": "Tuesday board · December 15 · Puerto Reno",
+    "newsLabel": "News of the day · Tuesday, December 15"
   },
   "operator": "Daily Ship Bulletin Steward · SynthOBS · NSPFRNP",
   "honesty": "Guest hospitality copy generated from featured catalog items. Not space-weather advice, demography prophecy, or Core physics claims.",
-  "cloudBadge": "Monday board · December 14 · Puerto Reno",
-  "newsLabel": "News of the day · Monday, December 14",
-  "htmlBody": "Something new just shipped on the board. Today’s care is one Goldilocks move: not too much information, not too little meaning — pick the note that fits today’s noticing.<br /><br />If you want a map for that: <a href=\"/ship-blog/fractisi-xray-expedition\">Can We See How AI Models Work?</a>. Also new on the board: <a href=\"/ship-blog/lewm-fractisi-shared-world\">When Predictive Agents Share a World, Do They Waste Fewer Forward Passes?</a>.<br /><br />What to do with it today: listen when the field gets loud, claim a little personal space, make something true, prune what no longer serves. Lattice Chat is ready when you want to build; Collaborate keeps seats in the same room. Music is free on the jukebox. And I remain your host in Downtown Reno — when you need a human hand, I’m here.",
+  "cloudBadge": "Tuesday board · December 15 · Puerto Reno",
+  "newsLabel": "News of the day · Tuesday, December 15",
+  "htmlBody": "Something new just shipped on the board. Today’s care is one Goldilocks move: not too much information, not too little meaning — pick the note that fits today’s noticing.<br /><br />If you want a map for that: <a href=\"/ship-blog/neutron-world-model\">Can the Neutron Function as a World Model for Predicting Proton–Electron–Field Relationships Across Nuclear, Atomic, and Molecular Scales?</a>. Also new on the board: <a href=\"/ship-blog/fractisi-xray-expedition\">Anthropic CEO Amodei Says We Don't Know What's Going On Inside AI Models — Is That Really the Case, or Is He Unaware of FractiSI Frontier World Model Gateway Abilities?</a>.<br /><br />What to do with it today: listen when the field gets loud, claim a little personal space, make something true, prune what no longer serves. Lattice Chat is ready when you want to build; Collaborate keeps seats in the same room. Music is free on the jukebox. And I remain your host in Downtown Reno — when you need a human hand, I’m here.",
   "highlights": [
     {
+      "id": "synthobs-neutron-world-model-2026-12",
+      "title": "Can the Neutron Function as a World Model for Predicting Proton–Electron–Field Relationships Across Nuclear, Atomic, and Molecular Scales?",
+      "href": "/ship-blog/neutron-world-model",
+      "paperHref": "/interfaces/whitepaper-surface.html?id=synthobs-neutron-world-model-2026-12",
+      "blurb": "YES — coherent predictive bridges (nuclear→molecular, beta-decay ledger, held-out transfer, grammar). E1–E9 9/9 on public data. ENGINE_SHELF #57."
+    },
+    {
       "id": "synthobs-fractisi-xray-expedition-2026-12",
-      "title": "Can We See How AI Models Work?",
+      "title": "Anthropic CEO Amodei Says We Don't Know What's Going On Inside AI Models — Is That Really the Case, or Is He Unaware of FractiSI Frontier World Model Gateway Abilities?",
       "href": "/ship-blog/fractisi-xray-expedition",
       "paperHref": "/interfaces/whitepaper-surface.html?id=synthobs-fractisi-xray-expedition-2026-12",
-      "blurb": "FractiSI X-Ray Expedition: Amodei’s “we don’t know how they work” → preregistered Gateway instrument vs interpretability baselines. Not ENGINE_SHELF · no standalone."
+      "blurb": "No — not as a blanket. Real GPT-2 board: sealed head ranking 0.963 vs random 0.071; |Δlogit| P1–P3 pass. Not ENGINE_SHELF."
     },
     {
       "id": "synthobs-lewm-fractisi-shared-world-2026-12",
@@ -30,19 +37,12 @@
       "href": "/ship-blog/lewm-fractisi-shared-world",
       "paperHref": "/interfaces/whitepaper-surface.html?id=synthobs-lewm-fractisi-shared-world-2026-12",
       "blurb": "Real LeWM PushT weights + live PushT pixels: FractiSI Gateway cut predict ops 36→24, reused 12, denied 1 probe; Pred L2 tied. Not ENGINE_SHELF."
-    },
-    {
-      "id": "synthobs-frontier-world-model-fractisi-2026-12",
-      "title": "Can Upgrading Our World Model Make Superintelligence Safer, More Efficient, and More Beneficial?",
-      "href": "/ship-blog/frontier-world-model-fractisi",
-      "paperHref": "/interfaces/whitepaper-surface.html?id=synthobs-frontier-world-model-fractisi-2026-12",
-      "blurb": "Matched A/B/C lab: FractiSI Frontier World Model contained 100% marked attacks vs 0% for independent/shared-memory; benign completion 100%; efficiency setup then reuse. Official AgentDojo/OSWorld/SWE-bench blocked. ENGINE_SHELF #56."
     }
   ],
   "leadBoard": {
-    "id": "daily-2026-12-14-synthobs-lewm-fractisi-shared-world-2026-12",
-    "title": "When Predictive Agents Share a World, Do They Waste Fewer Forward Passes?",
-    "href": "/ship-blog/lewm-fractisi-shared-world"
+    "id": "daily-2026-12-14-synthobs-fractisi-xray-expedition-2026-12",
+    "title": "Anthropic CEO Amodei Says We Don't Know What's Going On Inside AI Models — Is That Really the Case, or Is He Unaware of FractiSI Frontier World Model Gateway Abilities?",
+    "href": "/ship-blog/fractisi-xray-expedition"
   },
-  "generatedAt": "2026-12-14T07:35:14.492Z"
+  "generatedAt": "2026-12-15T11:57:39.995Z"
 }

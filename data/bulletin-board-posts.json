@@ -1,8 +1,21 @@
 {
   "schema": "ss-vibelandia-bulletin-board/v1",
   "boardTitle": "SS Vibelandia Bulletin Board",
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "posts": [
+    {
+      "id": "daily-2026-12-16-synthobs-neutron-world-model-2026-12",
+      "posted": "2026-12-16",
+      "featured": true,
+      "title": "Can the Neutron Function as a World Model for Predicting Proton–Electron–Field Relationships Across Nuclear, Atomic, and Molecular Scales?",
+      "subtitle": "News of the day · Wednesday, December 16",
+      "summary": "YES — coherent predictive bridges (nuclear→molecular, beta-decay ledger, held-out transfer, grammar). E1–E9 9/9 on public data. ENGINE_SHELF #57.",
+      "href": "/ship-blog/neutron-world-model",
+      "pill": "TODAY",
+      "docRef": "synthobs-neutron-world-model-2026-12",
+      "contact": "info@fractiai.com",
+      "steward": "daily-ship-bulletin"
+    },
     {
       "id": "daily-2026-12-15-synthobs-neutron-world-model-2026-12",
       "posted": "2026-12-15",

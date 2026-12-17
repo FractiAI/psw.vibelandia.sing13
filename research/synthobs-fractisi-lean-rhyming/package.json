@@ -1,0 +1,15 @@
+{
+  "name": "synthobs-fractisi-lean-rhyming",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "FRAC-TISI-LEAN-001 · Lean 4 FractiSI Infinite Octaves Rhyming Engine",
+  "scripts": {
+    "research": "node scripts/run_empirical_pipeline.mjs",
+    "test": "node scripts/run_empirical_pipeline.mjs",
+    "lean:build": "lake build"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

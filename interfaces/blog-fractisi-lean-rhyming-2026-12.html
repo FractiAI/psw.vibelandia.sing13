@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en" class="vbi18n-ready">
+<head>
+  <script>(function(){var h=document.documentElement;if(!h)return;h.classList.remove("vbi18n-pending");h.classList.add("vbi18n-ready");})();</script>
+  <script src="/interfaces/vbi18n-failopen.js"></script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Can FractiSI’s Rhyming Engine Be Formalized in Lean 4? · Ship blog · SS Vibelandia</title>
+  <meta name="description" content="YES as an initial Lean 4 formalization. lake build passes on FRAC-TISI-LEAN-001. Composition safety lemmas check; Gateway-scale proofs remain open." />
+  <link rel="canonical" href="https://www.ssvibelandiaquestfest24x365.com/ship-blog/fractisi-lean-rhyming" />
+  <meta property="og:title" content="Can FractiSI’s Rhyming Engine Be Formalized in Lean 4?" />
+  <meta property="og:description" content="FRAC-TISI-LEAN-001 compiles. Incompatible recombinations reject. Deeper registry and Gateway proofs stay open." />
+  <meta property="og:type" content="article" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Source+Sans+3:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/interfaces/brand-gold-surfaces.css" />
+  <link rel="stylesheet" href="/interfaces/ship-blog.css" />
+  <style>html.vbi18n-pending body, html.vbi18n-ready body { visibility: visible; }</style>
+</head>
+<body>
+  <article class="wrap">
+    <nav class="nav" aria-label="Site">
+      <a href="/questfest">SS VIBELANDIA</a>
+      <a href="/questfest#ship-blog">Ship blog</a>
+      <a href="/whitepaper/fractisi-lean-rhyming">Whitepaper</a>
+    </nav>
+    <header>
+      <p class="kicker">Research note · FRAC-TISI-LEAN-001 · Formal methods companion</p>
+      <h1>Can the FractiSI Infinite Octaves Rhyming Engine Be Formalized in Lean 4 With Machine-Checked Composition Safety?</h1>
+      <p class="dateline"><strong>FractiAI Research</strong> — December 17, 2026</p>
+    </header>
+
+    <p class="lead">Yes — as an initial formalization that actually compiles. After the Infinite Octaves architecture paper advanced rhyming-first as the primary engineering candidate, the next honest question was whether that grammar was only diagram language or something a proof assistant could reject when it was wrong. FRAC-TISI-LEAN-001 answers with a Lean 4.14 package that typechecks: incompatible recombinations return nothing, compatible ones rebuild compounds whose constituents can be recovered, and skins, stories, and agents sit as first-class types rather than footnotes.</p>
+
+    <h2>Why formalization hits real work</h2>
+    <p>When multi-agent tools share a “world,” the expensive failure mode is not a missing feature — it is a silent merge. Two teams map the same branching relationship in different domains, then a helper agent recombines them without keeping the differences that keep electrical law from becoming fluid law, or fiction from becoming history. Parents using tutoring agents already see soft answers that sound complete; researchers lose review cycles to diagrams that cannot be falsified. A Lean kernel does not replace judgment, but it can refuse to construct a compound the grammar marks incompatible — before that compound lands in a shared catalog that pays people use.</p>
+    <p>That matters for payroll and trust. Integration layers that “just merge” become permanent products. Formal composition rules shrink the class of merges that never should have been possible.</p>
+
+    <h2>What we ran</h2>
+    <p>We stood up `lean/FractiSIRhyming` on Lean 4.14 without Mathlib, encoded the FRAC-TISI-LEAN-001 specification in `FractiSI/Basic.lean`, and built it with Lake. The model covers rhyme identities, unbounded octave labels, recursive expressions, canonical records versus occurrences, typed correspondences, evidence and validation records, skin/story/agent structures, recombination lineage, shared-world and agent-delta state, and selective-reconstruction request shapes.</p>
+    <p>Machine-checked lemmas include decomposition recovery, root-id preservation, resolution-level bounds, and three recombination gates: incompatible and unresolved paths reject; compatible paths construct the compound and recover parents on decompose. A regenerable Node suite (E1–E8) re-runs `lake build` and asserts theorem presence plus honesty documentation of open obligations.</p>
+
+    <h2>Hypothesis</h2>
+    <p>If the Rhyming Engine is more than prose, its composition rules should be expressible as Lean definitions whose safety properties typecheck — especially the refusal to admit incompatible recombinations into a constructed expression. The companion hypothesis is restraint: local lemmas do not automatically prove registry uniqueness or Gateway preservation under concurrent agents.</p>
+
+    <h2>Results — with qualifications</h2>
+    <p>The Lake build completed successfully. Ten named theorems typecheck. The receipt suite is designed to pass only when the compiler succeeds and the safety lemmas remain declared. That is a real milestone relative to pseudocode slides. The package stays self-contained — no Mathlib download — so a cold CI lane can fail closed without waiting on a giant dependency tree.</p>
+    <p>Qualifications stay loud. This is not a proof that every claim in the architecture paper is true. It does not certify physical networks, historical narratives, or production memory savings. Registry-wide uniqueness, record-to-expression consistency, stronger evidence obligations, and selective-reconstruction preservation across the FractiSI Gateway remain open. Treating a green Lean build as finished SI safety would be the same category error as treating a 100% transfer board as NoRA.</p>
+    <p>What the build does establish is narrower and still useful: the composition grammar is no longer only a slide. A reviewer can clone the Lean project, run Lake, and see the same rejection and recovery lemmas check on their machine.</p>
+
+    <h2>Why the framework earns the seat</h2>
+    <p>Formal methods earn a seat when they gate the operations that hurt people when they fail quietly. Here the gate is recombination: the engine may propose candidates, but incompatible composition cannot construct a compound in this model. Skins and stories being first-class types also matter for product honesty — a bark is not a picture taped onto an object row; a journey is not a markdown attachment. Those commitments match the #58 completeness charter and now have a compiler surface.</p>
+    <p>For engineers coordinating agents at work, the practical invite is to keep extending theorems before expanding the narrative catalog: prove shared constituents stay shared, prove validated state cannot absorb incompatible merges under concurrency, then wire the Gateway to those obligations. Until those proofs land, treat the Lean package as a foundation under active construction — not as a finished certificate hung on the wall.</p>
+
+    <h2>Invitation</h2>
+    <p>Read the full paper for the theorem table and open-obligation list. Reproduce with <code>cd lean/FractiSIRhyming && lake build</code> and <code>npm run research:synthobs-fractisi-lean-rhyming</code>. Critique the lemma set, the missing registry proofs, and the next Gateway preservation board. The ask is examination — not belief that a typechecker finished the World Model.</p>
+
+    <p class="honesty">Application companion · FRAC-TISI-LEAN-001 · Lean 4.14 lake build · local composition/recombination safety lemmas · not registry uniqueness · not Gateway preservation proof · not ENGINE_SHELF replacement for #58 · Φ_EGS catalog nesting only.</p>
+
+    <p class="cta-row"><a href="/whitepaper/fractisi-lean-rhyming">Full paper</a> · <a href="/questfest#ship-blog">Ship blog</a> · <a href="https://github.com/FractiAI/synthobs-fractisi-lean-rhyming">Standalone</a></p>
+  </article>
+  <footer class="site-foot">
+    <p>SS Vibelandia · FractiAI Research · Fair Exchange</p>
+  </footer>
+</body>
+</html>

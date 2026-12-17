@@ -35,6 +35,7 @@ assets/audio/
 
 # Lean 4 build cache (mathlib lives here after lake update)
 lean/.lake/
+lean/**/.lake/
 
 .DS_Store
 Thumbs.db

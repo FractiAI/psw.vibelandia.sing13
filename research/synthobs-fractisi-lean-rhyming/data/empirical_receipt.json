@@ -1,0 +1,80 @@
+{
+  "configId": "FRAC-TISI-LEAN-001",
+  "registryId": "synthobs-fractisi-lean-rhyming-2026-12",
+  "docId": "WP-SYNTHOBS-FRACTISI-LEAN-RHYMING-ENGINE-EGS-2026-12-17",
+  "title": "Can the FractiSI Infinite Octaves Rhyming Engine Be Formalized in Lean 4 With Machine-Checked Composition Safety?",
+  "leanToolchain": "leanprover/lean4:v4.14.0",
+  "leanProject": "lean/FractiSIRhyming",
+  "honesty": "Application companion · Lean 4.14 lake build of FRAC-TISI-LEAN-001 · theorems are local composition/recombination safety — not registry uniqueness, Gateway preservation, or production SI proof · linked to ENGINE_SHELF #58 architecture paper · Φ_EGS catalog nesting only.",
+  "score": "8/8",
+  "allPass": true,
+  "verdict": "YES — initial Lean 4 formalization compiler-checks; deeper Gateway/registry proofs remain open",
+  "experiments": [
+    {
+      "id": "E1",
+      "name": "Lean toolchain project present",
+      "pass": true
+    },
+    {
+      "id": "E2",
+      "name": "FRAC-TISI-LEAN-001 Basic.lean present",
+      "pass": true
+    },
+    {
+      "id": "E3",
+      "name": "Theorem stubs declared (10/10)",
+      "pass": true,
+      "detail": {
+        "expected": 10,
+        "found": 10,
+        "names": [
+          "decompose_compound",
+          "primitive_has_no_constituents",
+          "compound_preserves_direct_constituents",
+          "resolution_levels_ordered",
+          "incompatible_composition_rejected",
+          "unresolved_composition_rejected",
+          "compatible_composition_constructed",
+          "decompose_recovers_constituents",
+          "compound_root_id",
+          "compatible_recombine_decomposes"
+        ]
+      }
+    },
+    {
+      "id": "E4",
+      "name": "lake build succeeds (compiler-checked)",
+      "pass": true,
+      "detail": {
+        "exitCode": 0,
+        "outputTail": "Build completed successfully.\n"
+      }
+    },
+    {
+      "id": "E5",
+      "name": "Incompatible recombination rejected theorem present",
+      "pass": true
+    },
+    {
+      "id": "E6",
+      "name": "Compatible recombine decomposes parents theorem present",
+      "pass": true
+    },
+    {
+      "id": "E7",
+      "name": "No Mathlib dependency (lean package self-contained)",
+      "pass": true
+    },
+    {
+      "id": "E8",
+      "name": "Honesty: open obligations documented in README",
+      "pass": true
+    }
+  ],
+  "build": {
+    "exitCode": 0,
+    "ok": true,
+    "outputTail": "Build completed successfully.\n"
+  },
+  "generatedAt": "2026-12-17T18:12:45.296Z"
+}

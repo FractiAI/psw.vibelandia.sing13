@@ -4,6 +4,20 @@
   "updatedAt": "2026-12-17",
   "suites": [
     {
+      "id": "synthobs-fractisi-lean-rhyming",
+      "path": "research/synthobs-fractisi-lean-rhyming",
+      "github": "https://github.com/FractiAI/synthobs-fractisi-lean-rhyming",
+      "description": "FRAC-TISI-LEAN-001 · Lean 4 formalization of FractiSI Infinite Octaves Rhyming Engine · application companion",
+      "paperIds": [
+        "synthobs-fractisi-lean-rhyming-2026-12"
+      ],
+      "extraDocs": [
+        "docs/SYNTHOBS_FRACTISI_LEAN_RHYMING_ENGINE_EGS_2026-12.md",
+        "interfaces/blog-fractisi-lean-rhyming-2026-12.html",
+        "research/synthobs-fractisi-lean-rhyming/README.md"
+      ]
+    },
+    {
       "id": "synthobs-infinite-octaves-rhyming-architecture",
       "path": "research/synthobs-infinite-octaves-rhyming-architecture",
       "github": "https://github.com/FractiAI/synthobs-infinite-octaves-rhyming-architecture",

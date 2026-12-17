@@ -1,7 +1,7 @@
 {
   "schema": "synthobs-paper-audit/v1",
   "snapId": "NSPFRNP-SNAP-PRA-2026-06",
-  "auditId": "594d24810bde773b",
+  "auditId": "e2ce9a79e5016316",
   "paperId": "lattice-chat-product-engineering-manual-2026-09",
   "sourcePath": "docs/PRODUCT_ENGINEERING_MANUAL_INFINITE_OCTAVES_LATTICE_CHAT_2026-09.md",
   "operator": "SynthOBS Autonomous Agent",
@@ -43,14 +43,14 @@
         "iteration": 1,
         "structural": {
           "engine": "structural-rubric/v1",
-          "invokedAt": "2026-12-13T21:17:52.162Z"
+          "invokedAt": "2026-12-17T18:03:45.457Z"
         }
       }
     ],
     "note": "Structural rubric only. Full dual-make trail requires SYNTHOBS_AUDIT_LLM_ENABLED=1, OPENAI_API_KEY, and ANTHROPIC_API_KEY."
   },
-  "startedAt": "2026-12-13T21:17:52.160Z",
-  "completedAt": "2026-12-13T21:17:52.162Z",
+  "startedAt": "2026-12-17T18:03:45.455Z",
+  "completedAt": "2026-12-17T18:03:45.457Z",
   "iterations": 1,
   "overallScore": 0.906,
   "passThreshold": 0.85,
@@ -125,11 +125,11 @@
     "criticalBlockers": [],
     "suggestions": [],
     "meta": {
-      "wordCount": 4724,
+      "wordCount": 4858,
       "overclaims": [],
       "refs": {
         "hasRefsSection": false,
-        "links": 88,
+        "links": 90,
         "numbered": 25,
         "citeLines": 6
       }

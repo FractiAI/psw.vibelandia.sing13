@@ -13,6 +13,22 @@
       "destination": "/api/whitepaper?id=synthobs-wiring-bridge-thickening-2026-11"
     },
     {
+      "source": "/ship-blog/fractisi-lean-rhyming",
+      "destination": "/interfaces/blog-fractisi-lean-rhyming-2026-12.html"
+    },
+    {
+      "source": "/ship-blog/fractisi-lean-rhyming/",
+      "destination": "/interfaces/blog-fractisi-lean-rhyming-2026-12.html"
+    },
+    {
+      "source": "/whitepaper/fractisi-lean-rhyming",
+      "destination": "/interfaces/whitepaper-surface.html?id=synthobs-fractisi-lean-rhyming-2026-12"
+    },
+    {
+      "source": "/whitepaper/fractisi-lean-rhyming/",
+      "destination": "/interfaces/whitepaper-surface.html?id=synthobs-fractisi-lean-rhyming-2026-12"
+    },
+    {
       "source": "/ship-blog/infinite-octaves-rhyming-architecture",
       "destination": "/interfaces/blog-infinite-octaves-rhyming-architecture-2026-12.html"
     },

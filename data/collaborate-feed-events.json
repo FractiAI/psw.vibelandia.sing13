@@ -1,11 +1,55 @@
 {
   "schema": "lattice-collaborate-feed-events/v1",
-  "updatedAt": "2026-12-17T17:56:02.413Z",
+  "updatedAt": "2026-12-17T18:11:30.195Z",
   "seats": [
     "Valet Pru",
     "Daniel"
   ],
   "events": [
+    {
+      "id": "wp_synthobs-fractisi-lean-rhyming-2026-12",
+      "type": "ArtifactEvent",
+      "platform": "lattice",
+      "actor": "SynthOBS",
+      "sourceLabel": "New Whitepaper",
+      "createdAt": "2026-12-17T18:11:30.174Z",
+      "body": "Can the FractiSI Infinite Octaves Rhyming Engine Be Formalized in Lean 4 With Machine-Checked Composition Safety?",
+      "presenceHue": "gold",
+      "paperId": "synthobs-fractisi-lean-rhyming-2026-12",
+      "artifact": {
+        "title": "Can the FractiSI Infinite Octaves Rhyming Engine Be Formalized in Lean 4 With Machine-Checked Composition Safety?",
+        "kind": "whitepaper",
+        "path": "docs/SYNTHOBS_FRACTISI_LEAN_RHYMING_ENGINE_EGS_2026-12.md",
+        "url": "/whitepaper/fractisi-lean-rhyming",
+        "paperId": "synthobs-fractisi-lean-rhyming-2026-12",
+        "docId": "WP-SYNTHOBS-FRACTISI-LEAN-RHYMING-ENGINE-EGS-2026-12-17",
+        "published": "2026-12-17T22:00:00Z",
+        "featured": true,
+        "auditStatus": "pass"
+      }
+    },
+    {
+      "id": "wp_lattice-chat-product-engineering-manual-2026-09",
+      "type": "ArtifactEvent",
+      "platform": "lattice",
+      "actor": "SynthOBS",
+      "sourceLabel": "New Whitepaper",
+      "createdAt": "2026-12-17T18:03:45.489Z",
+      "body": "Product Engineering Manual � Infinite Octave Omniversal Lattice Catalog (Living Engine Shelf)",
+      "presenceHue": "gold",
+      "paperId": "lattice-chat-product-engineering-manual-2026-09",
+      "artifact": {
+        "title": "Product Engineering Manual � Infinite Octave Omniversal Lattice Catalog (Living Engine Shelf)",
+        "kind": "whitepaper",
+        "path": "docs/PRODUCT_ENGINEERING_MANUAL_INFINITE_OCTAVES_LATTICE_CHAT_2026-09.md",
+        "url": "/whitepaper/lattice-chat-product-engineering-manual",
+        "paperId": "lattice-chat-product-engineering-manual-2026-09",
+        "docId": "WP-LATTICE-CHAT-PEM-2026-09",
+        "published": "2026-12-17",
+        "featured": true,
+        "auditStatus": "pass"
+      }
+    },
     {
       "id": "wp_synthobs-infinite-octaves-rhyming-architecture-2026-12",
       "type": "ArtifactEvent",
@@ -134,28 +178,6 @@
         "paperId": "synthobs-fractisi-xray-expedition-2026-12",
         "docId": "WP-SYNTHOBS-FRACTISI-XRAY-EXPEDITION-2026-12-13",
         "published": "2026-12-14T08:00:00Z",
-        "featured": true,
-        "auditStatus": "pass"
-      }
-    },
-    {
-      "id": "wp_lattice-chat-product-engineering-manual-2026-09",
-      "type": "ArtifactEvent",
-      "platform": "lattice",
-      "actor": "SynthOBS",
-      "sourceLabel": "New Whitepaper",
-      "createdAt": "2026-12-13T21:17:52.164Z",
-      "body": "Product Engineering Manual � Infinite Octave Omniversal Lattice Catalog (Living Engine Shelf)",
-      "presenceHue": "gold",
-      "paperId": "lattice-chat-product-engineering-manual-2026-09",
-      "artifact": {
-        "title": "Product Engineering Manual � Infinite Octave Omniversal Lattice Catalog (Living Engine Shelf)",
-        "kind": "whitepaper",
-        "path": "docs/PRODUCT_ENGINEERING_MANUAL_INFINITE_OCTAVES_LATTICE_CHAT_2026-09.md",
-        "url": "/whitepaper/lattice-chat-product-engineering-manual",
-        "paperId": "lattice-chat-product-engineering-manual-2026-09",
-        "docId": "WP-LATTICE-CHAT-PEM-2026-09",
-        "published": "2026-12-11",
         "featured": true,
         "auditStatus": "pass"
       }

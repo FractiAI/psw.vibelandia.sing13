@@ -1,18 +1,40 @@
 {
   "schema": "lattice-collaborate-feed-events/v1",
-  "updatedAt": "2026-12-17T17:23:18.166Z",
+  "updatedAt": "2026-12-17T17:56:02.413Z",
   "seats": [
     "Valet Pru",
     "Daniel"
   ],
   "events": [
     {
+      "id": "wp_synthobs-infinite-octaves-rhyming-architecture-2026-12",
+      "type": "ArtifactEvent",
+      "platform": "lattice",
+      "actor": "SynthOBS",
+      "sourceLabel": "New Whitepaper",
+      "createdAt": "2026-12-17T17:56:02.363Z",
+      "body": "Does the Infinite Octaves Rhyming Engine provide the best architecture for the FractiSI Rhyming World Model?",
+      "presenceHue": "gold",
+      "paperId": "synthobs-infinite-octaves-rhyming-architecture-2026-12",
+      "artifact": {
+        "title": "Does the Infinite Octaves Rhyming Engine provide the best architecture for the FractiSI Rhyming World Model?",
+        "kind": "whitepaper",
+        "path": "docs/SYNTHOBS_INFINITE_OCTAVES_RHYMING_ARCHITECTURE_EGS_2026-12.md",
+        "url": "/whitepaper/infinite-octaves-rhyming-architecture",
+        "paperId": "synthobs-infinite-octaves-rhyming-architecture-2026-12",
+        "docId": "WP-SYNTHOBS-INFINITE-OCTAVES-RHYMING-ARCHITECTURE-EGS-2026-12-17",
+        "published": "2026-12-17T20:00:00Z",
+        "featured": true,
+        "auditStatus": "pass"
+      }
+    },
+    {
       "id": "wp_synthobs-model7-xray-expedition-2026-12",
       "type": "ArtifactEvent",
       "platform": "lattice",
       "actor": "SynthOBS",
       "sourceLabel": "New Whitepaper",
-      "createdAt": "2026-12-17T17:23:18.144Z",
+      "createdAt": "2026-12-17T17:26:06.533Z",
       "body": "Can Low-Dimensional Behavioral Geometry Explain Anthropic Model 7’s Unexplained Behaviors?",
       "presenceHue": "gold",
       "paperId": "synthobs-model7-xray-expedition-2026-12",

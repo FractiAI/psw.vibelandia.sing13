@@ -296,7 +296,7 @@ Listing of ship UI HTML entry points under `interfaces/`.
 
 <!-- interfaces-index:start -->
 
-> Auto-generated **2026-12-17** · **433** HTML pages under `interfaces/`.
+> Auto-generated **2026-12-17** · **434** HTML pages under `interfaces/`.
 > Regenerate: `npm run sync:interfaces-index` (also runs from the Cursor interfaces-index hook when interfaces HTML changes).
 > Skips `assets/`, `partials/`, and `node_modules/`. Live page: [`/interfaces/`](/interfaces/).
 
@@ -382,6 +382,7 @@ Listing of ship UI HTML entry points under `interfaces/`.
 | [`/interfaces/blog-infinite-octave-egs-catalog-2026-09.html`](/interfaces/blog-infinite-octave-egs-catalog-2026-09.html) | Does the Infinite Octave EGS Catalog Offer a Middle Path Between Brute-Force Spend and Regulatory Freeze? · Ship blog ·  |
 | [`/interfaces/blog-infinite-octave-prime-parity-2026-09.html`](/interfaces/blog-infinite-octave-prime-parity-2026-09.html) | Does the Sole-Even Prime 2 Anchor an Infinite Octave Prime-Parity Filing? · Ship blog · SS Vibelandia |
 | [`/interfaces/blog-infinite-octaves-omniversal-2026-08.html`](/interfaces/blog-infinite-octaves-omniversal-2026-08.html) | Does the Infinite Octaves Product Name Keep the 99-Octave Engine Pin Intact? · Ship blog · SS Vibelandia |
+| [`/interfaces/blog-infinite-octaves-rhyming-architecture-2026-12.html`](/interfaces/blog-infinite-octaves-rhyming-architecture-2026-12.html) | Does the Infinite Octaves Rhyming Engine Provide the Best Architecture for FractiSI? · Ship blog · SS Vibelandia |
 | [`/interfaces/blog-invisible-frontier-gates-ai-2026-08.html`](/interfaces/blog-invisible-frontier-gates-ai-2026-08.html) | Do Invisible Frontier Gates Answer the Warnings About Ungoverned AI Edges? · Ship blog · SS Vibelandia |
 | [`/interfaces/blog-kinematic-set-recycling-2026-09-old.html`](/interfaces/blog-kinematic-set-recycling-2026-09-old.html) | Same River, New Speed, New Theater · Ship blog · SS Vibelandia |
 | [`/interfaces/blog-kinematic-set-recycling-2026-09.html`](/interfaces/blog-kinematic-set-recycling-2026-09.html) | Can Velocity Multiplex Recycling Be Filed on a Truckee Theater Under Φ_EGS? · Ship blog · SS Vibelandia |

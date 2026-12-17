@@ -1,0 +1,14 @@
+{
+  "name": "synthobs-infinite-octaves-rhyming-architecture",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Infinite Octaves Rhyming Architecture · ENGINE_SHELF #58 · A/B/C matched pilot + compositional completeness",
+  "scripts": {
+    "research": "node scripts/run_empirical_pipeline.mjs",
+    "test": "node scripts/run_empirical_pipeline.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

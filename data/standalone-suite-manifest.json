@@ -1,8 +1,22 @@
 {
   "schema": "standalone-suite-manifest/v1",
   "owner": "FractiAI",
-  "updatedAt": "2026-12-13",
+  "updatedAt": "2026-12-17",
   "suites": [
+    {
+      "id": "synthobs-infinite-octaves-rhyming-architecture",
+      "path": "research/synthobs-infinite-octaves-rhyming-architecture",
+      "github": "https://github.com/FractiAI/synthobs-infinite-octaves-rhyming-architecture",
+      "description": "Infinite Octaves Rhyming Architecture · A/B/C matched pilot + compositional completeness · ENGINE_SHELF #58",
+      "paperIds": [
+        "synthobs-infinite-octaves-rhyming-architecture-2026-12"
+      ],
+      "extraDocs": [
+        "docs/SYNTHOBS_INFINITE_OCTAVES_RHYMING_ARCHITECTURE_EGS_2026-12.md",
+        "interfaces/blog-infinite-octaves-rhyming-architecture-2026-12.html",
+        "research/synthobs-infinite-octaves-rhyming-architecture/README.md"
+      ]
+    },
     {
       "id": "synthobs-lewm-fractisi-shared-world",
       "path": "research/synthobs-lewm-fractisi-shared-world",

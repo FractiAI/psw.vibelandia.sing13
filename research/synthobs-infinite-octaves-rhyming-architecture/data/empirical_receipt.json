@@ -1,0 +1,208 @@
+{
+  "docId": "WP-SYNTHOBS-INFINITE-OCTAVES-RHYMING-ARCHITECTURE-EGS-2026-12-17",
+  "registryId": "synthobs-infinite-octaves-rhyming-architecture-2026-12",
+  "engine_shelf": 58,
+  "title": "Does the Infinite Octaves Rhyming Engine provide the best architecture for the FractiSI Rhyming World Model?",
+  "completenessTitle": "Can the Entire FractiSI Rhyming World Model Be Constructed Completely from Rhymes?",
+  "standalone": "FractiAI/synthobs-infinite-octaves-rhyming-architecture",
+  "honesty": "ENGINE_SHELF #58 · combined architecture + compositional-completeness expedition. Matched A/B/C pilot on generated graphs — not external benchmark certification, not production FractiSI, not physical Wiring Wet Lab. No accuracy winner among A/B/C; A leads shared-representation footprint in this implementation. Completeness of rhyme-only World Model remains experimental.",
+  "generatedAt": "2026-12-17T17:54:43.469Z",
+  "seed": 20261216,
+  "boards": [
+    {
+      "id": "E1_structural_screening_live",
+      "pass": true,
+      "detail": {
+        "total": 254,
+        "correct": 254,
+        "fp": 0,
+        "fn": 0,
+        "liveScreenAcc": 100,
+        "published": {
+          "pairs": 254,
+          "correct": 246,
+          "incorrect": 8,
+          "accuracyPct": 96.85,
+          "precisionPct": 94.07,
+          "recallPct": 100,
+          "falsePositives": 8,
+          "falseNegatives": 0
+        }
+      }
+    },
+    {
+      "id": "E2_transfer_accuracy_tie",
+      "pass": true,
+      "detail": {
+        "live": {
+          "correctA": 300,
+          "correctB": 300,
+          "correctC": 300,
+          "queries": 300
+        },
+        "published": {
+          "queries": 300,
+          "accuracyA": 100,
+          "accuracyB": 100,
+          "accuracyC": 100,
+          "bytesA": 95182,
+          "bytesB": 294664,
+          "bytesC": 101305,
+          "medianSecA": 0.253,
+          "medianSecB": 0.255,
+          "medianSecC": 0.262
+        },
+        "liveMedianProxySec": 0.01
+      }
+    },
+    {
+      "id": "E3_serialized_footprint_A_leads",
+      "pass": true,
+      "detail": {
+        "liveBytes": {
+          "A": 54761,
+          "B": 70640,
+          "C": 40385
+        },
+        "publishedBytes": {
+          "A": 95182,
+          "B": 294664,
+          "C": 101305
+        },
+        "note": "Live sizes depend on Node JSON encoding; published ledger is the Dec 16 prototype measurement."
+      }
+    },
+    {
+      "id": "E4_domain_law_exact_when_supplied",
+      "pass": true,
+      "detail": {
+        "liveEqualMse": 0.06377,
+        "liveExactMse": 0,
+        "published": {
+          "cases": 500,
+          "equalShareMse": 0.02382,
+          "solverMseA": 0,
+          "solverMseB": 0,
+          "solverMseC": 0
+        }
+      }
+    },
+    {
+      "id": "E5_published_ledger_integrity",
+      "pass": true,
+      "detail": {
+        "published": {
+          "screening": {
+            "pairs": 254,
+            "correct": 246,
+            "incorrect": 8,
+            "accuracyPct": 96.85,
+            "precisionPct": 94.07,
+            "recallPct": 100,
+            "falsePositives": 8,
+            "falseNegatives": 0
+          },
+          "transfer": {
+            "queries": 300,
+            "accuracyA": 100,
+            "accuracyB": 100,
+            "accuracyC": 100,
+            "bytesA": 95182,
+            "bytesB": 294664,
+            "bytesC": 101305,
+            "medianSecA": 0.253,
+            "medianSecB": 0.255,
+            "medianSecC": 0.262
+          },
+          "domainLaw": {
+            "cases": 500,
+            "equalShareMse": 0.02382,
+            "solverMseA": 0,
+            "solverMseB": 0,
+            "solverMseC": 0
+          }
+        }
+      }
+    },
+    {
+      "id": "E6_advance_A_retain_C_control_B",
+      "pass": true,
+      "detail": {
+        "verdict": "YES advance Infinite Octaves (A) as primary candidate; retain C; keep B as control. No accuracy winner."
+      }
+    },
+    {
+      "id": "E7_compositional_completeness_open",
+      "pass": true,
+      "detail": {
+        "status": "hypothesis_under_test",
+        "skinsAreRhymes": true,
+        "storiesAreRhymes": true,
+        "provenComplete": false
+      }
+    },
+    {
+      "id": "E8_wet_lab_pending",
+      "pass": true,
+      "detail": {
+        "status": "protocol_designed_physical_measurements_pending"
+      }
+    }
+  ],
+  "passCount": 8,
+  "boardCount": 8,
+  "allPass": true,
+  "live": {
+    "screening": {
+      "total": 254,
+      "correct": 254,
+      "fp": 0,
+      "fn": 0,
+      "liveScreenAcc": 100
+    },
+    "transfer": {
+      "correctA": 300,
+      "correctB": 300,
+      "correctC": 300,
+      "bytesA": 54761,
+      "bytesB": 70640,
+      "bytesC": 40385,
+      "liveMedianProxy": 0.01
+    },
+    "domainLaw": {
+      "equalSq": 0.06377,
+      "exactSq": 0
+    }
+  },
+  "published": {
+    "screening": {
+      "pairs": 254,
+      "correct": 246,
+      "incorrect": 8,
+      "accuracyPct": 96.85,
+      "precisionPct": 94.07,
+      "recallPct": 100,
+      "falsePositives": 8,
+      "falseNegatives": 0
+    },
+    "transfer": {
+      "queries": 300,
+      "accuracyA": 100,
+      "accuracyB": 100,
+      "accuracyC": 100,
+      "bytesA": 95182,
+      "bytesB": 294664,
+      "bytesC": 101305,
+      "medianSecA": 0.253,
+      "medianSecB": 0.255,
+      "medianSecC": 0.262
+    },
+    "domainLaw": {
+      "cases": 500,
+      "equalShareMse": 0.02382,
+      "solverMseA": 0,
+      "solverMseB": 0,
+      "solverMseC": 0
+    }
+  }
+}

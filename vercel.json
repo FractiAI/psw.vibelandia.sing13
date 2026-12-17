@@ -13,6 +13,22 @@
       "destination": "/api/whitepaper?id=synthobs-wiring-bridge-thickening-2026-11"
     },
     {
+      "source": "/ship-blog/infinite-octaves-rhyming-architecture",
+      "destination": "/interfaces/blog-infinite-octaves-rhyming-architecture-2026-12.html"
+    },
+    {
+      "source": "/ship-blog/infinite-octaves-rhyming-architecture/",
+      "destination": "/interfaces/blog-infinite-octaves-rhyming-architecture-2026-12.html"
+    },
+    {
+      "source": "/whitepaper/infinite-octaves-rhyming-architecture",
+      "destination": "/interfaces/whitepaper-surface.html?id=synthobs-infinite-octaves-rhyming-architecture-2026-12"
+    },
+    {
+      "source": "/whitepaper/infinite-octaves-rhyming-architecture/",
+      "destination": "/interfaces/whitepaper-surface.html?id=synthobs-infinite-octaves-rhyming-architecture-2026-12"
+    },
+    {
       "source": "/ship-blog/model7-xray-expedition",
       "destination": "/interfaces/blog-model7-xray-expedition-2026-12.html"
     },

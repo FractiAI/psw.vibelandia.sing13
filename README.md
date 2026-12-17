@@ -296,7 +296,7 @@ Listing of ship UI HTML entry points under `interfaces/`.
 
 <!-- interfaces-index:start -->
 
-> Auto-generated **2026-12-14** · **431** HTML pages under `interfaces/`.
+> Auto-generated **2026-12-17** · **432** HTML pages under `interfaces/`.
 > Regenerate: `npm run sync:interfaces-index` (also runs from the Cursor interfaces-index hook when interfaces HTML changes).
 > Skips `assets/`, `partials/`, and `node_modules/`. Live page: [`/interfaces/`](/interfaces/).
 
@@ -418,6 +418,7 @@ Listing of ship UI HTML entry points under `interfaces/`.
 | [`/interfaces/blog-omniversal-time-crystal-engine-2026-09.html`](/interfaces/blog-omniversal-time-crystal-engine-2026-09.html) | Can Aqueous DNA Clocks Be Filed as an Omniversal Time-Crystal Engine? · Ship blog · SS Vibelandia |
 | [`/interfaces/blog-open-empirical-science-digital-wet-lab-2026-09.html`](/interfaces/blog-open-empirical-science-digital-wet-lab-2026-09.html) | Has the Infinite Octave and SynthOBS Framework Crossed From Descriptive Cataloging Into Falsifiable Science? · Ship blog |
 | [`/interfaces/blog-organizational-discovery-homeostasis-2026-10.html`](/interfaces/blog-organizational-discovery-homeostasis-2026-10.html) | When Teams Change, Does Cross-Node Discovery Beat Local-Only Charts on Held-Out Coordination? · Ship blog · SS Vibelandi |
+| [`/interfaces/blog-outsider-friction-expedition-2026-12.html`](/interfaces/blog-outsider-friction-expedition-2026-12.html) | Does Outsider Friction Filter Out a New World Model Before Its Evidence Is Examined? · Ship blog · SS Vibelandia |
 | [`/interfaces/blog-pacing-paradox-2026-09-old.html`](/interfaces/blog-pacing-paradox-2026-09-old.html) | Slowing AI Won’t Fix a Bad Architecture · Ship blog · SS Vibelandia |
 | [`/interfaces/blog-pacing-paradox-2026-09.html`](/interfaces/blog-pacing-paradox-2026-09.html) | Should Frontier Labs Pace Capability by Slowing Deployment Rather Than Changing Architecture? · Ship blog · SS Vibelandi |
 | [`/interfaces/blog-pdvsa-gateway-ops-mockup-2026-09.html`](/interfaces/blog-pdvsa-gateway-ops-mockup-2026-09.html) | Does a Multi-Domain EGS Lattice-Linear Gateway Brief Beat Siloed Industry Consoles in an Ops Demo? · Ship blog · SS Vibe |

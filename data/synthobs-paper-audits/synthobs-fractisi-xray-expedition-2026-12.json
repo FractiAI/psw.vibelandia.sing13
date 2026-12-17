@@ -1,7 +1,7 @@
 {
   "schema": "synthobs-paper-audit/v1",
   "snapId": "NSPFRNP-SNAP-PRA-2026-06",
-  "auditId": "07533387837cdc3f",
+  "auditId": "eee7b0a8e66ae43c",
   "paperId": "synthobs-fractisi-xray-expedition-2026-12",
   "sourcePath": "docs/SYNTHOBS_FRACTISI_XRAY_EXPEDITION_EGS_2026-12.md",
   "operator": "SynthOBS Autonomous Agent",
@@ -43,14 +43,14 @@
         "iteration": 1,
         "structural": {
           "engine": "structural-rubric/v1",
-          "invokedAt": "2026-12-14T17:34:26.763Z"
+          "invokedAt": "2026-12-14T17:42:00.931Z"
         }
       }
     ],
     "note": "Structural rubric only. Full dual-make trail requires SYNTHOBS_AUDIT_LLM_ENABLED=1, OPENAI_API_KEY, and ANTHROPIC_API_KEY."
   },
-  "startedAt": "2026-12-14T17:34:26.760Z",
-  "completedAt": "2026-12-14T17:34:27.171Z",
+  "startedAt": "2026-12-14T17:42:00.929Z",
+  "completedAt": "2026-12-14T17:42:01.028Z",
   "iterations": 1,
   "overallScore": 0.941,
   "passThreshold": 0.85,
@@ -125,7 +125,7 @@
     "criticalBlockers": [],
     "suggestions": [],
     "meta": {
-      "wordCount": 712,
+      "wordCount": 788,
       "overclaims": [],
       "refs": {
         "hasRefsSection": false,

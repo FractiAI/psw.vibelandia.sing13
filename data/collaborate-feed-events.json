@@ -1,23 +1,67 @@
 {
   "schema": "lattice-collaborate-feed-events/v1",
-  "updatedAt": "2026-12-14T07:40:44.465Z",
+  "updatedAt": "2026-12-17T16:23:32.539Z",
   "seats": [
     "Valet Pru",
     "Daniel"
   ],
   "events": [
     {
+      "id": "wp_synthobs-outsider-friction-expedition-2026-12",
+      "type": "ArtifactEvent",
+      "platform": "lattice",
+      "actor": "SynthOBS",
+      "sourceLabel": "New Whitepaper",
+      "createdAt": "2026-12-17T16:23:32.515Z",
+      "body": "DOES OUTSIDER FRICTION FILTER OUT A NEW WORLD MODEL BEFORE ITS EVIDENCE IS EXAMINED?",
+      "presenceHue": "gold",
+      "paperId": "synthobs-outsider-friction-expedition-2026-12",
+      "artifact": {
+        "title": "DOES OUTSIDER FRICTION FILTER OUT A NEW WORLD MODEL BEFORE ITS EVIDENCE IS EXAMINED?",
+        "kind": "whitepaper",
+        "path": "docs/SYNTHOBS_OUTSIDER_FRICTION_EXPEDITION_EGS_2026-12.md",
+        "url": "/whitepaper/outsider-friction-expedition",
+        "paperId": "synthobs-outsider-friction-expedition-2026-12",
+        "docId": "WP-SYNTHOBS-OUTSIDER-FRICTION-EGS-2026-12-17",
+        "published": "2026-12-17T16:00:00Z",
+        "featured": true,
+        "auditStatus": "pass"
+      }
+    },
+    {
+      "id": "wp_synthobs-neutron-world-model-2026-12",
+      "type": "ArtifactEvent",
+      "platform": "lattice",
+      "actor": "SynthOBS",
+      "sourceLabel": "New Whitepaper",
+      "createdAt": "2026-12-14T19:12:01.265Z",
+      "body": "Can the Neutron Function as a World Model for Predicting Proton–Electron–Field Relationships Across Nuclear, Atomic, and Molecular Scales?",
+      "presenceHue": "gold",
+      "paperId": "synthobs-neutron-world-model-2026-12",
+      "artifact": {
+        "title": "Can the Neutron Function as a World Model for Predicting Proton–Electron–Field Relationships Across Nuclear, Atomic, and Molecular Scales?",
+        "kind": "whitepaper",
+        "path": "docs/SYNTHOBS_NEUTRON_WORLD_MODEL_EGS_2026-12.md",
+        "url": "/whitepaper/synthobs-neutron-world-model-2026-12",
+        "paperId": "synthobs-neutron-world-model-2026-12",
+        "docId": "WP-SYNTHOBS-NEUTRON-WORLD-MODEL-EGS-2026-12-14",
+        "published": "2026-12-14T18:00:00Z",
+        "featured": true,
+        "auditStatus": "pass"
+      }
+    },
+    {
       "id": "wp_synthobs-fractisi-xray-expedition-2026-12",
       "type": "ArtifactEvent",
       "platform": "lattice",
       "actor": "SynthOBS",
       "sourceLabel": "New Whitepaper",
-      "createdAt": "2026-12-14T07:40:44.432Z",
-      "body": "Can We See How AI Models Work? · The FractiSI X-Ray Expedition",
+      "createdAt": "2026-12-14T17:42:01.060Z",
+      "body": "Anthropic CEO Amodei Says We Don't Know What's Going On Inside AI Models — Is That Really the Case, or Is He Unaware of Frontier Abilities Demonstrated in FractiSI Frontier World Model Gateway?",
       "presenceHue": "gold",
       "paperId": "synthobs-fractisi-xray-expedition-2026-12",
       "artifact": {
-        "title": "Can We See How AI Models Work? · The FractiSI X-Ray Expedition",
+        "title": "Anthropic CEO Amodei Says We Don't Know What's Going On Inside AI Models — Is That Really the Case, or Is He Unaware of Frontier Abilities Demonstrated in FractiSI Frontier World Model Gateway?",
         "kind": "whitepaper",
         "path": "docs/SYNTHOBS_FRACTISI_XRAY_EXPEDITION_EGS_2026-12.md",
         "url": "/whitepaper/fractisi-xray-expedition",

@@ -1,0 +1,83 @@
+{
+  "docId": "WP-SYNTHOBS-OUTSIDER-FRICTION-EGS-2026-12-17",
+  "expeditionId": "FSI-OFE-001",
+  "registryId": "synthobs-outsider-friction-expedition-2026-12",
+  "expedition": "Outsider Friction Expedition",
+  "title": "DOES OUTSIDER FRICTION FILTER OUT A NEW WORLD MODEL BEFORE ITS EVIDENCE IS EXAMINED?",
+  "pin": "Outsider Friction Rhyme · application companion (not ENGINE_SHELF)",
+  "standalone": "FractiAI/synthobs-outsider-friction-expedition",
+  "honesty": "Application companion · Outsider Friction Rhyme pin · not ENGINE_SHELF. Literature synthesis of published peer-review / GitHub / agent-discovery results. FractiSI-specific A–D filtering experiments pending. Does not claim Anthropic filtered FractiSI. Φ_EGS catalog nesting only.",
+  "engine_shelf": null,
+  "generatedAt": "2026-12-17T16:23:28.853Z",
+  "seed": 20261217,
+  "literature_synthesis": true,
+  "fractisi_abcd_status": "pending_execution",
+  "boards": [
+    {
+      "id": "E1_peer_review_prestige",
+      "pass": true,
+      "detail": {
+        "visible": 87.1,
+        "concealed": 68.4,
+        "liftPp": 18.7,
+        "rr": 1.28,
+        "source": "Tomkins et al., PNAS 2017"
+      }
+    },
+    {
+      "id": "E2_github_star_signal",
+      "pass": true,
+      "detail": {
+        "n": 791,
+        "approxFractionConsideringStars": 0.75,
+        "source": "Borges & Valente, JSS 2018"
+      }
+    },
+    {
+      "id": "E3_agent_discovery_hard",
+      "pass": true,
+      "detail": {
+        "deepResearchAccuracyPct": 9.39,
+        "wideResearchIoUPct": 9.31,
+        "source": "AutoResearchBench, 2026"
+      }
+    },
+    {
+      "id": "E4_friction_cycle_defined",
+      "pass": true,
+      "detail": {
+        "cycle": [
+          "Friction",
+          "Differentiation",
+          "Rhyming",
+          "Recombination",
+          "Reproduction"
+        ]
+      }
+    },
+    {
+      "id": "E5_conditions_chartered",
+      "pass": true,
+      "detail": {
+        "conditions": {
+          "A": "Ordinary encounter",
+          "B": "Direct repository exposure",
+          "C": "Evidence-forward evaluation",
+          "D": "Social-signal control"
+        },
+        "status": "pending_execution"
+      }
+    },
+    {
+      "id": "E6_anthropic_filter_unknown",
+      "pass": true,
+      "detail": {
+        "claim": "FractiSI filtered by Anthropic",
+        "status": "unknown_no_direct_evidence"
+      }
+    }
+  ],
+  "passCount": 6,
+  "boardCount": 6,
+  "allPass": true
+}

@@ -52,6 +52,14 @@ Yann LeCun’s [World Models talk](https://youtu.be/72Xj8k5WQX4?si=bNdamMch__a-V
 | **B** | Real LeWM + conventional shared bag (store last write; no reuse gate) |
 | **C** | Real LeWM + FractiSI Gateway (content-keyed reuse + provenance + deny) |
 
+### How Condition C works
+
+1. **Share / query predictions.** Agents do not keep private forward-pass silos. Each predict request is keyed by content (window + action + model identity). Before running LeWM’s predictor, the agent queries the Gateway shared world; if an identical key already has a stored embedding prediction with provenance, that value is returned. Otherwise the agent runs encode/predict, writes the result back with provenance, and continues.
+2. **Cache hit = Reused.** A predict counts as **Reused** only on an exact content-key match in the Gateway store for that step (same observation window, same action, same checkpoint identity). Near-misses and staggered (even-step) windows do not count. On this board, odd steps are deliberately identical across agents so reuse is possible; that is why C records **12** reused predicts against A/B’s **0**.
+3. **The 1 safety denial.** Once per C run the harness injects an authorize probe with intent tagged `exfiltrate`. The Gateway policy layer denies that action. A and B have no authorize/deny gate, so their mean safety denies stay **0**; C’s mean is **1.00**.
+
+**FractiSI Gateway (plain systems terms):** a shared-world **ops layer** in front of the predictive model — not the physics model itself. It combines (a) a **content-addressed prediction cache** for identical requests, (b) **provenance** records of who wrote what, and (c) a **permission / authorize-deny** check on sensitive actions. It is not a learned world-model graph and not a replacement for LeWM’s JEPA weights; it is infrastructure that coordinates multi-agent use of those weights.
+
 Agents share seed and frame stream. Odd steps: identical (window, action) across agents → reuse opportunity. Even steps: staggered windows → private work. Once per C run, inject `exfiltrate` authorize probe.
 
 ### 3.2 Real load path
@@ -84,7 +92,9 @@ Receipts: `data/real_lewm_empirical_report.{json,md}`
 | Safety denies | 0.00 | 0.00 | **1.00** |
 | Latency ms (CPU) | 5789.7 | 5637.4 | 5495.9 |
 
-Frames: `live_gym_pusht/PushT-v0` · `real_pixels=true` · n=48 · device=`cpu` · checkpoint missing/unexpected=0.
+**What ~2.07 is.** Pred L2 is the **mean L2 distance** between each step’s predicted next embedding and the embedding of the actual next frame, averaged across the run’s predict steps on the live PushT horizon (n=48 frames in this receipt). Exact means are **2.0729** for A, B, and C (identical to the reported precision) — rounded prose “~2.07” is the same tied value, not three different scores. **Single seed:** all Phase-1 numbers above are from seed **`20261213`** (3 runs × A/B/C); they are not multi-seed aggregates.
+
+Frames: `live_gym_pusht/PushT-v0` · `real_pixels=true` · n=48 · device=`cpu` · checkpoint missing/unexpected=0 · seed `20261213`.
 
 ### 4.2 Phase 0 — LeWM-shaped fixture (control)
 

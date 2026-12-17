@@ -1,42 +1,42 @@
 {
   "schema": "ss-vibelandia-daily-ship-bulletin/v1",
   "ok": true,
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "dateline": {
-    "ymd": "2026-12-16",
-    "weekday": "Wednesday",
+    "ymd": "2026-12-17",
+    "weekday": "Thursday",
     "month": "December",
-    "day": 16,
-    "label": "Wednesday, December 16",
-    "shortBoard": "Wednesday board · December 16 · Puerto Reno",
-    "newsLabel": "News of the day · Wednesday, December 16"
+    "day": 17,
+    "label": "Thursday, December 17",
+    "shortBoard": "Thursday board · December 17 · Puerto Reno",
+    "newsLabel": "News of the day · Thursday, December 17"
   },
   "operator": "Daily Ship Bulletin Steward · SynthOBS · NSPFRNP",
   "honesty": "Guest hospitality copy generated from featured catalog items. Not space-weather advice, demography prophecy, or Core physics claims.",
-  "cloudBadge": "Wednesday board · December 16 · Puerto Reno",
-  "newsLabel": "News of the day · Wednesday, December 16",
-  "htmlBody": "Something new just shipped on the board. Today’s care is one Goldilocks move: not too much information, not too little meaning — pick the note that fits today’s noticing.<br /><br />If you want a map for that: <a href=\"/ship-blog/neutron-world-model\">Can the Neutron Function as a World Model for Predicting Proton–Electron–Field Relationships Across Nuclear, Atomic, and Molecular Scales?</a>. Also new on the board: <a href=\"/ship-blog/fractisi-xray-expedition\">Anthropic CEO Amodei Says We Don't Know What's Going On Inside AI Models — Is That Really the Case, or Is He Unaware of FractiSI Frontier World Model Gateway Abilities?</a>.<br /><br />What to do with it today: listen when the field gets loud, claim a little personal space, make something true, prune what no longer serves. Lattice Chat is ready when you want to build; Collaborate keeps seats in the same room. Music is free on the jukebox. And I remain your host in Downtown Reno — when you need a human hand, I’m here.",
+  "cloudBadge": "Thursday board · December 17 · Puerto Reno",
+  "newsLabel": "News of the day · Thursday, December 17",
+  "htmlBody": "Something new just shipped on the board. Today’s care is one Goldilocks move: not too much information, not too little meaning — pick the note that fits today’s noticing.<br /><br />If you want a map for that: <a href=\"/ship-blog/fractisi-lean-rhyming\">Can the FractiSI Infinite Octaves Rhyming Engine Be Formalized in Lean 4 With Machine-Checked Composition Safety?</a>. Also new on the board: <a href=\"/ship-blog/infinite-octaves-rhyming-architecture\">Does the Infinite Octaves Rhyming Engine Provide the Best Architecture for the FractiSI Rhyming World Model?</a>. A hospitality note on the board, if you need it: <a href=\"/ship-blog/neutron-world-model\">Can the Neutron Function as a World Model for Predicting Proton–Electron–Field Relationships Across Nuclear, Atomic, and Molecular Scales?</a>.<br /><br />What to do with it today: listen when the field gets loud, claim a little personal space, make something true, prune what no longer serves. Lattice Chat is ready when you want to build; Collaborate keeps seats in the same room. Music is free on the jukebox. And I remain your host in Downtown Reno — when you need a human hand, I’m here.",
   "highlights": [
     {
-      "id": "synthobs-neutron-world-model-2026-12",
-      "title": "Can the Neutron Function as a World Model for Predicting Proton–Electron–Field Relationships Across Nuclear, Atomic, and Molecular Scales?",
-      "href": "/ship-blog/neutron-world-model",
-      "paperHref": "/interfaces/whitepaper-surface.html?id=synthobs-neutron-world-model-2026-12",
-      "blurb": "YES — coherent predictive bridges (nuclear→molecular, beta-decay ledger, held-out transfer, grammar). E1–E9 9/9 on public data. ENGINE_SHELF #57."
+      "id": "synthobs-fractisi-lean-rhyming-2026-12",
+      "title": "Can the FractiSI Infinite Octaves Rhyming Engine Be Formalized in Lean 4 With Machine-Checked Composition Safety?",
+      "href": "/ship-blog/fractisi-lean-rhyming",
+      "paperHref": "/interfaces/whitepaper-surface.html?id=synthobs-fractisi-lean-rhyming-2026-12",
+      "blurb": "YES as initial Lean 4 formalization. lake build passes. Composition safety lemmas check; Gateway proofs open."
     },
     {
-      "id": "synthobs-fractisi-xray-expedition-2026-12",
-      "title": "Anthropic CEO Amodei Says We Don't Know What's Going On Inside AI Models — Is That Really the Case, or Is He Unaware of FractiSI Frontier World Model Gateway Abilities?",
-      "href": "/ship-blog/fractisi-xray-expedition",
-      "paperHref": "/interfaces/whitepaper-surface.html?id=synthobs-fractisi-xray-expedition-2026-12",
-      "blurb": "No — not as a blanket. Real GPT-2 board: sealed head ranking 0.963 vs random 0.071; |Δlogit| P1–P3 pass. Not ENGINE_SHELF."
+      "id": "synthobs-infinite-octaves-rhyming-architecture-2026-12",
+      "title": "Does the Infinite Octaves Rhyming Engine Provide the Best Architecture for the FractiSI Rhyming World Model?",
+      "href": "/ship-blog/infinite-octaves-rhyming-architecture",
+      "paperHref": "/interfaces/whitepaper-surface.html?id=synthobs-infinite-octaves-rhyming-architecture-2026-12",
+      "blurb": "YES advance A; no accuracy winner. Shared-rep footprint A≪B. Completeness experimental. ENGINE_SHELF #58."
     },
     {
-      "id": "synthobs-lewm-fractisi-shared-world-2026-12",
-      "title": "When Predictive Agents Share a World, Do They Waste Fewer Forward Passes?",
-      "href": "/ship-blog/lewm-fractisi-shared-world",
-      "paperHref": "/interfaces/whitepaper-surface.html?id=synthobs-lewm-fractisi-shared-world-2026-12",
-      "blurb": "Real LeWM PushT weights + live PushT pixels: FractiSI Gateway cut predict ops 36→24, reused 12, denied 1 probe; Pred L2 tied. Not ENGINE_SHELF."
+      "id": "synthobs-model7-xray-expedition-2026-12",
+      "title": "Can Low-Dimensional Behavioral Geometry Explain Anthropic Model 7’s Unexplained Behaviors?",
+      "href": "/ship-blog/model7-xray-expedition",
+      "paperHref": "/interfaces/whitepaper-surface.html?id=synthobs-model7-xray-expedition-2026-12",
+      "blurb": "YES as public-ledger geometry: nine Model 7 tracks → four (F,V,D,R) basins. No weight access. No ENGINE_SHELF / agent-sync pin."
     }
   ],
   "leadBoard": {
@@ -44,5 +44,5 @@
     "title": "Can the Neutron Function as a World Model for Predicting Proton–Electron–Field Relationships Across Nuclear, Atomic, and Molecular Scales?",
     "href": "/ship-blog/neutron-world-model"
   },
-  "generatedAt": "2026-12-16T22:35:31.300Z"
+  "generatedAt": "2026-12-17T19:40:56.798Z"
 }

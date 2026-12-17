@@ -259,6 +259,7 @@
     "publish:standalone:net-zero-periodic-table": "node scripts/publish-standalone-suite.mjs synthobs-net-zero-periodic-table",
     "publish:standalone:net-zero-periodic-table:create": "node scripts/publish-standalone-suite.mjs synthobs-net-zero-periodic-table --create-repo",
     "research:synthobs-frontier-world-model-fractisi": "node research/synthobs-frontier-world-model-fractisi/scripts/run_empirical_pipeline.mjs",
+    "research:synthobs-model7-xray-expedition": "node research/synthobs-model7-xray-expedition/scripts/run_empirical_pipeline.mjs",
     "research:synthobs-outsider-friction-expedition": "node research/synthobs-outsider-friction-expedition/scripts/run_empirical_pipeline.mjs",
     "research:synthobs-neutron-world-model": "node research/synthobs-neutron-world-model/scripts/run_empirical_pipeline.mjs",
     "research:shared-world-empirical": "node research/shared_world_empirical/harness/run_experiment.mjs",

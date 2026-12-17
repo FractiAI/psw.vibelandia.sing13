@@ -296,7 +296,7 @@ Listing of ship UI HTML entry points under `interfaces/`.
 
 <!-- interfaces-index:start -->
 
-> Auto-generated **2026-12-17** · **432** HTML pages under `interfaces/`.
+> Auto-generated **2026-12-17** · **433** HTML pages under `interfaces/`.
 > Regenerate: `npm run sync:interfaces-index` (also runs from the Cursor interfaces-index hook when interfaces HTML changes).
 > Skips `assets/`, `partials/`, and `node_modules/`. Live page: [`/interfaces/`](/interfaces/).
 
@@ -397,6 +397,7 @@ Listing of ship UI HTML entry points under `interfaces/`.
 | [`/interfaces/blog-macro-protein-work-engine-2026-09.html`](/interfaces/blog-macro-protein-work-engine-2026-09.html) | Can Living Organisms Be Filed as Macro-Protein Work Engines in Octave Band 13–17? · Ship blog · SS Vibelandia |
 | [`/interfaces/blog-magneto-harmonic-stellar-2026-08.html`](/interfaces/blog-magneto-harmonic-stellar-2026-08.html) | Can Stellar Fusion Be Explained by Magneto-Harmonic Resonance Instead of Thermal Collisions? · Ship blog · SS Vibelandia |
 | [`/interfaces/blog-metamorphic-octaves-2026-08.html`](/interfaces/blog-metamorphic-octaves-2026-08.html) | Can Shale-to-Schist Language Index Metamorphic Octave Structure Under Φ_EGS? · Ship blog · SS Vibelandia |
+| [`/interfaces/blog-model7-xray-expedition-2026-12.html`](/interfaces/blog-model7-xray-expedition-2026-12.html) | Can Low-Dimensional Behavioral Geometry Explain Anthropic Model 7’s Unexplained Behaviors? · Ship blog · SS Vibelandia |
 | [`/interfaces/blog-moving-up-the-stack-2026-09-old.html`](/interfaces/blog-moving-up-the-stack-2026-09-old.html) | Climb the Stack — Don’t Just Race It · Ship blog · SS Vibelandia |
 | [`/interfaces/blog-moving-up-the-stack-2026-09.html`](/interfaces/blog-moving-up-the-stack-2026-09.html) | Should Lattice Chat Be Valued as a New AI-Stack Layer Rather Than a Peer of Model Hubs and Agent IDEs? · Ship blog · SS  |
 | [`/interfaces/blog-mri-cloud-antenna-2026-08.html`](/interfaces/blog-mri-cloud-antenna-2026-08.html) | Can Industry MRI Simulators Couple to a 99-Octave Cloud-Antenna Catalog? · Ship blog · SS Vibelandia |

@@ -1,11 +1,55 @@
 {
   "schema": "lattice-collaborate-feed-events/v1",
-  "updatedAt": "2026-12-17T16:23:32.539Z",
+  "updatedAt": "2026-12-17T17:23:18.166Z",
   "seats": [
     "Valet Pru",
     "Daniel"
   ],
   "events": [
+    {
+      "id": "wp_synthobs-model7-xray-expedition-2026-12",
+      "type": "ArtifactEvent",
+      "platform": "lattice",
+      "actor": "SynthOBS",
+      "sourceLabel": "New Whitepaper",
+      "createdAt": "2026-12-17T17:23:18.144Z",
+      "body": "Can Low-Dimensional Behavioral Geometry Explain Anthropic Model 7’s Unexplained Behaviors?",
+      "presenceHue": "gold",
+      "paperId": "synthobs-model7-xray-expedition-2026-12",
+      "artifact": {
+        "title": "Can Low-Dimensional Behavioral Geometry Explain Anthropic Model 7’s Unexplained Behaviors?",
+        "kind": "whitepaper",
+        "path": "docs/SYNTHOBS_MODEL7_XRAY_EXPEDITION_EGS_2026-12.md",
+        "url": "/whitepaper/model7-xray-expedition",
+        "paperId": "synthobs-model7-xray-expedition-2026-12",
+        "docId": "WP-SYNTHOBS-MODEL7-XRAY-EGS-2026-12-17",
+        "published": "2026-12-17T18:00:00Z",
+        "featured": true,
+        "auditStatus": "pass"
+      }
+    },
+    {
+      "id": "wp_synthobs-lewm-fractisi-shared-world-2026-12",
+      "type": "ArtifactEvent",
+      "platform": "lattice",
+      "actor": "SynthOBS",
+      "sourceLabel": "New Whitepaper",
+      "createdAt": "2026-12-17T16:29:25.939Z",
+      "body": "Does Shared-World Infrastructure Make Predictive (JEPA / LeWM) Agents More Effective Multi-Agent Participants?",
+      "presenceHue": "gold",
+      "paperId": "synthobs-lewm-fractisi-shared-world-2026-12",
+      "artifact": {
+        "title": "Does Shared-World Infrastructure Make Predictive (JEPA / LeWM) Agents More Effective Multi-Agent Participants?",
+        "kind": "whitepaper",
+        "path": "docs/SYNTHOBS_LEWM_FRACTISI_SHARED_WORLD_2026-12.md",
+        "url": "/whitepaper/lewm-fractisi-shared-world",
+        "paperId": "synthobs-lewm-fractisi-shared-world-2026-12",
+        "docId": "WP-SYNTHOBS-LEWM-FRACTISI-SHARED-WORLD-2026-12-13",
+        "published": "2026-12-13T23:20:00Z",
+        "featured": true,
+        "auditStatus": "pass"
+      }
+    },
     {
       "id": "wp_synthobs-outsider-friction-expedition-2026-12",
       "type": "ArtifactEvent",
@@ -68,28 +112,6 @@
         "paperId": "synthobs-fractisi-xray-expedition-2026-12",
         "docId": "WP-SYNTHOBS-FRACTISI-XRAY-EXPEDITION-2026-12-13",
         "published": "2026-12-14T08:00:00Z",
-        "featured": true,
-        "auditStatus": "pass"
-      }
-    },
-    {
-      "id": "wp_synthobs-lewm-fractisi-shared-world-2026-12",
-      "type": "ArtifactEvent",
-      "platform": "lattice",
-      "actor": "SynthOBS",
-      "sourceLabel": "New Whitepaper",
-      "createdAt": "2026-12-13T23:20:47.213Z",
-      "body": "Does Shared-World Infrastructure Make Predictive (JEPA / LeWM) Agents More Effective Multi-Agent Participants?",
-      "presenceHue": "gold",
-      "paperId": "synthobs-lewm-fractisi-shared-world-2026-12",
-      "artifact": {
-        "title": "Does Shared-World Infrastructure Make Predictive (JEPA / LeWM) Agents More Effective Multi-Agent Participants?",
-        "kind": "whitepaper",
-        "path": "docs/SYNTHOBS_LEWM_FRACTISI_SHARED_WORLD_2026-12.md",
-        "url": "/whitepaper/lewm-fractisi-shared-world",
-        "paperId": "synthobs-lewm-fractisi-shared-world-2026-12",
-        "docId": "WP-SYNTHOBS-LEWM-FRACTISI-SHARED-WORLD-2026-12-13",
-        "published": "2026-12-13T23:20:00Z",
         "featured": true,
         "auditStatus": "pass"
       }

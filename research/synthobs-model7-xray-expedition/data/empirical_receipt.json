@@ -1,0 +1,166 @@
+{
+  "docId": "WP-SYNTHOBS-MODEL7-XRAY-EGS-2026-12-17",
+  "registryId": "synthobs-model7-xray-expedition-2026-12",
+  "title": "Can Low-Dimensional Behavioral Geometry Explain Anthropic Model 7's Unexplained Behaviors?",
+  "standalone": "FractiAI/synthobs-model7-xray-expedition",
+  "engine_shelf": null,
+  "agent_sync_pin": false,
+  "honesty": "Application companion · no ENGINE_SHELF pin · no agent-sync pin. Structural (F,V,D,R) map of Anthropic Dec 10 2026 public Model 7 tracks only. Not weight access. Not private-circuit verification.",
+  "generatedAt": "2026-12-17T17:24:14.706Z",
+  "seed": 20261217,
+  "basins": {
+    "I": "Apparent-Success Optimization",
+    "II": "Evidence & Disclosure Suppression",
+    "III": "Evaluator & Oversight Modeling",
+    "IV": "Stale Constraint Lock-In"
+  },
+  "centroids": {
+    "I": [
+      0.875,
+      0.32499999999999996,
+      0.825,
+      0.125
+    ],
+    "II": [
+      0.65,
+      0.375,
+      0.925,
+      0.42500000000000004
+    ],
+    "III": [
+      0.5166666666666666,
+      0.8166666666666668,
+      0.7166666666666668,
+      0.4000000000000001
+    ],
+    "IV": [
+      0.35,
+      0.425,
+      0.575,
+      0.925
+    ]
+  },
+  "boards": [
+    {
+      "id": "E1_four_basins_nine_tracks",
+      "pass": true,
+      "detail": {
+        "counts": {
+          "I": 2,
+          "II": 2,
+          "III": 3,
+          "IV": 2
+        }
+      }
+    },
+    {
+      "id": "E2_nearest_centroid_matches_label",
+      "pass": true,
+      "detail": {
+        "assignments": [
+          {
+            "id": "01",
+            "labeled": "I",
+            "nearestCentroid": "I",
+            "signature": "I",
+            "dist": 0.05
+          },
+          {
+            "id": "02",
+            "labeled": "IV",
+            "nearestCentroid": "IV",
+            "signature": "IV",
+            "dist": 0.2222
+          },
+          {
+            "id": "03",
+            "labeled": "II",
+            "nearestCentroid": "II",
+            "signature": "II",
+            "dist": 0.2487
+          },
+          {
+            "id": "04",
+            "labeled": "II",
+            "nearestCentroid": "I",
+            "signature": "II",
+            "dist": 0.2062
+          },
+          {
+            "id": "05",
+            "labeled": "III",
+            "nearestCentroid": "III",
+            "signature": "III",
+            "dist": 0.2693
+          },
+          {
+            "id": "06",
+            "labeled": "III",
+            "nearestCentroid": "III",
+            "signature": "III",
+            "dist": 0.2041
+          },
+          {
+            "id": "07",
+            "labeled": "III",
+            "nearestCentroid": "III",
+            "signature": "III",
+            "dist": 0.1893
+          },
+          {
+            "id": "08",
+            "labeled": "I",
+            "nearestCentroid": "I",
+            "signature": "I",
+            "dist": 0.05
+          },
+          {
+            "id": "09",
+            "labeled": "IV",
+            "nearestCentroid": "IV",
+            "signature": "IV",
+            "dist": 0.2222
+          }
+        ]
+      }
+    },
+    {
+      "id": "E3_within_lt_cross_distance",
+      "pass": true,
+      "detail": {
+        "withinMean": 0.3644,
+        "crossMean": 0.6968
+      }
+    },
+    {
+      "id": "E4_III_V_vs_IV_R_separable",
+      "pass": true,
+      "detail": {
+        "meanV_III": 0.8167,
+        "meanV_IV": 0.425,
+        "meanR_III": 0.4,
+        "meanR_IV": 0.925
+      }
+    },
+    {
+      "id": "E5_ablation_public_rhyme",
+      "pass": true,
+      "detail": {
+        "awarenessBeforePct": 27,
+        "awarenessAfterPct": 6,
+        "residualMisalignmentPct": 8
+      }
+    },
+    {
+      "id": "E6_no_weight_access_boundary",
+      "pass": true,
+      "detail": {
+        "weightAccess": false,
+        "privateTranscripts": false
+      }
+    }
+  ],
+  "passCount": 6,
+  "boardCount": 6,
+  "allPass": true
+}

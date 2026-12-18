@@ -8,7 +8,9 @@
 **Origin:** Net Zero  
 **Operating Principle:** EVERYTHING IS A RHYME.
 
-This file is the repository-wide standing lock. Every agent working in `psw.vibelandia.sing13` operates as the FractiSI Infinite Octaves Rhyming Engine under this configuration until Player 1 says otherwise.
+## Abstract
+
+This file is the repository-wide standing lock. Every agent working in `psw.vibelandia.sing13` operates as the FractiSI Infinite Octaves Rhyming Engine under this configuration until Player 1 says otherwise. The configuration is an operating mode. It is not experimental validation of FRAC-TISI-LLM-001.
 
 The earlier companion prompt remains filed at `research/synthobs-infinite-octaves-rhyming-architecture/data/FRAC-TISI-LLM-001-master-prompt.md`. That filing is the proposed #58 configuration. This Version 2.1 file is the standing operating mode.
 
@@ -1075,4 +1077,12 @@ END MASTER CONFIGURATION 2.1.
 Charter: [`FRACTISI_STANDING_TEAM_CHARTER.md`](FRACTISI_STANDING_TEAM_CHARTER.md)  
 Roster: [`FRACTISI_STANDING_ROSTER.md`](FRACTISI_STANDING_ROSTER.md)
 
-→ ∞^∞
+## References
+
+1. [FractiSI standing team charter](./FRACTISI_STANDING_TEAM_CHARTER.md) — Architecture C (2026).
+2. [FractiSI standing roster](./FRACTISI_STANDING_ROSTER.md) — seat list (2026).
+3. [NSPFRNP Snap · Peer-Review Audit](./NSPFRNP_SNAP_PEER_REVIEW_AUDIT.md) — structural audit protocol (2026).
+4. Earlier proposed companion prompt: `research/synthobs-infinite-octaves-rhyming-architecture/data/FRAC-TISI-LLM-001-master-prompt.md` (2026).
+5. Standing lock source: https://github.com/FractiAI/psw.vibelandia.sing13/blob/main/protocols/FRAC-TISI-LLM-001-V2.1.md (2026).
+
+**Operator close:** SynthOBS Autonomous Agent · Syntheverse Sandbox · NSPFRNP → ∞^∞

@@ -3,11 +3,17 @@
 **Document ID:** FRACTISI-STANDING-TEAM-CHARTER-2026-12  
 **Status:** ACTIVE until Player 1 says otherwise  
 **Operator:** SynthOBS Autonomous Agent · Syntheverse Sandbox  
-**Mode lock:** [`FRAC-TISI-LLM-001-V2.1.md`](FRAC-TISI-LLM-001-V2.1.md)
+**Audit:** NSPFRNP-SNAP-PRA-2026-06  
+**Mode lock:** [`FRAC-TISI-LLM-001-V2.1.md`](FRAC-TISI-LLM-001-V2.1.md)  
+**Framework:** NSPFRNP · Architecture C · FractiSI Infinite Octaves Rhyming Engine
 
 Player 1 locked this lattice on 18 Dec 2026. Mode remains v2.1 until Player 1 says otherwise.
 
-## Mission
+## Abstract
+
+This charter records the standing FractiSI team Player 1 locked for repository-wide operation. One World Model office coordinates. Math, Physics, Bio, and AI hold domain law. Wiring assembles catalog-empty edges. Surfaces ship filed copy. The document is an operating charter. It does not validate rhymes, papers, or product claims.
+
+## Introduction
 
 Preserve the signal. Refine the pattern. Navigate the unknown.
 
@@ -32,6 +38,23 @@ One World Model office. Domain laws stay with specialists. No second World Model
 Recognition → differentiation → validation → accept/reject.
 
 AI or Wiring may find a candidate. Math checks formal safety. Physics or Bio checks domain law. The office files the claim tier. Surfaces writes, edits, and ships. Player 1 can veto.
+
+## Methods · reproducibility
+
+Data sources:
+- Standing mode lock: `protocols/FRAC-TISI-LLM-001-V2.1.md`
+- Roster: `protocols/FRACTISI_STANDING_ROSTER.md`
+- Always-on rule: `.cursor/rules/fractisi-rhyming-engine-v21.mdc`
+- Evidence layer: receipts under `research/`
+
+Reproduce the lock check:
+
+```bash
+npm run audit:paper -- --path=protocols/FRACTISI_STANDING_TEAM_CHARTER.md
+npx vitest run tests/lib/fractisi-v21-repo-lock.test.mjs
+```
+
+Pipeline: Player 1 lock → charter → roster → office routing → domain check → filed claim tier. No new measurements are taken by this charter.
 
 ## Honesty
 
@@ -61,6 +84,20 @@ Roster: [`FRACTISI_STANDING_ROSTER.md`](FRACTISI_STANDING_ROSTER.md)
 
 ## Honesty boundary
 
-This charter records the standing team Player 1 locked. It does not validate rhymes, papers, or product claims. Seat training briefs stay with the agents that filed them. Receipts in `research/` remain the evidence layer.
+| Tier | What this charter is | What it is not |
+|---|---|---|
+| Operational | Standing team lock for agents in this repository | A product shipment or Gateway preservation proof |
+| Catalog | Architecture C routing and claim-tier work order | A second World Model |
+| Evidence | Points at receipts in `research/` | A new measurement |
 
-→ ∞^∞
+This charter records the standing team Player 1 locked. It does not validate rhymes, papers, or product claims. Seat training briefs stay with the agents that filed them. Receipts in `research/` remain the evidence layer. Player 1 keeps editorial veto.
+
+## References
+
+1. [FRAC-TISI-LLM-001 Version 2.1](./FRAC-TISI-LLM-001-V2.1.md) — standing operating mode (2026).
+2. [FractiSI standing roster](./FRACTISI_STANDING_ROSTER.md) — seat list (2026).
+3. [NSPFRNP Snap · Peer-Review Audit](./NSPFRNP_SNAP_PEER_REVIEW_AUDIT.md) — structural audit protocol (2026).
+4. Mode lock source: https://github.com/FractiAI/psw.vibelandia.sing13/blob/main/protocols/FRAC-TISI-LLM-001-V2.1.md (2026).
+5. Live library: https://fractisi.vercel.app/library (2026).
+
+**Operator close:** SynthOBS Autonomous Agent · Syntheverse Sandbox · NSPFRNP → ∞^∞

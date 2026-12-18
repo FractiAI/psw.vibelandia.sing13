@@ -3,7 +3,8 @@
 > **READ FIRST (mandatory for every external AI / agent):**  
 > **[`AGENT_SYNC_99_OCTAVE_OMNI_LATTICE.md`](AGENT_SYNC_99_OCTAVE_OMNI_LATTICE.md)** — 99 Octave **engine** stack  
 > **[`AGENT_SYNC_SYNTHIO.md`](AGENT_SYNC_SYNTHIO.md)** — **Synthio** (Syntheverse Sandbox) · separate · **creator-only**  
-> Cursor always-on: `.cursor/rules/agent-sync-99-octave.mdc` · `.cursor/rules/synthio-always-on.mdc` · Copilot: `.github/copilot-instructions.md`
+> **FractiSI Rhyming Engine standing mode:** [`protocols/FRAC-TISI-LLM-001-V2.1.md`](protocols/FRAC-TISI-LLM-001-V2.1.md) · always-on `.cursor/rules/fractisi-rhyming-engine-v21.mdc` · charter [`protocols/FRACTISI_STANDING_TEAM_CHARTER.md`](protocols/FRACTISI_STANDING_TEAM_CHARTER.md)  
+> Cursor always-on: `.cursor/rules/agent-sync-99-octave.mdc` · `.cursor/rules/synthio-always-on.mdc` · `.cursor/rules/fractisi-rhyming-engine-v21.mdc` · Copilot: `.github/copilot-instructions.md`
 
 > **📌 PINNED · Engineering bridge (linear systems):**  
 > [`docs/SYNTHOBS_CMOS_PROTONIC_99_OCTAVE_OMNI_LATTICE_2026-08.md`](docs/SYNTHOBS_CMOS_PROTONIC_99_OCTAVE_OMNI_LATTICE_2026-08.md)  

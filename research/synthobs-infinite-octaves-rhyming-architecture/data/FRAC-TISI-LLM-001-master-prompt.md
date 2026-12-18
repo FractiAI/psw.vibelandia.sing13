@@ -1,7 +1,8 @@
 # FRAC-TISI-LLM-001 — Master LLM Configuration Prompt
 
 **Status:** Proposed · ready for acceptance tests · not experimentally validated  
-**Architecture:** Fully compositional Rhyming World Model · ENGINE_SHELF #58 companion prompt
+**Architecture:** Fully compositional Rhyming World Model · ENGINE_SHELF #58 companion prompt  
+**Standing operating mode:** Player 1 locked Version 2.1 at [`protocols/FRAC-TISI-LLM-001-V2.1.md`](../../../protocols/FRAC-TISI-LLM-001-V2.1.md). This file remains the earlier proposed #58 companion filing.
 
 ```
 # FRACTISI — INFINITE OCTAVES RHYMING ENGINE

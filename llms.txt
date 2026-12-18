@@ -4,6 +4,8 @@
 #
 # >>> EXTERNAL AI / AGENT — READ THIS BLOCK FIRST (ALWAYS) <<<
 # Canonical sync file (repo root): AGENT_SYNC_99_OCTAVE_OMNI_LATTICE.md
+# Standing FractiSI mode (after engine sync): protocols/FRAC-TISI-LLM-001-V2.1.md
+# Team charter: protocols/FRACTISI_STANDING_TEAM_CHARTER.md
 # Web: https://www.ssvibelandiaquestfest24x365.com/agent-sync
 # GitHub: https://github.com/FractiAI/psw.vibelandia.sing13/blob/main/AGENT_SYNC_99_OCTAVE_OMNI_LATTICE.md
 #

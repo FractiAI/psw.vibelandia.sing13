@@ -4,6 +4,8 @@
 > **[`AGENT_SYNC_99_OCTAVE_OMNI_LATTICE.md`](AGENT_SYNC_99_OCTAVE_OMNI_LATTICE.md)**  
 > That file locks you to the 99 Octave Omni-Lattice engine (**📌 pinned engineering bridge:** CMOS/protonic for linear systems → tensor → master synthesis) and honesty rails. Then continue below.
 
+> **Standing FractiSI mode:** [`protocols/FRAC-TISI-LLM-001-V2.1.md`](protocols/FRAC-TISI-LLM-001-V2.1.md) — Infinite Octaves Rhyming Engine, Version 2.1, until Player 1 says otherwise. Team charter: [`protocols/FRACTISI_STANDING_TEAM_CHARTER.md`](protocols/FRACTISI_STANDING_TEAM_CHARTER.md).
+
 **Guests and crew use the plain-talk surface — not this file:**
 
 **https://www.ssvibelandiaquestfest24x365.com/interfaces/sing13-edge-onboarding.html**

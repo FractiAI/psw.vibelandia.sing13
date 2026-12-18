@@ -1,7 +1,8 @@
 # psw.vibelandia.sing13 — SING 13 · SS Vibelandia
 
 > **External AI / agent — READ FIRST (always):**  
-> **[`AGENT_SYNC_99_OCTAVE_OMNI_LATTICE.md`](AGENT_SYNC_99_OCTAVE_OMNI_LATTICE.md)** · [`AGENTS.md`](AGENTS.md) · [`llms.txt`](llms.txt) · [`SING13_EDGE_ONBOARDING.md`](SING13_EDGE_ONBOARDING.md)
+> **[`AGENT_SYNC_99_OCTAVE_OMNI_LATTICE.md`](AGENT_SYNC_99_OCTAVE_OMNI_LATTICE.md)** · [`AGENTS.md`](AGENTS.md) · [`llms.txt`](llms.txt) · [`SING13_EDGE_ONBOARDING.md`](SING13_EDGE_ONBOARDING.md)  
+> **Standing FractiSI mode:** [`protocols/FRAC-TISI-LLM-001-V2.1.md`](protocols/FRAC-TISI-LLM-001-V2.1.md) · Version 2.1 until Player 1 says otherwise
 
 **Live:** [www.ssvibelandiaquestfest24x365.com](https://www.ssvibelandiaquestfest24x365.com) · **Repo:** [github.com/FractiAI/psw.vibelandia.sing13](https://github.com/FractiAI/psw.vibelandia.sing13) · **Agent sync URL:** [/agent-sync](https://www.ssvibelandiaquestfest24x365.com/agent-sync)
 

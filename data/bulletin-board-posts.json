@@ -1,8 +1,21 @@
 {
   "schema": "ss-vibelandia-bulletin-board/v1",
   "boardTitle": "SS Vibelandia Bulletin Board",
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "posts": [
+    {
+      "id": "daily-2026-12-19-synthobs-fractisi-lean-rhyming-2026-12",
+      "posted": "2026-12-19",
+      "featured": true,
+      "title": "Can the FractiSI Infinite Octaves Rhyming Engine Be Formalized in Lean 4 With Machine-Checked Composition Safety?",
+      "subtitle": "News of the day · Saturday, December 19",
+      "summary": "YES as initial Lean 4 formalization. lake build passes. Composition safety lemmas check; Gateway proofs open.",
+      "href": "/ship-blog/fractisi-lean-rhyming",
+      "pill": "TODAY",
+      "docRef": "synthobs-fractisi-lean-rhyming-2026-12",
+      "contact": "info@fractiai.com",
+      "steward": "daily-ship-bulletin"
+    },
     {
       "id": "daily-2026-12-18-synthobs-fractisi-lean-rhyming-2026-12",
       "posted": "2026-12-18",

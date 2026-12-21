@@ -1,0 +1,622 @@
+{
+  "schema": "fractisi-see-inside-board/v1",
+  "documentId": "WP-SYNTHOBS-FRACTISI-XRAY-EXPEDITION-2026-12-13",
+  "question": "Can we see better inside an AI model using FractiSI?",
+  "seed": 20261221,
+  "modelId": "openai-community/gpt2",
+  "modelSnapshot": "607a30d783dfa663caf39e06633721c8d4cfcd7e",
+  "device": "cpu",
+  "nLayers": 12,
+  "nHeads": 12,
+  "nParameters": 124439808,
+  "sourceSha256": "81300b79e8a8d65ac530a97578417d06137e3bbc90622a10a65e5036183d2500",
+  "nPerFamily": 12,
+  "nTrain": 24,
+  "nHold": 24,
+  "windowTokens": 32,
+  "holdTargetPunctuationShare": 0.1667,
+  "topK": 5,
+  "elapsedSec": 221.05,
+  "trainNextTokenAccuracy": 0.25,
+  "holdNextTokenAccuracy": 0.4167,
+  "priorBoards": [
+    {
+      "receipt": "data/real_xray_empirical_report.2026-12-14.json",
+      "question": "Did a single-family attention ranking transfer?",
+      "finding": "One training family made the FractiSI ranking a constant multiple of the flat mean, so the rankings tied by construction."
+    },
+    {
+      "receipt": "data/real_xray_empirical_report.induction-v2.json",
+      "question": "Did FractiSI beat a flat baseline at ranking GPT-2 attention heads?",
+      "finding": "On generated induction prompts, flat Spearman was 0.9496 and FractiSI was 0.9448. That board ranked attention, not causal effect."
+    }
+  ],
+  "seeing": {
+    "metric": "absolute change in the next-token logit of the book's continuation after zeroing one head's OV slice",
+    "holdoutTopCausalHeads": [
+      "L0H0",
+      "L5H1",
+      "L0H10",
+      "L11H8",
+      "L0H7"
+    ],
+    "holdoutTopCausalScores": {
+      "L0H0": 54.2468,
+      "L5H1": 28.2012,
+      "L0H10": 26.7452,
+      "L11H8": 17.7259,
+      "L0H7": 12.8296
+    },
+    "holdoutTopAttentionHeads": [
+      "L4H11",
+      "L2H2",
+      "L1H0",
+      "L3H2",
+      "L3H7"
+    ],
+    "attentionVersusCausalSpearman": 0.2874,
+    "top5CausalShare": 0.3052,
+    "narrationDialogueCausalSpearman": 0.6969,
+    "flatForecastSpearman": 0.8088,
+    "randomForecastSpearman": -0.0206,
+    "structureVisible": true
+  },
+  "comparison": {
+    "spearmanFlat": 0.8088,
+    "spearmanGateway": 0.8085,
+    "spearmanRandom": -0.0206,
+    "families": [
+      {
+        "family": "narration",
+        "spearmanFlat": 0.8618,
+        "spearmanGateway": 0.8654,
+        "spearmanRandom": -0.0481,
+        "flatTopOverlap": 1.0,
+        "gatewayTopOverlap": 1.0,
+        "trueTop": [
+          "L0H0",
+          "L0H10",
+          "L11H8",
+          "L5H1",
+          "L11H11"
+        ],
+        "flatTop": [
+          "L0H0",
+          "L5H1",
+          "L0H10",
+          "L11H8",
+          "L11H11"
+        ],
+        "gatewayTop": [
+          "L0H0",
+          "L5H1",
+          "L0H10",
+          "L11H8",
+          "L11H11"
+        ],
+        "top5CausalShare": 0.3578,
+        "attentionVersusCausalSpearman": 0.3303
+      },
+      {
+        "family": "dialogue",
+        "spearmanFlat": 0.7558,
+        "spearmanGateway": 0.7517,
+        "spearmanRandom": 0.0069,
+        "flatTopOverlap": 0.8,
+        "gatewayTopOverlap": 0.8,
+        "trueTop": [
+          "L0H0",
+          "L5H1",
+          "L0H10",
+          "L0H7",
+          "L11H8"
+        ],
+        "flatTop": [
+          "L0H0",
+          "L5H1",
+          "L0H10",
+          "L11H8",
+          "L11H11"
+        ],
+        "gatewayTop": [
+          "L0H0",
+          "L5H1",
+          "L0H10",
+          "L11H8",
+          "L11H11"
+        ],
+        "top5CausalShare": 0.2863,
+        "attentionVersusCausalSpearman": 0.2493
+      }
+    ],
+    "windowBootstrap": {
+      "meanDifference": -0.0001,
+      "ci95Low": -0.0036,
+      "ci95High": 0.0036,
+      "nWindows": 24,
+      "nBootstrap": 2000
+    },
+    "beatsFlat": false,
+    "kill": "Gateway mean holdout Spearman is not higher than flat, or the paired window bootstrap interval includes zero or below"
+  },
+  "windows": [
+    {
+      "id": "hold-narration-000",
+      "family": "narration",
+      "text": " of those who waited on Mr. Bingley. He had always intended to visit him, though to the last always assuring his wife that he should not go",
+      "targetToken": " go",
+      "modelCorrect": false,
+      "baseLogit": -141.3057,
+      "spearmanFlat": 0.5839,
+      "spearmanGateway": 0.5847,
+      "topCausalHeads": [
+        "L0H10",
+        "L0H0",
+        "L5H1",
+        "L11H8",
+        "L11H11"
+      ],
+      "topCausalDelta": 56.8542,
+      "signedDeltaOfTopCausal": 56.8542
+    },
+    {
+      "id": "hold-narration-001",
+      "family": "narration",
+      "text": "; and till the evening after the visit was paid she had no knowledge of it. It was then disclosed in the following manner. Observing his second daughter employed",
+      "targetToken": " employed",
+      "modelCorrect": false,
+      "baseLogit": -100.7905,
+      "spearmanFlat": 0.6537,
+      "spearmanGateway": 0.6453,
+      "topCausalHeads": [
+        "L0H0",
+        "L0H10",
+        "L0H5",
+        "L11H8",
+        "L0H7"
+      ],
+      "topCausalDelta": 41.3893,
+      "signedDeltaOfTopCausal": 41.3893
+    },
+    {
+      "id": "hold-narration-002",
+      "family": "narration",
+      "text": " know what a man really is by the end of a fortnight. But if _we_ do not venture, somebody else will; and after all, Mrs.",
+      "targetToken": ".",
+      "modelCorrect": true,
+      "baseLogit": -8.3667,
+      "spearmanFlat": 0.568,
+      "spearmanGateway": 0.5803,
+      "topCausalHeads": [
+        "L0H0",
+        "L0H10",
+        "L11H11",
+        "L5H5",
+        "L0H9"
+      ],
+      "topCausalDelta": 163.9269,
+      "signedDeltaOfTopCausal": -163.9269
+    },
+    {
+      "id": "hold-narration-003",
+      "family": "narration",
+      "text": " Long and her nieces must stand their chance; and, therefore, as she will think it an act of kindness, if you decline the office, I",
+      "targetToken": " I",
+      "modelCorrect": false,
+      "baseLogit": -121.9087,
+      "spearmanFlat": 0.6121,
+      "spearmanGateway": 0.6221,
+      "topCausalHeads": [
+        "L0H0",
+        "L0H10",
+        "L5H1",
+        "L11H8",
+        "L0H7"
+      ],
+      "topCausalDelta": 119.9014,
+      "signedDeltaOfTopCausal": 119.9014
+    },
+    {
+      "id": "hold-narration-004",
+      "family": "narration",
+      "text": " is laid on them, as nonsense? I cannot quite agree with you _there_. What say you, Mary? For you are a young lady of deep reflection",
+      "targetToken": " reflection",
+      "modelCorrect": false,
+      "baseLogit": -100.3279,
+      "spearmanFlat": 0.6033,
+      "spearmanGateway": 0.6099,
+      "topCausalHeads": [
+        "L5H1",
+        "L11H8",
+        "L0H10",
+        "L0H0",
+        "L11H11"
+      ],
+      "topCausalDelta": 12.7792,
+      "signedDeltaOfTopCausal": 12.7792
+    },
+    {
+      "id": "hold-narration-005",
+      "family": "narration",
+      "text": " known as much this morning, I certainly would not have called on him. It is very unlucky; but as I have actually paid the visit, we cannot escape",
+      "targetToken": " escape",
+      "modelCorrect": false,
+      "baseLogit": -150.2339,
+      "spearmanFlat": 0.6017,
+      "spearmanGateway": 0.6122,
+      "topCausalHeads": [
+        "L0H10",
+        "L0H0",
+        "L11H8",
+        "L5H1",
+        "L11H11"
+      ],
+      "topCausalDelta": 51.3283,
+      "signedDeltaOfTopCausal": 51.3283
+    },
+    {
+      "id": "hold-narration-006",
+      "family": "narration",
+      "text": " my dear Mr. Bennet! But I knew I should persuade you at last. I was sure you loved your girls too well to neglect such an acquaintance.",
+      "targetToken": ".",
+      "modelCorrect": true,
+      "baseLogit": -82.5175,
+      "spearmanFlat": 0.5184,
+      "spearmanGateway": 0.5219,
+      "topCausalHeads": [
+        "L0H0",
+        "L11H8",
+        "L0H10",
+        "L0H7",
+        "L5H1"
+      ],
+      "topCausalDelta": 32.1908,
+      "signedDeltaOfTopCausal": 32.1908
+    },
+    {
+      "id": "hold-narration-007",
+      "family": "narration",
+      "text": " Well, how pleased I am! And it is such a good joke, too, that you should have gone this morning, and never said a word about it",
+      "targetToken": " it",
+      "modelCorrect": true,
+      "baseLogit": -89.199,
+      "spearmanFlat": 0.6577,
+      "spearmanGateway": 0.6565,
+      "topCausalHeads": [
+        "L0H0",
+        "L5H1",
+        "L11H8",
+        "L0H10",
+        "L0H5"
+      ],
+      "topCausalDelta": 39.242,
+      "signedDeltaOfTopCausal": 39.242
+    },
+    {
+      "id": "hold-narration-008",
+      "family": "narration",
+      "text": ". At our time of life, it is not so pleasant, I can tell you, to be making new acquaintances every day; but for your sakes we",
+      "targetToken": " we",
+      "modelCorrect": false,
+      "baseLogit": -103.6843,
+      "spearmanFlat": 0.6308,
+      "spearmanGateway": 0.6273,
+      "topCausalHeads": [
+        "L11H8",
+        "L5H1",
+        "L0H10",
+        "L0H0",
+        "L0H7"
+      ],
+      "topCausalDelta": 24.1907,
+      "signedDeltaOfTopCausal": 24.1907
+    },
+    {
+      "id": "hold-narration-009",
+      "family": "narration",
+      "text": " would do anything. Lydia, my love, though you _are_ the youngest, I dare say Mr. Bingley will dance with you at the next ball",
+      "targetToken": " ball",
+      "modelCorrect": false,
+      "baseLogit": -98.6756,
+      "spearmanFlat": 0.4962,
+      "spearmanGateway": 0.5125,
+      "topCausalHeads": [
+        "L5H1",
+        "L0H0",
+        "L11H8",
+        "L11H11",
+        "L0H9"
+      ],
+      "topCausalDelta": 25.6163,
+      "signedDeltaOfTopCausal": 25.6163
+    },
+    {
+      "id": "hold-narration-010",
+      "family": "narration",
+      "text": " and determining when they should ask him to dinner. CHAPTER III. Not all that Mrs. Bennet, however, with the assistance of her five daughters,",
+      "targetToken": ",",
+      "modelCorrect": true,
+      "baseLogit": -79.7407,
+      "spearmanFlat": 0.5427,
+      "spearmanGateway": 0.5341,
+      "topCausalHeads": [
+        "L2H8",
+        "L4H11",
+        "L2H10",
+        "L2H0",
+        "L0H2"
+      ],
+      "topCausalDelta": 20.3004,
+      "signedDeltaOfTopCausal": -20.3004
+    },
+    {
+      "id": "hold-narration-011",
+      "family": "narration",
+      "text": " could ask on the subject, was sufficient to draw from her husband any satisfactory description of Mr. Bingley. They attacked him in various ways, with barefaced",
+      "targetToken": "faced",
+      "modelCorrect": true,
+      "baseLogit": -88.564,
+      "spearmanFlat": 0.6847,
+      "spearmanGateway": 0.6974,
+      "topCausalHeads": [
+        "L11H8",
+        "L11H11",
+        "L0H5",
+        "L0H2",
+        "L0H8"
+      ],
+      "topCausalDelta": 14.4595,
+      "signedDeltaOfTopCausal": 14.4595
+    },
+    {
+      "id": "hold-dialogue-000",
+      "family": "dialogue",
+      "text": "-up daughters, she ought to give over thinking of her own beauty.\u201d \u201cIn such cases, a woman has not often much beauty to think",
+      "targetToken": " think",
+      "modelCorrect": false,
+      "baseLogit": -122.2442,
+      "spearmanFlat": 0.5426,
+      "spearmanGateway": 0.5289,
+      "topCausalHeads": [
+        "L0H10",
+        "L5H1",
+        "L0H0",
+        "L11H11",
+        "L11H8"
+      ],
+      "topCausalDelta": 44.5417,
+      "signedDeltaOfTopCausal": 44.5417
+    },
+    {
+      "id": "hold-dialogue-001",
+      "family": "dialogue",
+      "text": " of.\u201d \u201cBut, my dear, you must indeed go and see Mr. Bingley when he comes into the neighbourhood.\u201d \u201c",
+      "targetToken": "\ufffd",
+      "modelCorrect": true,
+      "baseLogit": -41.1784,
+      "spearmanFlat": 0.5099,
+      "spearmanGateway": 0.5096,
+      "topCausalHeads": [
+        "L0H0",
+        "L0H7",
+        "L5H1",
+        "L1H5",
+        "L0H2"
+      ],
+      "topCausalDelta": 149.3125,
+      "signedDeltaOfTopCausal": -149.3125
+    },
+    {
+      "id": "hold-dialogue-002",
+      "family": "dialogue",
+      "text": "It is more than I engage for, I assure you.\u201d \u201cBut consider your daughters. Only think what an establishment it would be for one of",
+      "targetToken": " of",
+      "modelCorrect": true,
+      "baseLogit": -66.9067,
+      "spearmanFlat": 0.5955,
+      "spearmanGateway": 0.5853,
+      "topCausalHeads": [
+        "L5H1",
+        "L0H0",
+        "L0H5",
+        "L0H10",
+        "L11H8"
+      ],
+      "topCausalDelta": 45.1703,
+      "signedDeltaOfTopCausal": 45.1703
+    },
+    {
+      "id": "hold-dialogue-003",
+      "family": "dialogue",
+      "text": " you must go, for it will be impossible for _us_ to visit him, if you do not.\u201d \u201cYou are over scrupulous,",
+      "targetToken": ",",
+      "modelCorrect": true,
+      "baseLogit": -80.8291,
+      "spearmanFlat": 0.5842,
+      "spearmanGateway": 0.5669,
+      "topCausalHeads": [
+        "L0H0",
+        "L11H8",
+        "L0H7",
+        "L0H10",
+        "L5H1"
+      ],
+      "topCausalDelta": 52.0552,
+      "signedDeltaOfTopCausal": -52.0552
+    },
+    {
+      "id": "hold-dialogue-004",
+      "family": "dialogue",
+      "text": " consent to his marrying whichever he chooses of the girls--though I must throw in a good word for my little Lizzy.\u201d \u201cI desire you",
+      "targetToken": " you",
+      "modelCorrect": false,
+      "baseLogit": -71.7411,
+      "spearmanFlat": 0.4824,
+      "spearmanGateway": 0.4776,
+      "topCausalHeads": [
+        "L0H0",
+        "L11H8",
+        "L0H2",
+        "L0H7",
+        "L0H8"
+      ],
+      "topCausalDelta": 51.9584,
+      "signedDeltaOfTopCausal": 51.9584
+    },
+    {
+      "id": "hold-dialogue-005",
+      "family": "dialogue",
+      "text": " so good-humoured as Lydia. But you are always giving _her_ the preference.\u201d \u201cThey have none of them much to recommend them",
+      "targetToken": " them",
+      "modelCorrect": false,
+      "baseLogit": -84.2779,
+      "spearmanFlat": 0.5767,
+      "spearmanGateway": 0.5754,
+      "topCausalHeads": [
+        "L0H0",
+        "L5H1",
+        "L11H8",
+        "L10H5",
+        "L5H9"
+      ],
+      "topCausalDelta": 39.3808,
+      "signedDeltaOfTopCausal": -39.3808
+    },
+    {
+      "id": "hold-dialogue-006",
+      "family": "dialogue",
+      "text": ",\u201d replied he: \u201cthey are all silly and ignorant like other girls; but Lizzy has something more of quickness than her sisters.\ufffd",
+      "targetToken": "\ufffd",
+      "modelCorrect": true,
+      "baseLogit": -135.2602,
+      "spearmanFlat": 0.5476,
+      "spearmanGateway": 0.5483,
+      "topCausalHeads": [
+        "L0H0",
+        "L5H1",
+        "L0H10",
+        "L11H8",
+        "L0H5"
+      ],
+      "topCausalDelta": 89.6528,
+      "signedDeltaOfTopCausal": 89.6528
+    },
+    {
+      "id": "hold-dialogue-007",
+      "family": "dialogue",
+      "text": "\ufffd \u201cMr. Bennet, how can you abuse your own children in such a way? You take delight in vexing me. You have no compassion",
+      "targetToken": " compassion",
+      "modelCorrect": false,
+      "baseLogit": -118.8886,
+      "spearmanFlat": 0.5143,
+      "spearmanGateway": 0.496,
+      "topCausalHeads": [
+        "L0H0",
+        "L11H8",
+        "L5H1",
+        "L0H10",
+        "L11H11"
+      ],
+      "topCausalDelta": 50.6847,
+      "signedDeltaOfTopCausal": 50.6847
+    },
+    {
+      "id": "hold-dialogue-008",
+      "family": "dialogue",
+      "text": " on my poor nerves.\u201d \u201cYou mistake me, my dear. I have a high respect for your nerves. They are my old friends. I",
+      "targetToken": " I",
+      "modelCorrect": false,
+      "baseLogit": -136.0469,
+      "spearmanFlat": 0.5827,
+      "spearmanGateway": 0.5849,
+      "topCausalHeads": [
+        "L0H0",
+        "L5H1",
+        "L0H10",
+        "L11H8",
+        "L0H5"
+      ],
+      "topCausalDelta": 78.5796,
+      "signedDeltaOfTopCausal": 78.5796
+    },
+    {
+      "id": "hold-dialogue-009",
+      "family": "dialogue",
+      "text": " have heard you mention them with consideration these twenty years at least.\u201d \u201cAh, you do not know what I suffer.\u201d \u201cBut",
+      "targetToken": "But",
+      "modelCorrect": false,
+      "baseLogit": -130.2495,
+      "spearmanFlat": 0.5784,
+      "spearmanGateway": 0.5867,
+      "topCausalHeads": [
+        "L0H10",
+        "L0H0",
+        "L11H8",
+        "L0H2",
+        "L5H1"
+      ],
+      "topCausalDelta": 52.1501,
+      "signedDeltaOfTopCausal": 52.1501
+    },
+    {
+      "id": "hold-dialogue-010",
+      "family": "dialogue",
+      "text": " I hope you will get over it, and live to see many young men of four thousand a year come into the neighbourhood.\u201d \u201cIt will be",
+      "targetToken": " be",
+      "modelCorrect": true,
+      "baseLogit": -106.9019,
+      "spearmanFlat": 0.587,
+      "spearmanGateway": 0.5832,
+      "topCausalHeads": [
+        "L0H0",
+        "L5H1",
+        "L11H8",
+        "L0H10",
+        "L11H11"
+      ],
+      "topCausalDelta": 73.2378,
+      "signedDeltaOfTopCausal": 73.2378
+    },
+    {
+      "id": "hold-dialogue-011",
+      "family": "dialogue",
+      "text": " no use to us, if twenty such should come, since you will not visit them.\u201d \u201cDepend upon it, my dear, that when",
+      "targetToken": " when",
+      "modelCorrect": false,
+      "baseLogit": -114.8174,
+      "spearmanFlat": 0.587,
+      "spearmanGateway": 0.5929,
+      "topCausalHeads": [
+        "L0H0",
+        "L0H10",
+        "L5H1",
+        "L11H8",
+        "L0H3"
+      ],
+      "topCausalDelta": 81.1198,
+      "signedDeltaOfTopCausal": 81.1198
+    }
+  ],
+  "nests": {
+    "narration": {
+      "nWindows": 12,
+      "family": "narration"
+    },
+    "dialogue": {
+      "nWindows": 12,
+      "family": "dialogue"
+    }
+  },
+  "honesty": [
+    "Weights are the official Hugging Face openai-community/gpt2 checkpoint.",
+    "Windows are non-overlapping 32-token spans of Project Gutenberg ebook 1342, Pride and Prejudice.",
+    "The causal score is the absolute change in the book's next-token logit after zeroing one head.",
+    "Flat pools every training window. FractiSI nests narration and dialogue and transfers by the predeclared rhyme weights.",
+    "Holdout forecasts were sealed before holdout windows were measured.",
+    "Seeing better is declared only if FractiSI beats the flat forecast. A tie is recorded as no improvement.",
+    "Previous-token attention is a second view. It is not the primary score.",
+    "The nested-world organizer is a Python edge mirror of FractiSI nest and rhyme habits, not the production Gateway binary.",
+    "Earlier induction boards are preserved beside this report.",
+    "Not ENGINE_SHELF; not closed-model MRI; not TransformerLens suite parity."
+  ]
+}

@@ -1,11 +1,33 @@
 {
   "schema": "lattice-collaborate-feed-events/v1",
-  "updatedAt": "2026-12-17T18:11:30.195Z",
+  "updatedAt": "2026-12-21T19:25:47.882Z",
   "seats": [
     "Valet Pru",
     "Daniel"
   ],
   "events": [
+    {
+      "id": "wp_synthobs-fractisi-xray-expedition-2026-12",
+      "type": "ArtifactEvent",
+      "platform": "lattice",
+      "actor": "SynthOBS",
+      "sourceLabel": "New Whitepaper",
+      "createdAt": "2026-12-21T19:25:47.881Z",
+      "body": "Can We See Better Inside GPT-2 Using FractiSI?",
+      "presenceHue": "gold",
+      "paperId": "synthobs-fractisi-xray-expedition-2026-12",
+      "artifact": {
+        "title": "Can We See Better Inside GPT-2 Using FractiSI?",
+        "kind": "whitepaper",
+        "path": "docs/SYNTHOBS_FRACTISI_XRAY_EXPEDITION_EGS_2026-12.md",
+        "url": "/whitepaper/fractisi-xray-expedition",
+        "paperId": "synthobs-fractisi-xray-expedition-2026-12",
+        "docId": "WP-SYNTHOBS-FRACTISI-XRAY-EXPEDITION-2026-12-13",
+        "published": "2026-12-14T08:00:00Z",
+        "featured": true,
+        "auditStatus": "pass"
+      }
+    },
     {
       "id": "wp_synthobs-fractisi-lean-rhyming-2026-12",
       "type": "ArtifactEvent",
@@ -156,28 +178,6 @@
         "paperId": "synthobs-neutron-world-model-2026-12",
         "docId": "WP-SYNTHOBS-NEUTRON-WORLD-MODEL-EGS-2026-12-14",
         "published": "2026-12-14T18:00:00Z",
-        "featured": true,
-        "auditStatus": "pass"
-      }
-    },
-    {
-      "id": "wp_synthobs-fractisi-xray-expedition-2026-12",
-      "type": "ArtifactEvent",
-      "platform": "lattice",
-      "actor": "SynthOBS",
-      "sourceLabel": "New Whitepaper",
-      "createdAt": "2026-12-14T17:42:01.060Z",
-      "body": "Anthropic CEO Amodei Says We Don't Know What's Going On Inside AI Models — Is That Really the Case, or Is He Unaware of Frontier Abilities Demonstrated in FractiSI Frontier World Model Gateway?",
-      "presenceHue": "gold",
-      "paperId": "synthobs-fractisi-xray-expedition-2026-12",
-      "artifact": {
-        "title": "Anthropic CEO Amodei Says We Don't Know What's Going On Inside AI Models — Is That Really the Case, or Is He Unaware of Frontier Abilities Demonstrated in FractiSI Frontier World Model Gateway?",
-        "kind": "whitepaper",
-        "path": "docs/SYNTHOBS_FRACTISI_XRAY_EXPEDITION_EGS_2026-12.md",
-        "url": "/whitepaper/fractisi-xray-expedition",
-        "paperId": "synthobs-fractisi-xray-expedition-2026-12",
-        "docId": "WP-SYNTHOBS-FRACTISI-XRAY-EXPEDITION-2026-12-13",
-        "published": "2026-12-14T08:00:00Z",
         "featured": true,
         "auditStatus": "pass"
       }

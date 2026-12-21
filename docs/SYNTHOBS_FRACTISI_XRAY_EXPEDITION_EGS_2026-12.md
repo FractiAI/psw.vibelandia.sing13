@@ -1,4 +1,4 @@
-# Where Can We See Inside GPT-2 Beyond Today's Views?
+# Can We See GPT-2 Head Effects Beyond Today's Attention View?
 
 **Short answer: Beyond attention, yes. Beyond a flat causal carry-forward, no.** On later chapters of *Pride and Prejudice*, reading attention on the window itself matched the causal head map at Spearman 0.1396. A causal map measured on the opening chapters and carried forward matched at 0.5505. FractiSI scored 0.5531 and did not beat that flat carry-forward.
 

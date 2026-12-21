@@ -1,4 +1,4 @@
-# FractiSI X-Ray Expedition · visibility beyond today
+# FractiSI X-Ray Expedition · visibility beyond today's attention view
 
 Application companion suite. Not ENGINE_SHELF.
 

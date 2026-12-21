@@ -1,0 +1,1570 @@
+{
+  "schema": "fractisi-visibility-board/v1",
+  "documentId": "WP-SYNTHOBS-FRACTISI-XRAY-EXPEDITION-2026-12-13",
+  "question": "Where do we have visibility beyond today's views of GPT-2?",
+  "seed": 20261221,
+  "modelId": "openai-community/gpt2",
+  "device": "cpu",
+  "nTrain": 32,
+  "nHold": 32,
+  "nPerFamily": 16,
+  "hiddenHeads": 72,
+  "elapsedSec": 298.85,
+  "holdNextTokenAccuracy": 0.3125,
+  "today": {
+    "attentionSpearman": 0.1396,
+    "note": "Attention is read on the later window itself. Ablation of that window is the ground truth, not a forecast."
+  },
+  "forecast": {
+    "flatSpearman": 0.5505,
+    "gatewaySpearman": 0.5531,
+    "flatBeyondAttention": {
+      "meanDifference": 0.411,
+      "ci95Low": 0.3818,
+      "ci95High": 0.439,
+      "nWindows": 32,
+      "beats": true
+    },
+    "gatewayBeyondAttention": {
+      "meanDifference": 0.4135,
+      "ci95Low": 0.3854,
+      "ci95High": 0.4415,
+      "nWindows": 32,
+      "beats": true
+    },
+    "gatewayBeyondFlat": {
+      "meanDifference": 0.0026,
+      "ci95Low": -0.0046,
+      "ci95High": 0.0097,
+      "nWindows": 32,
+      "beats": false
+    }
+  },
+  "reconstruction": {
+    "meanFillSpearman": 0.5498,
+    "attentionFillSpearman": 0.1662,
+    "gatewayFillSpearman": 0.551,
+    "gatewayBeyondMeanFill": {
+      "meanDifference": 0.0012,
+      "ci95Low": -0.0078,
+      "ci95High": 0.0097,
+      "nWindows": 32,
+      "beats": false
+    },
+    "gatewayBeyondAttentionFill": {
+      "meanDifference": 0.3848,
+      "ci95Low": 0.3328,
+      "ci95High": 0.4322,
+      "nWindows": 32,
+      "beats": true
+    },
+    "meanFillBeyondAttentionFill": {
+      "meanDifference": 0.3836,
+      "ci95Low": 0.332,
+      "ci95High": 0.4335,
+      "nWindows": 32,
+      "beats": true
+    }
+  },
+  "where": {
+    "families": [
+      {
+        "family": "narration",
+        "spearmanAttention": 0.1697,
+        "spearmanFlat": 0.5574,
+        "spearmanGateway": 0.5789,
+        "hiddenMeanFill": 0.562,
+        "hiddenGatewayFill": 0.5841
+      },
+      {
+        "family": "dialogue",
+        "spearmanAttention": 0.1095,
+        "spearmanFlat": 0.5437,
+        "spearmanGateway": 0.5273,
+        "hiddenMeanFill": 0.5376,
+        "hiddenGatewayFill": 0.518
+      }
+    ],
+    "layerBands": [
+      {
+        "band": "early",
+        "attention": -0.1141,
+        "flat": 0.5051,
+        "gateway": 0.5046
+      },
+      {
+        "band": "middle",
+        "attention": -0.0519,
+        "flat": 0.363,
+        "gateway": 0.3676
+      },
+      {
+        "band": "late",
+        "attention": 0.2638,
+        "flat": 0.545,
+        "gateway": 0.5441
+      }
+    ],
+    "weakAttentionWindows": 29,
+    "weakAttentionMean": {
+      "attention": 0.1177,
+      "flat": 0.5441,
+      "gateway": 0.5457
+    }
+  },
+  "windows": [
+    {
+      "id": "hold-narration-000",
+      "family": "narration",
+      "offset": 79488,
+      "text": " though in a voice which proved it to be Mr. Darcy, she moved again towards the gate. He had by that time reached it also; and,",
+      "targetToken": ",",
+      "modelCorrect": false,
+      "spearmanAttention": 0.0621,
+      "spearmanFlat": 0.4578,
+      "spearmanGateway": 0.4972,
+      "hiddenMeanFill": 0.4937,
+      "hiddenAttentionFill": 0.1306,
+      "hiddenGatewayFill": 0.5433,
+      "topCausalHeads": [
+        "L0H10",
+        "L0H0",
+        "L11H8",
+        "L5H1",
+        "L0H9"
+      ],
+      "topAttentionHeads": [
+        "L4H11",
+        "L2H2",
+        "L2H5",
+        "L3H3",
+        "L2H4"
+      ],
+      "bands": {
+        "early": {
+          "attention": -0.0583,
+          "flat": 0.6265,
+          "gateway": 0.6632
+        },
+        "middle": {
+          "attention": -0.0196,
+          "flat": 0.3506,
+          "gateway": 0.3997
+        },
+        "late": {
+          "attention": 0.1819,
+          "flat": 0.4022,
+          "gateway": 0.4304
+        }
+      }
+    },
+    {
+      "id": "hold-narration-001",
+      "family": "narration",
+      "offset": 79584,
+      "text": " into the plantation, and was soon out of sight. With no expectation of pleasure, but with the strongest curiosity, Elizabeth opened the letter, and to her still",
+      "targetToken": " still",
+      "modelCorrect": false,
+      "spearmanAttention": 0.1952,
+      "spearmanFlat": 0.5445,
+      "spearmanGateway": 0.5618,
+      "hiddenMeanFill": 0.5182,
+      "hiddenAttentionFill": 0.2395,
+      "hiddenGatewayFill": 0.5379,
+      "topCausalHeads": [
+        "L11H8",
+        "L0H10",
+        "L11H11",
+        "L1H11",
+        "L5H1"
+      ],
+      "topAttentionHeads": [
+        "L4H11",
+        "L4H0",
+        "L8H7",
+        "L2H2",
+        "L7H0"
+      ],
+      "bands": {
+        "early": {
+          "attention": -0.2985,
+          "flat": 0.4495,
+          "gateway": 0.4915
+        },
+        "middle": {
+          "attention": 0.1417,
+          "flat": 0.3276,
+          "gateway": 0.3705
+        },
+        "late": {
+          "attention": 0.2492,
+          "flat": 0.3862,
+          "gateway": 0.3764
+        }
+      }
+    },
+    {
+      "id": "hold-narration-002",
+      "family": "narration",
+      "offset": 79616,
+      "text": " increasing wonder, perceived an envelope containing two sheets of letter paper, written quite through, in a very close hand. The envelope itself was likewise full. Pursuing",
+      "targetToken": "uing",
+      "modelCorrect": true,
+      "spearmanAttention": 0.0571,
+      "spearmanFlat": 0.4958,
+      "spearmanGateway": 0.5181,
+      "hiddenMeanFill": 0.4848,
+      "hiddenAttentionFill": 0.1619,
+      "hiddenGatewayFill": 0.5147,
+      "topCausalHeads": [
+        "L0H0",
+        "L11H8",
+        "L0H10",
+        "L0H3",
+        "L0H8"
+      ],
+      "topAttentionHeads": [
+        "L4H11",
+        "L2H2",
+        "L2H5",
+        "L3H8",
+        "L0H7"
+      ],
+      "bands": {
+        "early": {
+          "attention": -0.2878,
+          "flat": 0.585,
+          "gateway": 0.6068
+        },
+        "middle": {
+          "attention": -0.1639,
+          "flat": 0.2588,
+          "gateway": 0.2668
+        },
+        "late": {
+          "attention": 0.329,
+          "flat": 0.5566,
+          "gateway": 0.5702
+        }
+      }
+    },
+    {
+      "id": "hold-narration-003",
+      "family": "narration",
+      "offset": 79648,
+      "text": " her way along the lane, she then began it. It was dated from Rosings, at eight o\u2019clock in the morning, and was as follows",
+      "targetToken": " follows",
+      "modelCorrect": false,
+      "spearmanAttention": 0.2388,
+      "spearmanFlat": 0.5558,
+      "spearmanGateway": 0.5728,
+      "hiddenMeanFill": 0.505,
+      "hiddenAttentionFill": 0.1195,
+      "hiddenGatewayFill": 0.5087,
+      "topCausalHeads": [
+        "L5H1",
+        "L11H8",
+        "L0H0",
+        "L11H11",
+        "L0H10"
+      ],
+      "topAttentionHeads": [
+        "L4H11",
+        "L2H2",
+        "L2H8",
+        "L3H7",
+        "L4H1"
+      ],
+      "bands": {
+        "early": {
+          "attention": -0.027,
+          "flat": 0.4987,
+          "gateway": 0.5396
+        },
+        "middle": {
+          "attention": -0.0623,
+          "flat": 0.3361,
+          "gateway": 0.3702
+        },
+        "late": {
+          "attention": 0.3812,
+          "flat": 0.3714,
+          "gateway": 0.3893
+        }
+      }
+    },
+    {
+      "id": "hold-narration-004",
+      "family": "narration",
+      "offset": 79712,
+      "text": " offers, which were last night so disgusting to you. I write without any intention of paining you, or humbling myself, by dwelling on wishes, which",
+      "targetToken": " which",
+      "modelCorrect": false,
+      "spearmanAttention": -0.0373,
+      "spearmanFlat": 0.5063,
+      "spearmanGateway": 0.5348,
+      "hiddenMeanFill": 0.6226,
+      "hiddenAttentionFill": 0.1129,
+      "hiddenGatewayFill": 0.6606,
+      "topCausalHeads": [
+        "L0H0",
+        "L5H1",
+        "L11H8",
+        "L0H9",
+        "L11H11"
+      ],
+      "topAttentionHeads": [
+        "L4H11",
+        "L8H6",
+        "L10H11",
+        "L3H7",
+        "L10H7"
+      ],
+      "bands": {
+        "early": {
+          "attention": -0.149,
+          "flat": 0.3363,
+          "gateway": 0.3603
+        },
+        "middle": {
+          "attention": -0.0196,
+          "flat": 0.3439,
+          "gateway": 0.4065
+        },
+        "late": {
+          "attention": -0.0403,
+          "flat": 0.6646,
+          "gateway": 0.6626
+        }
+      }
+    },
+    {
+      "id": "hold-narration-005",
+      "family": "narration",
+      "offset": 79744,
+      "text": ", for the happiness of both, cannot be too soon forgotten; and the effort which the formation and the perusal of this letter must occasion, should have been",
+      "targetToken": " been",
+      "modelCorrect": true,
+      "spearmanAttention": 0.3318,
+      "spearmanFlat": 0.6152,
+      "spearmanGateway": 0.6394,
+      "hiddenMeanFill": 0.5831,
+      "hiddenAttentionFill": 0.3664,
+      "hiddenGatewayFill": 0.5887,
+      "topCausalHeads": [
+        "L0H0",
+        "L0H10",
+        "L11H8",
+        "L2H8",
+        "L2H6"
+      ],
+      "topAttentionHeads": [
+        "L4H11",
+        "L2H2",
+        "L1H0",
+        "L2H8",
+        "L3H9"
+      ],
+      "bands": {
+        "early": {
+          "attention": 0.0384,
+          "flat": 0.5058,
+          "gateway": 0.5115
+        },
+        "middle": {
+          "attention": 0.042,
+          "flat": 0.2751,
+          "gateway": 0.3329
+        },
+        "late": {
+          "attention": 0.4889,
+          "flat": 0.6645,
+          "gateway": 0.6831
+        }
+      }
+    },
+    {
+      "id": "hold-narration-006",
+      "family": "narration",
+      "offset": 79776,
+      "text": " spared, had not my character required it to be written and read. You must, therefore, pardon the freedom with which I demand your attention; your feelings,",
+      "targetToken": ",",
+      "modelCorrect": true,
+      "spearmanAttention": 0.0776,
+      "spearmanFlat": 0.5384,
+      "spearmanGateway": 0.558,
+      "hiddenMeanFill": 0.6019,
+      "hiddenAttentionFill": 0.1769,
+      "hiddenGatewayFill": 0.6113,
+      "topCausalHeads": [
+        "L0H0",
+        "L11H8",
+        "L0H10",
+        "L11H11",
+        "L5H1"
+      ],
+      "topAttentionHeads": [
+        "L4H11",
+        "L3H2",
+        "L6H0",
+        "L2H3",
+        "L3H6"
+      ],
+      "bands": {
+        "early": {
+          "attention": -0.1476,
+          "flat": 0.4591,
+          "gateway": 0.5008
+        },
+        "middle": {
+          "attention": -0.0781,
+          "flat": 0.5002,
+          "gateway": 0.5353
+        },
+        "late": {
+          "attention": 0.2412,
+          "flat": 0.5526,
+          "gateway": 0.5388
+        }
+      }
+    },
+    {
+      "id": "hold-narration-007",
+      "family": "narration",
+      "offset": 79840,
+      "text": " means of equal magnitude, you last night laid to my charge. The first mentioned was, that, regardless of the sentiments of either, I had detached Mr.",
+      "targetToken": ".",
+      "modelCorrect": true,
+      "spearmanAttention": 0.171,
+      "spearmanFlat": 0.5629,
+      "spearmanGateway": 0.5826,
+      "hiddenMeanFill": 0.6515,
+      "hiddenAttentionFill": 0.2496,
+      "hiddenGatewayFill": 0.6732,
+      "topCausalHeads": [
+        "L0H0",
+        "L0H10",
+        "L11H11",
+        "L0H1",
+        "L0H9"
+      ],
+      "topAttentionHeads": [
+        "L4H11",
+        "L5H4",
+        "L3H8",
+        "L2H8",
+        "L2H2"
+      ],
+      "bands": {
+        "early": {
+          "attention": -0.3302,
+          "flat": 0.5686,
+          "gateway": 0.6097
+        },
+        "middle": {
+          "attention": -0.2023,
+          "flat": 0.3747,
+          "gateway": 0.4035
+        },
+        "late": {
+          "attention": 0.5485,
+          "flat": 0.3912,
+          "gateway": 0.418
+        }
+      }
+    },
+    {
+      "id": "hold-narration-008",
+      "family": "narration",
+      "offset": 79872,
+      "text": " Bingley from your sister,--and the other, that I had, in defiance of various claims, in defiance of honour and humanity, ruined the immediate prosperity",
+      "targetToken": " prosperity",
+      "modelCorrect": false,
+      "spearmanAttention": 0.1184,
+      "spearmanFlat": 0.6083,
+      "spearmanGateway": 0.6234,
+      "hiddenMeanFill": 0.5247,
+      "hiddenAttentionFill": 0.1263,
+      "hiddenGatewayFill": 0.5486,
+      "topCausalHeads": [
+        "L0H0",
+        "L0H10",
+        "L5H1",
+        "L11H8",
+        "L11H11"
+      ],
+      "topAttentionHeads": [
+        "L4H11",
+        "L2H2",
+        "L3H2",
+        "L2H3",
+        "L10H11"
+      ],
+      "bands": {
+        "early": {
+          "attention": 0.133,
+          "flat": 0.6095,
+          "gateway": 0.6071
+        },
+        "middle": {
+          "attention": -0.2732,
+          "flat": 0.4312,
+          "gateway": 0.425
+        },
+        "late": {
+          "attention": 0.2654,
+          "flat": 0.5657,
+          "gateway": 0.593
+        }
+      }
+    },
+    {
+      "id": "hold-narration-009",
+      "family": "narration",
+      "offset": 79904,
+      "text": " and blasted the prospects of Mr. Wickham. Wilfully and wantonly to have thrown off the companion of my youth, the acknowledged favourite of my father,",
+      "targetToken": ",",
+      "modelCorrect": true,
+      "spearmanAttention": 0.3906,
+      "spearmanFlat": 0.601,
+      "spearmanGateway": 0.6063,
+      "hiddenMeanFill": 0.5819,
+      "hiddenAttentionFill": 0.4209,
+      "hiddenGatewayFill": 0.5841,
+      "topCausalHeads": [
+        "L5H1",
+        "L0H5",
+        "L2H8",
+        "L2H3",
+        "L8H5"
+      ],
+      "topAttentionHeads": [
+        "L4H11",
+        "L1H0",
+        "L3H2",
+        "L3H6",
+        "L2H3"
+      ],
+      "bands": {
+        "early": {
+          "attention": 0.0127,
+          "flat": 0.488,
+          "gateway": 0.4872
+        },
+        "middle": {
+          "attention": 0.2584,
+          "flat": 0.3005,
+          "gateway": 0.2983
+        },
+        "late": {
+          "attention": 0.444,
+          "flat": 0.5658,
+          "gateway": 0.5651
+        }
+      }
+    },
+    {
+      "id": "hold-narration-010",
+      "family": "narration",
+      "offset": 79936,
+      "text": " a young man who had scarcely any other dependence than on our patronage, and who had been brought up to expect its exertion, would be a depravity,",
+      "targetToken": ",",
+      "modelCorrect": false,
+      "spearmanAttention": 0.1322,
+      "spearmanFlat": 0.5798,
+      "spearmanGateway": 0.6186,
+      "hiddenMeanFill": 0.5372,
+      "hiddenAttentionFill": 0.1699,
+      "hiddenGatewayFill": 0.5902,
+      "topCausalHeads": [
+        "L11H8",
+        "L0H10",
+        "L0H0",
+        "L11H11",
+        "L0H8"
+      ],
+      "topAttentionHeads": [
+        "L4H11",
+        "L0H4",
+        "L0H7",
+        "L2H2",
+        "L6H8"
+      ],
+      "bands": {
+        "early": {
+          "attention": 0.0004,
+          "flat": 0.4818,
+          "gateway": 0.5258
+        },
+        "middle": {
+          "attention": -0.131,
+          "flat": 0.4565,
+          "gateway": 0.4756
+        },
+        "late": {
+          "attention": -0.0383,
+          "flat": 0.5144,
+          "gateway": 0.5487
+        }
+      }
+    },
+    {
+      "id": "hold-narration-011",
+      "family": "narration",
+      "offset": 79968,
+      "text": " to which the separation of two young persons whose affection could be the growth of only a few weeks, could bear no comparison. But from the severity of that blame",
+      "targetToken": " blame",
+      "modelCorrect": false,
+      "spearmanAttention": 0.1415,
+      "spearmanFlat": 0.5582,
+      "spearmanGateway": 0.5772,
+      "hiddenMeanFill": 0.5894,
+      "hiddenAttentionFill": 0.1172,
+      "hiddenGatewayFill": 0.5959,
+      "topCausalHeads": [
+        "L0H10",
+        "L0H7",
+        "L11H8",
+        "L5H1",
+        "L0H2"
+      ],
+      "topAttentionHeads": [
+        "L4H11",
+        "L3H8",
+        "L2H2",
+        "L3H3",
+        "L7H0"
+      ],
+      "bands": {
+        "early": {
+          "attention": -0.0244,
+          "flat": 0.5138,
+          "gateway": 0.524
+        },
+        "middle": {
+          "attention": -0.3275,
+          "flat": 0.3637,
+          "gateway": 0.3897
+        },
+        "late": {
+          "attention": 0.473,
+          "flat": 0.5693,
+          "gateway": 0.585
+        }
+      }
+    },
+    {
+      "id": "hold-narration-012",
+      "family": "narration",
+      "offset": 80000,
+      "text": " which was last night so liberally bestowed, respecting each circumstance, I shall hope to be in future secured, when the following account of my actions and their motives",
+      "targetToken": " motives",
+      "modelCorrect": false,
+      "spearmanAttention": 0.1112,
+      "spearmanFlat": 0.578,
+      "spearmanGateway": 0.6035,
+      "hiddenMeanFill": 0.631,
+      "hiddenAttentionFill": 0.0892,
+      "hiddenGatewayFill": 0.6621,
+      "topCausalHeads": [
+        "L0H0",
+        "L0H10",
+        "L11H8",
+        "L11H11",
+        "L0H9"
+      ],
+      "topAttentionHeads": [
+        "L4H11",
+        "L3H8",
+        "L2H5",
+        "L2H2",
+        "L2H4"
+      ],
+      "bands": {
+        "early": {
+          "attention": -0.1682,
+          "flat": 0.6224,
+          "gateway": 0.666
+        },
+        "middle": {
+          "attention": -0.0198,
+          "flat": 0.4711,
+          "gateway": 0.5035
+        },
+        "late": {
+          "attention": 0.3316,
+          "flat": 0.5574,
+          "gateway": 0.5854
+        }
+      }
+    },
+    {
+      "id": "hold-narration-013",
+      "family": "narration",
+      "offset": 80032,
+      "text": " has been read. If, in the explanation of them which is due to myself, I am under the necessity of relating feelings which may be offensive to yours,",
+      "targetToken": ",",
+      "modelCorrect": true,
+      "spearmanAttention": 0.3291,
+      "spearmanFlat": 0.6211,
+      "spearmanGateway": 0.6286,
+      "hiddenMeanFill": 0.4464,
+      "hiddenAttentionFill": 0.5498,
+      "hiddenGatewayFill": 0.4696,
+      "topCausalHeads": [
+        "L0H0",
+        "L5H1",
+        "L11H8",
+        "L11H11",
+        "L0H2"
+      ],
+      "topAttentionHeads": [
+        "L4H11",
+        "L4H0",
+        "L2H2",
+        "L3H8",
+        "L8H7"
+      ],
+      "bands": {
+        "early": {
+          "attention": -0.0644,
+          "flat": 0.5266,
+          "gateway": 0.5124
+        },
+        "middle": {
+          "attention": 0.1713,
+          "flat": 0.3988,
+          "gateway": 0.4138
+        },
+        "late": {
+          "attention": 0.4659,
+          "flat": 0.5642,
+          "gateway": 0.5805
+        }
+      }
+    },
+    {
+      "id": "hold-narration-014",
+      "family": "narration",
+      "offset": 80064,
+      "text": " I can only say that I am sorry. The necessity must be obeyed, and further apology would be absurd. I had not been long in Hertfordshire",
+      "targetToken": "shire",
+      "modelCorrect": true,
+      "spearmanAttention": 0.259,
+      "spearmanFlat": 0.5704,
+      "spearmanGateway": 0.5906,
+      "hiddenMeanFill": 0.5917,
+      "hiddenAttentionFill": 0.1847,
+      "hiddenGatewayFill": 0.6209,
+      "topCausalHeads": [
+        "L0H0",
+        "L11H8",
+        "L11H11",
+        "L0H3",
+        "L0H1"
+      ],
+      "topAttentionHeads": [
+        "L4H11",
+        "L2H2",
+        "L1H0",
+        "L0H4",
+        "L1H6"
+      ],
+      "bands": {
+        "early": {
+          "attention": 0.0031,
+          "flat": 0.407,
+          "gateway": 0.4611
+        },
+        "middle": {
+          "attention": 0.2192,
+          "flat": 0.366,
+          "gateway": 0.3867
+        },
+        "late": {
+          "attention": 0.0834,
+          "flat": 0.5566,
+          "gateway": 0.5454
+        }
+      }
+    },
+    {
+      "id": "hold-narration-015",
+      "family": "narration",
+      "offset": 80096,
+      "text": " before I saw, in common with others, that Bingley preferred your elder sister to any other young woman in the country. But it was not till the evening",
+      "targetToken": " evening",
+      "modelCorrect": false,
+      "spearmanAttention": 0.1361,
+      "spearmanFlat": 0.5245,
+      "spearmanGateway": 0.5498,
+      "hiddenMeanFill": 0.6285,
+      "hiddenAttentionFill": 0.2607,
+      "hiddenGatewayFill": 0.6352,
+      "topCausalHeads": [
+        "L11H8",
+        "L0H10",
+        "L0H7",
+        "L5H1",
+        "L11H11"
+      ],
+      "topAttentionHeads": [
+        "L4H11",
+        "L2H2",
+        "L4H1",
+        "L2H3",
+        "L2H8"
+      ],
+      "bands": {
+        "early": {
+          "attention": 0.0163,
+          "flat": 0.622,
+          "gateway": 0.6616
+        },
+        "middle": {
+          "attention": -0.0658,
+          "flat": 0.1554,
+          "gateway": 0.1722
+        },
+        "late": {
+          "attention": 0.1193,
+          "flat": 0.3417,
+          "gateway": 0.3596
+        }
+      }
+    },
+    {
+      "id": "hold-dialogue-000",
+      "family": "dialogue",
+      "offset": 79520,
+      "text": " holding out a letter, which she instinctively took, said, with a look of haughty composure, \u201cI have been walking in the grove some",
+      "targetToken": " some",
+      "modelCorrect": false,
+      "spearmanAttention": 0.0762,
+      "spearmanFlat": 0.5357,
+      "spearmanGateway": 0.5259,
+      "hiddenMeanFill": 0.6713,
+      "hiddenAttentionFill": 0.0748,
+      "hiddenGatewayFill": 0.6542,
+      "topCausalHeads": [
+        "L0H10",
+        "L5H1",
+        "L11H8",
+        "L0H0",
+        "L11H11"
+      ],
+      "topAttentionHeads": [
+        "L4H11",
+        "L5H10",
+        "L2H2",
+        "L3H3",
+        "L1H0"
+      ],
+      "bands": {
+        "early": {
+          "attention": -0.1753,
+          "flat": 0.4301,
+          "gateway": 0.413
+        },
+        "middle": {
+          "attention": -0.0606,
+          "flat": 0.3326,
+          "gateway": 0.3037
+        },
+        "late": {
+          "attention": 0.055,
+          "flat": 0.562,
+          "gateway": 0.5427
+        }
+      }
+    },
+    {
+      "id": "hold-dialogue-001",
+      "family": "dialogue",
+      "offset": 79552,
+      "text": " time, in the hope of meeting you. Will you do me the honour of reading that letter?\u201d and then, with a slight bow, turned again",
+      "targetToken": " again",
+      "modelCorrect": false,
+      "spearmanAttention": 0.1461,
+      "spearmanFlat": 0.626,
+      "spearmanGateway": 0.5888,
+      "hiddenMeanFill": 0.5842,
+      "hiddenAttentionFill": 0.1863,
+      "hiddenGatewayFill": 0.5318,
+      "topCausalHeads": [
+        "L0H10",
+        "L5H1",
+        "L11H8",
+        "L0H7",
+        "L0H2"
+      ],
+      "topAttentionHeads": [
+        "L4H11",
+        "L3H8",
+        "L2H5",
+        "L2H2",
+        "L2H4"
+      ],
+      "bands": {
+        "early": {
+          "attention": -0.2137,
+          "flat": 0.5906,
+          "gateway": 0.5237
+        },
+        "middle": {
+          "attention": 0.006,
+          "flat": 0.4211,
+          "gateway": 0.3875
+        },
+        "late": {
+          "attention": 0.3832,
+          "flat": 0.685,
+          "gateway": 0.6582
+        }
+      }
+    },
+    {
+      "id": "hold-dialogue-002",
+      "family": "dialogue",
+      "offset": 79680,
+      "text": ":-- \u201cBe not alarmed, madam, on receiving this letter, by the apprehension of its containing any repetition of those sentiments, or renewal of those",
+      "targetToken": " those",
+      "modelCorrect": false,
+      "spearmanAttention": 0.057,
+      "spearmanFlat": 0.5591,
+      "spearmanGateway": 0.5356,
+      "hiddenMeanFill": 0.5416,
+      "hiddenAttentionFill": 0.0474,
+      "hiddenGatewayFill": 0.5172,
+      "topCausalHeads": [
+        "L0H0",
+        "L0H10",
+        "L5H1",
+        "L11H8",
+        "L0H2"
+      ],
+      "topAttentionHeads": [
+        "L4H11",
+        "L2H2",
+        "L2H9",
+        "L3H3",
+        "L8H4"
+      ],
+      "bands": {
+        "early": {
+          "attention": -0.1487,
+          "flat": 0.4993,
+          "gateway": 0.4328
+        },
+        "middle": {
+          "attention": -0.1092,
+          "flat": 0.583,
+          "gateway": 0.5747
+        },
+        "late": {
+          "attention": 0.1779,
+          "flat": 0.5775,
+          "gateway": 0.5484
+        }
+      }
+    },
+    {
+      "id": "hold-dialogue-003",
+      "family": "dialogue",
+      "offset": 79808,
+      "text": " I know, will bestow it unwillingly, but I demand it of your justice. \u201cTwo offences of a very different nature, and by no",
+      "targetToken": " no",
+      "modelCorrect": false,
+      "spearmanAttention": 0.2618,
+      "spearmanFlat": 0.6303,
+      "spearmanGateway": 0.6188,
+      "hiddenMeanFill": 0.6801,
+      "hiddenAttentionFill": 0.1792,
+      "hiddenGatewayFill": 0.6714,
+      "topCausalHeads": [
+        "L5H1",
+        "L11H8",
+        "L0H7",
+        "L0H0",
+        "L0H6"
+      ],
+      "topAttentionHeads": [
+        "L4H11",
+        "L7H0",
+        "L9H10",
+        "L2H2",
+        "L4H1"
+      ],
+      "bands": {
+        "early": {
+          "attention": -0.1215,
+          "flat": 0.5474,
+          "gateway": 0.5243
+        },
+        "middle": {
+          "attention": 0.2051,
+          "flat": 0.3992,
+          "gateway": 0.3743
+        },
+        "late": {
+          "attention": 0.3148,
+          "flat": 0.5993,
+          "gateway": 0.5851
+        }
+      }
+    },
+    {
+      "id": "hold-dialogue-004",
+      "family": "dialogue",
+      "offset": 82816,
+      "text": " your hands in the course of the morning. I will only add, God bless you. \u201cFITZWILLIAM DARCY.\ufffd",
+      "targetToken": "\ufffd",
+      "modelCorrect": false,
+      "spearmanAttention": 0.2701,
+      "spearmanFlat": 0.5752,
+      "spearmanGateway": 0.5615,
+      "hiddenMeanFill": 0.5607,
+      "hiddenAttentionFill": 0.2543,
+      "hiddenGatewayFill": 0.5453,
+      "topCausalHeads": [
+        "L5H1",
+        "L0H0",
+        "L11H8",
+        "L0H2",
+        "L0H7"
+      ],
+      "topAttentionHeads": [
+        "L4H11",
+        "L3H7",
+        "L2H5",
+        "L2H9",
+        "L2H2"
+      ],
+      "bands": {
+        "early": {
+          "attention": 0.2344,
+          "flat": 0.5834,
+          "gateway": 0.5583
+        },
+        "middle": {
+          "attention": -0.0531,
+          "flat": 0.2127,
+          "gateway": 0.1712
+        },
+        "late": {
+          "attention": 0.1889,
+          "flat": 0.5726,
+          "gateway": 0.5719
+        }
+      }
+    },
+    {
+      "id": "hold-dialogue-005",
+      "family": "dialogue",
+      "offset": 83200,
+      "text": " entirely, repeatedly exclaiming, \u201cThis must be false! This cannot be! This must be the grossest falsehood!\u201d--and when she had",
+      "targetToken": " had",
+      "modelCorrect": false,
+      "spearmanAttention": 0.1504,
+      "spearmanFlat": 0.5589,
+      "spearmanGateway": 0.5369,
+      "hiddenMeanFill": 0.589,
+      "hiddenAttentionFill": 0.1172,
+      "hiddenGatewayFill": 0.5607,
+      "topCausalHeads": [
+        "L0H10",
+        "L0H0",
+        "L11H8",
+        "L0H9",
+        "L5H1"
+      ],
+      "topAttentionHeads": [
+        "L4H11",
+        "L8H4",
+        "L2H2",
+        "L2H3",
+        "L9H10"
+      ],
+      "bands": {
+        "early": {
+          "attention": -0.1038,
+          "flat": 0.3613,
+          "gateway": 0.3463
+        },
+        "middle": {
+          "attention": -0.2559,
+          "flat": 0.4341,
+          "gateway": 0.3922
+        },
+        "late": {
+          "attention": 0.5331,
+          "flat": 0.718,
+          "gateway": 0.6949
+        }
+      }
+    },
+    {
+      "id": "hold-dialogue-006",
+      "family": "dialogue",
+      "offset": 84640,
+      "text": "cy nor Wickham could she think, without feeling that she had been blind, partial, prejudiced, absurd. \u201cHow despicably have I acted!",
+      "targetToken": "!",
+      "modelCorrect": false,
+      "spearmanAttention": 0.0591,
+      "spearmanFlat": 0.5489,
+      "spearmanGateway": 0.5311,
+      "hiddenMeanFill": 0.5907,
+      "hiddenAttentionFill": 0.1655,
+      "hiddenGatewayFill": 0.5905,
+      "topCausalHeads": [
+        "L0H0",
+        "L0H10",
+        "L11H8",
+        "L0H5",
+        "L5H1"
+      ],
+      "topAttentionHeads": [
+        "L4H11",
+        "L3H6",
+        "L3H7",
+        "L3H2",
+        "L2H5"
+      ],
+      "bands": {
+        "early": {
+          "attention": -0.376,
+          "flat": 0.566,
+          "gateway": 0.5316
+        },
+        "middle": {
+          "attention": 0.0168,
+          "flat": 0.4823,
+          "gateway": 0.4428
+        },
+        "late": {
+          "attention": 0.411,
+          "flat": 0.6347,
+          "gateway": 0.6279
+        }
+      }
+    },
+    {
+      "id": "hold-dialogue-007",
+      "family": "dialogue",
+      "offset": 84672,
+      "text": "\u201d she cried. \u201cI, who have prided myself on my discernment! I, who have valued myself on my abilities! who have often",
+      "targetToken": " often",
+      "modelCorrect": false,
+      "spearmanAttention": -0.1067,
+      "spearmanFlat": 0.4466,
+      "spearmanGateway": 0.4407,
+      "hiddenMeanFill": 0.539,
+      "hiddenAttentionFill": -0.1768,
+      "hiddenGatewayFill": 0.5204,
+      "topCausalHeads": [
+        "L0H10",
+        "L5H1",
+        "L0H0",
+        "L11H8",
+        "L11H11"
+      ],
+      "topAttentionHeads": [
+        "L4H11",
+        "L2H2",
+        "L3H2",
+        "L2H3",
+        "L6H8"
+      ],
+      "bands": {
+        "early": {
+          "attention": -0.3019,
+          "flat": 0.4275,
+          "gateway": 0.4236
+        },
+        "middle": {
+          "attention": -0.3676,
+          "flat": 0.4144,
+          "gateway": 0.4235
+        },
+        "late": {
+          "attention": 0.1512,
+          "flat": 0.5145,
+          "gateway": 0.5081
+        }
+      }
+    },
+    {
+      "id": "hold-dialogue-008",
+      "family": "dialogue",
+      "offset": 84800,
+      "text": ", and driven reason away where either were concerned. Till this moment, I never knew myself.\u201d From herself to Jane, from Jane to Bingley,",
+      "targetToken": ",",
+      "modelCorrect": true,
+      "spearmanAttention": 0.1708,
+      "spearmanFlat": 0.5775,
+      "spearmanGateway": 0.5723,
+      "hiddenMeanFill": 0.4403,
+      "hiddenAttentionFill": 0.2394,
+      "hiddenGatewayFill": 0.4282,
+      "topCausalHeads": [
+        "L0H0",
+        "L0H10",
+        "L0H7",
+        "L0H5",
+        "L2H5"
+      ],
+      "topAttentionHeads": [
+        "L4H11",
+        "L1H0",
+        "L2H2",
+        "L3H6",
+        "L3H3"
+      ],
+      "bands": {
+        "early": {
+          "attention": -0.2668,
+          "flat": 0.6095,
+          "gateway": 0.588
+        },
+        "middle": {
+          "attention": 0.0102,
+          "flat": 0.4048,
+          "gateway": 0.3767
+        },
+        "late": {
+          "attention": 0.0908,
+          "flat": 0.3078,
+          "gateway": 0.2889
+        }
+      }
+    },
+    {
+      "id": "hold-dialogue-009",
+      "family": "dialogue",
+      "offset": 85536,
+      "text": " niece; nor could she think, without a smile, of what her Ladyship\u2019s indignation would have been. \u201cWhat would she have said",
+      "targetToken": " said",
+      "modelCorrect": false,
+      "spearmanAttention": 0.1134,
+      "spearmanFlat": 0.562,
+      "spearmanGateway": 0.5594,
+      "hiddenMeanFill": 0.5126,
+      "hiddenAttentionFill": 0.2077,
+      "hiddenGatewayFill": 0.503,
+      "topCausalHeads": [
+        "L5H1",
+        "L0H10",
+        "L0H0",
+        "L11H8",
+        "L5H5"
+      ],
+      "topAttentionHeads": [
+        "L4H11",
+        "L4H3",
+        "L6H0",
+        "L2H9",
+        "L2H2"
+      ],
+      "bands": {
+        "early": {
+          "attention": -0.2244,
+          "flat": 0.6017,
+          "gateway": 0.5707
+        },
+        "middle": {
+          "attention": -0.1619,
+          "flat": 0.4132,
+          "gateway": 0.4413
+        },
+        "late": {
+          "attention": 0.4759,
+          "flat": 0.5421,
+          "gateway": 0.5383
+        }
+      }
+    },
+    {
+      "id": "hold-dialogue-010",
+      "family": "dialogue",
+      "offset": 85568,
+      "text": "? how would she have behaved?\u201d were the questions with which she amused herself. Their first subject was the diminution of the Rosings\u2019 party",
+      "targetToken": " party",
+      "modelCorrect": false,
+      "spearmanAttention": 0.0345,
+      "spearmanFlat": 0.4361,
+      "spearmanGateway": 0.422,
+      "hiddenMeanFill": 0.3663,
+      "hiddenAttentionFill": 0.1166,
+      "hiddenGatewayFill": 0.3461,
+      "topCausalHeads": [
+        "L5H1",
+        "L11H8",
+        "L0H5",
+        "L0H10",
+        "L0H9"
+      ],
+      "topAttentionHeads": [
+        "L4H11",
+        "L0H4",
+        "L6H8",
+        "L5H6",
+        "L2H2"
+      ],
+      "bands": {
+        "early": {
+          "attention": -0.2184,
+          "flat": 0.2926,
+          "gateway": 0.2586
+        },
+        "middle": {
+          "attention": -0.1008,
+          "flat": 0.3067,
+          "gateway": 0.312
+        },
+        "late": {
+          "attention": 0.1937,
+          "flat": 0.5668,
+          "gateway": 0.5667
+        }
+      }
+    },
+    {
+      "id": "hold-dialogue-011",
+      "family": "dialogue",
+      "offset": 85600,
+      "text": ". \u201cI assure you, I feel it exceedingly,\u201d said Lady Catherine; \u201cI believe nobody feels the loss of friends so much as I",
+      "targetToken": " I",
+      "modelCorrect": true,
+      "spearmanAttention": 0.1005,
+      "spearmanFlat": 0.4311,
+      "spearmanGateway": 0.4169,
+      "hiddenMeanFill": 0.4555,
+      "hiddenAttentionFill": 0.0374,
+      "hiddenGatewayFill": 0.4449,
+      "topCausalHeads": [
+        "L0H10",
+        "L5H1",
+        "L0H0",
+        "L11H8",
+        "L0H5"
+      ],
+      "topAttentionHeads": [
+        "L4H11",
+        "L4H1",
+        "L3H3",
+        "L1H0",
+        "L0H3"
+      ],
+      "bands": {
+        "early": {
+          "attention": -0.1048,
+          "flat": 0.478,
+          "gateway": 0.4654
+        },
+        "middle": {
+          "attention": -0.0124,
+          "flat": 0.0453,
+          "gateway": 0.0261
+        },
+        "late": {
+          "attention": 0.2089,
+          "flat": 0.6446,
+          "gateway": 0.6533
+        }
+      }
+    },
+    {
+      "id": "hold-dialogue-012",
+      "family": "dialogue",
+      "offset": 85696,
+      "text": " than last year. His attachment to Rosings certainly increases.\u201d Mr. Collins had a compliment and an allusion to throw in here, which were kindly",
+      "targetToken": " kindly",
+      "modelCorrect": false,
+      "spearmanAttention": 0.2463,
+      "spearmanFlat": 0.5902,
+      "spearmanGateway": 0.5772,
+      "hiddenMeanFill": 0.655,
+      "hiddenAttentionFill": 0.1997,
+      "hiddenGatewayFill": 0.6401,
+      "topCausalHeads": [
+        "L5H1",
+        "L0H0",
+        "L0H10",
+        "L11H8",
+        "L11H11"
+      ],
+      "topAttentionHeads": [
+        "L4H11",
+        "L3H2",
+        "L2H3",
+        "L1H0",
+        "L2H2"
+      ],
+      "bands": {
+        "early": {
+          "attention": 0.1399,
+          "flat": 0.2513,
+          "gateway": 0.271
+        },
+        "middle": {
+          "attention": 0.1813,
+          "flat": 0.5908,
+          "gateway": 0.5769
+        },
+        "late": {
+          "attention": 0.1715,
+          "flat": 0.6156,
+          "gateway": 0.5916
+        }
+      }
+    },
+    {
+      "id": "hold-dialogue-013",
+      "family": "dialogue",
+      "offset": 85760,
+      "text": " supposing that she did not like to go home again so soon, she added,-- \u201cBut if that is the case, you must write to your",
+      "targetToken": " your",
+      "modelCorrect": false,
+      "spearmanAttention": 0.0892,
+      "spearmanFlat": 0.537,
+      "spearmanGateway": 0.512,
+      "hiddenMeanFill": 0.5579,
+      "hiddenAttentionFill": 0.1462,
+      "hiddenGatewayFill": 0.538,
+      "topCausalHeads": [
+        "L11H8",
+        "L5H1",
+        "L0H0",
+        "L0H10",
+        "L0H9"
+      ],
+      "topAttentionHeads": [
+        "L4H11",
+        "L3H2",
+        "L2H2",
+        "L2H8",
+        "L2H9"
+      ],
+      "bands": {
+        "early": {
+          "attention": -0.1679,
+          "flat": 0.5992,
+          "gateway": 0.5739
+        },
+        "middle": {
+          "attention": 0.0213,
+          "flat": 0.2415,
+          "gateway": 0.208
+        },
+        "late": {
+          "attention": 0.2352,
+          "flat": 0.6281,
+          "gateway": 0.6117
+        }
+      }
+    },
+    {
+      "id": "hold-dialogue-014",
+      "family": "dialogue",
+      "offset": 85792,
+      "text": " mother to beg that you may stay a little longer. Mrs. Collins will be very glad of your company, I am sure.\u201d \u201cI am",
+      "targetToken": " am",
+      "modelCorrect": true,
+      "spearmanAttention": 0.0535,
+      "spearmanFlat": 0.5777,
+      "spearmanGateway": 0.5543,
+      "hiddenMeanFill": 0.456,
+      "hiddenAttentionFill": 0.0642,
+      "hiddenGatewayFill": 0.416,
+      "topCausalHeads": [
+        "L0H10",
+        "L0H0",
+        "L11H8",
+        "L0H9",
+        "L5H1"
+      ],
+      "topAttentionHeads": [
+        "L4H11",
+        "L2H2",
+        "L10H4",
+        "L6H8",
+        "L3H7"
+      ],
+      "bands": {
+        "early": {
+          "attention": -0.1459,
+          "flat": 0.549,
+          "gateway": 0.5163
+        },
+        "middle": {
+          "attention": -0.2847,
+          "flat": 0.2377,
+          "gateway": 0.2339
+        },
+        "late": {
+          "attention": 0.1953,
+          "flat": 0.4971,
+          "gateway": 0.4618
+        }
+      }
+    },
+    {
+      "id": "hold-dialogue-015",
+      "family": "dialogue",
+      "offset": 85824,
+      "text": " much obliged to your Ladyship for your kind invitation,\u201d replied Elizabeth; \u201cbut it is not in my power to accept it. I must",
+      "targetToken": " must",
+      "modelCorrect": false,
+      "spearmanAttention": 0.0291,
+      "spearmanFlat": 0.507,
+      "spearmanGateway": 0.4832,
+      "hiddenMeanFill": 0.4017,
+      "hiddenAttentionFill": -0.0175,
+      "hiddenGatewayFill": 0.3799,
+      "topCausalHeads": [
+        "L0H0",
+        "L0H10",
+        "L11H8",
+        "L5H1",
+        "L0H7"
+      ],
+      "topAttentionHeads": [
+        "L4H11",
+        "L2H2",
+        "L2H5",
+        "L1H1",
+        "L2H9"
+      ],
+      "bands": {
+        "early": {
+          "attention": -0.1063,
+          "flat": 0.4755,
+          "gateway": 0.4199
+        },
+        "middle": {
+          "attention": -0.166,
+          "flat": 0.3879,
+          "gateway": 0.3669
+        },
+        "late": {
+          "attention": 0.1324,
+          "flat": 0.5511,
+          "gateway": 0.5293
+        }
+      }
+    }
+  ],
+  "priorBoard": {
+    "receipt": "data/see_inside_report.json",
+    "finding": "On nearby windows, flat causal Spearman was 0.8088 and FractiSI was 0.8085. That board did not compare either forecast with the later window's own attention ranking, and it did not hide heads."
+  },
+  "honesty": [
+    "Training windows come from the opening half of the novel. Holdout windows come from the second half.",
+    "Forecasts and hidden-head masks were sealed before later windows were measured.",
+    "Attention on the later window is today's cheap view. It is not a causal measurement.",
+    "Seeing beyond attention requires a higher Spearman than attention and a bootstrap interval above zero.",
+    "FractiSI adds visibility only when it beats the flat carry-forward under the same rule.",
+    "Reconstruction is scored only on the 72 heads hidden for that window.",
+    "Not a closed-model result."
+  ]
+}

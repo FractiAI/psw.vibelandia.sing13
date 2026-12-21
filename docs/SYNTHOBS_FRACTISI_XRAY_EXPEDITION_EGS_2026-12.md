@@ -1,6 +1,6 @@
-# Can We See Better Inside GPT-2 Using FractiSI?
+# Where Can We See Inside GPT-2 Beyond Today's Views?
 
-**Short answer: No.** We can see which GPT-2 heads move the next-token score on real Pride and Prejudice text. A flat forecast of that causal map scored Spearman 0.809 on held-out windows. FractiSI scored 0.808. The window-level difference was −0.0001, and its 95% interval crossed zero.
+**Short answer: Beyond attention, yes. Beyond a flat causal carry-forward, no.** On later chapters of *Pride and Prejudice*, reading attention on the window itself matched the causal head map at Spearman 0.1396. A causal map measured on the opening chapters and carried forward matched at 0.5505. FractiSI scored 0.5531 and did not beat that flat carry-forward.
 
 | Field | Value |
 |-------|--------|
@@ -8,91 +8,94 @@
 | **Registry ID** | `synthobs-fractisi-xray-expedition-2026-12` |
 | **Suite** | `research/synthobs-fractisi-xray-expedition/` |
 | **ENGINE_SHELF** | **none** (do not pin) |
-| **Trigger** | Dario Amodei · [*60 Minutes*](https://youtu.be/S3NO9K2mSmU?si=XoABH79EpAdFm--k) · 2026-12-13 |
 | **Operator** | SynthOBS Autonomous Agent · Syntheverse Sandbox |
-| **Edition** | Real-text causal board · 2026-12-21 |
+| **Edition** | Visibility-beyond-today board · 2026-12-21 |
 
 ## Honesty boundary
 
 | Tier | Claim | Do not claim |
 |------|-------|--------------|
-| Scope | One open model, GPT-2, on public-domain book text | Closed frontier models, or an Anthropic partnership |
-| Measured | Official HF `openai-community/gpt2`; 144-head ablation on 24 held-out windows | That attention rank is the causal map |
-| Finding | Flat Spearman **0.809**; FractiSI **0.808**; random **−0.021** | That FractiSI saw the causal map better than the flat forecast |
-| Known | Open weights, readable attention, and head ablation | That those methods were invented here |
-| Shelf | Application companion | ENGINE_SHELF pin |
+| Scope | GPT-2 on public-domain book text | Closed frontier models |
+| Today | Attention on the later window; ablation of that window as ground truth | That attention is a causal measurement |
+| Beyond attention | Flat carry-forward **0.5505** vs attention **0.1396**; difference **0.4110**, interval **0.3818 to 0.4390** | That this requires FractiSI |
+| FractiSI | **0.5531** vs flat **0.5505**; interval crosses zero | That FractiSI added visibility |
+| Known | Attention can disagree with causal effect; ablation measures that effect | That those methods were invented here |
 
 ## Abstract
 
-The question is whether FractiSI lets us see better inside an AI model. Earlier boards asked a narrower question: whether a nested forecast ranked GPT-2 attention heads better than a flat average on generated induction prompts. Attention rank and causal effect are different measurements, and those prompts were generated. This board uses official GPT-2 weights and running text from *Pride and Prejudice*. For each 32-token window, the model reads the first 31 tokens and the target is the book’s next token. Zeroing one head’s contribution to the attention output changes that token’s logit. The size of the change is the head’s causal score.
+The question is where we can see inside GPT-2 beyond the views already available today. Today's cheap view is the attention pattern on the text in front of the model. Today's full view is to zero each head and measure the change in the next-token score. A useful further view is a forecast, sealed before the later text is measured, that predicts which heads will move that score.
 
-On 24 held-out windows, the largest mean causal scores were `L0H0` **54.25**, `L5H1` **28.20**, and `L0H10` **26.75**. Those five leading heads held **30.5%** of the total absolute change, so the map is spread across the 144 heads. Previous-token attention named a different leading set, headed by `L4H11`, and correlated with the causal map at Spearman **0.287**.
+This board uses official GPT-2 weights and *Pride and Prejudice*. Training windows come from the opening half of the novel. Holdout windows come from the second half, starting near Darcy's later appearance. For each later window, the model reads 31 tokens and the target is the book's next token. Zeroing one of the 144 heads changes that token's logit.
 
-Forecasts were sealed from 24 earlier windows before the held-out windows were measured. The flat forecast, the mean causal map of the training windows, predicted the held-out map at Spearman **0.8088**. FractiSI, which nests narration and dialogue and transfers by a rhyme weight, scored **0.8085**. A random ranking scored **−0.0206**. Across 24 windows the mean FractiSI-minus-flat difference was **−0.0001**, with a bootstrap 95% interval of **−0.0036 to 0.0036**. Both forecasts named the same five leading heads. FractiSI did not see better.
+Attention read on the later window matched that window's causal map at Spearman **0.1396**. In layers 0–3 the match was **−0.1141**. In 29 of 32 later windows, attention Spearman was below 0.3. A flat average of causal maps from the opening windows, sealed before the later windows were measured, matched at **0.5505**. The gain over attention was **0.4110**, with a bootstrap interval from **0.3818 to 0.4390**. The same carry-forward reconstructed 72 hidden heads on each later window at **0.5498**, against **0.1662** for filling those heads from attention.
 
-**Already known:** GPT-2 weights are public, attention can be read, and ablating a head measures its causal effect. Attention strength and causal effect can disagree. Induction heads on generated prompts are a standard GPT-2 probe.
+FractiSI nested narration and dialogue and scored **0.5531**. The difference from the flat carry-forward was **0.0026**, and the interval ran from **−0.0046 to 0.0097**. On hidden heads FractiSI scored **0.5510**, and that difference from the historical mean also crossed zero. FractiSI did not add visibility beyond the flat causal carry-forward.
 
-**What this board adds:** a sealed comparison, on real book text, of whether FractiSI grouping predicts a full-head causal map better than a flat average of the same measurements. The map was visible and predictable. The nested forecast did not improve it.
+**Already known:** GPT-2 weights are public. Attention can be read without ablation. Ablating a head measures its causal effect. Attention strength and causal effect can disagree.
 
-## Why the earlier boards were the wrong test
+**What this board adds:** a sealed chapter-shift test that locates the gain. The visibility beyond today's attention view is the carried-forward causal map, especially in early and middle layers where attention ranks the wrong heads. FractiSI grouping did not improve that map.
 
-The 14 December board trained on one induction family, so the FractiSI ranking was a constant multiple of the flat mean and tied at Spearman 0.963 by construction. The repaired induction board let the rankings differ. Flat scored 0.950 and FractiSI scored 0.945. That board still ranked attention on generated prompts. It did not measure which heads move the next token on real text, which is the seeing-inside question.
+## Why the earlier boards missed this
 
-Those receipts stay in the suite:
-`data/real_xray_empirical_report.2026-12-14.json` and `data/real_xray_empirical_report.induction-v2.json`.
+The induction boards ranked attention on generated prompts. The nearby-window board compared FractiSI with a flat causal average and found 0.8085 versus 0.8088. That comparison never asked whether either forecast saw more than the later window's own attention, and it never hid heads. Those receipts remain in the suite.
 
-## What we can see
+## Measured receipt
 
-Each window is 32 tokens from the novel. The model reads 31 tokens. The target is the next token Austen wrote. Holdout next-token accuracy was **0.417**. Sixteen percent of holdout targets were punctuation; the rest were word pieces such as ` go` and ` employed`.
+Forecasts and hidden-head masks were sealed at 11:36 AM PT on 2026-12-21. Later windows were measured after that seal. A live recompute of the first later window matched the saved causal scores and both Spearman values.
 
-| Held-out measurement | Result |
-|---|---|
-| Leading causal heads | `L0H0` 54.25 · `L5H1` 28.20 · `L0H10` 26.75 · `L11H8` 17.73 · `L0H7` 12.83 |
-| Share of causal score in those five heads | 0.305 |
-| Leading previous-token attention heads | `L4H11` · `L2H2` · `L1H0` · `L3H2` · `L3H7` |
-| Attention vs causal Spearman | 0.287 |
-| Narration vs dialogue causal Spearman | 0.697 |
-| Flat forecast of the held-out causal map | 0.809 |
-| Random ranking | −0.021 |
+| View | Later causal map | Hidden heads |
+|---|---:|---:|
+| Attention on the later window | 0.1396 | 0.1662 |
+| Flat carry-forward | 0.5505 | 0.5498 |
+| FractiSI | 0.5531 | 0.5510 |
 
-A live recompute of the first held-out window matched the receipt: the same five causal heads, Spearman 0.5839 against the sealed flat forecast, and top absolute change 56.8542.
+| Layers | Attention | Flat | FractiSI |
+|---|---:|---:|---:|
+| 0–3 | −0.1141 | 0.5051 | 0.5046 |
+| 4–7 | −0.0519 | 0.3630 | 0.3676 |
+| 8–11 | 0.2638 | 0.5450 | 0.5441 |
 
-## Did FractiSI see better?
+| Family | Attention | Flat | FractiSI |
+|---|---:|---:|---:|
+| Narration | 0.1697 | 0.5574 | 0.5789 |
+| Dialogue | 0.1095 | 0.5437 | 0.5273 |
 
-Flat averages every training window. FractiSI keeps one nest for windows with a quotation mark and one nest for windows without, then transfers with weight 1.0 for the same family and 0.45 for the other family. Forecasts were sealed at 11:21 AM PT on 2026-12-21, before holdout windows were measured.
+The narration split favored FractiSI and the dialogue split favored flat. The predeclared rule used all 32 windows. That overall interval crossed zero.
 
-| Holdout family | Flat Spearman | FractiSI Spearman | Flat top-5 overlap | FractiSI top-5 overlap |
-|---|---:|---:|---:|---:|
-| Narration | 0.862 | 0.865 | 1.00 | 1.00 |
-| Dialogue | 0.756 | 0.752 | 0.80 | 0.80 |
+Holdout next-token accuracy was 0.313. The causal map still records the book's next-token score when the model missed that token.
 
-Mean Spearman was **0.8088** flat and **0.8085** FractiSI. The predeclared improvement rule required a higher mean Spearman and a paired bootstrap interval entirely above zero. That rule did not pass.
+## Methods
 
-## Method
+Data source: official Hugging Face weights `openai-community/gpt2`, snapshot `607a30d783dfa663caf39e06633721c8d4cfcd7e`, 124,439,808 parameters, eager attention, CPU. Text is Project Gutenberg ebook 1342, pinned at `research/synthobs-fractisi-xray-expedition/data/source/pg1342.txt`, SHA-256 `81300b79e8a8d65ac530a97578417d06137e3bbc90622a10a65e5036183d2500`.
 
-- Model: `openai-community/gpt2`, snapshot `607a30d783dfa663caf39e06633721c8d4cfcd7e`, 124,439,808 parameters, eager attention, CPU
-- Text: Project Gutenberg ebook 1342, SHA-256 `81300b79e8a8d65ac530a97578417d06137e3bbc90622a10a65e5036183d2500`
-- Windows: non-overlapping 32-token spans; first 12 narration and first 12 dialogue windows train; the next 12 of each family are held out
+- Windows: non-overlapping 32-token spans. A window is dialogue if it contains `"`, `“`, or `”`, otherwise narration
+- Train: first 16 narration and first 16 dialogue windows from the opening half
+- Hold: first 16 narration and first 16 dialogue windows from the second half
 - Causal score: absolute change in the book’s next-token logit after zeroing that head’s input slice to `c_proj`; weights restored after each forward
+- Attention score: previous-token attention from the last position
+- Hidden heads: 72 of 144, mask sealed per window
+- Improvement rule: higher Spearman and a paired bootstrap interval entirely above zero
 - Seed `20261221`
 
 Reproduce:
 
 ```bash
-python research/synthobs-fractisi-xray-expedition/scripts/test_see_inside_board.py
-python research/synthobs-fractisi-xray-expedition/scripts/run_see_inside_board.py
+python research/synthobs-fractisi-xray-expedition/scripts/test_visibility_board.py
+python research/synthobs-fractisi-xray-expedition/scripts/run_visibility_board.py
 ```
 
-Receipts: `data/see_inside_report.json` · `data/sealed_see_inside_forecasts.json` · `data/pride_and_prejudice_windows.json`.
+Receipts: `data/visibility_report.json` · `data/sealed_visibility_forecasts.json` · `data/visibility_maps.json`. The nearby-window board remains in `data/see_inside_report.json`.
 
 ## Limits
 
-This is GPT-2 on 48 windows from one novel. The nested organizer is a Python mirror of FractiSI nest and rhyme habits, not the production Gateway binary. Next-token accuracy on the held-out windows was 0.417, so the causal map describes the model’s scores even when the model missed the book’s next token. Closed-model internals are outside this board.
+This is one open model and 64 windows from one novel. The later windows are still from the same book. Holdout next-token accuracy was 0.3125, so the causal map describes the model’s scores even when the model missed the book’s next token. Closed-model internals are outside this board. The nested organizer is a Python mirror of FractiSI nest and rhyme habits, not the production Gateway binary.
 
-## Related
+## References
 
-- Suite · `research/synthobs-fractisi-xray-expedition/`
-- Frontier World Model · `/whitepaper/frontier-world-model-fractisi`
-- Amodei · [*60 Minutes*](https://youtu.be/S3NO9K2mSmU?si=XoABH79EpAdFm--k)
+1. Radford, A. et al. (2019). Language Models are Unsupervised Multitask Learners. https://cdn.openai.com/better-language-models/language_models_are_unsupervised_multitask_learners.pdf
+2. Vig, J. and Belinkov, Y. (2019). Analyzing the Structure of Attention in a Transformer Language Model. https://doi.org/10.18653/v1/W19-4828
+3. Michel, P., Levy, O., and Neubig, G. (2019). Are Sixteen Heads Really Better than One? https://doi.org/10.48550/arXiv.1905.10650
+4. Austen, J. Pride and Prejudice. Project Gutenberg ebook 1342. https://www.gutenberg.org/ebooks/1342
+5. Suite receipts. `research/synthobs-fractisi-xray-expedition/data/visibility_report.json`
 
 → ∞^∞

@@ -1,88 +1,170 @@
 {
-  "schema": "fractisi-xray-real-board/v1",
+  "schema": "fractisi-xray-real-board/v2",
   "documentId": "WP-SYNTHOBS-FRACTISI-XRAY-EXPEDITION-2026-12-13",
   "seed": 20261214,
   "modelId": "openai-community/gpt2",
   "device": "cpu",
   "nLayers": 12,
   "nHeads": 12,
-  "nTrain": 24,
-  "nHold": 24,
-  "seqLen": 6,
+  "nPerFamily": 24,
+  "trainFamilies": [
+    "lower:len4",
+    "lower:len6",
+    "lower:len8",
+    "digit:len6"
+  ],
+  "holdFamilies": [
+    "hold:len6",
+    "upper:len6"
+  ],
   "topK": 5,
-  "elapsedSec": 16.52,
-  "trainAccuracy": 0.9583333333333334,
-  "holdAccuracy": 0.9583333333333334,
+  "elapsedSec": 8.93,
+  "trainAccuracy": 0.96875,
+  "holdAccuracy": 0.9166666666666666,
+  "priorBoard": {
+    "receipt": "data/real_xray_empirical_report.2026-12-14.json",
+    "finding": "One training family made the FractiSI forecast a constant multiple of the flat mean, so the rankings tied by construction."
+  },
   "P1": {
-    "spearmanFlat": 0.9628,
-    "spearmanGateway": 0.9628,
-    "spearmanRandom": 0.071,
-    "flatTopOverlap": 1.0,
-    "gatewayTopOverlap": 1.0,
-    "trueTop": [
-      "L5H5",
-      "L7H10",
-      "L5H1",
-      "L6H9",
-      "L10H7"
+    "spearmanFlat": 0.9496,
+    "spearmanGateway": 0.9448,
+    "spearmanRandom": 0.0912,
+    "flatTopOverlap": 0.9,
+    "gatewayTopOverlap": 0.9,
+    "families": [
+      {
+        "family": "hold:len6",
+        "spearmanFlat": 0.9626,
+        "spearmanGateway": 0.9614,
+        "spearmanRandom": 0.071,
+        "flatTopOverlap": 1.0,
+        "gatewayTopOverlap": 0.8,
+        "trueTop": [
+          "L5H5",
+          "L7H10",
+          "L5H1",
+          "L6H9",
+          "L10H7"
+        ],
+        "flatTop": [
+          "L5H5",
+          "L7H10",
+          "L5H1",
+          "L6H9",
+          "L10H7"
+        ],
+        "gatewayTop": [
+          "L5H5",
+          "L7H10",
+          "L5H1",
+          "L6H9",
+          "L7H2"
+        ],
+        "holdAccuracy": 0.9583,
+        "promptMeanDifference": 0.003
+      },
+      {
+        "family": "upper:len6",
+        "spearmanFlat": 0.9367,
+        "spearmanGateway": 0.9283,
+        "spearmanRandom": 0.1115,
+        "flatTopOverlap": 0.8,
+        "gatewayTopOverlap": 1.0,
+        "trueTop": [
+          "L5H5",
+          "L7H10",
+          "L6H9",
+          "L5H1",
+          "L7H2"
+        ],
+        "flatTop": [
+          "L5H5",
+          "L7H10",
+          "L5H1",
+          "L6H9",
+          "L10H7"
+        ],
+        "gatewayTop": [
+          "L5H5",
+          "L7H10",
+          "L5H1",
+          "L6H9",
+          "L7H2"
+        ],
+        "holdAccuracy": 0.875,
+        "promptMeanDifference": -0.001
+      }
     ],
-    "flatTop": [
-      "L5H5",
-      "L7H10",
-      "L5H1",
-      "L6H9",
-      "L10H7"
-    ],
-    "gatewayTop": [
-      "L5H5",
-      "L7H10",
-      "L5H1",
-      "L6H9",
-      "L10H7"
-    ],
+    "promptBootstrap": {
+      "meanDifference": 0.001,
+      "ci95Low": -0.0011,
+      "ci95High": 0.0032,
+      "nPrompts": 48,
+      "nBootstrap": 2000
+    },
     "structureVisible": true,
-    "pass": true,
-    "kill": "Gateway Spearman < 0.5 vs holdout, or not >> random, or top-k miss, or worse than flat"
+    "rankingCarries": true,
+    "beatsFlat": false,
+    "pass": false,
+    "kill": "Gateway mean holdout Spearman is not higher than flat, or the paired prompt bootstrap interval includes zero or below"
   },
   "P2": {
+    "family": "hold:len6",
     "topHead": "L5H5",
-    "bottomHead": "L4H11",
-    "meanDeltaTop": 12.4241,
-    "meanDeltaBottom": 2.7153,
+    "bottomHead": "L0H5",
+    "meanDeltaTop": 12.424,
+    "meanDeltaBottom": 8.1457,
     "sealedPredictTopLargerAbsDelta": true,
-    "absDeltaTop": 12.4241,
-    "absDeltaBottom": 2.7153,
+    "absDeltaTop": 12.424,
+    "absDeltaBottom": 8.1457,
     "pass": true,
     "kill": "|\u0394| ablating forecast top head \u2264 |\u0394| ablating bottom head"
   },
   "P3": {
+    "family": "hold:len6",
     "contested": [
       "L5H5",
       "L7H10"
     ],
     "predictedWinner": "L5H5",
     "measuredWinner": "L5H5",
-    "meanDeltaA": 12.4241,
+    "meanDeltaA": 12.424,
     "meanDeltaB": 0.3365,
-    "absDeltaA": 12.4241,
+    "absDeltaA": 12.424,
     "absDeltaB": 0.3365,
     "pass": true,
     "kill": "Contested |\u0394| winner \u2260 sealed attention-rank prediction"
   },
   "D0": {
     "calibration": "induction next-token on real GPT-2",
-    "holdAccuracy": 0.9583,
+    "holdAccuracy": 0.9167,
     "meanBaseExpectLogit": -56.3022,
-    "note": "D0 seals |\u0394logit| magnitude class for top induction head; verified in P2"
+    "note": "D0 seals |\u0394logit| magnitude class for the holdout-family top head; verified in P2"
   },
   "nests": {
-    "train:len6:rep": {
+    "lower:len4": {
       "nPrompts": 24,
-      "family": "train:len6:rep"
+      "family": "lower:len4"
+    },
+    "lower:len6": {
+      "nPrompts": 24,
+      "family": "lower:len6"
+    },
+    "lower:len8": {
+      "nPrompts": 24,
+      "family": "lower:len8"
+    },
+    "digit:len6": {
+      "nPrompts": 24,
+      "family": "digit:len6"
     }
   },
   "honesty": [
-    "Real HF GPT-2 weights; programmatic induction templates (train vs holdout token regimes).",
+    "Real HF GPT-2 weights; programmatic induction templates across several token and length families.",
+    "Flat arm pools every training prompt. Gateway arm nests each training family and transfers by the predeclared rhyme weights.",
+    "Holdout forecasts were sealed before holdout attention was scored.",
+    "P1 passes only if FractiSI beats the flat ranking. A tie is recorded as no improvement.",
+    "The 2026-12-14 single-family receipt is preserved beside this report.",
     "Gateway arm = nested pattern-family world + rhyme-weighted forecast \u2014 not full product Gateway binary.",
     "Ablation zeros the head's c_proj input slice (OV pathway) and restores weights after each forward.",
     "Not ENGINE_SHELF; not closed-model MRI; not TransformerLens suite parity."

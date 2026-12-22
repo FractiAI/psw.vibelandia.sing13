@@ -1,7 +1,7 @@
 {
   "schema": "synthobs-paper-audit/v1",
   "snapId": "NSPFRNP-SNAP-PRA-2026-06",
-  "auditId": "eee7b0a8e66ae43c",
+  "auditId": "731644eadbeb35b8",
   "paperId": "synthobs-fractisi-xray-expedition-2026-12",
   "sourcePath": "docs/SYNTHOBS_FRACTISI_XRAY_EXPEDITION_EGS_2026-12.md",
   "operator": "SynthOBS Autonomous Agent",
@@ -43,16 +43,16 @@
         "iteration": 1,
         "structural": {
           "engine": "structural-rubric/v1",
-          "invokedAt": "2026-12-14T17:42:00.931Z"
+          "invokedAt": "2026-12-22T04:43:56.073Z"
         }
       }
     ],
     "note": "Structural rubric only. Full dual-make trail requires SYNTHOBS_AUDIT_LLM_ENABLED=1, OPENAI_API_KEY, and ANTHROPIC_API_KEY."
   },
-  "startedAt": "2026-12-14T17:42:00.929Z",
-  "completedAt": "2026-12-14T17:42:01.028Z",
+  "startedAt": "2026-12-22T04:43:56.072Z",
+  "completedAt": "2026-12-22T04:43:56.074Z",
   "iterations": 1,
-  "overallScore": 0.941,
+  "overallScore": 0.971,
   "passThreshold": 0.85,
   "convergence": {
     "status": "pass",
@@ -95,14 +95,14 @@
   "history": [
     {
       "iteration": 1,
-      "overallScore": 0.941,
+      "overallScore": 0.971,
       "criticalBlockers": [],
       "scores": {
         "honestyBoundary": 1,
         "methodsRepro": 1,
         "claimsProportionate": 1,
         "structure": 0.95,
-        "references": 0.7,
+        "references": 1,
         "abstractTitle": 1,
         "synthobsAttribution": 1,
         "technicalPrecision": 0.85
@@ -116,22 +116,22 @@
       "methodsRepro": 1,
       "claimsProportionate": 1,
       "structure": 0.95,
-      "references": 0.7,
+      "references": 1,
       "abstractTitle": 1,
       "synthobsAttribution": 1,
       "technicalPrecision": 0.85
     },
-    "overallScore": 0.941,
+    "overallScore": 0.971,
     "criticalBlockers": [],
     "suggestions": [],
     "meta": {
-      "wordCount": 788,
+      "wordCount": 1209,
       "overclaims": [],
       "refs": {
-        "hasRefsSection": false,
-        "links": 3,
-        "numbered": 3,
-        "citeLines": 3
+        "hasRefsSection": true,
+        "links": 0,
+        "numbered": 5,
+        "citeLines": 13
       }
     }
   },

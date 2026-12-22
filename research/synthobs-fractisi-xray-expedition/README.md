@@ -1,18 +1,26 @@
-# FractiSI X-Ray Expedition · real GPT-2 board
+# FractiSI X-Ray Expedition · rhyme visibility
 
-Application companion suite (paper + ship-blog live in SING 13 / FractiSI). Not ENGINE_SHELF.
+Application companion suite. Not ENGINE_SHELF.
+
+The current board asks where a sealed role reading sees GPT-2 organization that word overlap, attention, and a flat causal map miss. Forecasts are sealed before holdout causal maps are measured.
+
+Earlier boards ranked attention, or carried a causal map across later windows of one novel. Those receipts stay in `data/`.
 
 ## Run
 
 ```bash
-python research/synthobs-fractisi-xray-expedition/scripts/run_real_xray_board.py
+python research/synthobs-fractisi-xray-expedition/scripts/test_rhyme_visibility_board.py
+python research/synthobs-fractisi-xray-expedition/scripts/run_rhyme_visibility_board.py
 ```
 
-Requires `torch` + `transformers`. Downloads `openai-community/gpt2` on first run.
+Requires `torch` + `transformers`.
 
 ## Receipts
 
-- `data/sealed_forecasts.json` — sealed before ablation
-- `data/real_xray_empirical_report.json` / `.md` — P1 / P2 / P3 / D0
+- `data/rhyme_visibility_report.json` / `.md` — current board
+- `data/sealed_rhyme_visibility.json` — forecasts and intervention heads sealed before holdout measurement
+- `data/rhyme_visibility_maps.json` — discovery, holdout, and name-swap maps
+- `data/visibility_report.json` — chapter-shift board
+- `data/see_inside_report.json` — nearby-window causal board
 
 → ∞^∞

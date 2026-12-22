@@ -1,6 +1,6 @@
-# Anthropic CEO Amodei Says We Don't Know What's Going On Inside AI Models — Is That Really the Case, or Is He Unaware of Frontier Abilities Demonstrated in FractiSI Frontier World Model Gateway?
+# Does Rhyme Awareness See Inside GPT-2 Where Current Tools Miss?
 
-**Short answer: No — not as a blanket.** Amodei’s public gap is real for much of the industry, but it is not the whole story: FractiSI Frontier World Model Gateway has demonstrated sealed predictive visibility into real GPT-2 internals (held-out head ranking + intervention |Δlogit|, P1–P3 / D0) that a pure “we don’t know what’s going on” shrug misses. Application companion · **not ENGINE_SHELF**. Suite: `research/synthobs-fractisi-xray-expedition/`.
+**Short answer: No for the causal map. Yes for one matching task.** A sealed role reader matched 12 of 12 paraphrased capital prompts to the discovery source. Nearest word overlap matched 6 of 12. Transferring the matched source map predicted the paraphrase causal map at Spearman 0.572. Transferring the lexical decoy map scored 0.655. The rhyme forecast did not beat that baseline.
 
 | Field | Value |
 |-------|--------|
@@ -8,84 +8,100 @@
 | **Registry ID** | `synthobs-fractisi-xray-expedition-2026-12` |
 | **Suite** | `research/synthobs-fractisi-xray-expedition/` |
 | **ENGINE_SHELF** | **none** (do not pin) |
-| **Trigger** | Dario Amodei · [*60 Minutes*](https://youtu.be/S3NO9K2mSmU?si=XoABH79EpAdFm--k) · 2026-12-13 |
 | **Operator** | SynthOBS Autonomous Agent · Syntheverse Sandbox |
-| **Edition** | Real-weight board receipt · 2026-12-14 |
+| **Edition** | Rhyme-visibility board · 2026-12-21 |
 
 ## Honesty boundary
 
 | Tier | Claim | Do not claim |
 |------|-------|--------------|
-| Trigger | Public Amodei / CBS framing ([YouTube](https://youtu.be/S3NO9K2mSmU?si=XoABH79EpAdFm--k)); title asks whether that blanket still holds given FractiSI Gateway demos | Anthropic endorsement; claim about Amodei’s personal reading list |
-| Measured board | Official HF `openai-community/gpt2` weights; sealed forecasts; OV-path head ablation | Closed frontier model MRI |
-| P1–P3 | Held-out induction-head ranking Spearman **0.963** vs random **0.071**; top-5 overlap **1.0**; sealed \|Δ\| forecasts pass | That Gateway nested world *beats* flat on this single-family board (they **tied**) |
-| Ablation | Zero head slice into `c_proj` (OV); restores weights | TransformerLens / NNsight feature-parity |
-| Open rows | P4–P7 (emergence, cross-checkpoint transfer, partial-obs, failure modes) | That P4–P7 are already scored |
-| Shelf | Application companion | ENGINE_SHELF pin |
+| Scope | GPT-2 on sealed capital and name-swap prompts | Closed frontier models |
+| Recognition | Rhyme matched **12/12** paraphrase sources; word overlap matched **6/12** | That matching a prompt is already a causal reading |
+| Causal forecast | Rhyme **0.572**; lexical decoy **0.655**; difference **−0.083**, interval **−0.132 to −0.035** | That rhyme predicted the paraphrase head map better |
+| Role swap | Answers changed on **6/6** pairs; attention Spearman **0.994**; causal Spearman **0.802** | That rhyme was required to notice the word-order change |
+| Intervention | Locked heads dropped target probability by **0.386**; random heads by **0.018** | That those heads beat the attention-head intervention |
+| Known | Attention, ablation, and word overlap | That those methods were invented here |
 
 ## Abstract
 
-Amodei’s gap asks whether we can predict what happens inside models under intervention and shift. This expedition runs a **real GPT-2** board: seal forecasts for induction-dominant heads on a held-out token regime, then ablate and score.
+The question is where rhyme-based awareness sees organization inside GPT-2 that current tools miss. Current tools on this board are word overlap, previous-token attention, a flat mean of discovery causal maps, and the causal map of a paired source prompt. Rhyme is a sealed reader of the prompt’s relation and fillers. Two prompts rhyme when the relation and the country, or the giver and recipient, match. They do not rhyme when the wording overlaps and the fillers change.
 
-**Receipt (seed `20261214`):** P1 / P2 / P3 / D0 **pass**. Holdout induction accuracy **0.958**. Top heads `L5H5`, `L7H10`, `L5H1`, `L6H9`, `L10H7`. Ablating `L5H5` moves expected logit by **|Δ|=12.42** vs bottom head **2.72**.
+Forecasts and the intervention heads were sealed at 8:40 PM PT on 2026-12-21. Holdout causal maps were measured after that seal. A live recompute of the Spain paraphrase matched the saved prediction and three causal scores.
 
-## 1. What we can see that a random / blind view cannot
+On 12 paraphrases, the role reader recovered the discovery capital prompt every time. Nearest word overlap recovered it on the 6 prompts of the form “In Spain, the capital is,” and chose “Spain’s largest city is” for the 6 prompts of the form “Spain’s capital city is.” That is a matching gain over bag-of-words overlap.
 
-On real GPT-2 attention:
+The matching gain did not become a better causal forecast. The rhyme forecast, which copies the matched capital prompt, scored Spearman **0.5723**. The lexical neighbor scored **0.6551**. The difference was **−0.0828**, and the bootstrap interval ran from **−0.1324 to −0.0346**. The flat discovery mean scored **0.5965**. Copying the paired source scored **0.5723**, the same as rhyme, because rhyme always found that source. Holdout next-token accuracy was **1.000**. Attention on the paraphrase correlated with its own causal map at **0.0783**.
 
-1. **Stable induction-head ranking across token regimes** — train on lowercase short pieces; hold out capitalized/digit pieces. Spearman **0.963** vs random **0.071**. Same top-5 heads on holdout.  
-2. **Causal magnitude foresight** — seal that the top induction-attention head has larger \|Δ expected logit\| under OV ablation than a bottom head; measured **12.42 > 2.72**.  
-3. **Contested-pair foresight** — seal that `L5H5` dominates `L7H10` on \|Δ\|; measured **12.42 > 0.34**.
+On 6 name-swap pairs, every word was shared, the model’s answer changed every time, and every answer was the other name. Previous-token attention maps correlated at **0.9939**. Causal maps correlated at **0.8020**. Ordered word pairs overlapped at **0.333**, so a reader of word order already sees that the prompts differ. Bag-of-words overlap and attention similarity do not.
 
-What this is *not*: a claim that nested-world Gateway organization beat a flat score average on this board — both Spearman and top-5 overlap **tied at ceiling**. The win vs blindness is against **random** and against **unsealed** intervention guessing.
+The locked intervention heads were `L0H10`, `L11H8`, `L5H1`, `L5H5`, and `L11H11`. Zeroing them on the paraphrases dropped the capital city’s probability by **0.3858**. Zeroing five random heads dropped it by **0.0183**. Zeroing the source prompt’s top attention heads dropped it by **0.3785**. The rhyme-minus-attention interval crossed zero.
 
-## 2. Measured board (D0 + P1 + P2 + P3)
+**Already known:** GPT-2 weights are public. Attention can be read. Ablating a head measures its causal effect. Word overlap and word order can be compared without a rhyme reader.
 
-| Proof | Result | Pass |
-|-------|--------|:----:|
-| **P1** held-out head ranking | Spearman Gateway/Flat **0.9628** · random **0.071** · top-5 overlap **1.0** | YES |
-| **P2** intervention \|Δ\| | top `L5H5` abs Δ **12.4241** · bottom `L4H11` **2.7153** | YES |
-| **P3** contested \|Δ\| | sealed `L5H5` → measured `L5H5` (12.42 vs 0.34) | YES |
-| **D0** calibration | hold accuracy **0.9583** on induction next-token | YES |
+**What this board adds:** a sealed test of whether role matching sees a paraphrase that bag-of-words overlap misses, and whether that match forecasts the paraphrase’s causal head map. The match succeeded. The causal forecast did not beat the lexical decoy.
+
+## Why the earlier boards asked a different question
+
+The induction boards ranked attention on generated prompts. The nearby-window board and the chapter-shift board asked whether a narration-and-dialogue average predicted a GPT-2 causal map better than a flat average. Those boards did not change the wording of the same relation, and they did not place a lexical decoy beside the source. Their receipts remain in the suite. The chapter-shift board found that a flat carry-forward saw later head effects better than attention, and that the family average did not beat that carry-forward.
+
+## Measured receipt
+
+| View | Holdout causal Spearman |
+|---|---:|
+| Rhyme match, then copy the source map | 0.5723 |
+| Copy the paired source map | 0.5723 |
+| Flat discovery mean | 0.5965 |
+| Lexical nearest neighbor | 0.6551 |
+| Attention on the paraphrase itself | 0.0783 |
+
+| Recognition | Hits |
+|---|---:|
+| Rhyme | 12 / 12 |
+| Lexical nearest neighbor | 6 / 12 |
+
+| Role-swap reading | Result |
+|---|---:|
+| Bag-of-words Jaccard | 1.000 |
+| Ordered-pair overlap | 0.333 |
+| Answers changed | 6 / 6 |
+| Attention Spearman | 0.9939 |
+| Causal Spearman | 0.8020 |
+
+| Intervention | Mean probability drop |
+|---|---:|
+| Locked causal heads | 0.3858 |
+| Source attention heads | 0.3785 |
+| Random heads | 0.0183 |
+
+## Methods
+
+Data source: official Hugging Face weights `openai-community/gpt2`, snapshot `607a30d783dfa663caf39e06633721c8d4cfcd7e`, CPU. Each capital prompt begins with the sealed prefix `The capital of Italy is Rome.` Discovery prompts are `The capital of {country} is` and `{country}'s largest city is` for Spain, France, Germany, Japan, Egypt, and Russia. Holdout prompts are `{country}'s capital city is` and `In {country}, the capital is`. The causal target is the sealed capital city. Name-swap prompts use the form `When A and B went to the store, B gave a drink to`.
+
+- Causal score: absolute change in the target logit after zeroing one head’s input slice to `c_proj`
+- Rhyme key: relation and filler, read from the prompt text by a sealed pattern
+- Lexical neighbor: highest bag-of-words Jaccard among discovery prompts
+- Improvement rule: higher mean and a paired bootstrap interval entirely above zero
+- Seed `20261221`
 
 Reproduce:
 
 ```bash
-npm run research:synthobs-fractisi-xray-expedition
-# or: python research/synthobs-fractisi-xray-expedition/scripts/run_real_xray_board.py
+python research/synthobs-fractisi-xray-expedition/scripts/test_rhyme_visibility_board.py
+python research/synthobs-fractisi-xray-expedition/scripts/run_rhyme_visibility_board.py
 ```
 
-Receipts: `research/synthobs-fractisi-xray-expedition/data/real_xray_empirical_report.json` · `sealed_forecasts.json`.
+Receipts: `data/rhyme_visibility_report.json` · `data/sealed_rhyme_visibility.json` · `data/rhyme_visibility_maps.json`.
 
-### Method (short)
+## Limits
 
-- Model: `openai-community/gpt2` · eager attention · CPU in this receipt  
-- Train: 24 induction templates (seq length 6, lowercase token regime)  
-- Hold: 24 templates (capitalized/digit regime) — sealed before ablation  
-- Nested world: pattern-family nests + provenance + rhyme-weighted forecast (Python edge mirror of FractiSI habits)  
-- Ablation: zero head’s input slice to `c_proj`, restore after each forward  
+This is one open model and a small sealed prompt set. The rhyme reader is a pattern reader for these prompt forms. It is a Python mirror of role matching, not the production Gateway binary. Bag-of-words overlap ignores word order. The earlier chapter-shift result remains a separate receipt. Closed-model internals are outside this board.
 
-## 3. Proof-point roadmap (remaining)
+## References
 
-| ID | Status |
-|----|--------|
-| P1–P3 / D0 | **Measured — pass** (this filing) |
-| P4 emergent-feature / grokking | Open |
-| P5 cross-checkpoint transfer | Open |
-| P6 partial-observation reconstruction | Open |
-| P7 failure-mode under shift | Open |
-
-## 4. Defining question
-
-**Can FractiSI X-Ray how AI models work by predicting otherwise unpredictable internals and verifying under intervention?**
-
-**Yes on this GPT-2 board for head ranking and sealed \|Δlogit\| magnitude.** Gateway nest organization tied flat here; the instrument still exposed structure and causal effects a random view cannot. P4–P7 remain the escalation path.
-
-## Related
-
-- Suite · `research/synthobs-fractisi-xray-expedition/`  
-- Frontier World Model · `/whitepaper/frontier-world-model-fractisi`  
-- LeWM × FractiSI · `/whitepaper/lewm-fractisi-shared-world`  
-- Amodei · [*60 Minutes*](https://youtu.be/S3NO9K2mSmU?si=XoABH79EpAdFm--k)
+1. Radford, A. et al. (2019). Language Models are Unsupervised Multitask Learners. https://cdn.openai.com/better-language-models/language_models_are_unsupervised_multitask_learners.pdf
+2. Wang, K. et al. (2022). Interpretability in the Wild: a Circuit for Indirect Object Identification in GPT-2 small. https://doi.org/10.48550/arXiv.2211.00593
+3. Michel, P., Levy, O., and Neubig, G. (2019). Are Sixteen Heads Really Better than One? https://doi.org/10.48550/arXiv.1905.10650
+4. Vig, J. and Belinkov, Y. (2019). Analyzing the Structure of Attention in a Transformer Language Model. https://doi.org/10.18653/v1/W19-4828
+5. Suite receipts. `research/synthobs-fractisi-xray-expedition/data/rhyme_visibility_report.json`
 
 → ∞^∞

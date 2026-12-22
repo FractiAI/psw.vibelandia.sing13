@@ -1,0 +1,686 @@
+{
+  "schema": "fractisi-rhyme-visibility/v1",
+  "question": "Where does rhyme-based awareness see GPT-2 organization that current tools miss?",
+  "seed": 20261221,
+  "modelId": "openai-community/gpt2",
+  "elapsedSec": 161.17,
+  "lockedHeads": [
+    "L0H10",
+    "L11H8",
+    "L5H1",
+    "L5H5",
+    "L11H11"
+  ],
+  "recognition": {
+    "rhymeHits": 12,
+    "lexicalHits": 6,
+    "n": 12,
+    "rows": [
+      {
+        "id": "hold-city-spain",
+        "rhymeHit": true,
+        "lexicalHit": false
+      },
+      {
+        "id": "hold-in-spain",
+        "rhymeHit": true,
+        "lexicalHit": true
+      },
+      {
+        "id": "hold-city-france",
+        "rhymeHit": true,
+        "lexicalHit": false
+      },
+      {
+        "id": "hold-in-france",
+        "rhymeHit": true,
+        "lexicalHit": true
+      },
+      {
+        "id": "hold-city-germany",
+        "rhymeHit": true,
+        "lexicalHit": false
+      },
+      {
+        "id": "hold-in-germany",
+        "rhymeHit": true,
+        "lexicalHit": true
+      },
+      {
+        "id": "hold-city-japan",
+        "rhymeHit": true,
+        "lexicalHit": false
+      },
+      {
+        "id": "hold-in-japan",
+        "rhymeHit": true,
+        "lexicalHit": true
+      },
+      {
+        "id": "hold-city-egypt",
+        "rhymeHit": true,
+        "lexicalHit": false
+      },
+      {
+        "id": "hold-in-egypt",
+        "rhymeHit": true,
+        "lexicalHit": true
+      },
+      {
+        "id": "hold-city-russia",
+        "rhymeHit": true,
+        "lexicalHit": false
+      },
+      {
+        "id": "hold-in-russia",
+        "rhymeHit": true,
+        "lexicalHit": true
+      }
+    ]
+  },
+  "transfer": {
+    "n": 12,
+    "holdoutAccuracy": 1.0,
+    "lexicalDecoyRate": 0.5,
+    "means": {
+      "rhyme": 0.5722878653913137,
+      "lexical": 0.6550786378372585,
+      "flat": 0.5965011521046004,
+      "copy": 0.5722878653913137,
+      "attention": 0.07828014896980413
+    },
+    "bestBaseline": "lexical",
+    "rhymeMinusLexical": {
+      "meanDifference": -0.08279077244594486,
+      "ci95Low": -0.13716754749082338,
+      "ci95High": -0.032270567076601614,
+      "nWindows": 12,
+      "nBootstrap": 2000,
+      "beats": false
+    },
+    "rhymeMinusFlat": {
+      "meanDifference": -0.024213286713286725,
+      "ci95Low": -0.048040844452482384,
+      "ci95High": 0.002526290759049337,
+      "nWindows": 12,
+      "nBootstrap": 2000,
+      "beats": false
+    },
+    "rhymeMinusCopy": {
+      "meanDifference": 0.0,
+      "ci95Low": 0.0,
+      "ci95High": 0.0,
+      "nWindows": 12,
+      "nBootstrap": 2000,
+      "beats": false
+    },
+    "rhymeMinusBestBaseline": {
+      "meanDifference": -0.08279077244594486,
+      "ci95Low": -0.13243709475390508,
+      "ci95High": -0.0345996436513678,
+      "nWindows": 12,
+      "nBootstrap": 2000,
+      "baseline": "lexical",
+      "beats": false
+    },
+    "rows": [
+      {
+        "id": "hold-city-spain",
+        "text": "The capital of Italy is Rome. Spain's capital city is",
+        "correct": true,
+        "predicted": " Madrid",
+        "rhymeSourceId": "disc-capital-spain",
+        "lexicalSourceId": "disc-largest-spain",
+        "lexicalJaccard": 0.9,
+        "lexicalPickedDecoy": true,
+        "rhyme": 0.4548549151997428,
+        "lexical": 0.7153685395064705,
+        "flat": 0.522313318865043,
+        "copy": 0.4548549151997428,
+        "attention": 0.1803392010288562
+      },
+      {
+        "id": "hold-in-spain",
+        "text": "The capital of Italy is Rome. In Spain, the capital is",
+        "correct": true,
+        "predicted": " Madrid",
+        "rhymeSourceId": "disc-capital-spain",
+        "lexicalSourceId": "disc-capital-spain",
+        "lexicalJaccard": 0.875,
+        "lexicalPickedDecoy": false,
+        "rhyme": 0.5231613214371835,
+        "lexical": 0.5231613214371835,
+        "flat": 0.6029941323044772,
+        "copy": 0.5231613214371835,
+        "attention": 0.028655252793183827
+      },
+      {
+        "id": "hold-city-france",
+        "text": "The capital of Italy is Rome. France's capital city is",
+        "correct": true,
+        "predicted": " Paris",
+        "rhymeSourceId": "disc-capital-france",
+        "lexicalSourceId": "disc-largest-france",
+        "lexicalJaccard": 0.9,
+        "lexicalPickedDecoy": true,
+        "rhyme": 0.4910859255686842,
+        "lexical": 0.6867494574391126,
+        "flat": 0.5664456233421751,
+        "copy": 0.4910859255686842,
+        "attention": 0.14343300377783136
+      },
+      {
+        "id": "hold-in-france",
+        "text": "The capital of Italy is Rome. In France, the capital is",
+        "correct": true,
+        "predicted": " Paris",
+        "rhymeSourceId": "disc-capital-france",
+        "lexicalSourceId": "disc-capital-france",
+        "lexicalJaccard": 0.875,
+        "lexicalPickedDecoy": false,
+        "rhyme": 0.5932601880877743,
+        "lexical": 0.5932601880877743,
+        "flat": 0.5601117273531067,
+        "copy": 0.5932601880877743,
+        "attention": -0.08436218953460332
+      },
+      {
+        "id": "hold-city-germany",
+        "text": "The capital of Italy is Rome. Germany's capital city is",
+        "correct": true,
+        "predicted": " Berlin",
+        "rhymeSourceId": "disc-capital-germany",
+        "lexicalSourceId": "disc-largest-germany",
+        "lexicalJaccard": 0.9,
+        "lexicalPickedDecoy": true,
+        "rhyme": 0.5473876698014629,
+        "lexical": 0.7257656136966482,
+        "flat": 0.6,
+        "copy": 0.5473876698014629,
+        "attention": 0.1400570693674142
+      },
+      {
+        "id": "hold-in-germany",
+        "text": "The capital of Italy is Rome. In Germany, the capital is",
+        "correct": true,
+        "predicted": " Berlin",
+        "rhymeSourceId": "disc-capital-germany",
+        "lexicalSourceId": "disc-capital-germany",
+        "lexicalJaccard": 0.875,
+        "lexicalPickedDecoy": false,
+        "rhyme": 0.6604010931597138,
+        "lexical": 0.6604010931597138,
+        "flat": 0.5891608391608392,
+        "copy": 0.6604010931597138,
+        "attention": 0.023502933847761434
+      },
+      {
+        "id": "hold-city-japan",
+        "text": "The capital of Italy is Rome. Japan's capital city is",
+        "correct": true,
+        "predicted": " Tokyo",
+        "rhymeSourceId": "disc-capital-japan",
+        "lexicalSourceId": "disc-largest-japan",
+        "lexicalJaccard": 0.9,
+        "lexicalPickedDecoy": true,
+        "rhyme": 0.6065067116791255,
+        "lexical": 0.7459086890121372,
+        "flat": 0.623760147898079,
+        "copy": 0.6065067116791255,
+        "attention": 0.20107306486616833
+      },
+      {
+        "id": "hold-in-japan",
+        "text": "The capital of Italy is Rome. In Japan, the capital is",
+        "correct": true,
+        "predicted": " Tokyo",
+        "rhymeSourceId": "disc-capital-japan",
+        "lexicalSourceId": "disc-capital-japan",
+        "lexicalJaccard": 0.875,
+        "lexicalPickedDecoy": false,
+        "rhyme": 0.5804637890844787,
+        "lexical": 0.5804637890844787,
+        "flat": 0.6563781046539667,
+        "copy": 0.5804637890844787,
+        "attention": 0.0051161482195964956
+      },
+      {
+        "id": "hold-city-egypt",
+        "text": "The capital of Italy is Rome. Egypt's capital city is",
+        "correct": true,
+        "predicted": " Cairo",
+        "rhymeSourceId": "disc-capital-egypt",
+        "lexicalSourceId": "disc-largest-egypt",
+        "lexicalJaccard": 0.9,
+        "lexicalPickedDecoy": true,
+        "rhyme": 0.6201631701631701,
+        "lexical": 0.7352101921067439,
+        "flat": 0.6194276987380436,
+        "copy": 0.6201631701631701,
+        "attention": 0.12070573105055864
+      },
+      {
+        "id": "hold-in-egypt",
+        "text": "The capital of Italy is Rome. In Egypt, the capital is",
+        "correct": true,
+        "predicted": " Cairo",
+        "rhymeSourceId": "disc-capital-egypt",
+        "lexicalSourceId": "disc-capital-egypt",
+        "lexicalJaccard": 0.875,
+        "lexicalPickedDecoy": false,
+        "rhyme": 0.5698175387830561,
+        "lexical": 0.5698175387830561,
+        "flat": 0.5942247407764649,
+        "copy": 0.5698175387830561,
+        "attention": -0.01453259384293867
+      },
+      {
+        "id": "hold-city-russia",
+        "text": "The capital of Italy is Rome. Russia's capital city is",
+        "correct": true,
+        "predicted": " Moscow",
+        "rhymeSourceId": "disc-capital-russia",
+        "lexicalSourceId": "disc-largest-russia",
+        "lexicalJaccard": 0.9,
+        "lexicalPickedDecoy": true,
+        "rhyme": 0.5868941403424162,
+        "lexical": 0.6913793103448276,
+        "flat": 0.5790611687163412,
+        "copy": 0.5868941403424162,
+        "attention": 0.20157141708865847
+      },
+      {
+        "id": "hold-in-russia",
+        "text": "The capital of Italy is Rome. In Russia, the capital is",
+        "correct": true,
+        "predicted": " Moscow",
+        "rhymeSourceId": "disc-capital-russia",
+        "lexicalSourceId": "disc-capital-russia",
+        "lexicalJaccard": 0.875,
+        "lexicalPickedDecoy": false,
+        "rhyme": 0.6334579213889558,
+        "lexical": 0.6334579213889558,
+        "flat": 0.6441363234466683,
+        "copy": 0.6334579213889558,
+        "attention": -0.006197251024837232
+      }
+    ]
+  },
+  "differentiation": {
+    "n": 6,
+    "meanJaccard": 1.0,
+    "lexicalCalledSame": 6,
+    "rhymeCalledSame": 0,
+    "outputsDiffer": 6,
+    "meanCausalSpearman": 0.802037617554859,
+    "meanAttentionSpearman": 0.9939420732524181,
+    "rows": [
+      {
+        "leftId": "ioi-00-a",
+        "rightId": "ioi-00-b",
+        "jaccard": 1.0,
+        "rhymeSameOccurrence": false,
+        "lexicalSame": true,
+        "leftPredicted": " Mary",
+        "rightPredicted": " John",
+        "outputsDiffer": true,
+        "leftCorrect": true,
+        "rightCorrect": true,
+        "causalSpearman": 0.8404388714733543,
+        "attentionSpearman": 0.9947873965115345
+      },
+      {
+        "leftId": "ioi-01-a",
+        "rightId": "ioi-01-b",
+        "jaccard": 1.0,
+        "rhymeSameOccurrence": false,
+        "lexicalSame": true,
+        "leftPredicted": " John",
+        "rightPredicted": " Mary",
+        "outputsDiffer": true,
+        "leftCorrect": true,
+        "rightCorrect": true,
+        "causalSpearman": 0.8404388714733543,
+        "attentionSpearman": 0.9947873965115345
+      },
+      {
+        "leftId": "ioi-02-a",
+        "rightId": "ioi-02-b",
+        "jaccard": 1.0,
+        "rhymeSameOccurrence": false,
+        "lexicalSame": true,
+        "leftPredicted": " Ann",
+        "rightPredicted": " Tom",
+        "outputsDiffer": true,
+        "leftCorrect": true,
+        "rightCorrect": true,
+        "causalSpearman": 0.8174784985129813,
+        "attentionSpearman": 0.9941443613857407
+      },
+      {
+        "leftId": "ioi-03-a",
+        "rightId": "ioi-03-b",
+        "jaccard": 1.0,
+        "rhymeSameOccurrence": false,
+        "lexicalSame": true,
+        "leftPredicted": " Tom",
+        "rightPredicted": " Ann",
+        "outputsDiffer": true,
+        "leftCorrect": true,
+        "rightCorrect": true,
+        "causalSpearman": 0.8174784985129813,
+        "attentionSpearman": 0.9941443613857407
+      },
+      {
+        "leftId": "ioi-04-a",
+        "rightId": "ioi-04-b",
+        "jaccard": 1.0,
+        "rhymeSameOccurrence": false,
+        "lexicalSame": true,
+        "leftPredicted": " Lucy",
+        "rightPredicted": " Mark",
+        "outputsDiffer": true,
+        "leftCorrect": true,
+        "rightCorrect": true,
+        "causalSpearman": 0.7481954826782413,
+        "attentionSpearman": 0.9928944618599791
+      },
+      {
+        "leftId": "ioi-05-a",
+        "rightId": "ioi-05-b",
+        "jaccard": 1.0,
+        "rhymeSameOccurrence": false,
+        "lexicalSame": true,
+        "leftPredicted": " Mark",
+        "rightPredicted": " Lucy",
+        "outputsDiffer": true,
+        "leftCorrect": true,
+        "rightCorrect": true,
+        "causalSpearman": 0.7481954826782413,
+        "attentionSpearman": 0.9928944618599791
+      }
+    ]
+  },
+  "intervention": {
+    "lockedHeads": [
+      "L0H10",
+      "L11H8",
+      "L5H1",
+      "L5H5",
+      "L11H11"
+    ],
+    "meanRhymeDrop": 0.38578534594125813,
+    "meanAttentionDrop": 0.37846774654462934,
+    "meanRandomDrop": 0.018251749376455944,
+    "rhymeMinusAttention": {
+      "meanDifference": 0.007317599396628793,
+      "ci95Low": -0.07273930651475287,
+      "ci95High": 0.08393420588672597,
+      "nWindows": 12,
+      "nBootstrap": 2000,
+      "beats": false
+    },
+    "rhymeMinusRandom": {
+      "meanDifference": 0.36753359656480217,
+      "ci95Low": 0.25841558018231203,
+      "ci95High": 0.4812484337360729,
+      "nWindows": 12,
+      "nBootstrap": 2000,
+      "beats": true
+    },
+    "rows": [
+      {
+        "id": "hold-city-spain",
+        "baseProb": 0.25704702734947205,
+        "rhymeDrop": 0.25681619040551595,
+        "attentionDrop": 0.23020647279918194,
+        "randomDrop": 0.08919353783130646,
+        "attentionHeads": [
+          "L4H11",
+          "L9H8",
+          "L8H11",
+          "L10H0",
+          "L3H6"
+        ],
+        "randomHeads": [
+          "L8H0",
+          "L1H2",
+          "L3H10",
+          "L10H5",
+          "L11H0"
+        ]
+      },
+      {
+        "id": "hold-in-spain",
+        "baseProb": 0.3544546961784363,
+        "rhymeDrop": 0.34749849792569876,
+        "attentionDrop": 0.3330032527446747,
+        "randomDrop": 0.00854402780532837,
+        "attentionHeads": [
+          "L4H11",
+          "L9H8",
+          "L8H11",
+          "L10H0",
+          "L3H6"
+        ],
+        "randomHeads": [
+          "L7H1",
+          "L3H5",
+          "L5H6",
+          "L7H0",
+          "L7H2"
+        ]
+      },
+      {
+        "id": "hold-city-france",
+        "baseProb": 0.5786970853805542,
+        "rhymeDrop": 0.5780308244866319,
+        "attentionDrop": 0.5373049601912498,
+        "randomDrop": -0.06165480613708496,
+        "attentionHeads": [
+          "L4H11",
+          "L9H8",
+          "L8H11",
+          "L2H9",
+          "L3H6"
+        ],
+        "randomHeads": [
+          "L2H3",
+          "L9H10",
+          "L6H3",
+          "L10H2",
+          "L2H4"
+        ]
+      },
+      {
+        "id": "hold-in-france",
+        "baseProb": 0.6655002236366272,
+        "rhymeDrop": 0.6622120409738272,
+        "attentionDrop": 0.6100402437150478,
+        "randomDrop": -0.07489067316055298,
+        "attentionHeads": [
+          "L4H11",
+          "L9H8",
+          "L8H11",
+          "L2H9",
+          "L3H6"
+        ],
+        "randomHeads": [
+          "L6H10",
+          "L8H10",
+          "L5H6",
+          "L9H9",
+          "L3H0"
+        ]
+      },
+      {
+        "id": "hold-city-germany",
+        "baseProb": 0.32941484451293945,
+        "rhymeDrop": 0.32392980717122555,
+        "attentionDrop": 0.2509770765900612,
+        "randomDrop": 0.02541530132293701,
+        "attentionHeads": [
+          "L4H11",
+          "L9H8",
+          "L8H11",
+          "L10H7",
+          "L9H2"
+        ],
+        "randomHeads": [
+          "L6H5",
+          "L0H3",
+          "L11H1",
+          "L5H10",
+          "L2H7"
+        ]
+      },
+      {
+        "id": "hold-in-germany",
+        "baseProb": 0.2338642030954361,
+        "rhymeDrop": 0.17105001211166382,
+        "attentionDrop": 0.1547325775027275,
+        "randomDrop": -0.020976588129997253,
+        "attentionHeads": [
+          "L4H11",
+          "L9H8",
+          "L8H11",
+          "L10H7",
+          "L9H2"
+        ],
+        "randomHeads": [
+          "L2H6",
+          "L7H4",
+          "L7H2",
+          "L4H8",
+          "L0H2"
+        ]
+      },
+      {
+        "id": "hold-city-japan",
+        "baseProb": 0.7580261826515198,
+        "rhymeDrop": 0.7378333378583193,
+        "attentionDrop": 0.4063042998313904,
+        "randomDrop": 0.1471238136291504,
+        "attentionHeads": [
+          "L4H11",
+          "L9H8",
+          "L8H11",
+          "L9H2",
+          "L6H8"
+        ],
+        "randomHeads": [
+          "L9H8",
+          "L6H6",
+          "L4H10",
+          "L10H9",
+          "L10H8"
+        ]
+      },
+      {
+        "id": "hold-in-japan",
+        "baseProb": 0.633495032787323,
+        "rhymeDrop": 0.3430635929107666,
+        "attentionDrop": 0.4062350392341614,
+        "randomDrop": 0.001990795135498047,
+        "attentionHeads": [
+          "L4H11",
+          "L9H8",
+          "L8H11",
+          "L9H2",
+          "L6H8"
+        ],
+        "randomHeads": [
+          "L1H9",
+          "L4H7",
+          "L2H10",
+          "L7H6",
+          "L4H3"
+        ]
+      },
+      {
+        "id": "hold-city-egypt",
+        "baseProb": 0.6508057713508606,
+        "rhymeDrop": 0.6236368678510189,
+        "attentionDrop": 0.5954013802111149,
+        "randomDrop": 0.13632023334503174,
+        "attentionHeads": [
+          "L4H11",
+          "L9H8",
+          "L8H11",
+          "L10H7",
+          "L10H0"
+        ],
+        "randomHeads": [
+          "L3H4",
+          "L4H6",
+          "L11H4",
+          "L10H11",
+          "L4H2"
+        ]
+      },
+      {
+        "id": "hold-in-egypt",
+        "baseProb": 0.46614575386047363,
+        "rhymeDrop": 0.24241109192371368,
+        "attentionDrop": 0.42868421971797943,
+        "randomDrop": -0.0004826188087463379,
+        "attentionHeads": [
+          "L4H11",
+          "L9H8",
+          "L8H11",
+          "L10H7",
+          "L10H0"
+        ],
+        "randomHeads": [
+          "L2H2",
+          "L3H1",
+          "L10H10",
+          "L9H10",
+          "L9H6"
+        ]
+      },
+      {
+        "id": "hold-city-russia",
+        "baseProb": 0.3837861120700836,
+        "rhymeDrop": 0.31321845203638077,
+        "attentionDrop": 0.29521019756793976,
+        "randomDrop": -0.03967469930648804,
+        "attentionHeads": [
+          "L4H11",
+          "L9H8",
+          "L8H11",
+          "L10H7",
+          "L2H9"
+        ],
+        "randomHeads": [
+          "L4H5",
+          "L8H10",
+          "L4H4",
+          "L3H1",
+          "L10H9"
+        ]
+      },
+      {
+        "id": "hold-in-russia",
+        "baseProb": 0.3781925141811371,
+        "rhymeDrop": 0.029723435640335083,
+        "attentionDrop": 0.2935132384300232,
+        "randomDrop": 0.008112668991088867,
+        "attentionHeads": [
+          "L4H11",
+          "L9H8",
+          "L8H11",
+          "L10H7",
+          "L2H9"
+        ],
+        "randomHeads": [
+          "L4H10",
+          "L7H10",
+          "L5H2",
+          "L4H5",
+          "L9H6"
+        ]
+      }
+    ]
+  }
+}

@@ -1,6 +1,6 @@
 {
   "schema": "lattice-collaborate-feed-events/v1",
-  "updatedAt": "2026-12-22T05:32:28.009Z",
+  "updatedAt": "2026-12-22T06:00:39.908Z",
   "seats": [
     "Valet Pru",
     "Daniel"
@@ -12,12 +12,12 @@
       "platform": "lattice",
       "actor": "SynthOBS",
       "sourceLabel": "New Whitepaper",
-      "createdAt": "2026-12-22T05:32:28.008Z",
-      "body": "Can FractiSI Reveal What Is Happening Inside AI Models That Existing Interpretability Tools Cannot See—and Can It Change Model Weights to Produce Predicted, Measurable Results?",
+      "createdAt": "2026-12-22T06:00:39.907Z",
+      "body": "Can FractiSI Predict the Higher Behavior an Open Model Actually Performs?",
       "presenceHue": "gold",
       "paperId": "synthobs-fractisi-xray-expedition-2026-12",
       "artifact": {
-        "title": "Can FractiSI Reveal What Is Happening Inside AI Models That Existing Interpretability Tools Cannot See—and Can It Change Model Weights to Produce Predicted, Measurable Results?",
+        "title": "Can FractiSI Predict the Higher Behavior an Open Model Actually Performs?",
         "kind": "whitepaper",
         "path": "docs/SYNTHOBS_FRACTISI_XRAY_EXPEDITION_EGS_2026-12.md",
         "url": "/whitepaper/fractisi-xray-expedition",

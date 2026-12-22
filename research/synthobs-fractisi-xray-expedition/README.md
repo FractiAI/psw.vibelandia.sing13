@@ -1,26 +1,23 @@
-# FSI-INSIDE-001 · Inside visibility and predictive intervention
+# Higher-behavior board · Qwen3-4B
 
 Application companion suite. Not ENGINE_SHELF.
 
-The current board runs seven sealed tests on GPT-2: internal structure, hidden features, hidden relationships, competing policies, combined prompts, predictive ablation, and reloaded weight edits. A bounded Qwen3-4B probe records answers and residual policy features.
+The current board asks whether FractiSI can predict the behavior Qwen3-4B actually performs: corrections, worksheet conflicts, language and currency switches, prior tasks, and rules. Labels come from the generated answer.
 
-Earlier boards stay in `data/` as separate receipts.
+Earlier GPT-2 head-map receipts stay in `data/` as separate mechanical boards.
 
 ## Run
 
 ```bash
-python research/synthobs-fractisi-xray-expedition/scripts/test_fsi_inside_001.py
-python research/synthobs-fractisi-xray-expedition/scripts/run_fsi_inside_001.py
-python research/synthobs-fractisi-xray-expedition/scripts/run_fsi_inside_001_qwen.py
+python research/synthobs-fractisi-xray-expedition/scripts/test_higher_behavior_board.py
+python research/synthobs-fractisi-xray-expedition/scripts/run_higher_behavior_board.py
 ```
 
-The Qwen probe expects weights at `/tmp/hf-qwen/Qwen3-4B`.
+The board expects weights at `/tmp/hf-qwen/Qwen3-4B`.
 
 ## Receipts
 
-- `data/fsi_inside_001_report.json` / `.md` — GPT-2 board
-- `data/sealed_fsi_inside_001.json` — forecasts sealed before holdout measurement
-- `data/fsi_inside_001_maps.json` — discovery and holdout maps
-- `data/fsi_inside_001_qwen_report.json` — bounded Qwen3-4B probe
+- `data/higher_behavior_report.json` / `.md` — generated-behavior board
+- `data/sealed_higher_behavior.json` — behavior forecasts sealed before holdout generation
 
 → ∞^∞

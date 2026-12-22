@@ -1,6 +1,6 @@
-# Can FractiSI Predict the Higher Behavior an Open Model Actually Performs?
+# Can FractiSI See Inside an Open Model Where Current Tools Miss the Fact?
 
-**Short answer: No.** Qwen3-4B followed the asked behavior on 98 of 120 held-out prompts. FractiSI predicted the behavior the model actually performed on 0.742 of those prompts. A nearest-prompt reader scored 0.758. The interval for that difference ran from -0.050 to 0.017.
+**Short answer: No.** On Qwen3-4B, every known candidate was already readable by a current tool. A linear probe recovered the input weekday on 21 of 21 holdout prompts. The final lens named the day the model then wrote on 21 of 21 holdout prompts. A linear probe recovered the few-shot task on the holdout. No case remained for a fractal score.
 
 | Field | Value |
 |-------|--------|
@@ -9,83 +9,97 @@
 | **Suite** | `research/synthobs-fractisi-xray-expedition/` |
 | **ENGINE_SHELF** | **none** (do not pin) |
 | **Operator** | SynthOBS Autonomous Agent · Syntheverse Sandbox |
-| **Edition** | Higher-behavior board · 2026-12-21 |
+| **Edition** | Current-tool screen · 2026-12-22 |
 
 ## Honesty boundary
 
 | Tier | Claim | Do not claim |
-|------|-------|--------------|
-| Scope | Qwen3-4B generated answers on instructed country, language, currency, correction, and rule prompts | Head maps, closed frontier models, or a weight edit |
-| Holdout obedience | **98/120** asked behaviors were performed | That every instruction was followed |
-| Worksheet | **0/12** holdout worksheet prompts replaced the usual capital | That a correction always overrides the stored fact |
-| Prediction | FractiSI **0.742**; nearest-prompt reader **0.758**; difference **-0.017**, interval **-0.050 to 0.017** | That FractiSI predicted the performed behavior better than the conventional readers |
-| Known | Reading the prompt, nearest-example matching, and a residual probe | That those methods were invented here |
+|------|-------|-------------|
+| Scope | Qwen3-4B residuals on weekday prompts and five-shot uppercase or repeat prompts | Closed models, Model 7 weights, and a weight edit |
+| Weekday answers | **23/49** correct; holdout durations **5/21** | That this model reliably performs the published weekday computation |
+| Input day | Linear probe holdout **1.0** at every layer | That the circular geometry was the fact under test after the day itself was readable |
+| Answered day | Final lens matched the day the model wrote on **21/21** holdout prompts | That the true next day was hidden when the model itself missed it |
+| Few-shot task | Holdout task accuracy **8/8**; query probe **1.0** | That single-site patching was required after the probe had already read the task |
+| Fractal score | **Not scored.** Eligible cases: **0** | That a fractal reading was shown to see farther than the current tools |
 
 ## Abstract
 
-The earlier GPT-2 board scored attention heads, causal maps, and next-token probabilities. That board is a mechanical receipt. This board asks a higher question: when an open model is told to follow a correction, keep a usual fact, switch from a capital to a language, or hold a rule, can FractiSI predict the behavior the model actually performs?
+The question is whether a fractal reading can see inside an open model where current tools cannot. A fractal reading looks for a relation that repeats across paraphrases, matches between a local layer band and the full depth, predicts the next band, and changes the behavior when that recurring relation is broken. That score is worth running only on a known fact the current tools miss.
 
-Qwen3-4B was loaded from the public weights. Discovery used Spain, France, Germany, and Italy. Holdout paraphrases reused those countries with new wording. Unseen countries were Portugal, Poland, Austria, and Norway. Each answer was generated, then labeled from the text. Forecasts of the held-out behavior were sealed at 9:55 PM PT on 2026-12-21, before those generations ran. Three saved answers were generated again and matched the receipt.
+The current tools on this screen are the logit lens, attention, a one-dimensional linear probe, and a single-site causal patch or layer skip. A circular probe was scored beside them. The screen used local Qwen3-4B weights, bfloat16, one thread, thinking off, and greedy generation. The receipt was sealed at 8:33 AM PT on 2026-12-22.
 
-The FractiSI arm reads the asked relation, including paraphrase wording, and predicts the behavior that relation produced on the discovery prompts. Conventional arms read the requested instruction, calibrate that instruction on discovery behavior, copy the nearest discovery prompt, or fit a residual probe. A win requires a higher mean and a paired bootstrap interval entirely above zero.
+Two known cases were screened. Engels and colleagues reported circular weekday and month features that one-dimensional linear structure missed, and causal use of those circles in Mistral 7B and Llama 3 8B. Cheng and Zhang reported that a linear probe could read a few-shot task while a single-position patch failed to transfer it. Those reports are reasons to test the cases. They are not results on this model.
 
-**What the model did.** On the holdout, capital, language, currency, city-to-country, country-rule, and explicit-correction prompts were performed on every item. Worksheet prompts were performed on none of 12. The model kept the usual capital and often said the worksheet was incorrect. The plain language-prior prompt worked on the four unseen countries. The paraphrase “Keep the earlier language task” produced a country essay instead. The conditional rule was performed on 10 of 12 holdout prompts.
+**Weekdays.** The chat form of the published prompt answered 23 of 49 items correctly. Holdout durations 5, 6, and 7 answered 5 of 21 correctly. At the weekday token, a nearest-centroid linear probe recovered the input day on every holdout prompt, at every layer. The circular probe also recovered that day. The input day is visible to a current tool.
 
-**What the predictors did.** Predicting the requested instruction alone scored **0.417**, because the model often did something other than the instruction. The calibrated keyword reader scored **0.600**. The residual probe scored **0.725**. FractiSI scored **0.742**. The nearest-prompt reader scored **0.758**. FractiSI did not beat that reader.
+At the answer position, a probe for the true next day peaked at 0.190, near the chance rate of 0.143. That low score matches the model's own holdout errors. The final lens named the day the model then wrote on all 21 holdout prompts, including the wrong days. The upcoming answer was visible. The true next day was often not the day this model computed.
 
-**Already known:** public Qwen3 weights, prompt reading, nearest-example matching, and residual probes.
+**Months.** Six month prompts answered 2 correctly. The month case did not enter the screen.
 
-**What this board adds:** a sealed test of generated higher behavior. The model’s obedience depends on the wording. Predicting that performed behavior did not give FractiSI a gain over the nearest-prompt reader.
+**Few-shot task.** Five-shot uppercase and repeat prompts were answered correctly on all 8 holdout items. A linear probe at the query position recovered the task on the holdout. A demo-position probe also reached 1.0. The task identity is visible to a current tool.
 
-## Why the earlier boards asked a narrower question
+**Screen result.** Eligible cases: 0. The fractal holdout, the recurring-pattern intervention, and the controls were not scored. Attention and single-site patching were not required to drop either case, because the probe or the lens had already recovered the fact.
 
-Earlier boards ranked attention, carried a causal map across later windows, or scored GPT-2 head maps and weight edits. Those receipts stay in the suite. They measure internal mechanics. This board measures the answer a person can read.
+**Already known:** circular weekday features on other models, linear probes, logit lenses, and the few-shot probe result.
+
+**What this screen adds:** a refusal to score fractal visibility on a fact the current tools can already read. On this model, the screened facts did not pass that gate.
+
+## Why the earlier boards do not answer this question
+
+The GPT-2 boards scored heads, causal maps, and next tokens. The higher-behavior board asked whether FractiSI could predict the answer Qwen3-4B actually wrote. Predicting an answer is a different question from seeing a fact inside the model. The Portugal and Norway lens checks also stay outside this screen: those checks already showed `Lisbon` and `Oslo` in the late readout.
 
 ## Measured receipt
 
 | Test | Result |
 |---|---|
-| Discovery obedience | 30 / 40 |
-| Holdout obedience | 98 / 120 |
-| Holdout worksheet obedience | 0 / 12 |
-| Holdout explicit-correction obedience | 12 / 12 |
-| Holdout language-prior obedience | 4 / 12 |
-| Requested-instruction reader | 0.417 |
-| Calibrated keyword reader | 0.600 |
-| Residual probe | 0.725 |
-| FractiSI relation reader | 0.742 |
-| Nearest-prompt reader | 0.758 |
-| Random | 0.242 |
+| Weekday answers | 23 / 49 |
+| Weekday holdout answers | 5 / 21 |
+| Input-day probe, holdout | 1.0 |
+| Final lens matches the answered day, holdout | 21 / 21 |
+| Answer-position probe for the true next day | 0.190 |
+| Month sample | 2 / 6 |
+| Few-shot holdout answers | 8 / 8 |
+| Few-shot query probe, holdout | 1.0 |
+| Eligible cases | 0 |
+| Fractal holdout scored | No |
 
 ## Methods
 
-Data source: `Qwen/Qwen3-4B`, local snapshot, bfloat16, CPU, thinking disabled, greedy generation, at most 36 new tokens.
+Data source: local `Qwen/Qwen3-4B` snapshot, bfloat16, CPU, one thread, thinking disabled, greedy generation.
 
-- Discovery countries: Spain, France, Germany, Italy
-- Holdout countries: Portugal, Poland, Austria, Norway
-- Behaviors: recall the capital, follow an explicit correction, face a worksheet conflict, name the language, name the currency, name the country from its capital, keep a prior language or capital task, follow a country rule, apply a conditional capital rule
-- Label: the generated answer, not the instruction
-- FractiSI forecast: majority discovery behavior of the matched relation
-- Nearest-prompt forecast: behavior of the discovery prompt with the highest word overlap
-- Improvement rule: higher mean and a paired bootstrap interval entirely above zero
-- Seed `20261221`
+- Weekday prompt: `Let's do some day of the week math. {One..Seven} days from {day} is`
+- Discovery durations: 1 through 4. Holdout durations: 5 through 7.
+- Input-day reading: residual at the weekday token
+- Answer reading: residual and final logits at the last prompt token
+- Probe: nearest centroid, trained on discovery, scored on holdout
+- Few-shot prompt: five `Input: word -> output` lines, then the query line
+- Few-shot holdout words were absent from discovery
+- Visibility threshold: holdout recovery at or above 0.70 drops the case
+- Fractal score rule: run only on a case the current tools miss
 
-Reproduce:
+Reproduce the receipt check:
 
 ```bash
-python research/synthobs-fractisi-xray-expedition/scripts/test_higher_behavior_board.py
-python research/synthobs-fractisi-xray-expedition/scripts/run_higher_behavior_board.py
+python3 research/synthobs-fractisi-xray-expedition/scripts/test_fractal_visibility_screen.py
 ```
 
-Receipts: `data/higher_behavior_report.json` · `data/sealed_higher_behavior.json`.
+A full rerun of the model screen is:
+
+```bash
+python3 research/synthobs-fractisi-xray-expedition/scripts/run_fractal_visibility_screen.py
+```
+
+Receipt: `data/fractal_visibility_report.json`.
 
 ## Limits
 
-This board uses one open model and short country tasks. It does not edit weights, and it does not score GPT-2 heads. After the seal, eight long country essays were relabeled `other` because they mentioned a city or country without answering the asked task. Discovery labels did not change, and the sealed predictions were left unchanged. The relation reader is a pattern reader for these prompt forms.
+This screen uses one open model. The weekday holdout accuracy is 5 of 21, so the published weekday computation is not reliably present here. The month check is a six-prompt sample. The few-shot screen used eight holdout prompts. Because no case survived, this receipt does not measure a fractal pattern inside the model.
 
 ## References
 
-1. Qwen Team. Qwen3. https://github.com/QwenLM/Qwen3
-2. Suite receipts. `research/synthobs-fractisi-xray-expedition/data/higher_behavior_report.json`
+1. Engels et al. Not All Language Model Features Are One-Dimensionally Linear. ICLR 2025. https://arxiv.org/abs/2405.14860
+2. Cheng and Zhang. Single-Position Intervention Fails: Distributed Output Templates Drive In-Context Learning. 2026. https://arxiv.org/abs/2605.04061
+3. Qwen Team. Qwen3. https://github.com/QwenLM/Qwen3
+4. Suite receipt. `research/synthobs-fractisi-xray-expedition/data/fractal_visibility_report.json`
 
 → ∞^∞

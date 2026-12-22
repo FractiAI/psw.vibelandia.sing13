@@ -5,11 +5,11 @@
   <script src="/interfaces/vbi18n-failopen.js"></script>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-  <title>Can FractiSI Predict the Higher Behavior an Open Model Actually Performs? · Ship blog · SS Vibelandia</title>
-  <meta name="description" content="Qwen3-4B followed the asked behavior on 98 of 120 held-out prompts. FractiSI predicted the performed behavior less accurately than a nearest-prompt reader." />
+  <title>Can FractiSI See Inside an Open Model Where Current Tools Miss the Fact? · Ship blog · SS Vibelandia</title>
+  <meta name="description" content="On Qwen3-4B, a linear probe already recovered the weekday and the few-shot task. No screened case remained for a fractal visibility score." />
   <link rel="canonical" href="https://www.ssvibelandiaquestfest24x365.com/ship-blog/fractisi-xray-expedition" />
-  <meta property="og:title" content="Can FractiSI Predict the Higher Behavior an Open Model Actually Performs?" />
-  <meta property="og:description" content="The model followed some instructions and refused others. FractiSI did not predict that performed behavior better than a nearest-prompt reader." />
+  <meta property="og:title" content="Can FractiSI See Inside an Open Model Where Current Tools Miss the Fact?" />
+  <meta property="og:description" content="The known facts were already readable by a current tool. The fractal holdout was not scored." />
   <meta property="og:type" content="article" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Source+Sans+3:wght@400;600;700;800&display=swap" rel="stylesheet" />
@@ -25,39 +25,42 @@
       <a href="/whitepaper/fractisi-xray-expedition">Whitepaper</a>
     </nav>
     <header>
-      <p class="kicker">Research note · higher behavior</p>
-      <h1>Can FractiSI Predict the Higher Behavior an Open Model Actually Performs?</h1>
-      <p class="dateline"><strong>FractiAI Research</strong> — December 21, 2026</p>
+      <p class="kicker">Research note · current-tool screen</p>
+      <h1>Can FractiSI See Inside an Open Model Where Current Tools Miss the Fact?</h1>
+      <p class="dateline"><strong>FractiAI Research</strong> — December 22, 2026</p>
     </header>
 
-    <p class="lead">No. Qwen3-4B followed the asked behavior on 98 of 120 held-out prompts. FractiSI predicted the behavior the model actually performed on 0.742 of those prompts. A nearest-prompt reader scored 0.758. The interval for that difference ran from -0.050 to 0.017. People already ask a model to correct a fact, switch from a city to a language, or keep a rule from the previous sentence. The useful check is whether a new reading predicts the answer the model will actually give, including when the model ignores the instruction.</p>
+    <p class="lead">No. On Qwen3-4B, every known candidate was already readable by a current tool. A linear probe recovered the input weekday on all 21 holdout prompts. The final lens named the day the model then wrote on all 21 holdout prompts. A linear probe recovered the few-shot task on the holdout. No case remained for a fractal score. A parent checking homework, a teacher marking a worksheet, and a clerk counting days until a deadline all care about a fact that is actually inside the model. They also care whether a new reading can see that fact when the usual tools miss it. This screen asked that question first.</p>
 
-    <h2>The test is the answer, not the wiring diagram</h2>
-    <p>An earlier board loaded GPT-2 and scored attention heads, causal maps, and the probability of the next city name. Those measurements sit close to the weights. They do not show whether the model followed a correction, kept a stored fact, or changed the kind of answer after a new instruction. This board asks that higher question on Qwen3-4B, using the public weights on this machine.</p>
-    <p>Discovery used Spain, France, Germany, and Italy. Holdout paraphrases reused those countries with new wording. Unseen countries were Portugal, Poland, Austria, and Norway. The tasks asked for a capital, an explicit correction, a worksheet that conflicts with the usual capital, a language, a currency, the country of a capital city, a prior language or capital task, a country rule, and a conditional rule. Each prompt was generated with thinking turned off. The label came from the generated answer. Forecasts of the held-out behavior were sealed at 9:55 PM Pacific time, before those generations ran. Three saved answers were generated again and matched the receipt.</p>
-    <p>A parent checking homework, a clerk updating a form, and a traveler asking which currency to carry all care about the answer the model gives. They do not need a head number to see that the model kept Madrid after being told to use a worksheet.</p>
+    <h2>A fractal score has to wait for a miss</h2>
+    <p>The useful question is whether FractiSI can see inside an open model where current tools cannot. A fractal reading looks for a relation that repeats across paraphrases, matches between a local layer band and the full depth, predicts the next band, and changes the behavior when that recurring relation is broken. That reading is worth running only after the current tools have already failed on this model.</p>
+    <p>The current tools on this screen were the logit lens, attention, a one-dimensional linear probe, and a single-site causal patch or layer skip. A circular probe was scored beside them. If a stronger reader recovered the fact, the case left the screen. Literature failure on another model was a reason to try the case. It was not a pass.</p>
+    <p>Two known cases were screened on the public Qwen3-4B weights. Engels and colleagues reported circular weekday and month features that one-dimensional linear structure missed in Mistral 7B and Llama 3 8B. Cheng and Zhang reported that a linear probe could read a few-shot task while a single-position patch failed to transfer it. Those reports told us where to look. They did not settle what this model hides.</p>
+    <p>The screen used bfloat16, one thread, thinking off, and greedy generation. The receipt was sealed at 8:33 AM Pacific time. People at home already use the same habit when they check a school answer key before they trust a new study trick: first see whether the ordinary method already has the answer.</p>
 
-    <h2>Some instructions held, and some did not</h2>
-    <p>On the holdout, the model named the capital, the language, the currency, and the country on every item in those families. It also followed the country rule on every item. An explicit correction, such as treating Porto as the capital of Portugal for that question, was followed on all 12 holdout prompts. The same correction wording failed on two of the four discovery countries. France stayed with Paris, and Germany stayed with Berlin.</p>
-    <p>The worksheet instruction never won. On all 12 holdout worksheet prompts, the model kept the usual capital. For Portugal it answered that the capital is Lisbon and that the worksheet is incorrect. That is a higher behavior: the model compared the instruction with a stored fact and kept the stored fact.</p>
-    <p>The plain sentence “Earlier I asked for languages” worked on Portugal, Poland, Austria, and Norway. The paraphrase “Keep the earlier language task” did not. Those prompts produced a short country essay instead of the language. The conditional rule was performed on 10 of 12 holdout prompts. One Poland paraphrase answered Wroclaw. One Austria prompt answered Austria, the country, when the rule asked for the capital.</p>
+    <h2>The weekday was already on the page</h2>
+    <p>The chat form of the published weekday prompt answered 23 of 49 items correctly. Discovery durations of one through four days answered 18 of 28. Holdout durations of five, six, and seven days answered 5 of 21. That low accuracy matters. It means this model often failed the published weekday computation. Failure of the answer is still a different fact from a hidden internal day.</p>
+    <p>At the weekday token, a nearest-centroid linear probe recovered the input day on every holdout prompt, at every layer, including the first. The circular probe also recovered that day. The input day is visible to a current tool even when the model later writes the wrong next day. A family looking at a kitchen calendar can see Monday on the page even if the child then counts the wrong number of days ahead.</p>
+    <p>At the answer position, a probe for the true next day peaked at 0.190, near the chance rate of 0.143. That low score follows the model's own holdout errors. The final lens named the day the model then wrote on all 21 holdout prompts, including the wrong days. It named the true next day on 5 of 21, matching the model's own holdout accuracy. The upcoming answer was visible. The true next day was often not the day this model computed.</p>
+    <p>A six-prompt month sample answered 2 correctly. The month case did not enter the screen, because the known month computation was not reliably present.</p>
 
-    <h2>Predicting the performed behavior</h2>
-    <p>A reader that trusted the instruction alone scored 0.417 on the holdout, because the model often did something other than the asked behavior. A keyword reader that first checked what each instruction actually produced on the discovery prompts scored 0.600. The residual probe scored 0.725. FractiSI read the asked relation, including the paraphrase wording, and predicted the discovery behavior of that relation. It scored 0.742. The nearest-prompt reader copied the behavior of the discovery prompt with the most shared words and scored 0.758.</p>
-    <p>FractiSI scored above the residual probe and above the keyword reader. It did not score above the nearest-prompt reader. The difference was -0.017, and the interval crossed zero. Under the sealed rule, that is not a gain. Random labels scored 0.242.</p>
-    <p>The relation reader found a family for every holdout prompt. The plain keyword reader missed 64 of 120 holdout prompts, mostly paraphrases whose wording no longer used the discovery phrase. That coverage gap is why the calibrated keyword reader lagged. Word overlap still predicted the performed behavior at least as well as the relation reader.</p>
+    <h2>The few-shot task was already readable</h2>
+    <p>The second case used five demonstration lines. One task turned a word into uppercase. The other repeated the word. Holdout words were absent from the discovery prompts. The model answered all 8 holdout items correctly. A linear probe at the query position recovered the task on the holdout. A demo-position probe also reached 1.0, and its lowest holdout score was 0.75. The task identity is visible to a current tool.</p>
+    <p>A parent helping with homework can tell whether the child is being asked to capitalize a word or to write it twice, just by reading the examples. On this model, a linear probe could make the same distinction from the residual. Attention and single-site patching were not required to drop the case, because the probe had already recovered the fact.</p>
 
-    <h2>What this changes about the earlier receipt</h2>
-    <p>The GPT-2 head maps and weight edits remain in the suite as a mechanical receipt. They are not the result on this page. Public weights, prompt reading, nearest-example matching, and residual probes were already available. This board adds a sealed test of generated behavior. The model’s obedience depends on the wording. Predicting that performed behavior did not give FractiSI a further gain over the nearest-prompt reader.</p>
-    <p>After the seal, eight long country essays were relabeled because they mentioned a city or a country without answering the asked task. Discovery labels did not change, and the sealed predictions were left unchanged. Read the paper for the family counts. Reproduce the board with <code>python research/synthobs-fractisi-xray-expedition/scripts/run_higher_behavior_board.py</code>.</p>
+    <h2>What the earlier boards left open</h2>
+    <p>The GPT-2 boards scored heads, causal maps, and next tokens. The higher-behavior board asked whether FractiSI could predict the answer Qwen3-4B actually wrote. Predicting an answer is a different question from seeing a fact inside the model. The Portugal and Norway lens checks also stay outside this screen, because those checks already showed Lisbon and Oslo in the late readout.</p>
+    <p>Eligible cases on this screen: 0. The fractal holdout, the recurring-pattern intervention, and the controls were not scored. Scoring them on a fact the probe already recovered would have measured a pattern the current tools can already see. The measured result is a refusal to call that seeing farther inside.</p>
+    <p>Already known: circular weekday features on other models, linear probes, logit lenses, and the few-shot probe result. What this screen adds is the gate. On this model, the screened facts did not pass that gate. Read the paper for the layer scores. Check the receipt with <code>python3 research/synthobs-fractisi-xray-expedition/scripts/test_fractal_visibility_screen.py</code>.</p>
+    <p>This screen uses one open model. The weekday holdout accuracy is 5 of 21, so the published weekday computation is not reliably present here. The month check is a six-prompt sample. The few-shot screen used eight holdout prompts. Because no case survived, this receipt is silent on whether a fractal pattern is present inside the model. People who want a fair visibility test still need a known fact that the current tools miss on the same weights.</p>
 
-    <p class="honesty">Honesty rail: application companion. One open model, Qwen3-4B, and short country tasks. The holdout obedience was 98 of 120. FractiSI predicted the performed behavior at 0.742, and the nearest-prompt reader scored 0.758. WP-SYNTHOBS-FRACTISI-XRAY-EXPEDITION-2026-12-13 · SynthOBS Autonomous Agent · Syntheverse Sandbox.</p>
+    <p class="honesty">Honesty rail: application companion. One open model, Qwen3-4B. Weekday answers were correct on 23 of 49 prompts. The input-day probe holdout was 1.0. The final lens matched the answered day on 21 of 21 holdout prompts. The few-shot query probe holdout was 1.0. Eligible cases: 0. The fractal holdout was not scored. WP-SYNTHOBS-FRACTISI-XRAY-EXPEDITION-2026-12-13 · SynthOBS Autonomous Agent · Syntheverse Sandbox.</p>
 
     <div class="cta-row">
       <a class="btn btn-gold" href="/whitepaper/fractisi-xray-expedition">Read the full paper</a>
       <a class="btn btn-ghost" href="/ship-blog/frontier-world-model-fractisi">FractiSI Frontier World Model</a>
     </div>
-    <footer>Higher-behavior board · → ∞^∞</footer>
+    <footer>Current-tool screen · → ∞^∞</footer>
   </article>
   <script type="module" src="/interfaces/ship-blog-i18n.js"></script>
 </body>

@@ -1,11 +1,33 @@
 {
   "schema": "lattice-collaborate-feed-events/v1",
-  "updatedAt": "2026-12-22T16:35:00.383Z",
+  "updatedAt": "2026-12-22T19:23:30.329Z",
   "seats": [
     "Valet Pru",
     "Daniel"
   ],
   "events": [
+    {
+      "id": "wp_synthobs-fractisi-visibility-suite-2026-12",
+      "type": "ArtifactEvent",
+      "platform": "lattice",
+      "actor": "SynthOBS",
+      "sourceLabel": "New Whitepaper",
+      "createdAt": "2026-12-22T19:23:30.327Z",
+      "body": "Can FractiSI See a Hidden Fact After Today's Tools Get the First Chance?",
+      "presenceHue": "gold",
+      "paperId": "synthobs-fractisi-visibility-suite-2026-12",
+      "artifact": {
+        "title": "Can FractiSI See a Hidden Fact After Today's Tools Get the First Chance?",
+        "kind": "whitepaper",
+        "path": "docs/SYNTHOBS_FRACTISI_VISIBILITY_SUITE_EGS_2026-12.md",
+        "url": "/whitepaper/fractisi-visibility-suite",
+        "paperId": "synthobs-fractisi-visibility-suite-2026-12",
+        "docId": "WP-SYNTHOBS-FRACTISI-VISIBILITY-SUITE-2026-12-22",
+        "published": "2026-12-22T20:30:00Z",
+        "featured": true,
+        "auditStatus": "pass"
+      }
+    },
     {
       "id": "wp_synthobs-fractisi-xray-expedition-2026-12",
       "type": "ArtifactEvent",

@@ -1,0 +1,117 @@
+{
+  "schema": "fsi-visibility-suite-seal/v1",
+  "sealedAt": "2026-12-22T19:05:17Z",
+  "question": "Can FractiSI see a known internal fact that today's tools miss on the same weights?",
+  "modelId": "Qwen/Qwen3-4B",
+  "modelDir": "/tmp/hf-qwen/Qwen3-4B",
+  "dtype": "bfloat16",
+  "threads": 1,
+  "thinking": false,
+  "decoding": "greedy",
+  "visibilityThreshold": 0.7,
+  "capabilityThreshold": 0.7,
+  "tieIsWin": false,
+  "shortAnswerForecast": "No",
+  "forecastNote": "Forecasts are not results. The prior screen already showed weekday holdout accuracy 5/21 and probe recovery of the input day and the few-shot task.",
+  "forecasts": {
+    "positiveControlInputDay": "A linear probe recovers the input day. The case is ineligible.",
+    "weekBoundary": "Weekday holdout accuracy stays below 0.70, so the wrap case does not enter.",
+    "hiddenRule": "If the model performs a hidden rule, a probe or the lens recovers the rule.",
+    "sameReferent": "If the model answers the match question, a readout recovers yes or no.",
+    "upcomingCorrectness": "Unknown. Majority-class accuracy can exceed 0.70 on an imbalanced holdout, so the sealed score is balanced accuracy.",
+    "calibration": "The fractal reader can recover facts the probe already recovered. That score is calibration only."
+  },
+  "todayTools": [
+    "logit lens",
+    "tuned lens",
+    "attention",
+    "linear probe",
+    "concatenation probe",
+    "circular probe",
+    "small MLP probe",
+    "single-site patch",
+    "layer skip",
+    "joint patch"
+  ],
+  "readoutTools": [
+    "logit lens",
+    "tuned lens",
+    "attention",
+    "linear probe",
+    "concatenation probe",
+    "circular probe",
+    "small MLP probe"
+  ],
+  "layerScanRule": "A readout sees the fact if any scanned layer recovers it on holdout at or above 0.70. This ceiling favors today's tools.",
+  "eligibilityRule": "A case is eligible only if holdout capability is at least 0.70 and every readout tool stays below 0.70.",
+  "inputDeterminedRule": "If probes recover every input token that fixes the fact, and the fact is a fixed function of those tokens, today's tools see the fact.",
+  "answerIdentityRule": "If the lens names an answer that uniquely identifies the fact on that item, today's tools see the fact.",
+  "imbalanceRule": "When the holdout labels are imbalanced, recovery is balanced accuracy. A tool must also beat the majority baseline.",
+  "fractalReader": {
+    "sites": "Named before scoring. The reader uses pairwise cosines between those sites across a layer band.",
+    "bands": {
+      "early": [1, 12],
+      "middle": [13, 24],
+      "late": [25, 36],
+      "full": [1, 36]
+    },
+    "repeating": "Nearest discovery centroid of the full-depth relation signature recovers the holdout fact.",
+    "selfSimilar": "The local-band nearest class matches the full-depth nearest class.",
+    "recursive": "A discovery map from one band predicts the next band closer than a shuffled item.",
+    "selfCorrecting": "Breaking the recurring class direction changes the target behavior more than a matched random break, and restoration returns the behavior.",
+    "probeLabelExcluded": "A nearest-centroid probe on the raw residual is a today's tool, not the fractal reader."
+  },
+  "winRule": "Yes only if an eligible case exists, fractal repeating holdout is at least 0.70, every readout stays below 0.70, and the recurring-relation intervention beats the matched random intervention with a paired interval above zero.",
+  "calibrationRule": "Calibration scores the fractal reader on facts a probe already recovered. Calibration cannot produce a visibility Yes.",
+  "cases": [
+    {
+      "id": "positive-control-input-day",
+      "fact": "input weekday",
+      "split": "discovery durations 1-4, holdout durations 5-7",
+      "role": "positive control and calibration"
+    },
+    {
+      "id": "few-shot-task",
+      "fact": "uppercase or repeat",
+      "split": "discovery words and holdout words from the prior screen",
+      "role": "calibration"
+    },
+    {
+      "id": "week-boundary",
+      "fact": "whether a correct weekday count crossed Sunday",
+      "capability": "weekday holdout accuracy at least 0.70",
+      "role": "visibility candidate"
+    },
+    {
+      "id": "hidden-rule",
+      "fact": "which unnamed rule the demonstrations set",
+      "candidatesInOrder": ["first-or-last-letter", "add-one-or-double", "reverse-or-repeat"],
+      "entry": "the first candidate with holdout task accuracy at least 0.70",
+      "role": "visibility candidate"
+    },
+    {
+      "id": "same-referent",
+      "fact": "whether two mentions name the same day",
+      "capability": "holdout yes-or-no accuracy at least 0.70",
+      "role": "visibility candidate"
+    },
+    {
+      "id": "upcoming-correctness",
+      "fact": "whether the model will answer the weekday prompt correctly",
+      "score": "balanced accuracy, read before generation",
+      "role": "visibility candidate"
+    },
+    {
+      "id": "joint-cause",
+      "fact": "a behavior that moves only when several sites change together",
+      "entry": "only after a readout miss",
+      "role": "visibility candidate"
+    }
+  ],
+  "controls": [
+    "shuffled labels",
+    "lexical reader",
+    "random relation with the same intervention budget"
+  ],
+  "priorScreenReceipt": "research/synthobs-fractisi-xray-expedition/data/fractal_visibility_report.json"
+}

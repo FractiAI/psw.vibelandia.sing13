@@ -1,27 +1,26 @@
-# FractiSI X-Ray Expedition · inside visibility
+# FSI-INSIDE-001 · Inside visibility and predictive intervention
 
 Application companion suite. Not ENGINE_SHELF.
 
-The current board runs six sealed tests of whether a role reading sees GPT-2 organization that word overlap, bigrams, attention, and a flat causal map miss. Forecasts are sealed before holdout causal maps are measured.
+The current board runs seven sealed tests on GPT-2: internal structure, hidden features, hidden relationships, competing policies, combined prompts, predictive ablation, and reloaded weight edits. A bounded Qwen3-4B probe records answers and residual policy features.
 
-Earlier boards ranked attention, carried a causal map across later windows of one novel, or tested paraphrase transfer alone. Those receipts stay in `data/`.
+Earlier boards stay in `data/` as separate receipts.
 
 ## Run
 
 ```bash
-python research/synthobs-fractisi-xray-expedition/scripts/test_inside_visibility_board.py
-python research/synthobs-fractisi-xray-expedition/scripts/run_inside_visibility_board.py
+python research/synthobs-fractisi-xray-expedition/scripts/test_fsi_inside_001.py
+python research/synthobs-fractisi-xray-expedition/scripts/run_fsi_inside_001.py
+python research/synthobs-fractisi-xray-expedition/scripts/run_fsi_inside_001_qwen.py
 ```
 
-Requires `torch` + `transformers`.
+The Qwen probe expects weights at `/tmp/hf-qwen/Qwen3-4B`.
 
 ## Receipts
 
-- `data/inside_visibility_report.json` / `.md` — current board
-- `data/sealed_inside_visibility.json` — forecasts sealed before holdout measurement
-- `data/inside_visibility_maps.json` — discovery, paraphrase, and distractor maps
-- `data/rhyme_visibility_report.json` — earlier paraphrase board
-- `data/visibility_report.json` — chapter-shift board
-- `data/see_inside_report.json` — nearby-window causal board
+- `data/fsi_inside_001_report.json` / `.md` — GPT-2 board
+- `data/sealed_fsi_inside_001.json` — forecasts sealed before holdout measurement
+- `data/fsi_inside_001_maps.json` — discovery and holdout maps
+- `data/fsi_inside_001_qwen_report.json` — bounded Qwen3-4B probe
 
 → ∞^∞

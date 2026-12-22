@@ -1,0 +1,373 @@
+{
+  "sealedAt": "2026-12-22T04:40:15Z",
+  "seed": 20261221,
+  "modelId": "openai-community/gpt2",
+  "prefix": "The capital of Italy is Rome. ",
+  "lockedHeads": [
+    "L0H10",
+    "L11H8",
+    "L5H1",
+    "L5H5",
+    "L11H11"
+  ],
+  "forecasts": [
+    {
+      "id": "hold-city-spain",
+      "text": "The capital of Italy is Rome. Spain's capital city is",
+      "roles": {
+        "relation": "capital",
+        "filler": "Spain",
+        "skin": "^([A-Z][a-z]+)'s capital city is$"
+      },
+      "rhymeSourceId": "disc-capital-spain",
+      "lexicalSourceId": "disc-largest-spain",
+      "lexicalJaccard": 0.9,
+      "rhymeTop": [
+        "L0H10",
+        "L11H8",
+        "L5H1",
+        "L5H5",
+        "L11H11"
+      ],
+      "lexicalTop": [
+        "L5H1",
+        "L11H8",
+        "L0H10",
+        "L11H11",
+        "L0H0"
+      ]
+    },
+    {
+      "id": "hold-in-spain",
+      "text": "The capital of Italy is Rome. In Spain, the capital is",
+      "roles": {
+        "relation": "capital",
+        "filler": "Spain",
+        "skin": "^In ([A-Z][a-z]+), the capital is$"
+      },
+      "rhymeSourceId": "disc-capital-spain",
+      "lexicalSourceId": "disc-capital-spain",
+      "lexicalJaccard": 0.875,
+      "rhymeTop": [
+        "L0H10",
+        "L11H8",
+        "L5H1",
+        "L5H5",
+        "L11H11"
+      ],
+      "lexicalTop": [
+        "L0H10",
+        "L11H8",
+        "L5H1",
+        "L5H5",
+        "L11H11"
+      ]
+    },
+    {
+      "id": "hold-city-france",
+      "text": "The capital of Italy is Rome. France's capital city is",
+      "roles": {
+        "relation": "capital",
+        "filler": "France",
+        "skin": "^([A-Z][a-z]+)'s capital city is$"
+      },
+      "rhymeSourceId": "disc-capital-france",
+      "lexicalSourceId": "disc-largest-france",
+      "lexicalJaccard": 0.9,
+      "rhymeTop": [
+        "L0H10",
+        "L11H8",
+        "L5H1",
+        "L11H11",
+        "L0H9"
+      ],
+      "lexicalTop": [
+        "L11H8",
+        "L5H1",
+        "L0H10",
+        "L0H0",
+        "L11H11"
+      ]
+    },
+    {
+      "id": "hold-in-france",
+      "text": "The capital of Italy is Rome. In France, the capital is",
+      "roles": {
+        "relation": "capital",
+        "filler": "France",
+        "skin": "^In ([A-Z][a-z]+), the capital is$"
+      },
+      "rhymeSourceId": "disc-capital-france",
+      "lexicalSourceId": "disc-capital-france",
+      "lexicalJaccard": 0.875,
+      "rhymeTop": [
+        "L0H10",
+        "L11H8",
+        "L5H1",
+        "L11H11",
+        "L0H9"
+      ],
+      "lexicalTop": [
+        "L0H10",
+        "L11H8",
+        "L5H1",
+        "L11H11",
+        "L0H9"
+      ]
+    },
+    {
+      "id": "hold-city-germany",
+      "text": "The capital of Italy is Rome. Germany's capital city is",
+      "roles": {
+        "relation": "capital",
+        "filler": "Germany",
+        "skin": "^([A-Z][a-z]+)'s capital city is$"
+      },
+      "rhymeSourceId": "disc-capital-germany",
+      "lexicalSourceId": "disc-largest-germany",
+      "lexicalJaccard": 0.9,
+      "rhymeTop": [
+        "L0H10",
+        "L11H8",
+        "L5H1",
+        "L11H11",
+        "L5H5"
+      ],
+      "lexicalTop": [
+        "L11H8",
+        "L0H10",
+        "L5H1",
+        "L0H0",
+        "L11H11"
+      ]
+    },
+    {
+      "id": "hold-in-germany",
+      "text": "The capital of Italy is Rome. In Germany, the capital is",
+      "roles": {
+        "relation": "capital",
+        "filler": "Germany",
+        "skin": "^In ([A-Z][a-z]+), the capital is$"
+      },
+      "rhymeSourceId": "disc-capital-germany",
+      "lexicalSourceId": "disc-capital-germany",
+      "lexicalJaccard": 0.875,
+      "rhymeTop": [
+        "L0H10",
+        "L11H8",
+        "L5H1",
+        "L11H11",
+        "L5H5"
+      ],
+      "lexicalTop": [
+        "L0H10",
+        "L11H8",
+        "L5H1",
+        "L11H11",
+        "L5H5"
+      ]
+    },
+    {
+      "id": "hold-city-japan",
+      "text": "The capital of Italy is Rome. Japan's capital city is",
+      "roles": {
+        "relation": "capital",
+        "filler": "Japan",
+        "skin": "^([A-Z][a-z]+)'s capital city is$"
+      },
+      "rhymeSourceId": "disc-capital-japan",
+      "lexicalSourceId": "disc-largest-japan",
+      "lexicalJaccard": 0.9,
+      "rhymeTop": [
+        "L0H10",
+        "L5H1",
+        "L11H8",
+        "L5H5",
+        "L11H11"
+      ],
+      "lexicalTop": [
+        "L5H1",
+        "L0H10",
+        "L11H8",
+        "L5H5",
+        "L11H11"
+      ]
+    },
+    {
+      "id": "hold-in-japan",
+      "text": "The capital of Italy is Rome. In Japan, the capital is",
+      "roles": {
+        "relation": "capital",
+        "filler": "Japan",
+        "skin": "^In ([A-Z][a-z]+), the capital is$"
+      },
+      "rhymeSourceId": "disc-capital-japan",
+      "lexicalSourceId": "disc-capital-japan",
+      "lexicalJaccard": 0.875,
+      "rhymeTop": [
+        "L0H10",
+        "L5H1",
+        "L11H8",
+        "L5H5",
+        "L11H11"
+      ],
+      "lexicalTop": [
+        "L0H10",
+        "L5H1",
+        "L11H8",
+        "L5H5",
+        "L11H11"
+      ]
+    },
+    {
+      "id": "hold-city-egypt",
+      "text": "The capital of Italy is Rome. Egypt's capital city is",
+      "roles": {
+        "relation": "capital",
+        "filler": "Egypt",
+        "skin": "^([A-Z][a-z]+)'s capital city is$"
+      },
+      "rhymeSourceId": "disc-capital-egypt",
+      "lexicalSourceId": "disc-largest-egypt",
+      "lexicalJaccard": 0.9,
+      "rhymeTop": [
+        "L0H10",
+        "L11H8",
+        "L5H5",
+        "L5H1",
+        "L11H11"
+      ],
+      "lexicalTop": [
+        "L0H10",
+        "L11H8",
+        "L5H1",
+        "L0H0",
+        "L11H11"
+      ]
+    },
+    {
+      "id": "hold-in-egypt",
+      "text": "The capital of Italy is Rome. In Egypt, the capital is",
+      "roles": {
+        "relation": "capital",
+        "filler": "Egypt",
+        "skin": "^In ([A-Z][a-z]+), the capital is$"
+      },
+      "rhymeSourceId": "disc-capital-egypt",
+      "lexicalSourceId": "disc-capital-egypt",
+      "lexicalJaccard": 0.875,
+      "rhymeTop": [
+        "L0H10",
+        "L11H8",
+        "L5H5",
+        "L5H1",
+        "L11H11"
+      ],
+      "lexicalTop": [
+        "L0H10",
+        "L11H8",
+        "L5H5",
+        "L5H1",
+        "L11H11"
+      ]
+    },
+    {
+      "id": "hold-city-russia",
+      "text": "The capital of Italy is Rome. Russia's capital city is",
+      "roles": {
+        "relation": "capital",
+        "filler": "Russia",
+        "skin": "^([A-Z][a-z]+)'s capital city is$"
+      },
+      "rhymeSourceId": "disc-capital-russia",
+      "lexicalSourceId": "disc-largest-russia",
+      "lexicalJaccard": 0.9,
+      "rhymeTop": [
+        "L11H8",
+        "L0H10",
+        "L5H1",
+        "L5H5",
+        "L11H11"
+      ],
+      "lexicalTop": [
+        "L0H0",
+        "L5H1",
+        "L0H10",
+        "L11H8",
+        "L11H11"
+      ]
+    },
+    {
+      "id": "hold-in-russia",
+      "text": "The capital of Italy is Rome. In Russia, the capital is",
+      "roles": {
+        "relation": "capital",
+        "filler": "Russia",
+        "skin": "^In ([A-Z][a-z]+), the capital is$"
+      },
+      "rhymeSourceId": "disc-capital-russia",
+      "lexicalSourceId": "disc-capital-russia",
+      "lexicalJaccard": 0.875,
+      "rhymeTop": [
+        "L11H8",
+        "L0H10",
+        "L5H1",
+        "L5H5",
+        "L11H11"
+      ],
+      "lexicalTop": [
+        "L11H8",
+        "L0H10",
+        "L5H1",
+        "L5H5",
+        "L11H11"
+      ]
+    }
+  ],
+  "pairForecasts": [
+    {
+      "leftId": "ioi-00-a",
+      "rightId": "ioi-00-b",
+      "jaccard": 1.0,
+      "rhymeSameOccurrence": false,
+      "lexicalSame": true
+    },
+    {
+      "leftId": "ioi-01-a",
+      "rightId": "ioi-01-b",
+      "jaccard": 1.0,
+      "rhymeSameOccurrence": false,
+      "lexicalSame": true
+    },
+    {
+      "leftId": "ioi-02-a",
+      "rightId": "ioi-02-b",
+      "jaccard": 1.0,
+      "rhymeSameOccurrence": false,
+      "lexicalSame": true
+    },
+    {
+      "leftId": "ioi-03-a",
+      "rightId": "ioi-03-b",
+      "jaccard": 1.0,
+      "rhymeSameOccurrence": false,
+      "lexicalSame": true
+    },
+    {
+      "leftId": "ioi-04-a",
+      "rightId": "ioi-04-b",
+      "jaccard": 1.0,
+      "rhymeSameOccurrence": false,
+      "lexicalSame": true
+    },
+    {
+      "leftId": "ioi-05-a",
+      "rightId": "ioi-05-b",
+      "jaccard": 1.0,
+      "rhymeSameOccurrence": false,
+      "lexicalSame": true
+    }
+  ],
+  "holdoutMeasured": true,
+  "measuredAt": "2026-12-22T04:42:02Z"
+}

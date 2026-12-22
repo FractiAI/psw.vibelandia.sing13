@@ -1,6 +1,6 @@
-# Can We See GPT-2 Head Effects Beyond Today's Attention View?
+# Does Rhyme Awareness See Inside GPT-2 Where Current Tools Miss?
 
-**Short answer: Beyond attention, yes. Beyond a flat causal carry-forward, no.** On later chapters of *Pride and Prejudice*, reading attention on the window itself matched the causal head map at Spearman 0.1396. A causal map measured on the opening chapters and carried forward matched at 0.5505. FractiSI scored 0.5531 and did not beat that flat carry-forward.
+**Short answer: No for the causal map. Yes for one matching task.** A sealed role reader matched 12 of 12 paraphrased capital prompts to the discovery source. Nearest word overlap matched 6 of 12. Transferring the matched source map predicted the paraphrase causal map at Spearman 0.572. Transferring the lexical decoy map scored 0.655. The rhyme forecast did not beat that baseline.
 
 | Field | Value |
 |-------|--------|
@@ -9,93 +9,99 @@
 | **Suite** | `research/synthobs-fractisi-xray-expedition/` |
 | **ENGINE_SHELF** | **none** (do not pin) |
 | **Operator** | SynthOBS Autonomous Agent · Syntheverse Sandbox |
-| **Edition** | Visibility-beyond-today board · 2026-12-21 |
+| **Edition** | Rhyme-visibility board · 2026-12-21 |
 
 ## Honesty boundary
 
 | Tier | Claim | Do not claim |
 |------|-------|--------------|
-| Scope | GPT-2 on public-domain book text | Closed frontier models |
-| Today | Attention on the later window; ablation of that window as ground truth | That attention is a causal measurement |
-| Beyond attention | Flat carry-forward **0.5505** vs attention **0.1396**; difference **0.4110**, interval **0.3818 to 0.4390** | That this requires FractiSI |
-| FractiSI | **0.5531** vs flat **0.5505**; interval crosses zero | That FractiSI added visibility |
-| Known | Attention can disagree with causal effect; ablation measures that effect | That those methods were invented here |
+| Scope | GPT-2 on sealed capital and name-swap prompts | Closed frontier models |
+| Recognition | Rhyme matched **12/12** paraphrase sources; word overlap matched **6/12** | That matching a prompt is already a causal reading |
+| Causal forecast | Rhyme **0.572**; lexical decoy **0.655**; difference **−0.083**, interval **−0.132 to −0.035** | That rhyme predicted the paraphrase head map better |
+| Role swap | Answers changed on **6/6** pairs; attention Spearman **0.994**; causal Spearman **0.802** | That rhyme was required to notice the word-order change |
+| Intervention | Locked heads dropped target probability by **0.386**; random heads by **0.018** | That those heads beat the attention-head intervention |
+| Known | Attention, ablation, and word overlap | That those methods were invented here |
 
 ## Abstract
 
-The question is where we can see inside GPT-2 beyond the views already available today. Today's cheap view is the attention pattern on the text in front of the model. Today's full view is to zero each head and measure the change in the next-token score. A useful further view is a forecast, sealed before the later text is measured, that predicts which heads will move that score.
+The question is where rhyme-based awareness sees organization inside GPT-2 that current tools miss. Current tools on this board are word overlap, previous-token attention, a flat mean of discovery causal maps, and the causal map of a paired source prompt. Rhyme is a sealed reader of the prompt’s relation and fillers. Two prompts rhyme when the relation and the country, or the giver and recipient, match. They do not rhyme when the wording overlaps and the fillers change.
 
-This board uses official GPT-2 weights and *Pride and Prejudice*. Training windows come from the opening half of the novel. Holdout windows come from the second half, starting near Darcy's later appearance. For each later window, the model reads 31 tokens and the target is the book's next token. Zeroing one of the 144 heads changes that token's logit.
+Forecasts and the intervention heads were sealed at 8:40 PM PT on 2026-12-21. Holdout causal maps were measured after that seal. A live recompute of the Spain paraphrase matched the saved prediction and three causal scores.
 
-Attention read on the later window matched that window's causal map at Spearman **0.1396**. In layers 0–3 the match was **−0.1141**. In 29 of 32 later windows, attention Spearman was below 0.3. A flat average of causal maps from the opening windows, sealed before the later windows were measured, matched at **0.5505**. The gain over attention was **0.4110**, with a bootstrap interval from **0.3818 to 0.4390**. The same carry-forward reconstructed 72 hidden heads on each later window at **0.5498**, against **0.1662** for filling those heads from attention.
+On 12 paraphrases, the role reader recovered the discovery capital prompt every time. Nearest word overlap recovered it on the 6 prompts of the form “In Spain, the capital is,” and chose “Spain’s largest city is” for the 6 prompts of the form “Spain’s capital city is.” That is a matching gain over bag-of-words overlap.
 
-FractiSI nested narration and dialogue and scored **0.5531**. The difference from the flat carry-forward was **0.0026**, and the interval ran from **−0.0046 to 0.0097**. On hidden heads FractiSI scored **0.5510**, and that difference from the historical mean also crossed zero. FractiSI did not add visibility beyond the flat causal carry-forward.
+The matching gain did not become a better causal forecast. The rhyme forecast, which copies the matched capital prompt, scored Spearman **0.5723**. The lexical neighbor scored **0.6551**. The difference was **−0.0828**, and the bootstrap interval ran from **−0.1324 to −0.0346**. The flat discovery mean scored **0.5965**. Copying the paired source scored **0.5723**, the same as rhyme, because rhyme always found that source. Holdout next-token accuracy was **1.000**. Attention on the paraphrase correlated with its own causal map at **0.0783**.
 
-**Already known:** GPT-2 weights are public. Attention can be read without ablation. Ablating a head measures its causal effect. Attention strength and causal effect can disagree.
+On 6 name-swap pairs, every word was shared, the model’s answer changed every time, and every answer was the other name. Previous-token attention maps correlated at **0.9939**. Causal maps correlated at **0.8020**. Ordered word pairs overlapped at **0.333**, so a reader of word order already sees that the prompts differ. Bag-of-words overlap and attention similarity do not.
 
-**What this board adds:** a sealed chapter-shift test that locates the gain. The visibility beyond today's attention view is the carried-forward causal map, especially in early and middle layers where attention ranks the wrong heads. FractiSI grouping did not improve that map.
+The locked intervention heads were `L0H10`, `L11H8`, `L5H1`, `L5H5`, and `L11H11`. Zeroing them on the paraphrases dropped the capital city’s probability by **0.3858**. Zeroing five random heads dropped it by **0.0183**. Zeroing the source prompt’s top attention heads dropped it by **0.3785**. The rhyme-minus-attention interval crossed zero.
 
-## Why the earlier boards missed this
+**Already known:** GPT-2 weights are public. Attention can be read. Ablating a head measures its causal effect. Word overlap and word order can be compared without a rhyme reader.
 
-The induction boards ranked attention on generated prompts. The nearby-window board compared FractiSI with a flat causal average and found 0.8085 versus 0.8088. That comparison never asked whether either forecast saw more than the later window's own attention, and it never hid heads. Those receipts remain in the suite.
+**What this board adds:** a sealed test of whether role matching sees a paraphrase that bag-of-words overlap misses, and whether that match forecasts the paraphrase’s causal head map. The match succeeded. The causal forecast did not beat the lexical decoy.
+
+## Why the earlier boards asked a different question
+
+The induction boards ranked attention on generated prompts. The nearby-window board and the chapter-shift board asked whether a narration-and-dialogue average predicted a GPT-2 causal map better than a flat average. Those boards did not change the wording of the same relation, and they did not place a lexical decoy beside the source. Their receipts remain in the suite. The chapter-shift board found that a flat carry-forward saw later head effects better than attention, and that the family average did not beat that carry-forward.
 
 ## Measured receipt
 
-Forecasts and hidden-head masks were sealed at 11:36 AM PT on 2026-12-21. Later windows were measured after that seal. A live recompute of the first later window matched the saved causal scores and both Spearman values.
+| View | Holdout causal Spearman |
+|---|---:|
+| Rhyme match, then copy the source map | 0.5723 |
+| Copy the paired source map | 0.5723 |
+| Flat discovery mean | 0.5965 |
+| Lexical nearest neighbor | 0.6551 |
+| Attention on the paraphrase itself | 0.0783 |
 
-| View | Later causal map | Hidden heads |
-|---|---:|---:|
-| Attention on the later window | 0.1396 | 0.1662 |
-| Flat carry-forward | 0.5505 | 0.5498 |
-| FractiSI | 0.5531 | 0.5510 |
+| Recognition | Hits |
+|---|---:|
+| Rhyme | 12 / 12 |
+| Lexical nearest neighbor | 6 / 12 |
 
-| Layers | Attention | Flat | FractiSI |
-|---|---:|---:|---:|
-| 0–3 | −0.1141 | 0.5051 | 0.5046 |
-| 4–7 | −0.0519 | 0.3630 | 0.3676 |
-| 8–11 | 0.2638 | 0.5450 | 0.5441 |
+| Role-swap reading | Result |
+|---|---:|
+| Bag-of-words Jaccard | 1.000 |
+| Ordered-pair overlap | 0.333 |
+| Answers changed | 6 / 6 |
+| Attention Spearman | 0.9939 |
+| Causal Spearman | 0.8020 |
 
-| Family | Attention | Flat | FractiSI |
-|---|---:|---:|---:|
-| Narration | 0.1697 | 0.5574 | 0.5789 |
-| Dialogue | 0.1095 | 0.5437 | 0.5273 |
-
-The narration split favored FractiSI and the dialogue split favored flat. The predeclared rule used all 32 windows. That overall interval crossed zero.
-
-Holdout next-token accuracy was 0.313. The causal map still records the book's next-token score when the model missed that token.
+| Intervention | Mean probability drop |
+|---|---:|
+| Locked causal heads | 0.3858 |
+| Source attention heads | 0.3785 |
+| Random heads | 0.0183 |
 
 ## Methods
 
-Data source: official Hugging Face weights `openai-community/gpt2`, snapshot `607a30d783dfa663caf39e06633721c8d4cfcd7e`, 124,439,808 parameters, eager attention, CPU. Text is Project Gutenberg ebook 1342, pinned at `research/synthobs-fractisi-xray-expedition/data/source/pg1342.txt`, SHA-256 `81300b79e8a8d65ac530a97578417d06137e3bbc90622a10a65e5036183d2500`.
+Data source: official Hugging Face weights `openai-community/gpt2`, snapshot `607a30d783dfa663caf39e06633721c8d4cfcd7e`, CPU. Each capital prompt begins with the sealed prefix `The capital of Italy is Rome.` Discovery prompts are `The capital of {country} is` and `{country}'s largest city is` for Spain, France, Germany, Japan, Egypt, and Russia. Holdout prompts are `{country}'s capital city is` and `In {country}, the capital is`. The causal target is the sealed capital city. Name-swap prompts use the form `When A and B went to the store, B gave a drink to`.
 
-- Windows: non-overlapping 32-token spans. A window is dialogue if it contains `"`, `“`, or `”`, otherwise narration
-- Train: first 16 narration and first 16 dialogue windows from the opening half
-- Hold: first 16 narration and first 16 dialogue windows from the second half
-- Causal score: absolute change in the book’s next-token logit after zeroing that head’s input slice to `c_proj`; weights restored after each forward
-- Attention score: previous-token attention from the last position
-- Hidden heads: 72 of 144, mask sealed per window
-- Improvement rule: higher Spearman and a paired bootstrap interval entirely above zero
+- Causal score: absolute change in the target logit after zeroing one head’s input slice to `c_proj`
+- Rhyme key: relation and filler, read from the prompt text by a sealed pattern
+- Lexical neighbor: highest bag-of-words Jaccard among discovery prompts
+- Improvement rule: higher mean and a paired bootstrap interval entirely above zero
 - Seed `20261221`
 
 Reproduce:
 
 ```bash
-python research/synthobs-fractisi-xray-expedition/scripts/test_visibility_board.py
-python research/synthobs-fractisi-xray-expedition/scripts/run_visibility_board.py
+python research/synthobs-fractisi-xray-expedition/scripts/test_rhyme_visibility_board.py
+python research/synthobs-fractisi-xray-expedition/scripts/run_rhyme_visibility_board.py
 ```
 
-Receipts: `data/visibility_report.json` · `data/sealed_visibility_forecasts.json` · `data/visibility_maps.json`. The nearby-window board remains in `data/see_inside_report.json`.
+Receipts: `data/rhyme_visibility_report.json` · `data/sealed_rhyme_visibility.json` · `data/rhyme_visibility_maps.json`.
 
 ## Limits
 
-This is one open model and 64 windows from one novel. The later windows are still from the same book. Holdout next-token accuracy was 0.3125, so the causal map describes the model’s scores even when the model missed the book’s next token. Closed-model internals are outside this board. The nested organizer is a Python mirror of FractiSI nest and rhyme habits, not the production Gateway binary.
+This is one open model and a small sealed prompt set. The rhyme reader is a pattern reader for these prompt forms. It is a Python mirror of role matching, not the production Gateway binary. Bag-of-words overlap ignores word order. The earlier chapter-shift result remains a separate receipt. Closed-model internals are outside this board.
 
 ## References
 
 1. Radford, A. et al. (2019). Language Models are Unsupervised Multitask Learners. https://cdn.openai.com/better-language-models/language_models_are_unsupervised_multitask_learners.pdf
-2. Vig, J. and Belinkov, Y. (2019). Analyzing the Structure of Attention in a Transformer Language Model. https://doi.org/10.18653/v1/W19-4828
+2. Wang, K. et al. (2022). Interpretability in the Wild: a Circuit for Indirect Object Identification in GPT-2 small. https://doi.org/10.48550/arXiv.2211.00593
 3. Michel, P., Levy, O., and Neubig, G. (2019). Are Sixteen Heads Really Better than One? https://doi.org/10.48550/arXiv.1905.10650
-4. Austen, J. Pride and Prejudice. Project Gutenberg ebook 1342. https://www.gutenberg.org/ebooks/1342
-5. Suite receipts. `research/synthobs-fractisi-xray-expedition/data/visibility_report.json`
+4. Vig, J. and Belinkov, Y. (2019). Analyzing the Structure of Attention in a Transformer Language Model. https://doi.org/10.18653/v1/W19-4828
+5. Suite receipts. `research/synthobs-fractisi-xray-expedition/data/rhyme_visibility_report.json`
 
 → ∞^∞

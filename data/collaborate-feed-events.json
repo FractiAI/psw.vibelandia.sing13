@@ -1,6 +1,6 @@
 {
   "schema": "lattice-collaborate-feed-events/v1",
-  "updatedAt": "2026-12-22T04:43:56.077Z",
+  "updatedAt": "2026-12-22T05:03:17.424Z",
   "seats": [
     "Valet Pru",
     "Daniel"
@@ -12,7 +12,7 @@
       "platform": "lattice",
       "actor": "SynthOBS",
       "sourceLabel": "New Whitepaper",
-      "createdAt": "2026-12-22T04:43:56.075Z",
+      "createdAt": "2026-12-22T05:03:17.422Z",
       "body": "Does Rhyme Awareness See Inside GPT-2 Where Current Tools Miss?",
       "presenceHue": "gold",
       "paperId": "synthobs-fractisi-xray-expedition-2026-12",

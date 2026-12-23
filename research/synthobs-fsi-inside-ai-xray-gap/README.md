@@ -20,4 +20,8 @@ These were screened and dropped because a current tool answered them: city-token
 
 The first path Yes is kept only as an invalid receipt in `data/xray_gap_report_invalid_g2.json`. The unseen receipt is `data/unseen_final.json`.
 
+## Corrected causal map
+
+The GPT-2 to Qwen miss above used the wrong map. That map zeroed the last-token state. The corrected map wipes the earlier answer token after each layer and records when the answer stops depending on it. Relative depth then carried the GPT-2 discovery curve to the Qwen holdout curve at Spearman 0.746. A current tool answered that corrected transfer. See `COPY_CAUSE.md`.
+
 A fact current tools already see is not a gap. A fact neither side recovers is not a FractiSI win. The two-hop miss count is small, so that rate is exploratory.

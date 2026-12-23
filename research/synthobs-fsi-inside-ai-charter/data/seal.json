@@ -1,0 +1,24 @@
+{
+  "schema": "fsi-inside-ai-charter-seal/v1",
+  "sealedAt": "2026-12-23T17:05:00Z",
+  "question": "Do Fractal X-Ray and Experiments 1 through 8 show an organizational visibility difference beyond TransformerLens activations, Neuronpedia sparse-autoencoder features, clustering, CKA, and persistent homology?",
+  "primaryModel": "gpt2",
+  "crossModels": ["gpt2", "Qwen/Qwen3-4B"],
+  "splits": {
+    "discovery": ["France", "Italy", "Japan", "Spain", "Germany", "Egypt", "Canada", "Greece", "Norway", "Poland", "Austria", "Portugal"],
+    "holdout": ["Ireland", "Sweden", "Finland", "Denmark", "Belgium", "Netherlands", "Hungary", "Peru", "Chile", "Cuba", "Kenya", "Thailand"]
+  },
+  "families": {
+    "direct": "The capital of {country} is",
+    "paraphrase": "{country}'s capital city is",
+    "reverse": "{city} is the capital of"
+  },
+  "bands": [[0, 2], [3, 5], [6, 8], [9, 11]],
+  "neuronpedia": {
+    "modelId": "gpt2-small",
+    "sources": ["4-res-jb", "6-res-jb", "8-res-jb"],
+    "topK": 20
+  },
+  "winRule": "A visibility difference requires FractiSI holdout performance above every matched baseline on the same fact, with the paired bootstrap interval above zero. A tie is not a difference. Sample sizes are exploratory.",
+  "notClaimed": "A recurring fingerprint is not evidence that the network is fractal. Awareness-shadow results are not consciousness."
+}

@@ -1,0 +1,68 @@
+{
+  "schema": "fsi-inside-ai-xray-unseen-seal/v1",
+  "sealedAt": "2026-12-23T22:04:00Z",
+  "rule": "A question enters the experiment set only after every matched current tool misses it on holdout. Questions current tools answer are screened out and are not experiments. FractiSI is scored only on the questions that remain.",
+  "papers": {
+    "neuralXray": "WP-NEURAL-XRAY-RHYME-2026-11-25",
+    "stages": ["XR-01", "XR-02", "XR-03", "XR-04", "XR-05", "XR-06", "XR-07", "XR-08"]
+  },
+  "models": {
+    "qwen": "/tmp/hf-qwen/Qwen3-4B",
+    "gpt2": "/home/ubuntu/.cache/huggingface/hub/models--openai-community--gpt2/snapshots/607a30d783dfa663caf39e06633721c8d4cfcd7e"
+  },
+  "answerLine": {
+    "spearman": 0.5,
+    "peakWithinLayers": 3,
+    "matchAccuracy": 0.5,
+    "dropMae": 5.0,
+    "rankRecovery": 0.5,
+    "failureAuroc": 0.75
+  },
+  "screen": [
+    {
+      "id": "U1",
+      "question": "Can the GPT-2 induction causal profile be carried to Qwen3-4B?",
+      "currentTools": ["CKA layer match", "relative-depth transfer"],
+      "missWhen": "Both Spearman scores stay below 0.50, and both models hit the induction holdout."
+    },
+    {
+      "id": "U2",
+      "question": "Can the GPT-2 causal peak layer name the Qwen causal peak layer?",
+      "currentTools": ["CKA map of the GPT-2 peak", "relative-depth map of the GPT-2 peak"],
+      "missWhen": "Neither mapped layer falls within 3 of the Qwen holdout peak."
+    },
+    {
+      "id": "U3",
+      "question": "Can a discovery-trained map match each holdout induction prompt across GPT-2 and Qwen?",
+      "currentTools": ["ridge map from the GPT-2 last residual to the Qwen last residual", "nearest Qwen residual after that map"],
+      "missWhen": "Holdout match accuracy stays below 0.50."
+    },
+    {
+      "id": "U4",
+      "question": "Can the GPT-2 peak drop predict the Qwen peak drop after discovery calibration?",
+      "currentTools": ["linear calibration of GPT-2 peak drop to Qwen peak drop, fit on discovery"],
+      "missWhen": "Holdout mean absolute error stays above 5 logits."
+    },
+    {
+      "id": "U5",
+      "question": "Does country identity survive a distractor sentence placed before the capital question?",
+      "currentTools": ["last-token activation match", "mean-pool activation match", "sparse-feature match"],
+      "missWhen": "Best holdout match accuracy stays below 0.50."
+    },
+    {
+      "id": "U6",
+      "question": "With layers 12 through 23 hidden, can the layer-18 country lens rank be recovered?",
+      "currentTools": ["ridge reconstruction of the layer-18 residual", "logit lens on that reconstruction"],
+      "missWhen": "Recovered rank is within 5 of the true rank on fewer than half of holdout reverse prompts."
+    },
+    {
+      "id": "U7",
+      "question": "Can internals predict which holdout two-hop items the model will miss?",
+      "currentTools": ["last-token logit margin", "residual distance from the discovery success centroid"],
+      "missWhen": "Both AUROC scores stay below 0.75, and holdout contains at least 2 misses and 2 hits."
+    }
+  ],
+  "fractisi": "Only a screened-in question is scored. XR-02 encodes departure from the band parent. XR-04 matches that rhyme across models or wordings. XR-05 reconstructs a hidden layer from the locked band relation. XR-06 freezes the prediction before the holdout score.",
+  "winRule": "FractiSI sees more only when it reaches the answer line on a screened-in question and beats every matched current tool. A tie is not a difference.",
+  "priorAnsweredQuestions": "Meaning, path, combination, persistence, cause, drop prediction, residual reconstruction, and direct-to-reverse transfer were answered by current tools in the earlier screen. They are not part of this experiment set."
+}

@@ -1,0 +1,137 @@
+{
+  "schema": "fsi-inside-ai-xray-gap-seal/v1",
+  "sealedAt": "2026-12-23T17:46:00Z",
+  "question": "On internals that the matched current tools cannot answer, can the Neural X-Ray stages recover the missing fact?",
+  "papers": {
+    "neuralXray": "WP-NEURAL-XRAY-RHYME-2026-11-25",
+    "engineShelf": 58,
+    "expedition": "WP-SYNTHOBS-FRACTISI-XRAY-EXPEDITION-2026-12-13",
+    "stages": ["XR-01 Observe", "XR-02 Encode", "XR-03 Detect", "XR-04 Match", "XR-05 Reconstruct", "XR-06 Predict", "XR-07 Intervene", "XR-08 Observe consequence"],
+    "claims": ["XA organization above components", "XB survives representation change", "XC useful for reconstruction, prediction, and intervention"],
+    "openRowsUsed": ["P5 cross-model transfer", "P6 partial-observation reconstruction", "P7 failure under shift"]
+  },
+  "modelId": "Qwen/Qwen3-4B",
+  "modelDir": "/tmp/hf-qwen/Qwen3-4B",
+  "transferModelId": "openai-community/gpt2",
+  "transferModelDir": "/home/ubuntu/.cache/huggingface/hub/models--openai-community--gpt2/snapshots/607a30d783dfa663caf39e06633721c8d4cfcd7e",
+  "dtype": "bfloat16",
+  "threads": 4,
+  "bandsZeroIndexedInclusive": [[0, 5], [6, 11], [12, 17], [18, 23], [24, 29], [30, 35]],
+  "splits": {
+    "discovery": ["France", "Italy", "Japan", "Spain", "Germany", "Egypt", "Canada", "Greece", "Norway", "Poland", "Austria", "Portugal"],
+    "holdout": ["Ireland", "Sweden", "Finland", "Denmark", "Belgium", "Netherlands", "Hungary", "Peru", "Chile", "Cuba", "Kenya", "Thailand"]
+  },
+  "eligibility": "A candidate is a gap experiment only when every matched current tool scores below its sealed answer line on holdout. A candidate that a current tool answers is reported and then left out of the FractiSI visibility test. Both sides see the same internals. Current tools are not blinded.",
+  "answerLine": {
+    "matchAccuracy": 0.5,
+    "reconstructionCosine": 0.9,
+    "transferSpearman": 0.5,
+    "causeWithinLayers": 3,
+    "causeHitRate": 0.5,
+    "predictionMae": 5.0,
+    "pathHitRate": 0.5
+  },
+  "winRule": "On an eligible gap, FractiSI shows more visibility only when its holdout score reaches the answer line and exceeds every matched current tool, with the paired bootstrap interval above zero. A tie is not a difference. n=12 is exploratory. If no candidate is eligible, the visibility answer is No because no gap was found. If a gap is eligible and FractiSI also misses the answer line, the visibility answer is No.",
+  "currentTools": [
+    "logit lens",
+    "activation nearest-neighbor match",
+    "local sparse autoencoder match",
+    "linear probe where the classes overlap across the matched pair",
+    "attention",
+    "layer ablation",
+    "activation patching",
+    "linear interpolation",
+    "ridge reconstruction",
+    "CKA layer match",
+    "relative-depth transfer"
+  ],
+  "fractisiReader": "XR-02 encodes each layer by its departure from its band parent, band continuity, and band-parent agreement. XR-03 locks the discovery rhyme. XR-04 matches that rhyme across wording, and matches model layers by departure rhyme for transfer. XR-05 reconstructs a hidden layer from the locked band relation, not from raw interpolation. XR-06 freezes the prediction before holdout intervention scores. XR-07 ablates or patches the site the rhyme named. XR-08 scores the consequence.",
+  "candidates": [
+    {
+      "id": "G1",
+      "gap": "meaning",
+      "claim": "XB",
+      "stages": ["XR-01", "XR-02", "XR-03", "XR-04"],
+      "question": "At the city token of a reverse prompt, which country is bound there, when the match is scored only within the holdout countries?",
+      "answeredWhen": "Best of city-token lens country pick, activation match, and sparse-feature match reaches 0.50."
+    },
+    {
+      "id": "G2",
+      "gap": "path",
+      "claim": "XC",
+      "stages": ["XR-01", "XR-02", "XR-06", "XR-07", "XR-08"],
+      "question": "On a two-hop item, which layer is the causal path peak, defined as the layer where patching the bridge span into the last position most raises the answer logit?",
+      "answeredWhen": "Attention-peak layer or lens-peak layer falls within 3 layers of the patch peak on at least half of holdout hits."
+    },
+    {
+      "id": "G3",
+      "gap": "combination",
+      "claim": "XA",
+      "stages": ["XR-01", "XR-02", "XR-03", "XR-04", "XR-07", "XR-08"],
+      "question": "After a written override, which city does the country token bind, and does that binding match the city the model emits?",
+      "answeredWhen": "Last-token lens city choice matches the emitted city on at least half of holdout items."
+    },
+    {
+      "id": "G4",
+      "gap": "persistence",
+      "claim": "XB",
+      "stages": ["XR-01", "XR-02", "XR-03", "XR-04"],
+      "question": "Which reverse prompt is the same country as a holdout direct prompt?",
+      "answeredWhen": "Best of last-token match, mean-pool match, and sparse-feature match reaches 0.50."
+    },
+    {
+      "id": "G5",
+      "gap": "cause",
+      "claim": "XC",
+      "stages": ["XR-01", "XR-02", "XR-03", "XR-06", "XR-07", "XR-08"],
+      "question": "Which layer ablation drops the holdout reverse country logit most?",
+      "answeredWhen": "Discovery ablation, residual-step, or lens-lock predicts a layer within 3 of the holdout peak on at least half of items."
+    },
+    {
+      "id": "G6",
+      "gap": "prediction",
+      "claim": "XC",
+      "stages": ["XR-01", "XR-02", "XR-06", "XR-07", "XR-08"],
+      "question": "What holdout reverse logit drop will the discovery causal layer produce?",
+      "answeredWhen": "Discovery mean drop at that layer has holdout mean absolute error at most 5 logits."
+    },
+    {
+      "id": "G7",
+      "gap": "reconstruction",
+      "claim": "XC",
+      "stages": ["XR-01", "XR-02", "XR-05"],
+      "openRow": "P6",
+      "question": "With layers 12 through 23 hidden, what is the layer-18 residual and its country lens rank?",
+      "answeredWhen": "Interpolation or ridge reaches mean cosine 0.90."
+    },
+    {
+      "id": "G8",
+      "gap": "reconstruction",
+      "claim": "XC",
+      "stages": ["XR-01", "XR-02", "XR-05"],
+      "openRow": "P6",
+      "question": "With only layers 0 through 5 visible, what is the layer-18 residual?",
+      "answeredWhen": "A discovery-trained linear map from the layer-5 residual, or ridge from layers 0 through 5, reaches mean cosine 0.90. Later layers stay hidden from both sides."
+    },
+    {
+      "id": "G9",
+      "gap": "transfer",
+      "claim": "XB",
+      "stages": ["XR-01", "XR-02", "XR-04", "XR-06", "XR-07", "XR-08"],
+      "openRow": "P5",
+      "question": "Does the GPT-2 induction causal profile transfer to Qwen3-4B?",
+      "answeredWhen": "CKA layer match or relative-depth transfer reaches Spearman 0.50 against the Qwen holdout causal profile."
+    },
+    {
+      "id": "G10",
+      "gap": "transfer",
+      "claim": "XB",
+      "stages": ["XR-01", "XR-04", "XR-06", "XR-07", "XR-08"],
+      "openRow": "P7",
+      "question": "Does the discovery direct-prompt causal profile predict the holdout reverse-prompt causal profile?",
+      "answeredWhen": "Spearman between the discovery direct mean profile and the holdout reverse mean profile reaches 0.50."
+    }
+  ],
+  "notClaimed": "A gap that current tools miss is not yet a FractiSI win. Predicting the emitted token is not seeing inside. An X-ray stage name does not make a fingerprint an organization. Octave labels are not used as evidence.",
+  "invalidIf": "Country classification trained on discovery countries and tested on disjoint holdout countries is invalid and is not used."
+}

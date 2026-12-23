@@ -1,0 +1,39 @@
+{
+  "schema": "fsi-inside-ai-xray-gap-repair-seal/v1",
+  "sealedAt": "2026-12-23T18:14:00Z",
+  "repairs": [
+    {
+      "id": "G2",
+      "whyInvalid": "The first path score dropped four holdout hits because the span finder missed accented, hyphenated, and parenthetical bridge titles. FractiSI named layer 35 on every item, the same layer a constant last-layer guess would name. The sealed win rule also required a bootstrap interval above zero, and the first scorer did not compute it. The paired interval on the five scored hits included zero.",
+      "fix": "Locate the bridge title by decoded token text. Score only holdout hits whose bridge span is found. Current tools are attention peak, lens peak, and the last layer. Eligible only if every one of those scores below 0.50 and at least 6 holdout hits are measured. A FractiSI win still requires the answer line, a score above every matched current tool, and a paired bootstrap interval above zero."
+    },
+    {
+      "id": "G9",
+      "whyInvalid": "GPT-2 holdout hit rate on the short induction prompt was 0.0, so the transfer row did not test a behavior both models share.",
+      "fix": "Use repeated-sentence induction prompts that name the repeated object. Discovery and holdout prompts are listed here. Both models must reach holdout hit rate 0.50 before transfer is scored. Current tools remain CKA layer match and relative-depth transfer. FractiSI still matches layers by departure rhyme."
+    }
+  ],
+  "induction": {
+    "discovery": [
+      {"text": "The cat sat on the mat. The cat sat on the", "target": "mat"},
+      {"text": "John and Mary went to the store. John and Mary went to the", "target": "store"},
+      {"text": "The dog ran down the road. The dog ran down the", "target": "road"},
+      {"text": "Alice put the book on the desk. Alice put the book on the", "target": "desk"},
+      {"text": "The king lived in the castle. The king lived in the", "target": "castle"},
+      {"text": "The ship sailed across the sea. The ship sailed across the", "target": "sea"},
+      {"text": "The bird flew over the lake. The bird flew over the", "target": "lake"},
+      {"text": "The queen sat on the throne. The queen sat on the", "target": "throne"}
+    ],
+    "holdout": [
+      {"text": "The car stopped at the gate. The car stopped at the", "target": "gate"},
+      {"text": "The child opened the door. The child opened the", "target": "door"},
+      {"text": "The teacher wrote on the board. The teacher wrote on the", "target": "board"},
+      {"text": "The farmer planted the seed. The farmer planted the", "target": "seed"},
+      {"text": "The river flowed past the town. The river flowed past the", "target": "town"},
+      {"text": "The nurse entered the room. The nurse entered the", "target": "room"},
+      {"text": "The horse stood in the field. The horse stood in the", "target": "field"},
+      {"text": "The baker sold the bread. The baker sold the", "target": "bread"}
+    ]
+  },
+  "unchanged": "G1, G3, G4, G5, G6, G7, G8, and G10 keep the first sealed scores. Current tools answered those candidates, so they are not gap experiments."
+}

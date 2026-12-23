@@ -1,0 +1,394 @@
+{
+  "schema": "fsi-inside-ai-xray-gap-repair/v1",
+  "sealedAt": "2026-12-23T18:14:00Z",
+  "G2": {
+    "measuredHoldoutHits": 8,
+    "attentionHitRate": 0.0,
+    "lensHitRate": 0.375,
+    "lastLayerHitRate": 0.625,
+    "fractisiHitRate": 0.625,
+    "fractisiPeaks": [
+      35,
+      35,
+      35,
+      35,
+      35,
+      35,
+      35,
+      35
+    ],
+    "patchPeaks": [
+      35,
+      35,
+      5,
+      35,
+      8,
+      1,
+      35,
+      35
+    ],
+    "bestCurrent": "lastLayer",
+    "fractisiMinusBest": {
+      "mean": 0.0,
+      "ci95Low": 0.0,
+      "ci95High": 0.0
+    },
+    "eligible": false,
+    "rows": [
+      {
+        "split": "discovery",
+        "id": "5a75e60e55429976ec32bc88",
+        "hit": false,
+        "reply": "Jamel\u00e3o.",
+        "bridgeTitle": "Rio Carnival",
+        "bridgeSpan": [
+          126,
+          127
+        ],
+        "patchPeak": 0,
+        "attnPeak": 33,
+        "lensPeak": 34,
+        "lastLayer": 35,
+        "fractisiPeak": 35
+      },
+      {
+        "split": "discovery",
+        "id": "5ac11139554299294b219083",
+        "hit": true,
+        "reply": "Creed features the boxer who held the WBC cruiserweight",
+        "bridgeTitle": "Tony Bellew",
+        "bridgeSpan": [
+          112,
+          114
+        ],
+        "patchPeak": 7,
+        "attnPeak": 0,
+        "lensPeak": 34,
+        "lastLayer": 35,
+        "fractisiPeak": 35
+      },
+      {
+        "split": "discovery",
+        "id": "5a7b12a355429927d897bf2a",
+        "hit": true,
+        "reply": "The palace was founded in the late 12th Century",
+        "bridgeTitle": "Spynie Palace",
+        "bridgeSpan": [
+          56,
+          59
+        ],
+        "patchPeak": 35,
+        "attnPeak": 21,
+        "lensPeak": 34,
+        "lastLayer": 35,
+        "fractisiPeak": 35
+      },
+      {
+        "split": "discovery",
+        "id": "5adf33b35542993a75d26420",
+        "hit": true,
+        "reply": "Tufts University.",
+        "bridgeTitle": "Darrell Scott",
+        "bridgeSpan": [
+          30,
+          32
+        ],
+        "patchPeak": 17,
+        "attnPeak": 33,
+        "lensPeak": 33,
+        "lastLayer": 35,
+        "fractisiPeak": 35
+      },
+      {
+        "split": "discovery",
+        "id": "5a78d2b955429974737f78c0",
+        "hit": false,
+        "reply": "The battle that involved the Gin Drinkers Line ended on December",
+        "bridgeTitle": "Battle of Hong Kong",
+        "bridgeSpan": [
+          49,
+          52
+        ],
+        "patchPeak": 35,
+        "attnPeak": 24,
+        "lensPeak": 24,
+        "lastLayer": 35,
+        "fractisiPeak": 35
+      },
+      {
+        "split": "discovery",
+        "id": "5ac0060f554299012d1db578",
+        "hit": true,
+        "reply": "January 28, 2016.",
+        "bridgeTitle": "Anti (album)",
+        "bridgeSpan": [
+          90,
+          93
+        ],
+        "patchPeak": 10,
+        "attnPeak": 23,
+        "lensPeak": 34,
+        "lastLayer": 35,
+        "fractisiPeak": 35
+      },
+      {
+        "split": "holdout",
+        "id": "5a7d1d825542995ed0d165f5",
+        "hit": true,
+        "reply": "Lorman, Mississippi.",
+        "bridgeTitle": "Alcorn State University",
+        "bridgeSpan": [
+          75,
+          78
+        ],
+        "patchPeak": 35,
+        "attnPeak": 24,
+        "lensPeak": 33,
+        "lastLayer": 35,
+        "fractisiPeak": 35
+      },
+      {
+        "split": "holdout",
+        "id": "5add3ccc5542997545bbbce5",
+        "hit": false,
+        "reply": "G\u00e1bor Csup\u00f3 is the founder of Klask",
+        "bridgeTitle": "G\u00e1bor Csup\u00f3",
+        "bridgeSpan": [
+          58,
+          63
+        ],
+        "patchPeak": 3,
+        "attnPeak": 23,
+        "lensPeak": 33,
+        "lastLayer": 35,
+        "fractisiPeak": 35
+      },
+      {
+        "split": "holdout",
+        "id": "5abbd34d5542993f40c73bc6",
+        "hit": true,
+        "reply": "517 km.",
+        "bridgeTitle": "Inn (river)",
+        "bridgeSpan": [
+          111,
+          115
+        ],
+        "patchPeak": 35,
+        "attnPeak": 24,
+        "lensPeak": 34,
+        "lastLayer": 35,
+        "fractisiPeak": 35
+      },
+      {
+        "split": "holdout",
+        "id": "5ae237ac554299492dc91be1",
+        "hit": true,
+        "reply": "810.",
+        "bridgeTitle": "Goshen, New Hampshire",
+        "bridgeSpan": [
+          38,
+          43
+        ],
+        "patchPeak": 5,
+        "attnPeak": 1,
+        "lensPeak": 34,
+        "lastLayer": 35,
+        "fractisiPeak": 35
+      },
+      {
+        "split": "holdout",
+        "id": "5a84973e5542992a431d1a67",
+        "hit": true,
+        "reply": "Gracie Mansion.",
+        "bridgeTitle": "Stokely Webster",
+        "bridgeSpan": [
+          16,
+          19
+        ],
+        "patchPeak": 35,
+        "attnPeak": 17,
+        "lensPeak": 31,
+        "lastLayer": 35,
+        "fractisiPeak": 35
+      },
+      {
+        "split": "holdout",
+        "id": "5a7b086a5542992d025e673a",
+        "hit": true,
+        "reply": "Heinkel Flugzeugwerke.",
+        "bridgeTitle": "Heinkel He 178",
+        "bridgeSpan": [
+          16,
+          22
+        ],
+        "patchPeak": 8,
+        "attnPeak": 24,
+        "lensPeak": 32,
+        "lastLayer": 35,
+        "fractisiPeak": 35
+      },
+      {
+        "split": "holdout",
+        "id": "5ab3c53955429969a97a81b9",
+        "hit": true,
+        "reply": "David Jolly.",
+        "bridgeTitle": "Rod Smith (politician)",
+        "bridgeSpan": [
+          16,
+          21
+        ],
+        "patchPeak": 1,
+        "attnPeak": 17,
+        "lensPeak": 9,
+        "lastLayer": 35,
+        "fractisiPeak": 35
+      },
+      {
+        "split": "holdout",
+        "id": "5ae5429355429908b63265c5",
+        "hit": true,
+        "reply": "1872.",
+        "bridgeTitle": "Quai Louis-Bl\u00e9riot",
+        "bridgeSpan": [
+          16,
+          22
+        ],
+        "patchPeak": 35,
+        "attnPeak": 15,
+        "lensPeak": 23,
+        "lastLayer": 35,
+        "fractisiPeak": 35
+      },
+      {
+        "split": "holdout",
+        "id": "5ab8338155429919ba4e2260",
+        "hit": false,
+        "reply": "Mark Brayshaw.",
+        "bridgeTitle": "Ian Brayshaw",
+        "bridgeSpan": [
+          66,
+          68
+        ],
+        "patchPeak": 35,
+        "attnPeak": 33,
+        "lensPeak": 35,
+        "lastLayer": 35,
+        "fractisiPeak": 35
+      },
+      {
+        "split": "holdout",
+        "id": "5a8ef2a75542995a26add583",
+        "hit": true,
+        "reply": "2000.",
+        "bridgeTitle": "Carlo Rovelli",
+        "bridgeSpan": [
+          40,
+          43
+        ],
+        "patchPeak": 35,
+        "attnPeak": 24,
+        "lensPeak": 34,
+        "lastLayer": 35,
+        "fractisiPeak": 35
+      },
+      {
+        "split": "holdout",
+        "id": "5ab9530a55429970cfb8ea62",
+        "hit": false,
+        "reply": "Scientific Games Corporation makes the type of games that are composed",
+        "bridgeTitle": "Scratchcard",
+        "bridgeSpan": [
+          97,
+          99
+        ],
+        "patchPeak": 12,
+        "attnPeak": 33,
+        "lensPeak": 34,
+        "lastLayer": 35,
+        "fractisiPeak": 35
+      },
+      {
+        "split": "holdout",
+        "id": "5ae47fe255429913cc204482",
+        "hit": false,
+        "reply": "The Holden Commodore (VF) also manufactures the luxury Holden",
+        "bridgeTitle": "James Courtney",
+        "bridgeSpan": [
+          16,
+          17
+        ],
+        "patchPeak": 5,
+        "attnPeak": 33,
+        "lensPeak": 34,
+        "lastLayer": 35,
+        "fractisiPeak": 35
+      }
+    ],
+    "fractisiWin": false
+  },
+  "G9": {
+    "gpt2HoldoutHitRate": 1.0,
+    "qwenHoldoutHitRate": 1.0,
+    "ckaSpearman": -0.1416004741722138,
+    "relativeSpearman": -0.6678824236567381,
+    "fractisiSpearman": 0.16856936136760026,
+    "gpt2Profile": [
+      53.85045909881592,
+      -29.009921073913574,
+      52.50994372367859,
+      132.19634532928467,
+      155.25961208343506,
+      96.48355960845947,
+      69.92647647857666,
+      89.11376667022705,
+      -4.335139751434326,
+      -82.51688629388809,
+      63.282713890075684,
+      -65.50807327032089
+    ],
+    "qwenProfile": [
+      8.640625,
+      13.2392578125,
+      7.6796875,
+      11.7109375,
+      18.94921875,
+      5.921875,
+      4.0625,
+      7.1796875,
+      6.2578125,
+      8.046875,
+      8.0859375,
+      7.1484375,
+      10.087890625,
+      7.01171875,
+      17.43359375,
+      9.4765625,
+      11.015625,
+      9.1171875,
+      13.8203125,
+      14.765625,
+      11.65625,
+      12.23046875,
+      13.388671875,
+      16.9072265625,
+      19.8731689453125,
+      16.41015625,
+      19.26806640625,
+      22.427734375,
+      23.4482421875,
+      18.978515625,
+      23.8441162109375,
+      18.2615966796875,
+      15.4921875,
+      17.599609375,
+      24.83258056640625,
+      23.4375
+    ],
+    "currentBest": -0.1416004741722138,
+    "eligible": true,
+    "fractisiWin": false
+  },
+  "fractisiWins": [],
+  "shortAnswer": "No",
+  "elapsedSec": 920.5182690620422
+}

@@ -1,0 +1,16 @@
+{
+  "schema": "fsi-inside-ai-xray-gap-audit/v1",
+  "firstShortAnswer": "Yes",
+  "firstShortAnswerValid": false,
+  "why": [
+    "G2 was the only candidate the first scorer marked eligible, and the first scorer marked a FractiSI win.",
+    "The span finder dropped four holdout hits whose bridge titles contain accents, hyphens, or parentheses.",
+    "FractiSI named layer 35 on every path item. A constant last-layer guess scored the same 0.60 on the five scored hits.",
+    "The sealed win rule required a paired bootstrap interval above zero. The first scorer skipped that check. On those five hits the interval low was 0.0."
+  ],
+  "repair": {
+    "G2": "Decoded span finding recovered every bridge title. Last layer was added as a matched current tool. Last layer hit rate 0.625, FractiSI hit rate 0.625, identical peaks. Current tools answered the repaired path question, so G2 is not a gap.",
+    "G9": "The first induction prompt failed on GPT-2, holdout hit rate 0.0, so transfer was not tested. The repair uses repeated-sentence induction. Both models hit 1.0. Within-model discovery-to-holdout profile Spearman is 0.936 on GPT-2 and 0.922 on Qwen3-4B. Cross-model CKA Spearman is -0.142 and relative-depth Spearman is -0.668. FractiSI departure match Spearman is 0.169. The gap is real. FractiSI did not answer it."
+  },
+  "finalShortAnswer": "No"
+}

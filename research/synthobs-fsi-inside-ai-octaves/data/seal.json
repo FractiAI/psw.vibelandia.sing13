@@ -1,0 +1,27 @@
+{
+  "schema": "fsi-inside-ai-octave-questions-seal/v1",
+  "sealedAt": "2026-12-23T17:24:00Z",
+  "source": "Digits × Octaves 01–99. Octaves 01–09 are Digit 0, zero-point and phase lock. Octaves 10–11 begin Digit 1, sub-atomic pinion and polarization. Octave I catalog labels from the multi-octave synthesis name the first nine steps. These labels are catalog grammar. They are not a claim that the model is a physical octave system.",
+  "modelId": "Qwen/Qwen3-4B",
+  "modelDir": "/tmp/hf-qwen/Qwen3-4B",
+  "nullPrompt": "Hello.",
+  "splits": {
+    "discovery": ["France", "Italy", "Japan", "Spain", "Germany", "Egypt", "Canada", "Greece", "Norway", "Poland", "Austria", "Portugal"],
+    "holdout": ["Ireland", "Sweden", "Finland", "Denmark", "Belgium", "Netherlands", "Hungary", "Peru", "Chile", "Cuba", "Kenya", "Thailand"]
+  },
+  "questions": [
+    {"octave": "01", "label": "Baseline Reality Engine", "question": "Does a capital prompt leave the null baseline, and at which layer?"},
+    {"octave": "02", "label": "Spatial Density", "question": "In which layer band is the direct-versus-reverse distinction densest?"},
+    {"octave": "03", "label": "Vector Flow", "question": "Which layer has the largest state change, and does ablating it change the capital logit?"},
+    {"octave": "04", "label": "Hardware Locks", "question": "Does country identity stay locked when the wording changes from direct to paraphrase?"},
+    {"octave": "05", "label": "Wireless Power Transduction", "question": "Does cutting last-token attention to the country token drop the capital logit?"},
+    {"octave": "06", "label": "Entropy Sinks", "question": "At which layer does the capital become the leading lens token?"},
+    {"octave": "07", "label": "Swarm Routing", "question": "When two countries are present, does the asked country carry the answer pathway?"},
+    {"octave": "08", "label": "Temporal Sync", "question": "On a reverse prompt, does the city token reach the country answer before the last token?"},
+    {"octave": "09", "label": "OMNI Master Closure", "question": "After the capital is written, does the next state stay closed on that answer?"},
+    {"octave": "10", "label": "Sub-atomic pinion", "question": "Do sparse features recover country identity across paraphrase?"},
+    {"octave": "11", "label": "Field polarization", "question": "Do direct and reverse prompts occupy two distinguishable internal directions?"}
+  ],
+  "winRule": "A question is answered when the holdout measurement recovers the named internal fact. A FractiSI visibility difference requires the FractiSI score above every matched current-tool score on that same fact, with the paired bootstrap interval above zero. A tie is not a difference. Sample sizes are exploratory.",
+  "notClaimed": "An octave label does not make the network fractal. A lens rank is a readout, not a full internal explanation."
+}

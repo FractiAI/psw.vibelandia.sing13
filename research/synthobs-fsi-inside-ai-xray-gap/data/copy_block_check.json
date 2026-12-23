@@ -1,0 +1,24 @@
+{
+  "prompt": "The cat sat on the mat. The cat sat on the",
+  "target": "mat",
+  "gpt2": {
+    "model": "gpt2",
+    "source": 5,
+    "baseLogit": -60.98122787475586,
+    "blockedLayer": 5,
+    "cleanMass": 0.1441168189048767,
+    "blockedMass": 0.0,
+    "oneLayerDrop": 9.89114761352539,
+    "allLayerDrop": 19.792278289794922
+  },
+  "qwen": {
+    "model": "qwen",
+    "source": 5,
+    "baseLogit": 25.125,
+    "blockedLayer": 23,
+    "cleanMass": 0.20986294746398926,
+    "blockedMass": 0.0,
+    "oneLayerDrop": -1.125,
+    "allLayerDrop": -1.0
+  }
+}

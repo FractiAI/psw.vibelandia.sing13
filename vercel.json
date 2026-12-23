@@ -5,6 +5,22 @@
   "framework": null,
   "rewrites": [
     {
+      "source": "/ship-blog/fsi-inside-ai-001",
+      "destination": "/interfaces/blog-fsi-inside-ai-001-2026-12.html"
+    },
+    {
+      "source": "/ship-blog/fsi-inside-ai-001/",
+      "destination": "/interfaces/blog-fsi-inside-ai-001-2026-12.html"
+    },
+    {
+      "source": "/whitepaper/fsi-inside-ai-001",
+      "destination": "/interfaces/whitepaper-surface.html?id=synthobs-fsi-inside-ai-001-2026-12"
+    },
+    {
+      "source": "/whitepaper/fsi-inside-ai-001/",
+      "destination": "/interfaces/whitepaper-surface.html?id=synthobs-fsi-inside-ai-001-2026-12"
+    },
+    {
       "source": "/whitepaper/wiring-bridge-thickening/",
       "destination": "/api/whitepaper?id=synthobs-wiring-bridge-thickening-2026-11"
     },

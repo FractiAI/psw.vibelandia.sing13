@@ -44,14 +44,14 @@ describe('QUESTFEST latest-six ship blog', () => {
     const posts = listRecentPaperBlogPosts(6);
     expect(posts[0].published >= posts[posts.length - 1].published).toBe(true);
     // Newest first (featured papers with ship notes)
-    expect(posts[0].id).toBe('synthobs-fractisi-lean-rhyming-2026-12');
+    expect(posts[0].id).toBe('synthobs-fsi-inside-ai-001-2026-12');
     expect(posts.map((p) => p.id)).toEqual([
+      'synthobs-fsi-inside-ai-001-2026-12',
       'synthobs-fractisi-lean-rhyming-2026-12',
       'synthobs-infinite-octaves-rhyming-architecture-2026-12',
       'synthobs-model7-xray-expedition-2026-12',
       'synthobs-outsider-friction-expedition-2026-12',
       'synthobs-neutron-world-model-2026-12',
-      'synthobs-fractisi-xray-expedition-2026-12',
     ]);
   });
 });

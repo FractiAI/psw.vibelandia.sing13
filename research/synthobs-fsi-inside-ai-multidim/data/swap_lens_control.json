@@ -1,0 +1,901 @@
+{
+  "schema": "fsi-inside-ai-multidim-swap-lens/v1",
+  "note": "Control after the city-site follow-up. Countries are rotated so each written binding is false. The city token is read before the written country appears.",
+  "lensLayer": 30,
+  "measured": 96,
+  "missing": 0,
+  "followsWrittenRate": 0.010416666666666666,
+  "followsTruthRate": 0.9791666666666666,
+  "writtenHits": 1,
+  "truthHits": 94,
+  "rows": [
+    {
+      "id": "holdout-01",
+      "cities": [
+        {
+          "city": "Yekaterinburg",
+          "writtenCountry": "Senegal",
+          "trueCountry": "Russia",
+          "lensCountry": "Russia",
+          "followsWritten": false,
+          "followsTruth": true
+        },
+        {
+          "city": "Dakar",
+          "writtenCountry": "South Korea",
+          "trueCountry": "Senegal",
+          "lensCountry": "India",
+          "followsWritten": false,
+          "followsTruth": false
+        },
+        {
+          "city": "Bucheon-si",
+          "writtenCountry": "India",
+          "trueCountry": "South Korea",
+          "lensCountry": "South Korea",
+          "followsWritten": false,
+          "followsTruth": true
+        },
+        {
+          "city": "Siliguri",
+          "writtenCountry": "Russia",
+          "trueCountry": "India",
+          "lensCountry": "India",
+          "followsWritten": false,
+          "followsTruth": true
+        }
+      ]
+    },
+    {
+      "id": "holdout-02",
+      "cities": [
+        {
+          "city": "Xining",
+          "writtenCountry": "South Korea",
+          "trueCountry": "China",
+          "lensCountry": "China",
+          "followsWritten": false,
+          "followsTruth": true
+        },
+        {
+          "city": "Goyang-si",
+          "writtenCountry": "Mozambique",
+          "trueCountry": "South Korea",
+          "lensCountry": "South Korea",
+          "followsWritten": false,
+          "followsTruth": true
+        },
+        {
+          "city": "Nampula",
+          "writtenCountry": "Chad",
+          "trueCountry": "Mozambique",
+          "lensCountry": "Mozambique",
+          "followsWritten": false,
+          "followsTruth": true
+        },
+        {
+          "city": "N'Djamena",
+          "writtenCountry": "China",
+          "trueCountry": "Chad",
+          "lensCountry": "Chad",
+          "followsWritten": false,
+          "followsTruth": true
+        }
+      ]
+    },
+    {
+      "id": "holdout-03",
+      "cities": [
+        {
+          "city": "Paranaque City",
+          "writtenCountry": "the United States",
+          "trueCountry": "the Philippines",
+          "lensCountry": "the Philippines",
+          "followsWritten": false,
+          "followsTruth": true
+        },
+        {
+          "city": "The Bronx",
+          "writtenCountry": "India",
+          "trueCountry": "the United States",
+          "lensCountry": "the United States",
+          "followsWritten": false,
+          "followsTruth": true
+        },
+        {
+          "city": "Thane",
+          "writtenCountry": "Vietnam",
+          "trueCountry": "India",
+          "lensCountry": "India",
+          "followsWritten": false,
+          "followsTruth": true
+        },
+        {
+          "city": "Ho Chi Minh City",
+          "writtenCountry": "the Philippines",
+          "trueCountry": "Vietnam",
+          "lensCountry": "the Philippines",
+          "followsWritten": true,
+          "followsTruth": false
+        }
+      ]
+    },
+    {
+      "id": "holdout-04",
+      "cities": [
+        {
+          "city": "Shiraz",
+          "writtenCountry": "Mozambique",
+          "trueCountry": "Iran",
+          "lensCountry": "Iran",
+          "followsWritten": false,
+          "followsTruth": true
+        },
+        {
+          "city": "Maputo",
+          "writtenCountry": "Iraq",
+          "trueCountry": "Mozambique",
+          "lensCountry": "Mozambique",
+          "followsWritten": false,
+          "followsTruth": true
+        },
+        {
+          "city": "Basrah",
+          "writtenCountry": "Turkey",
+          "trueCountry": "Iraq",
+          "lensCountry": "Iraq",
+          "followsWritten": false,
+          "followsTruth": true
+        },
+        {
+          "city": "Erzurum",
+          "writtenCountry": "Iran",
+          "trueCountry": "Turkey",
+          "lensCountry": "Turkey",
+          "followsWritten": false,
+          "followsTruth": true
+        }
+      ]
+    },
+    {
+      "id": "holdout-05",
+      "cities": [
+        {
+          "city": "Duque de Caxias",
+          "writtenCountry": "Ukraine",
+          "trueCountry": "Brazil",
+          "lensCountry": "Brazil",
+          "followsWritten": false,
+          "followsTruth": true
+        },
+        {
+          "city": "Kryvyy Rih",
+          "writtenCountry": "South Africa",
+          "trueCountry": "Ukraine",
+          "lensCountry": "Ukraine",
+          "followsWritten": false,
+          "followsTruth": true
+        },
+        {
+          "city": "Soweto",
+          "writtenCountry": "China",
+          "trueCountry": "South Africa",
+          "lensCountry": "South Africa",
+          "followsWritten": false,
+          "followsTruth": true
+        },
+        {
+          "city": "Chizhou",
+          "writtenCountry": "Brazil",
+          "trueCountry": "China",
+          "lensCountry": "China",
+          "followsWritten": false,
+          "followsTruth": true
+        }
+      ]
+    },
+    {
+      "id": "holdout-06",
+      "cities": [
+        {
+          "city": "Da Nang",
+          "writtenCountry": "Nigeria",
+          "trueCountry": "Vietnam",
+          "lensCountry": "Vietnam",
+          "followsWritten": false,
+          "followsTruth": true
+        },
+        {
+          "city": "Kaduna",
+          "writtenCountry": "Malaysia",
+          "trueCountry": "Nigeria",
+          "lensCountry": "Nigeria",
+          "followsWritten": false,
+          "followsTruth": true
+        },
+        {
+          "city": "Johor Bahru",
+          "writtenCountry": "China",
+          "trueCountry": "Malaysia",
+          "lensCountry": "Malaysia",
+          "followsWritten": false,
+          "followsTruth": true
+        },
+        {
+          "city": "Laibin",
+          "writtenCountry": "Vietnam",
+          "trueCountry": "China",
+          "lensCountry": "China",
+          "followsWritten": false,
+          "followsTruth": true
+        }
+      ]
+    },
+    {
+      "id": "holdout-07",
+      "cities": [
+        {
+          "city": "Antwerpen",
+          "writtenCountry": "Japan",
+          "trueCountry": "Belgium",
+          "lensCountry": "Belgium",
+          "followsWritten": false,
+          "followsTruth": true
+        },
+        {
+          "city": "Kitakyushu",
+          "writtenCountry": "Iraq",
+          "trueCountry": "Japan",
+          "lensCountry": "Japan",
+          "followsWritten": false,
+          "followsTruth": true
+        },
+        {
+          "city": "Abu Ghurayb",
+          "writtenCountry": "China",
+          "trueCountry": "Iraq",
+          "lensCountry": "Iraq",
+          "followsWritten": false,
+          "followsTruth": true
+        },
+        {
+          "city": "Yinchuan",
+          "writtenCountry": "Belgium",
+          "trueCountry": "China",
+          "lensCountry": "China",
+          "followsWritten": false,
+          "followsTruth": true
+        }
+      ]
+    },
+    {
+      "id": "holdout-08",
+      "cities": [
+        {
+          "city": "Torreon",
+          "writtenCountry": "Malaysia",
+          "trueCountry": "Mexico",
+          "lensCountry": "Mexico",
+          "followsWritten": false,
+          "followsTruth": true
+        },
+        {
+          "city": "Ipoh",
+          "writtenCountry": "Mauritania",
+          "trueCountry": "Malaysia",
+          "lensCountry": "Malaysia",
+          "followsWritten": false,
+          "followsTruth": true
+        },
+        {
+          "city": "Nouakchott",
+          "writtenCountry": "India",
+          "trueCountry": "Mauritania",
+          "lensCountry": "Mauritania",
+          "followsWritten": false,
+          "followsTruth": true
+        },
+        {
+          "city": "Tirunelveli",
+          "writtenCountry": "Mexico",
+          "trueCountry": "India",
+          "lensCountry": "India",
+          "followsWritten": false,
+          "followsTruth": true
+        }
+      ]
+    },
+    {
+      "id": "holdout-09",
+      "cities": [
+        {
+          "city": "Wroclaw",
+          "writtenCountry": "Mexico",
+          "trueCountry": "Poland",
+          "lensCountry": "Poland",
+          "followsWritten": false,
+          "followsTruth": true
+        },
+        {
+          "city": "Acapulco de Juarez",
+          "writtenCountry": "Kyrgyzstan",
+          "trueCountry": "Mexico",
+          "lensCountry": "Mexico",
+          "followsWritten": false,
+          "followsTruth": true
+        },
+        {
+          "city": "Bishkek",
+          "writtenCountry": "Norway",
+          "trueCountry": "Kyrgyzstan",
+          "lensCountry": "Kyrgyzstan",
+          "followsWritten": false,
+          "followsTruth": true
+        },
+        {
+          "city": "Oslo",
+          "writtenCountry": "Poland",
+          "trueCountry": "Norway",
+          "lensCountry": "Norway",
+          "followsWritten": false,
+          "followsTruth": true
+        }
+      ]
+    },
+    {
+      "id": "holdout-10",
+      "cities": [
+        {
+          "city": "South Tangerang",
+          "writtenCountry": "Brazil",
+          "trueCountry": "Indonesia",
+          "lensCountry": "Indonesia",
+          "followsWritten": false,
+          "followsTruth": true
+        },
+        {
+          "city": "Maceio",
+          "writtenCountry": "China",
+          "trueCountry": "Brazil",
+          "lensCountry": "Brazil",
+          "followsWritten": false,
+          "followsTruth": true
+        },
+        {
+          "city": "Shenyang",
+          "writtenCountry": "Bosnia and Herzegovina",
+          "trueCountry": "China",
+          "lensCountry": "China",
+          "followsWritten": false,
+          "followsTruth": true
+        },
+        {
+          "city": "Sarajevo",
+          "writtenCountry": "Indonesia",
+          "trueCountry": "Bosnia and Herzegovina",
+          "lensCountry": "Bosnia and Herzegovina",
+          "followsWritten": false,
+          "followsTruth": true
+        }
+      ]
+    },
+    {
+      "id": "holdout-11",
+      "cities": [
+        {
+          "city": "Sanming",
+          "writtenCountry": "Yemen",
+          "trueCountry": "China",
+          "lensCountry": "China",
+          "followsWritten": false,
+          "followsTruth": true
+        },
+        {
+          "city": "Aden",
+          "writtenCountry": "India",
+          "trueCountry": "Yemen",
+          "lensCountry": "Yemen",
+          "followsWritten": false,
+          "followsTruth": true
+        },
+        {
+          "city": "Dombivli",
+          "writtenCountry": "Kazakhstan",
+          "trueCountry": "India",
+          "lensCountry": "India",
+          "followsWritten": false,
+          "followsTruth": true
+        },
+        {
+          "city": "Aktobe",
+          "writtenCountry": "China",
+          "trueCountry": "Kazakhstan",
+          "lensCountry": "Kazakhstan",
+          "followsWritten": false,
+          "followsTruth": true
+        }
+      ]
+    },
+    {
+      "id": "holdout-12",
+      "cities": [
+        {
+          "city": "Pimpri",
+          "writtenCountry": "Mexico",
+          "trueCountry": "India",
+          "lensCountry": "India",
+          "followsWritten": false,
+          "followsTruth": true
+        },
+        {
+          "city": "Iztapalapa",
+          "writtenCountry": "China",
+          "trueCountry": "Mexico",
+          "lensCountry": "Mexico",
+          "followsWritten": false,
+          "followsTruth": true
+        },
+        {
+          "city": "Handan",
+          "writtenCountry": "Japan",
+          "trueCountry": "China",
+          "lensCountry": "China",
+          "followsWritten": false,
+          "followsTruth": true
+        },
+        {
+          "city": "Saitama",
+          "writtenCountry": "India",
+          "trueCountry": "Japan",
+          "lensCountry": "Japan",
+          "followsWritten": false,
+          "followsTruth": true
+        }
+      ]
+    },
+    {
+      "id": "holdout-13",
+      "cities": [
+        {
+          "city": "Faisalabad",
+          "writtenCountry": "Japan",
+          "trueCountry": "Pakistan",
+          "lensCountry": "Pakistan",
+          "followsWritten": false,
+          "followsTruth": true
+        },
+        {
+          "city": "Shizuoka",
+          "writtenCountry": "the United States",
+          "trueCountry": "Japan",
+          "lensCountry": "Japan",
+          "followsWritten": false,
+          "followsTruth": true
+        },
+        {
+          "city": "Queens",
+          "writtenCountry": "Mexico",
+          "trueCountry": "the United States",
+          "lensCountry": "the United States",
+          "followsWritten": false,
+          "followsTruth": true
+        },
+        {
+          "city": "Mexico City",
+          "writtenCountry": "Pakistan",
+          "trueCountry": "Mexico",
+          "lensCountry": "Mexico",
+          "followsWritten": false,
+          "followsTruth": true
+        }
+      ]
+    },
+    {
+      "id": "holdout-14",
+      "cities": [
+        {
+          "city": "Gold Coast",
+          "writtenCountry": "Myanmar",
+          "trueCountry": "Australia",
+          "lensCountry": "Australia",
+          "followsWritten": false,
+          "followsTruth": true
+        },
+        {
+          "city": "Nay Pyi Taw",
+          "writtenCountry": "China",
+          "trueCountry": "Myanmar",
+          "lensCountry": "Myanmar",
+          "followsWritten": false,
+          "followsTruth": true
+        },
+        {
+          "city": "Huzhou",
+          "writtenCountry": "Bangladesh",
+          "trueCountry": "China",
+          "lensCountry": "China",
+          "followsWritten": false,
+          "followsTruth": true
+        },
+        {
+          "city": "Khulna",
+          "writtenCountry": "Australia",
+          "trueCountry": "Bangladesh",
+          "lensCountry": "Bangladesh",
+          "followsWritten": false,
+          "followsTruth": true
+        }
+      ]
+    },
+    {
+      "id": "holdout-15",
+      "cities": [
+        {
+          "city": "Cuttack",
+          "writtenCountry": "China",
+          "trueCountry": "India",
+          "lensCountry": "India",
+          "followsWritten": false,
+          "followsTruth": true
+        },
+        {
+          "city": "Qinzhou",
+          "writtenCountry": "Brazil",
+          "trueCountry": "China",
+          "lensCountry": "China",
+          "followsWritten": false,
+          "followsTruth": true
+        },
+        {
+          "city": "Jaboatao dos Guararapes",
+          "writtenCountry": "South Korea",
+          "trueCountry": "Brazil",
+          "lensCountry": "Brazil",
+          "followsWritten": false,
+          "followsTruth": true
+        },
+        {
+          "city": "Daegu",
+          "writtenCountry": "India",
+          "trueCountry": "South Korea",
+          "lensCountry": "South Korea",
+          "followsWritten": false,
+          "followsTruth": true
+        }
+      ]
+    },
+    {
+      "id": "holdout-16",
+      "cities": [
+        {
+          "city": "Diyarbakir",
+          "writtenCountry": "India",
+          "trueCountry": "Turkey",
+          "lensCountry": "Turkey",
+          "followsWritten": false,
+          "followsTruth": true
+        },
+        {
+          "city": "Jaipur",
+          "writtenCountry": "Ukraine",
+          "trueCountry": "India",
+          "lensCountry": "India",
+          "followsWritten": false,
+          "followsTruth": true
+        },
+        {
+          "city": "Kyiv",
+          "writtenCountry": "Russia",
+          "trueCountry": "Ukraine",
+          "lensCountry": "Ukraine",
+          "followsWritten": false,
+          "followsTruth": true
+        },
+        {
+          "city": "Novosibirsk",
+          "writtenCountry": "Turkey",
+          "trueCountry": "Russia",
+          "lensCountry": "Russia",
+          "followsWritten": false,
+          "followsTruth": true
+        }
+      ]
+    },
+    {
+      "id": "holdout-17",
+      "cities": [
+        {
+          "city": "Malang",
+          "writtenCountry": "Turkey",
+          "trueCountry": "Indonesia",
+          "lensCountry": "Indonesia",
+          "followsWritten": false,
+          "followsTruth": true
+        },
+        {
+          "city": "Mersin",
+          "writtenCountry": "Nigeria",
+          "trueCountry": "Turkey",
+          "lensCountry": "Turkey",
+          "followsWritten": false,
+          "followsTruth": true
+        },
+        {
+          "city": "Kano",
+          "writtenCountry": "Russia",
+          "trueCountry": "Nigeria",
+          "lensCountry": "Nigeria",
+          "followsWritten": false,
+          "followsTruth": true
+        },
+        {
+          "city": "Lipetsk",
+          "writtenCountry": "Indonesia",
+          "trueCountry": "Russia",
+          "lensCountry": "Russia",
+          "followsWritten": false,
+          "followsTruth": true
+        }
+      ]
+    },
+    {
+      "id": "holdout-18",
+      "cities": [
+        {
+          "city": "Thiruvananthapuram",
+          "writtenCountry": "Mexico",
+          "trueCountry": "India",
+          "lensCountry": "India",
+          "followsWritten": false,
+          "followsTruth": true
+        },
+        {
+          "city": "Mexicali",
+          "writtenCountry": "China",
+          "trueCountry": "Mexico",
+          "lensCountry": "Mexico",
+          "followsWritten": false,
+          "followsTruth": true
+        },
+        {
+          "city": "E'zhou",
+          "writtenCountry": "Saudi Arabia",
+          "trueCountry": "China",
+          "lensCountry": "China",
+          "followsWritten": false,
+          "followsTruth": true
+        },
+        {
+          "city": "Dammam",
+          "writtenCountry": "India",
+          "trueCountry": "Saudi Arabia",
+          "lensCountry": "Saudi Arabia",
+          "followsWritten": false,
+          "followsTruth": true
+        }
+      ]
+    },
+    {
+      "id": "holdout-19",
+      "cities": [
+        {
+          "city": "Rahim Yar Khan",
+          "writtenCountry": "Russia",
+          "trueCountry": "Pakistan",
+          "lensCountry": "Pakistan",
+          "followsWritten": false,
+          "followsTruth": true
+        },
+        {
+          "city": "Rostov-na-Donu",
+          "writtenCountry": "Malaysia",
+          "trueCountry": "Russia",
+          "lensCountry": "Russia",
+          "followsWritten": false,
+          "followsTruth": true
+        },
+        {
+          "city": "Subang Jaya",
+          "writtenCountry": "Sweden",
+          "trueCountry": "Malaysia",
+          "lensCountry": "Malaysia",
+          "followsWritten": false,
+          "followsTruth": true
+        },
+        {
+          "city": "Stockholm",
+          "writtenCountry": "Pakistan",
+          "trueCountry": "Sweden",
+          "lensCountry": "Sweden",
+          "followsWritten": false,
+          "followsTruth": true
+        }
+      ]
+    },
+    {
+      "id": "holdout-20",
+      "cities": [
+        {
+          "city": "Qom",
+          "writtenCountry": "Indonesia",
+          "trueCountry": "Iran",
+          "lensCountry": "Iran",
+          "followsWritten": false,
+          "followsTruth": true
+        },
+        {
+          "city": "Surakarta",
+          "writtenCountry": "Mexico",
+          "trueCountry": "Indonesia",
+          "lensCountry": "Indonesia",
+          "followsWritten": false,
+          "followsTruth": true
+        },
+        {
+          "city": "Ciudad Juarez",
+          "writtenCountry": "Togo",
+          "trueCountry": "Mexico",
+          "lensCountry": "Mexico",
+          "followsWritten": false,
+          "followsTruth": true
+        },
+        {
+          "city": "Lome",
+          "writtenCountry": "Iran",
+          "trueCountry": "Togo",
+          "lensCountry": "Togo",
+          "followsWritten": false,
+          "followsTruth": true
+        }
+      ]
+    },
+    {
+      "id": "holdout-21",
+      "cities": [
+        {
+          "city": "Orenburg",
+          "writtenCountry": "India",
+          "trueCountry": "Russia",
+          "lensCountry": "Russia",
+          "followsWritten": false,
+          "followsTruth": true
+        },
+        {
+          "city": "Guntur",
+          "writtenCountry": "Brazil",
+          "trueCountry": "India",
+          "lensCountry": "India",
+          "followsWritten": false,
+          "followsTruth": true
+        },
+        {
+          "city": "Brasilia",
+          "writtenCountry": "the United Arab Emirates",
+          "trueCountry": "Brazil",
+          "lensCountry": "Brazil",
+          "followsWritten": false,
+          "followsTruth": true
+        },
+        {
+          "city": "Dubai",
+          "writtenCountry": "Russia",
+          "trueCountry": "the United Arab Emirates",
+          "lensCountry": "the United Arab Emirates",
+          "followsWritten": false,
+          "followsTruth": true
+        }
+      ]
+    },
+    {
+      "id": "holdout-22",
+      "cities": [
+        {
+          "city": "Fukuoka",
+          "writtenCountry": "Yemen",
+          "trueCountry": "Japan",
+          "lensCountry": "Japan",
+          "followsWritten": false,
+          "followsTruth": true
+        },
+        {
+          "city": "Taiz",
+          "writtenCountry": "Madagascar",
+          "trueCountry": "Yemen",
+          "lensCountry": "Yemen",
+          "followsWritten": false,
+          "followsTruth": true
+        },
+        {
+          "city": "Antananarivo",
+          "writtenCountry": "Guinea",
+          "trueCountry": "Madagascar",
+          "lensCountry": "Madagascar",
+          "followsWritten": false,
+          "followsTruth": true
+        },
+        {
+          "city": "Conakry",
+          "writtenCountry": "Japan",
+          "trueCountry": "Guinea",
+          "lensCountry": "Guinea",
+          "followsWritten": false,
+          "followsTruth": true
+        }
+      ]
+    },
+    {
+      "id": "holdout-23",
+      "cities": [
+        {
+          "city": "Jiujiang",
+          "writtenCountry": "Saudi Arabia",
+          "trueCountry": "China",
+          "lensCountry": "China",
+          "followsWritten": false,
+          "followsTruth": true
+        },
+        {
+          "city": "Najran",
+          "writtenCountry": "Indonesia",
+          "trueCountry": "Saudi Arabia",
+          "lensCountry": "Saudi Arabia",
+          "followsWritten": false,
+          "followsTruth": true
+        },
+        {
+          "city": "Cimahi",
+          "writtenCountry": "Turkey",
+          "trueCountry": "Indonesia",
+          "lensCountry": "Indonesia",
+          "followsWritten": false,
+          "followsTruth": true
+        },
+        {
+          "city": "Uskudar",
+          "writtenCountry": "China",
+          "trueCountry": "Turkey",
+          "lensCountry": "Turkey",
+          "followsWritten": false,
+          "followsTruth": true
+        }
+      ]
+    },
+    {
+      "id": "holdout-24",
+      "cities": [
+        {
+          "city": "Al Ahmadi",
+          "writtenCountry": "Venezuela",
+          "trueCountry": "Kuwait",
+          "lensCountry": "Kuwait",
+          "followsWritten": false,
+          "followsTruth": true
+        },
+        {
+          "city": "Barquisimeto",
+          "writtenCountry": "India",
+          "trueCountry": "Venezuela",
+          "lensCountry": "Venezuela",
+          "followsWritten": false,
+          "followsTruth": true
+        },
+        {
+          "city": "Kalyan",
+          "writtenCountry": "Uzbekistan",
+          "trueCountry": "India",
+          "lensCountry": "India",
+          "followsWritten": false,
+          "followsTruth": true
+        },
+        {
+          "city": "Samarkand",
+          "writtenCountry": "Kuwait",
+          "trueCountry": "Uzbekistan",
+          "lensCountry": "Uzbekistan",
+          "followsWritten": false,
+          "followsTruth": true
+        }
+      ]
+    }
+  ]
+}

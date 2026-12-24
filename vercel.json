@@ -93,6 +93,22 @@
       "destination": "/interfaces/whitepaper-surface.html?id=synthobs-neutron-world-model-2026-12"
     },
     {
+      "source": "/ship-blog/fsi-inside-ai-copy-cause",
+      "destination": "/interfaces/blog-fsi-inside-ai-copy-cause-2026-12.html"
+    },
+    {
+      "source": "/ship-blog/fsi-inside-ai-copy-cause/",
+      "destination": "/interfaces/blog-fsi-inside-ai-copy-cause-2026-12.html"
+    },
+    {
+      "source": "/whitepaper/fsi-inside-ai-copy-cause",
+      "destination": "/interfaces/whitepaper-surface.html?id=synthobs-fsi-inside-ai-copy-cause-2026-12"
+    },
+    {
+      "source": "/whitepaper/fsi-inside-ai-copy-cause/",
+      "destination": "/interfaces/whitepaper-surface.html?id=synthobs-fsi-inside-ai-copy-cause-2026-12"
+    },
+    {
       "source": "/ship-blog/fractisi-xray-expedition",
       "destination": "/interfaces/blog-fractisi-xray-expedition-2026-12.html"
     },

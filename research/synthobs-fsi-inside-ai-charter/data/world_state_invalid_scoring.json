@@ -1,0 +1,30 @@
+{
+  "structures": [],
+  "predictions": [
+    {
+      "experiment": "fractal-xray",
+      "band": [
+        3,
+        5
+      ],
+      "baselineBands": {
+        "activation": [
+          9,
+          11
+        ],
+        "homology": [
+          9,
+          11
+        ]
+      }
+    },
+    {
+      "experiment": "experiment-2",
+      "predictedLayer": 11,
+      "baselineLayer": 7
+    }
+  ],
+  "results": {
+    "shortAnswer": "Yes"
+  }
+}

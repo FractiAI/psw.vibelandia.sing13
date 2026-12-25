@@ -1,0 +1,44 @@
+{
+  "schema": "fsi-inside-ai-gpt2-stack/v1",
+  "modelId": "gpt2",
+  "instrumentation": "TransformerLens TransformerBridge",
+  "capability": {
+    "discoveryDirectHitRate": 0.0,
+    "holdoutDirectHitRate": 0.0,
+    "holdoutTopTokens": [
+      " now",
+      " now",
+      " home",
+      " a",
+      " now",
+      " a",
+      " now",
+      " the",
+      " the",
+      " a",
+      " a",
+      " a"
+    ]
+  },
+  "baselinesRun": {
+    "transformerLens": true,
+    "neuronpediaSae": true,
+    "neuronpediaError": null,
+    "clustering": true,
+    "cka": true,
+    "persistentHomology": true
+  },
+  "countryReadout": {
+    "activationAccuracy": 0.0,
+    "fingerprintAccuracy": 0.0,
+    "neuronpediaSaeAccuracy": 0.0,
+    "clusterCount": 2
+  },
+  "ckaEarlyLateHoldout": 0.8434489965438843,
+  "persistentHomology": {
+    "h0Max": 14.146661758422852,
+    "h1Max": 0.44139575958251953
+  },
+  "note": "This receipt runs the named GPT-2 stack. GPT-2 does not produce the capital, so it is not the primary visibility test.",
+  "elapsedSec": 70.8982105255127
+}

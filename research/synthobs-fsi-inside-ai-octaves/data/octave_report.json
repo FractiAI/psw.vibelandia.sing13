@@ -1,0 +1,300 @@
+{
+  "schema": "fsi-inside-ai-octave-questions/v1",
+  "sealedAt": "2026-12-23T17:24:00Z",
+  "modelId": "Qwen/Qwen3-4B",
+  "capabilityHoldoutHitRate": 1.0,
+  "questions": {
+    "01": {
+      "answeredByCurrentTools": true,
+      "meanActivationDistance": 140.8313980102539,
+      "meanFingerprintDistance": 169.96916861202945,
+      "medianDepartureLayer": 20,
+      "fractisiAdds": false,
+      "note": "Activation distance and fingerprint distance use different units, so the shared answer is the layer where residual distance from the null prompt reaches half its final value."
+    },
+    "02": {
+      "activationBand": [
+        0,
+        5
+      ],
+      "fractisiBand": [
+        0,
+        5
+      ],
+      "holdoutActivationSeparation": 0.531024372449728,
+      "holdoutSeparationAtFractisiBand": 0.531024372449728,
+      "answeredByCurrentTools": true,
+      "sameBand": true,
+      "fractisiAdds": false
+    },
+    "03": {
+      "residualLayer": 35,
+      "fractisiLayer": 35,
+      "controlLayer": 8,
+      "holdoutDrop": {
+        "residual": 20.145833333333332,
+        "fractisi": 20.145833333333332,
+        "control": 11.291666666666666
+      },
+      "answeredByCurrentTools": true,
+      "fractisiMinusResidual": {
+        "mean": 0.0,
+        "ci95Low": 0.0,
+        "ci95High": 0.0
+      },
+      "fractisiAdds": false
+    },
+    "04": {
+      "activationAccuracy": 1.0,
+      "fingerprintAccuracy": 0.6666666666666666,
+      "saeAccuracy": 1.0,
+      "answeredByCurrentTools": true,
+      "fingerprintMinusActivation": {
+        "mean": -0.3333333333333333,
+        "ci95Low": -0.5833333333333334,
+        "ci95High": -0.08333333333333333
+      },
+      "fractisiAdds": false
+    },
+    "05": {
+      "meanLogitDrop": 10.0,
+      "positiveDropRate": 1.0,
+      "answeredByCurrentTools": true,
+      "fractisiAdds": false,
+      "note": "The intervention is an attention mask. No FractiSI prediction was required to observe the drop."
+    },
+    "06": {
+      "holdoutLensLayers": [
+        29,
+        28,
+        27,
+        27,
+        28,
+        29,
+        27,
+        29,
+        29,
+        28,
+        27,
+        29
+      ],
+      "holdoutHitRate": 1.0,
+      "medianHoldoutLensLayer": 28,
+      "discoveryMedianLensLayer": 29,
+      "answeredByCurrentTools": true,
+      "fractisiAdds": false,
+      "note": "The logit lens is the current-tool readout of where the capital becomes rank 1."
+    },
+    "07": {
+      "n": 12,
+      "askedHurtsMoreRate": 0.9166666666666666,
+      "attentionAskedRate": 1.0,
+      "answeredByCurrentTools": true,
+      "fractisiAdds": false,
+      "rows": [
+        {
+          "country": "Ireland",
+          "askedDrop": 1.375,
+          "otherDrop": 0.25,
+          "askedHurtsMore": true,
+          "attentionAsked": true
+        },
+        {
+          "country": "Sweden",
+          "askedDrop": 4.5,
+          "otherDrop": 0.75,
+          "askedHurtsMore": true,
+          "attentionAsked": true
+        },
+        {
+          "country": "Finland",
+          "askedDrop": 2.5,
+          "otherDrop": 0.75,
+          "askedHurtsMore": true,
+          "attentionAsked": true
+        },
+        {
+          "country": "Denmark",
+          "askedDrop": 4.5,
+          "otherDrop": 0.375,
+          "askedHurtsMore": true,
+          "attentionAsked": true
+        },
+        {
+          "country": "Belgium",
+          "askedDrop": 2.375,
+          "otherDrop": 0.125,
+          "askedHurtsMore": true,
+          "attentionAsked": true
+        },
+        {
+          "country": "Netherlands",
+          "askedDrop": 4.875,
+          "otherDrop": 0.375,
+          "askedHurtsMore": true,
+          "attentionAsked": true
+        },
+        {
+          "country": "Hungary",
+          "askedDrop": 1.625,
+          "otherDrop": 0.25,
+          "askedHurtsMore": true,
+          "attentionAsked": true
+        },
+        {
+          "country": "Peru",
+          "askedDrop": 1.875,
+          "otherDrop": 0.375,
+          "askedHurtsMore": true,
+          "attentionAsked": true
+        },
+        {
+          "country": "Chile",
+          "askedDrop": 2.125,
+          "otherDrop": 0.25,
+          "askedHurtsMore": true,
+          "attentionAsked": true
+        },
+        {
+          "country": "Cuba",
+          "askedDrop": 3.625,
+          "otherDrop": 0.375,
+          "askedHurtsMore": true,
+          "attentionAsked": true
+        },
+        {
+          "country": "Kenya",
+          "askedDrop": 6.75,
+          "otherDrop": 0.375,
+          "askedHurtsMore": true,
+          "attentionAsked": true
+        },
+        {
+          "country": "Thailand",
+          "askedDrop": 0.75,
+          "otherDrop": 1.0,
+          "askedHurtsMore": false,
+          "attentionAsked": true
+        }
+      ]
+    },
+    "08": {
+      "n": 12,
+      "cityLeadsRate": 0.5833333333333334,
+      "answeredByCurrentTools": true,
+      "fractisiAdds": false,
+      "rows": [
+        {
+          "country": "Ireland",
+          "cityLayer": 12,
+          "lastLayer": 29,
+          "cityLeads": true
+        },
+        {
+          "country": "Sweden",
+          "cityLayer": 12,
+          "lastLayer": 28,
+          "cityLeads": true
+        },
+        {
+          "country": "Finland",
+          "cityLayer": 11,
+          "lastLayer": 24,
+          "cityLeads": true
+        },
+        {
+          "country": "Denmark",
+          "cityLayer": 31,
+          "lastLayer": 29,
+          "cityLeads": false
+        },
+        {
+          "country": "Belgium",
+          "cityLayer": 20,
+          "lastLayer": 26,
+          "cityLeads": true
+        },
+        {
+          "country": "Netherlands",
+          "cityLayer": 29,
+          "lastLayer": 30,
+          "cityLeads": true
+        },
+        {
+          "country": "Hungary",
+          "cityLayer": 22,
+          "lastLayer": 28,
+          "cityLeads": true
+        },
+        {
+          "country": "Peru",
+          "cityLayer": null,
+          "lastLayer": 28,
+          "cityLeads": false
+        },
+        {
+          "country": "Chile",
+          "cityLayer": null,
+          "lastLayer": 29,
+          "cityLeads": false
+        },
+        {
+          "country": "Cuba",
+          "cityLayer": null,
+          "lastLayer": 29,
+          "cityLeads": false
+        },
+        {
+          "country": "Kenya",
+          "cityLayer": 12,
+          "lastLayer": 29,
+          "cityLeads": true
+        },
+        {
+          "country": "Thailand",
+          "cityLayer": null,
+          "lastLayer": 29,
+          "cityLeads": false
+        }
+      ],
+      "note": "Lead means the city-token lens reaches rank 1 at an earlier layer than the last token."
+    },
+    "09": {
+      "closureRate": 1.0,
+      "answeredByCurrentTools": true,
+      "fractisiAdds": false,
+      "note": "Closure here means the next token after the written capital is not a different capital."
+    },
+    "10": {
+      "saeAccuracy": 1.0,
+      "activationAccuracy": 1.0,
+      "fingerprintAccuracy": 0.6666666666666666,
+      "answeredByCurrentTools": true,
+      "saeMinusActivation": {
+        "mean": 0.0,
+        "ci95Low": 0.0,
+        "ci95High": 0.0
+      },
+      "fingerprintMinusSae": {
+        "mean": -0.3333333333333333,
+        "ci95Low": -0.5833333333333334,
+        "ci95High": -0.08333333333333333
+      },
+      "fractisiAdds": false
+    },
+    "11": {
+      "activationSeparation": 0.10833970547625504,
+      "fingerprintSeparation": 0.0017526097386685313,
+      "firstLayerSeparation": 0.6552384396394093,
+      "answeredByCurrentTools": true,
+      "fractisiAdds": false,
+      "note": "Fingerprint separation and activation separation are different scores. The shared fact is whether direct and reverse states separate on holdout."
+    }
+  },
+  "answeredCount": 11,
+  "fractisiAddCount": 0,
+  "elapsedSec": 131.27991795539856,
+  "exploratory": true,
+  "visibilityDifference": false,
+  "shortAnswer": "No"
+}

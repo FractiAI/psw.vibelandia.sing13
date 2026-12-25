@@ -1,8 +1,22 @@
 {
   "schema": "standalone-suite-manifest/v1",
   "owner": "FractiAI",
-  "updatedAt": "2026-12-17",
+  "updatedAt": "2026-12-25",
   "suites": [
+    {
+      "id": "synthobs-born-again-world-model",
+      "path": "research/synthobs-born-again-world-model",
+      "github": "https://github.com/FractiAI/synthobs-born-again-world-model",
+      "description": "Born-again world model computational lab · application companion · transition criterion not met",
+      "paperIds": [
+        "synthobs-born-again-world-model-2026-12"
+      ],
+      "extraDocs": [
+        "docs/SYNTHOBS_BORN_AGAIN_WORLD_MODEL_EGS_2026-12.md",
+        "interfaces/blog-born-again-world-model-2026-12.html",
+        "research/synthobs-born-again-world-model/README.md"
+      ]
+    },
     {
       "id": "synthobs-fractisi-lean-rhyming",
       "path": "research/synthobs-fractisi-lean-rhyming",

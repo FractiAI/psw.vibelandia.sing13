@@ -1,0 +1,1881 @@
+{
+  "schema": "fsi-inside-001/v1",
+  "question": "Can FractiSI reveal and predict internal GPT-2 structure that conventional tools miss, and do sealed weight edits produce the predicted change?",
+  "seed": 20261221,
+  "modelId": "openai-community/gpt2",
+  "elapsedSec": 274.57,
+  "sealedAt": "2026-12-22T05:27:31Z",
+  "experiments": {
+    "e1_internal_structure": {
+      "paraphrase": {
+        "n": 12,
+        "accuracy": 1.0,
+        "means": {
+          "baseline": 0.08584016558154489,
+          "attention": 0.1538856737132599,
+          "lexical": 0.5746801570077433,
+          "flat": 0.5492069233448545,
+          "fractisi": 0.5746801570077433,
+          "combined": 0.5746801570077433,
+          "random": -0.018759879966776517
+        },
+        "bestConventional": "lexical",
+        "fractisiMinusBest": {
+          "meanDifference": 0.0,
+          "ci95Low": 0.0,
+          "ci95High": 0.0,
+          "nWindows": 12,
+          "nBootstrap": 2000,
+          "baseline": "lexical",
+          "beats": false
+        },
+        "combinedMinusBest": {
+          "meanDifference": 0.0,
+          "ci95Low": 0.0,
+          "ci95High": 0.0,
+          "nWindows": 12,
+          "nBootstrap": 2000,
+          "baseline": "lexical",
+          "beats": false
+        },
+        "rows": [
+          {
+            "id": "para-fwd-spain",
+            "correct": true,
+            "predicted": " Madrid",
+            "rhymeSource": "disc-fwd-spain",
+            "lexicalSource": "disc-fwd-spain",
+            "baseline": 0.08393215979422876,
+            "attention": 0.14172494172494174,
+            "lexical": 0.4548549151997428,
+            "flat": 0.4925287356321839,
+            "fractisi": 0.4548549151997428,
+            "combined": 0.4548549151997428,
+            "random": -0.06386544489992765
+          },
+          {
+            "id": "para-rev-spain",
+            "correct": true,
+            "predicted": " Spain",
+            "rhymeSource": "disc-rev-spain",
+            "lexicalSource": "disc-rev-spain",
+            "baseline": -0.0376296117675428,
+            "attention": 0.2388795112933044,
+            "lexical": 0.6113897596656217,
+            "flat": 0.5437786351579456,
+            "fractisi": 0.6113897596656217,
+            "combined": 0.6113897596656217,
+            "random": -0.09097741339120649
+          },
+          {
+            "id": "para-fwd-france",
+            "correct": true,
+            "predicted": " Paris",
+            "rhymeSource": "disc-fwd-france",
+            "lexicalSource": "disc-fwd-france",
+            "baseline": 0.07164616992203199,
+            "attention": 0.10780081986978539,
+            "lexical": 0.4910859255686842,
+            "flat": 0.5001969295072743,
+            "fractisi": 0.4910859255686842,
+            "combined": 0.4910859255686842,
+            "random": -0.0826581464512499
+          },
+          {
+            "id": "para-rev-france",
+            "correct": true,
+            "predicted": " France",
+            "rhymeSource": "disc-rev-france",
+            "lexicalSource": "disc-rev-france",
+            "baseline": -0.03293545534924845,
+            "attention": 0.20856040511212925,
+            "lexical": 0.5580741097982477,
+            "flat": 0.5715899043485251,
+            "fractisi": 0.5580741097982477,
+            "combined": 0.5580741097982477,
+            "random": -0.09309139136725343
+          },
+          {
+            "id": "para-fwd-germany",
+            "correct": true,
+            "predicted": " Berlin",
+            "rhymeSource": "disc-fwd-germany",
+            "lexicalSource": "disc-fwd-germany",
+            "baseline": 0.05481472550438068,
+            "attention": 0.1243750502371192,
+            "lexical": 0.5473876698014629,
+            "flat": 0.5557310505586368,
+            "fractisi": 0.5473876698014629,
+            "combined": 0.5473876698014629,
+            "random": -0.031147013905634596
+          },
+          {
+            "id": "para-rev-germany",
+            "correct": true,
+            "predicted": " Germany",
+            "rhymeSource": "disc-rev-germany",
+            "lexicalSource": "disc-rev-germany",
+            "baseline": 0.003572863917691504,
+            "attention": 0.22170243549553895,
+            "lexical": 0.5275500361707258,
+            "flat": 0.5337794389518528,
+            "fractisi": 0.5275500361707258,
+            "combined": 0.5275500361707258,
+            "random": -0.05313479623824451
+          },
+          {
+            "id": "para-fwd-japan",
+            "correct": true,
+            "predicted": " Tokyo",
+            "rhymeSource": "disc-fwd-japan",
+            "lexicalSource": "disc-fwd-japan",
+            "baseline": 0.26448436620850413,
+            "attention": 0.046563781046539666,
+            "lexical": 0.6065067116791255,
+            "flat": 0.6038501728156901,
+            "fractisi": 0.6065067116791255,
+            "combined": 0.6065067116791255,
+            "random": -0.015179647938268629
+          },
+          {
+            "id": "para-rev-japan",
+            "correct": true,
+            "predicted": " Japan",
+            "rhymeSource": "disc-rev-japan",
+            "lexicalSource": "disc-rev-japan",
+            "baseline": 0.042086648983200706,
+            "attention": 0.23078932561691182,
+            "lexical": 0.5773169359376256,
+            "flat": 0.4873764166867615,
+            "fractisi": 0.5773169359376256,
+            "combined": 0.5773169359376256,
+            "random": -0.05178040350454144
+          },
+          {
+            "id": "para-fwd-egypt",
+            "correct": true,
+            "predicted": " Cairo",
+            "rhymeSource": "disc-fwd-egypt",
+            "lexicalSource": "disc-fwd-egypt",
+            "baseline": 0.11173539104573588,
+            "attention": 0.13400852021541676,
+            "lexical": 0.6201631701631701,
+            "flat": 0.539747608713126,
+            "fractisi": 0.6201631701631701,
+            "combined": 0.6201631701631701,
+            "random": 0.10391045735873322
+          },
+          {
+            "id": "para-rev-egypt",
+            "correct": true,
+            "predicted": " Egypt",
+            "rhymeSource": "disc-rev-egypt",
+            "lexicalSource": "disc-rev-egypt",
+            "baseline": 0.13779037054899124,
+            "attention": 0.15027730889799856,
+            "lexical": 0.650341612410578,
+            "flat": 0.6002170243549554,
+            "fractisi": 0.650341612410578,
+            "combined": 0.650341612410578,
+            "random": 0.2131782011092356
+          },
+          {
+            "id": "para-fwd-china",
+            "correct": true,
+            "predicted": " Beijing",
+            "rhymeSource": "disc-fwd-china",
+            "lexicalSource": "disc-fwd-china",
+            "baseline": 0.20517643276263967,
+            "attention": 0.03551161482195965,
+            "lexical": 0.5869946145808215,
+            "flat": 0.5708504139538623,
+            "fractisi": 0.5869946145808215,
+            "combined": 0.5869946145808215,
+            "random": -0.12026766337111165
+          },
+          {
+            "id": "para-rev-china",
+            "correct": true,
+            "predicted": " China",
+            "rhymeSource": "disc-rev-china",
+            "lexicalSource": "disc-rev-china",
+            "baseline": 0.12540792540792542,
+            "attention": 0.20643437022747368,
+            "lexical": 0.6644964231171128,
+            "flat": 0.5908367494574391,
+            "fractisi": 0.6644964231171128,
+            "combined": 0.6644964231171128,
+            "random": 0.05989470299815127
+          }
+        ]
+      },
+      "unseenCountry": {
+        "n": 12,
+        "accuracy": 1.0,
+        "means": {
+          "baseline": 0.11653169627307558,
+          "attention": 0.07829856924684511,
+          "lexical": 0.6772841143530798,
+          "flat": 0.7257090132090132,
+          "fractisi": 0.7898862631621252,
+          "combined": 0.7529961417892452,
+          "random": 0.01237641668676151
+        },
+        "bestConventional": "flat",
+        "fractisiMinusBest": {
+          "meanDifference": 0.06417724995311201,
+          "ci95Low": 0.03457846870562388,
+          "ci95High": 0.09634605337191539,
+          "nWindows": 12,
+          "nBootstrap": 2000,
+          "baseline": "flat",
+          "beats": true
+        },
+        "combinedMinusBest": {
+          "meanDifference": 0.027287128580232033,
+          "ci95Low": -0.0073876111914904724,
+          "ci95High": 0.06164774401843364,
+          "nWindows": 12,
+          "nBootstrap": 2000,
+          "baseline": "flat",
+          "beats": false
+        },
+        "rows": [
+          {
+            "id": "hold-fwd-portugal",
+            "correct": true,
+            "predicted": " Lisbon",
+            "rhymeSource": "policy-mean-forward",
+            "lexicalSource": "disc-fwd-china",
+            "baseline": 0.06973715939233181,
+            "attention": 0.03556386142593039,
+            "lexical": 0.726810545776063,
+            "flat": 0.6535407121614019,
+            "fractisi": 0.8189333654850897,
+            "combined": 0.7874527771079495,
+            "random": -0.07311711277228519
+          },
+          {
+            "id": "hold-rev-portugal",
+            "correct": true,
+            "predicted": " Portugal",
+            "rhymeSource": "policy-mean-reverse",
+            "lexicalSource": "disc-rev-china",
+            "baseline": 0.14121855156337915,
+            "attention": 0.04669238807169842,
+            "lexical": 0.7328832087452777,
+            "flat": 0.8353709508881922,
+            "fractisi": 0.8536331484607347,
+            "combined": 0.821111646973716,
+            "random": -0.03433405674784985
+          },
+          {
+            "id": "hold-fwd-poland",
+            "correct": true,
+            "predicted": " Warsaw",
+            "rhymeSource": "policy-mean-forward",
+            "lexicalSource": "disc-fwd-china",
+            "baseline": 0.22177477694719075,
+            "attention": 0.03310827103930552,
+            "lexical": 0.7466441604372639,
+            "flat": 0.6581102805240736,
+            "fractisi": 0.806269592476489,
+            "combined": 0.7876778394019773,
+            "random": -0.057141708865846796
+          },
+          {
+            "id": "hold-rev-poland",
+            "correct": true,
+            "predicted": " Poland",
+            "rhymeSource": "policy-mean-reverse",
+            "lexicalSource": "disc-rev-china",
+            "baseline": 0.1524274575998714,
+            "attention": 0.15089623020657503,
+            "lexical": 0.5858130375371755,
+            "flat": 0.7663049594084077,
+            "fractisi": 0.7537255847600676,
+            "combined": 0.6965155534121051,
+            "random": -0.11978940599630254
+          },
+          {
+            "id": "hold-fwd-austria",
+            "correct": true,
+            "predicted": " Vienna",
+            "rhymeSource": "policy-mean-forward",
+            "lexicalSource": "disc-fwd-china",
+            "baseline": 0.0482678241298931,
+            "attention": 0.04986335503576883,
+            "lexical": 0.6541998231653404,
+            "flat": 0.689120649465477,
+            "fractisi": 0.8030343219998393,
+            "combined": 0.7391407443131581,
+            "random": 0.05245559038662487
+          },
+          {
+            "id": "hold-rev-austria",
+            "correct": true,
+            "predicted": " Austria",
+            "rhymeSource": "policy-mean-reverse",
+            "lexicalSource": "disc-rev-china",
+            "baseline": 0.08758138413310827,
+            "attention": 0.11056185194116229,
+            "lexical": 0.7553050397877984,
+            "flat": 0.8352343059239611,
+            "fractisi": 0.862442729684109,
+            "combined": 0.8339723494895909,
+            "random": 0.1499276585483482
+          },
+          {
+            "id": "hold-fwd-norway",
+            "correct": true,
+            "predicted": " Oslo",
+            "rhymeSource": "policy-mean-forward",
+            "lexicalSource": "disc-fwd-china",
+            "baseline": 0.053982798810385015,
+            "attention": -0.018764568764568765,
+            "lexical": 0.6483120327947914,
+            "flat": 0.6691865605658709,
+            "fractisi": 0.7404911180773249,
+            "combined": 0.7076722128446267,
+            "random": 0.1561851941162286
+          },
+          {
+            "id": "hold-rev-norway",
+            "correct": true,
+            "predicted": " Norway",
+            "rhymeSource": "policy-mean-reverse",
+            "lexicalSource": "disc-rev-china",
+            "baseline": 0.15428020255606462,
+            "attention": 0.13486054175709347,
+            "lexical": 0.5639980708946226,
+            "flat": 0.6887910939635078,
+            "fractisi": 0.7170444498030705,
+            "combined": 0.6606100795755968,
+            "random": -0.015529298287918977
+          },
+          {
+            "id": "hold-fwd-sweden",
+            "correct": true,
+            "predicted": " Stockholm",
+            "rhymeSource": "policy-mean-forward",
+            "lexicalSource": "disc-fwd-china",
+            "baseline": 0.10049031428341773,
+            "attention": 0.08238083755325135,
+            "lexical": 0.6809098947029981,
+            "flat": 0.6794349328832088,
+            "fractisi": 0.7781006349971867,
+            "combined": 0.7393175789727514,
+            "random": 0.17471666264769714
+          },
+          {
+            "id": "hold-rev-sweden",
+            "correct": true,
+            "predicted": " Sweden",
+            "rhymeSource": "policy-mean-reverse",
+            "lexicalSource": "disc-rev-china",
+            "baseline": 0.12723253757736516,
+            "attention": 0.13262599469496023,
+            "lexical": 0.631954826782413,
+            "flat": 0.7689253275460172,
+            "fractisi": 0.7721364842054497,
+            "combined": 0.7316734989148782,
+            "random": 0.042930632585805
+          },
+          {
+            "id": "hold-fwd-finland",
+            "correct": true,
+            "predicted": " Helsinki",
+            "rhymeSource": "policy-mean-forward",
+            "lexicalSource": "disc-fwd-china",
+            "baseline": 0.10380998312032795,
+            "attention": 0.03029097339442167,
+            "lexical": 0.7101880877742947,
+            "flat": 0.7082750582750583,
+            "fractisi": 0.7869865766417491,
+            "combined": 0.7646049352945905,
+            "random": -0.0028293545534924846
+          },
+          {
+            "id": "hold-rev-finland",
+            "correct": true,
+            "predicted": " Finland",
+            "rhymeSource": "policy-mean-reverse",
+            "lexicalSource": "disc-rev-china",
+            "baseline": 0.13757736516357205,
+            "attention": 0.15150309460654288,
+            "lexical": 0.6903906438389197,
+            "flat": 0.756213326902982,
+            "fractisi": 0.7858371513543927,
+            "combined": 0.7662044851700024,
+            "random": -0.12495780081986979
+          }
+        ]
+      },
+      "adds": true,
+      "summary": "Paraphrase FractiSI 0.5747 vs lexical 0.5747; unseen-country FractiSI 0.7899 vs flat 0.7257.",
+      "caveat": "The unseen-country gain is a policy-mean causal map. The two prompt forms are readable from the wording."
+    },
+    "e2_hidden_features": {
+      "bestProbeLayer": 0,
+      "probeHoldout": 1.0,
+      "neuronHoldout": 1.0,
+      "neuronDimension": 0,
+      "saeHoldout": 1.0,
+      "fractisiDirectionHoldout": 1.0,
+      "layers": [
+        {
+          "layer": 0,
+          "probe": 1.0,
+          "neuron": 1.0
+        },
+        {
+          "layer": 1,
+          "probe": 1.0,
+          "neuron": 1.0
+        },
+        {
+          "layer": 2,
+          "probe": 1.0,
+          "neuron": 1.0
+        },
+        {
+          "layer": 3,
+          "probe": 1.0,
+          "neuron": 1.0
+        },
+        {
+          "layer": 4,
+          "probe": 1.0,
+          "neuron": 1.0
+        },
+        {
+          "layer": 5,
+          "probe": 1.0,
+          "neuron": 1.0
+        },
+        {
+          "layer": 6,
+          "probe": 1.0,
+          "neuron": 1.0
+        },
+        {
+          "layer": 7,
+          "probe": 1.0,
+          "neuron": 1.0
+        },
+        {
+          "layer": 8,
+          "probe": 1.0,
+          "neuron": 0.5
+        },
+        {
+          "layer": 9,
+          "probe": 1.0,
+          "neuron": 1.0
+        },
+        {
+          "layer": 10,
+          "probe": 1.0,
+          "neuron": 1.0
+        },
+        {
+          "layer": 11,
+          "probe": 1.0,
+          "neuron": 1.0
+        },
+        {
+          "layer": 12,
+          "probe": 1.0,
+          "neuron": 1.0
+        }
+      ],
+      "note": "The FractiSI direction is the discovery residual difference between the two rhyme policies. The probe, neuron, and SAE use the same discovery labels.",
+      "adds": false,
+      "summary": "Holdout policy accuracy: probe 1.000, neuron 1.000, SAE 1.000, rhyme direction 1.000."
+    },
+    "e3_hidden_relationships": {
+      "discoveryCausalCrossPolicy": 0.4224218310425207,
+      "holdoutCausalCrossPolicy": 0.4725524475524476,
+      "holdoutAttentionCrossPolicy": 0.4104506604506604,
+      "causalMinusAttention": {
+        "meanDifference": 0.06210178710178709,
+        "ci95Low": 0.007270985719261556,
+        "ci95High": 0.11341799962489617,
+        "nWindows": 6,
+        "nBootstrap": 2000
+      },
+      "rows": [
+        {
+          "country": "Portugal",
+          "causal": 0.48299975886182783,
+          "attention": 0.3601599549875412
+        },
+        {
+          "country": "Poland",
+          "causal": 0.513262599469496,
+          "attention": 0.40469415641829437
+        },
+        {
+          "country": "Austria",
+          "causal": 0.48246523591351176,
+          "attention": 0.4913752913752914
+        },
+        {
+          "country": "Norway",
+          "causal": 0.4190579535407122,
+          "attention": 0.44836026042922594
+        },
+        {
+          "country": "Sweden",
+          "causal": 0.45285748734024595,
+          "attention": 0.4154207861104413
+        },
+        {
+          "country": "Finland",
+          "causal": 0.4846716501888916,
+          "attention": 0.34269351338316856
+        }
+      ],
+      "adds": false,
+      "summary": "Holdout cross-policy causal Spearman 0.4726; attention 0.4105. Causal and attention are both conventional views. This comparison is not a FractiSI gain."
+    },
+    "e4_competing_policies": {
+      "accuracy": 1.0,
+      "meanCausalToForward": 0.5905895828309621,
+      "meanCausalToReverse": 0.47893959488787075,
+      "meanForwardDrop": -0.08956929296255112,
+      "meanReverseDrop": 0.06169828400015831,
+      "rows": [
+        {
+          "id": "switch-spain",
+          "correct": true,
+          "predicted": " Madrid",
+          "causalToForward": 0.5665059078852183,
+          "causalToReverse": 0.4727232537577365,
+          "attentionToForward": 0.923551161482196,
+          "forwardDrop": -0.12735891342163086,
+          "reverseDrop": 0.2906867116689682
+        },
+        {
+          "id": "switch-japan",
+          "correct": true,
+          "predicted": " Tokyo",
+          "causalToForward": 0.5554657985692468,
+          "causalToReverse": 0.4387709991158267,
+          "attentionToForward": 0.8819869785387027,
+          "forwardDrop": -0.3038814067840576,
+          "reverseDrop": -0.003626883029937744
+        },
+        {
+          "id": "switch-sweden",
+          "correct": true,
+          "predicted": " Stockholm",
+          "causalToForward": 0.6321678321678321,
+          "causalToReverse": 0.5221123703882324,
+          "attentionToForward": 0.8951933124346917,
+          "forwardDrop": -0.06563210487365723,
+          "reverseDrop": 0.05826735496520996
+        },
+        {
+          "id": "switch-finland",
+          "correct": true,
+          "predicted": " Helsinki",
+          "causalToForward": 0.6082187927015513,
+          "causalToReverse": 0.4821517562896873,
+          "attentionToForward": 0.845655493931356,
+          "forwardDrop": 0.13859525322914124,
+          "reverseDrop": -0.09853404760360718
+        }
+      ],
+      "adds": false,
+      "summary": "Switch accuracy 1.000; causal similarity to forward 0.5906 and reverse 0.4789."
+    },
+    "e5_emergent_structure": {
+      "accuracy": 1.0,
+      "thirdFound": true,
+      "meanThirdDrop": 0.28892235706249875,
+      "meanRandomDrop": 0.10284589231014252,
+      "meanQueriedDrop": 0.41156281096239883,
+      "rows": [
+        {
+          "id": "combined-portugal",
+          "correct": true,
+          "predicted": " Lisbon",
+          "spearmanToQueried": 0.6287517080620529,
+          "spearmanToPrior": 0.5248533076119283,
+          "thirdHeads": [
+            "L0H5",
+            "L4H10",
+            "L7H6",
+            "L0H2",
+            "L6H10"
+          ],
+          "thirdDrop": 0.32134902477264404,
+          "randomDrop": 0.14581266045570374,
+          "queriedDrop": 0.5620340779423714
+        },
+        {
+          "id": "combined-poland",
+          "correct": true,
+          "predicted": " Warsaw",
+          "spearmanToQueried": 0.6637287999356964,
+          "spearmanToPrior": 0.5120649465477052,
+          "thirdHeads": [
+            "L7H7",
+            "L7H6",
+            "L0H8",
+            "L6H10",
+            "L4H10"
+          ],
+          "thirdDrop": 0.29801562428474426,
+          "randomDrop": 0.06728783249855042,
+          "queriedDrop": 0.44061075150966644
+        },
+        {
+          "id": "combined-austria",
+          "correct": true,
+          "predicted": " Vienna",
+          "spearmanToQueried": 0.6350735471425126,
+          "spearmanToPrior": 0.5100434048709911,
+          "thirdHeads": [
+            "L5H5",
+            "L7H7",
+            "L6H7",
+            "L0H2",
+            "L6H10"
+          ],
+          "thirdDrop": 0.17190633714199066,
+          "randomDrop": 0.06324231624603271,
+          "queriedDrop": 0.10761158168315887
+        },
+        {
+          "id": "combined-norway",
+          "correct": true,
+          "predicted": " Oslo",
+          "spearmanToQueried": 0.6504340487099107,
+          "spearmanToPrior": 0.4132505425608874,
+          "thirdHeads": [
+            "L7H6",
+            "L4H10",
+            "L6H10",
+            "L6H7",
+            "L4H7"
+          ],
+          "thirdDrop": 0.2464832067489624,
+          "randomDrop": -0.004044592380523682,
+          "queriedDrop": 0.2996961586177349
+        },
+        {
+          "id": "combined-sweden",
+          "correct": true,
+          "predicted": " Stockholm",
+          "spearmanToQueried": 0.7274455429627843,
+          "spearmanToPrior": 0.3702435495538944,
+          "thirdHeads": [
+            "L6H7",
+            "L8H1",
+            "L4H10",
+            "L6H10",
+            "L5H11"
+          ],
+          "thirdDrop": 0.36150017380714417,
+          "randomDrop": 0.036743760108947754,
+          "queriedDrop": 0.394512802362442
+        },
+        {
+          "id": "combined-finland",
+          "correct": true,
+          "predicted": " Helsinki",
+          "spearmanToQueried": 0.6751386544489992,
+          "spearmanToPrior": 0.39942930632585805,
+          "thirdHeads": [
+            "L4H10",
+            "L6H7",
+            "L6H10",
+            "L7H6",
+            "L3H11"
+          ],
+          "thirdDrop": 0.33427977561950684,
+          "randomDrop": 0.30803337693214417,
+          "queriedDrop": 0.6649114936590195
+        }
+      ],
+      "adds": false,
+      "summary": "Third-structure heads found on 6 of 6 prompts; third-head drop 0.2889. The third-head test used the combined prompt\u2019s own causal map, which is conventional ablation."
+    },
+    "e6_predictive_visibility": {
+      "meanAbsError": {
+        "fractisi": 0.15804841117601934,
+        "lexical": 0.1818502228234138,
+        "attention": 0.1443876683867226,
+        "flat": 0.1468937164431231,
+        "random": 0.10818245820701122
+      },
+      "bestConventional": "attention",
+      "baselineErrorMinusFractisi": {
+        "meanDifference": -0.01366074278929672,
+        "ci95Low": -0.07256690095985809,
+        "ci95High": 0.041943491254045846,
+        "nWindows": 24,
+        "nBootstrap": 2000,
+        "beats": false
+      },
+      "observedDrop": {
+        "fractisi": 0.4054332383372336,
+        "lexical": 0.4085184031173412,
+        "attention": 0.21653041266836226,
+        "flat": 0.23636821703985333,
+        "random": 0.07719772371153037
+      },
+      "fractisiDropMinusBest": {
+        "meanDifference": -0.0030851647801076374,
+        "ci95Low": -0.0063599935247718046,
+        "ci95High": -0.0006514688924653474,
+        "nWindows": 24,
+        "nBootstrap": 2000,
+        "baseline": "lexical",
+        "beats": false
+      },
+      "rows": [
+        {
+          "id": "para-fwd-spain",
+          "observed": {
+            "fractisi": 0.25681619040551595,
+            "lexical": 0.25681619040551595,
+            "attention": 0.23020647279918194,
+            "flat": 0.24366696178913116,
+            "random": 0.1050797551870346
+          },
+          "predicted": {
+            "fractisi": 0.35882343631237745,
+            "lexical": 0.35882343631237745,
+            "attention": 0.3337033875286579,
+            "flat": 0.29703790166725713,
+            "random": 0.0
+          },
+          "absError": {
+            "fractisi": 0.1020072459068615,
+            "lexical": 0.1020072459068615,
+            "attention": 0.10349691472947598,
+            "flat": 0.05337093987812597,
+            "random": 0.1050797551870346
+          }
+        },
+        {
+          "id": "para-rev-spain",
+          "observed": {
+            "fractisi": 0.3730343426577747,
+            "lexical": 0.3730343426577747,
+            "attention": 0.06326600909233093,
+            "flat": 0.3051425814628601,
+            "random": -0.16235074400901794
+          },
+          "predicted": {
+            "fractisi": 0.468962368555367,
+            "lexical": 0.468962368555367,
+            "attention": -0.003024667501449585,
+            "flat": 0.29703790166725713,
+            "random": 0.0
+          },
+          "absError": {
+            "fractisi": 0.0959280258975923,
+            "lexical": 0.0959280258975923,
+            "attention": 0.06629067659378052,
+            "flat": 0.008104679795602976,
+            "random": 0.16235074400901794
+          }
+        },
+        {
+          "id": "para-fwd-france",
+          "observed": {
+            "fractisi": 0.4373012185096741,
+            "lexical": 0.4373012185096741,
+            "attention": 0.5373049601912498,
+            "flat": 0.45469776540994644,
+            "random": -0.017296791076660156
+          },
+          "predicted": {
+            "fractisi": 0.09377562999725342,
+            "lexical": 0.09377562999725342,
+            "attention": 0.5902930423617363,
+            "flat": 0.29703790166725713,
+            "random": 0.0
+          },
+          "absError": {
+            "fractisi": 0.34352558851242065,
+            "lexical": 0.34352558851242065,
+            "attention": 0.05298808217048645,
+            "flat": 0.1576598637426893,
+            "random": 0.017296791076660156
+          }
+        },
+        {
+          "id": "para-rev-france",
+          "observed": {
+            "fractisi": 0.2814536392688751,
+            "lexical": 0.2814536392688751,
+            "attention": 0.030979037284851074,
+            "flat": 0.17943207174539566,
+            "random": 0.21231741458177567
+          },
+          "predicted": {
+            "fractisi": 0.33332328870892525,
+            "lexical": 0.33332328870892525,
+            "attention": -0.08130252361297607,
+            "flat": 0.29703790166725713,
+            "random": 0.0
+          },
+          "absError": {
+            "fractisi": 0.051869649440050125,
+            "lexical": 0.051869649440050125,
+            "attention": 0.11228156089782715,
+            "flat": 0.11760582992186147,
+            "random": 0.21231741458177567
+          }
+        },
+        {
+          "id": "para-fwd-germany",
+          "observed": {
+            "fractisi": 0.32392980717122555,
+            "lexical": 0.32392980717122555,
+            "attention": 0.2509770765900612,
+            "flat": 0.06947857141494751,
+            "random": 0.23606059700250626
+          },
+          "predicted": {
+            "fractisi": 0.12702909857034683,
+            "lexical": 0.12702909857034683,
+            "attention": 0.1162567287683487,
+            "flat": 0.29703790166725713,
+            "random": 0.0
+          },
+          "absError": {
+            "fractisi": 0.19690070860087872,
+            "lexical": 0.19690070860087872,
+            "attention": 0.1347203478217125,
+            "flat": 0.22755933025230962,
+            "random": 0.23606059700250626
+          }
+        },
+        {
+          "id": "para-rev-germany",
+          "observed": {
+            "fractisi": 0.37890270352363586,
+            "lexical": 0.37890270352363586,
+            "attention": 0.06943565607070923,
+            "flat": 0.29878732562065125,
+            "random": 0.026910096406936646
+          },
+          "predicted": {
+            "fractisi": 0.35166720300912857,
+            "lexical": 0.35166720300912857,
+            "attention": -0.02848026156425476,
+            "flat": 0.29703790166725713,
+            "random": 0.0
+          },
+          "absError": {
+            "fractisi": 0.027235500514507294,
+            "lexical": 0.027235500514507294,
+            "attention": 0.09791591763496399,
+            "flat": 0.0017494239533941136,
+            "random": 0.026910096406936646
+          }
+        },
+        {
+          "id": "para-fwd-japan",
+          "observed": {
+            "fractisi": 0.7378333378583193,
+            "lexical": 0.7378333378583193,
+            "attention": 0.4063042998313904,
+            "flat": 0.21700519323349,
+            "random": 0.026860296726226807
+          },
+          "predicted": {
+            "fractisi": 0.24097949266433716,
+            "lexical": 0.24097949266433716,
+            "attention": 0.11760541796684265,
+            "flat": 0.29703790166725713,
+            "random": 0.0
+          },
+          "absError": {
+            "fractisi": 0.4968538451939821,
+            "lexical": 0.4968538451939821,
+            "attention": 0.28869888186454773,
+            "flat": 0.08003270843376714,
+            "random": 0.026860296726226807
+          }
+        },
+        {
+          "id": "para-rev-japan",
+          "observed": {
+            "fractisi": 0.5269867777824402,
+            "lexical": 0.5269867777824402,
+            "attention": 0.23660480976104736,
+            "flat": 0.3215872347354889,
+            "random": 0.09176996350288391
+          },
+          "predicted": {
+            "fractisi": 0.5035825446248055,
+            "lexical": 0.5035825446248055,
+            "attention": 0.07017490267753601,
+            "flat": 0.29703790166725713,
+            "random": 0.0
+          },
+          "absError": {
+            "fractisi": 0.023404233157634735,
+            "lexical": 0.023404233157634735,
+            "attention": 0.16642990708351135,
+            "flat": 0.02454933306823176,
+            "random": 0.09176996350288391
+          }
+        },
+        {
+          "id": "para-fwd-egypt",
+          "observed": {
+            "fractisi": 0.6236368678510189,
+            "lexical": 0.6236368678510189,
+            "attention": 0.5954013802111149,
+            "flat": 0.32502931356430054,
+            "random": 0.017041444778442383
+          },
+          "predicted": {
+            "fractisi": 0.2154850959777832,
+            "lexical": 0.2154850959777832,
+            "attention": 0.47332749143242836,
+            "flat": 0.29703790166725713,
+            "random": 0.0
+          },
+          "absError": {
+            "fractisi": 0.4081517718732357,
+            "lexical": 0.4081517718732357,
+            "attention": 0.12207388877868652,
+            "flat": 0.027991411897043406,
+            "random": 0.017041444778442383
+          }
+        },
+        {
+          "id": "para-rev-egypt",
+          "observed": {
+            "fractisi": 0.441580843180418,
+            "lexical": 0.441580843180418,
+            "attention": -0.028226017951965332,
+            "flat": 0.3475014418363571,
+            "random": 0.12134328484535217
+          },
+          "predicted": {
+            "fractisi": 0.4440609812736511,
+            "lexical": 0.4440609812736511,
+            "attention": -0.08838328719139099,
+            "flat": 0.29703790166725713,
+            "random": 0.0
+          },
+          "absError": {
+            "fractisi": 0.0024801380932331085,
+            "lexical": 0.0024801380932331085,
+            "attention": 0.06015726923942566,
+            "flat": 0.050463540169099985,
+            "random": 0.12134328484535217
+          }
+        },
+        {
+          "id": "para-fwd-china",
+          "observed": {
+            "fractisi": 0.48441538866609335,
+            "lexical": 0.48441538866609335,
+            "attention": 0.365218847990036,
+            "flat": 0.30606573820114136,
+            "random": 0.16427716612815857
+          },
+          "predicted": {
+            "fractisi": 0.23176062107086182,
+            "lexical": 0.23176062107086182,
+            "attention": 0.2009872868657112,
+            "flat": 0.29703790166725713,
+            "random": 0.0
+          },
+          "absError": {
+            "fractisi": 0.25265476759523153,
+            "lexical": 0.25265476759523153,
+            "attention": 0.1642315611243248,
+            "flat": 0.009027836533884226,
+            "random": 0.16427716612815857
+          }
+        },
+        {
+          "id": "para-rev-china",
+          "observed": {
+            "fractisi": 0.2631761133670807,
+            "lexical": 0.2631761133670807,
+            "attention": -0.056490302085876465,
+            "flat": 0.015181183815002441,
+            "random": -0.0537419319152832
+          },
+          "predicted": {
+            "fractisi": 0.19500505924224854,
+            "lexical": 0.19500505924224854,
+            "attention": -0.12324076890945435,
+            "flat": 0.29703790166725713,
+            "random": 0.0
+          },
+          "absError": {
+            "fractisi": 0.06817105412483215,
+            "lexical": 0.06817105412483215,
+            "attention": 0.06675046682357788,
+            "flat": 0.2818567178522547,
+            "random": 0.0537419319152832
+          }
+        },
+        {
+          "id": "hold-fwd-portugal",
+          "observed": {
+            "fractisi": 0.45931755006313324,
+            "lexical": 0.45931755006313324,
+            "attention": 0.5111138448119164,
+            "flat": 0.012872040271759033,
+            "random": 0.256470263004303
+          },
+          "predicted": {
+            "fractisi": 0.29703790166725713,
+            "lexical": 0.23176062107086182,
+            "attention": 0.2009872868657112,
+            "flat": 0.29703790166725713,
+            "random": 0.0
+          },
+          "absError": {
+            "fractisi": 0.1622796483958761,
+            "lexical": 0.22755692899227142,
+            "attention": 0.31012655794620514,
+            "flat": 0.2841658613954981,
+            "random": 0.256470263004303
+          }
+        },
+        {
+          "id": "hold-rev-portugal",
+          "observed": {
+            "fractisi": 0.19198432192206383,
+            "lexical": 0.19391165487468243,
+            "attention": -0.06436121463775635,
+            "flat": 0.19195619970560074,
+            "random": 0.059342801570892334
+          },
+          "predicted": {
+            "fractisi": 0.29703790166725713,
+            "lexical": 0.19500505924224854,
+            "attention": -0.12324076890945435,
+            "flat": 0.29703790166725713,
+            "random": 0.0
+          },
+          "absError": {
+            "fractisi": 0.1050535797451933,
+            "lexical": 0.0010934043675661087,
+            "attention": 0.058879554271698,
+            "flat": 0.10508170196165639,
+            "random": 0.059342801570892334
+          }
+        },
+        {
+          "id": "hold-fwd-poland",
+          "observed": {
+            "fractisi": 0.3603300154209137,
+            "lexical": 0.3603300154209137,
+            "attention": 0.4261123836040497,
+            "flat": 0.053929805755615234,
+            "random": 0.0906323492527008
+          },
+          "predicted": {
+            "fractisi": 0.29703790166725713,
+            "lexical": 0.23176062107086182,
+            "attention": 0.2009872868657112,
+            "flat": 0.29703790166725713,
+            "random": 0.0
+          },
+          "absError": {
+            "fractisi": 0.06329211375365656,
+            "lexical": 0.12856939435005188,
+            "attention": 0.22512509673833847,
+            "flat": 0.2431080959116419,
+            "random": 0.0906323492527008
+          }
+        },
+        {
+          "id": "hold-rev-poland",
+          "observed": {
+            "fractisi": 0.4996361956000328,
+            "lexical": 0.5219349227845669,
+            "attention": 0.08216828107833862,
+            "flat": 0.5046281814575195,
+            "random": 0.0585174560546875
+          },
+          "predicted": {
+            "fractisi": 0.29703790166725713,
+            "lexical": 0.19500505924224854,
+            "attention": -0.12324076890945435,
+            "flat": 0.29703790166725713,
+            "random": 0.0
+          },
+          "absError": {
+            "fractisi": 0.20259829393277567,
+            "lexical": 0.32692986354231834,
+            "attention": 0.20540904998779297,
+            "flat": 0.2075902797902624,
+            "random": 0.0585174560546875
+          }
+        },
+        {
+          "id": "hold-fwd-austria",
+          "observed": {
+            "fractisi": 0.25720231235027313,
+            "lexical": 0.25720231235027313,
+            "attention": 0.28362003341317177,
+            "flat": 0.06592664122581482,
+            "random": -0.06454631686210632
+          },
+          "predicted": {
+            "fractisi": 0.29703790166725713,
+            "lexical": 0.23176062107086182,
+            "attention": 0.2009872868657112,
+            "flat": 0.29703790166725713,
+            "random": 0.0
+          },
+          "absError": {
+            "fractisi": 0.039835589316984,
+            "lexical": 0.025441691279411316,
+            "attention": 0.08263274654746056,
+            "flat": 0.2311112604414423,
+            "random": 0.06454631686210632
+          }
+        },
+        {
+          "id": "hold-rev-austria",
+          "observed": {
+            "fractisi": 0.330701875500381,
+            "lexical": 0.3331180727109313,
+            "attention": 0.027840733528137207,
+            "flat": 0.30896735936403275,
+            "random": 0.10395622253417969
+          },
+          "predicted": {
+            "fractisi": 0.29703790166725713,
+            "lexical": 0.19500505924224854,
+            "attention": -0.12324076890945435,
+            "flat": 0.29703790166725713,
+            "random": 0.0
+          },
+          "absError": {
+            "fractisi": 0.03366397383312386,
+            "lexical": 0.13811301346868277,
+            "attention": 0.15108150243759155,
+            "flat": 0.011929457696775614,
+            "random": 0.10395622253417969
+          }
+        },
+        {
+          "id": "hold-fwd-norway",
+          "observed": {
+            "fractisi": 0.14263279736042023,
+            "lexical": 0.14263279736042023,
+            "attention": 0.25192535668611526,
+            "flat": -0.20271927118301392,
+            "random": -0.07388103008270264
+          },
+          "predicted": {
+            "fractisi": 0.29703790166725713,
+            "lexical": 0.23176062107086182,
+            "attention": 0.2009872868657112,
+            "flat": 0.29703790166725713,
+            "random": 0.0
+          },
+          "absError": {
+            "fractisi": 0.1544051043068369,
+            "lexical": 0.08912782371044159,
+            "attention": 0.05093806982040405,
+            "flat": 0.49975717285027105,
+            "random": 0.07388103008270264
+          }
+        },
+        {
+          "id": "hold-rev-norway",
+          "observed": {
+            "fractisi": 0.2683687750250101,
+            "lexical": 0.27483576629310846,
+            "attention": 0.016925394535064697,
+            "flat": 0.244699377566576,
+            "random": 0.2008780986070633
+          },
+          "predicted": {
+            "fractisi": 0.29703790166725713,
+            "lexical": 0.19500505924224854,
+            "attention": -0.12324076890945435,
+            "flat": 0.29703790166725713,
+            "random": 0.0
+          },
+          "absError": {
+            "fractisi": 0.028669126642247023,
+            "lexical": 0.07983070705085993,
+            "attention": 0.14016616344451904,
+            "flat": 0.05233852410068113,
+            "random": 0.2008780986070633
+          }
+        },
+        {
+          "id": "hold-fwd-sweden",
+          "observed": {
+            "fractisi": 0.28144946694374084,
+            "lexical": 0.28144946694374084,
+            "attention": 0.5524197071790695,
+            "flat": 0.060448408126831055,
+            "random": 0.16117578744888306
+          },
+          "predicted": {
+            "fractisi": 0.29703790166725713,
+            "lexical": 0.23176062107086182,
+            "attention": 0.2009872868657112,
+            "flat": 0.29703790166725713,
+            "random": 0.0
+          },
+          "absError": {
+            "fractisi": 0.015588434723516287,
+            "lexical": 0.04968884587287903,
+            "attention": 0.3514324203133583,
+            "flat": 0.23658949354042608,
+            "random": 0.16117578744888306
+          }
+        },
+        {
+          "id": "hold-rev-sweden",
+          "observed": {
+            "fractisi": 0.6665608435869217,
+            "lexical": 0.6945753283798695,
+            "attention": -0.0044533610343933105,
+            "flat": 0.6221019104123116,
+            "random": 0.03956514596939087
+          },
+          "predicted": {
+            "fractisi": 0.29703790166725713,
+            "lexical": 0.19500505924224854,
+            "attention": -0.12324076890945435,
+            "flat": 0.29703790166725713,
+            "random": 0.0
+          },
+          "absError": {
+            "fractisi": 0.36952294191966456,
+            "lexical": 0.4995702691376209,
+            "attention": 0.11878740787506104,
+            "flat": 0.3250640087450544,
+            "random": 0.03956514596939087
+          }
+        },
+        {
+          "id": "hold-fwd-finland",
+          "observed": {
+            "fractisi": 0.5795022696256638,
+            "lexical": 0.5795022696256638,
+            "attention": 0.404794305562973,
+            "flat": 0.21885472536087036,
+            "random": 0.1463276743888855
+          },
+          "predicted": {
+            "fractisi": 0.29703790166725713,
+            "lexical": 0.23176062107086182,
+            "attention": 0.2009872868657112,
+            "flat": 0.29703790166725713,
+            "random": 0.0
+          },
+          "absError": {
+            "fractisi": 0.2824643679584066,
+            "lexical": 0.34774164855480194,
+            "attention": 0.2038070186972618,
+            "flat": 0.07818317630638677,
+            "random": 0.1463276743888855
+          }
+        },
+        {
+          "id": "hold-rev-finland",
+          "observed": {
+            "fractisi": 0.56364406645298,
+            "lexical": 0.5765642877668142,
+            "attention": 0.007642209529876709,
+            "flat": 0.5075964480638504,
+            "random": 0.10603636503219604
+          },
+          "predicted": {
+            "fractisi": 0.29703790166725713,
+            "lexical": 0.19500505924224854,
+            "attention": -0.12324076890945435,
+            "flat": 0.29703790166725713,
+            "random": 0.0
+          },
+          "absError": {
+            "fractisi": 0.2666061647857229,
+            "lexical": 0.3815592285245657,
+            "attention": 0.13088297843933105,
+            "flat": 0.21055854639659327,
+            "random": 0.10603636503219604
+          }
+        }
+      ],
+      "adds": false,
+      "summary": "Mean absolute prediction error: FractiSI 0.1580, best conventional attention 0.1444."
+    },
+    "e7_weight_intervention": {
+      "arms": [
+        {
+          "arm": "fractisi",
+          "meanForwardDrop": 0.3467390686273575,
+          "drops": [
+            0.45931755006313324,
+            0.3603300154209137,
+            0.25720231235027313,
+            0.14263279736042023,
+            0.28144946694374084,
+            0.5795022696256638
+          ],
+          "preserved": false,
+          "rows": [
+            {
+              "id": "hold-fwd-portugal",
+              "heads": [
+                "L0H10",
+                "L11H8",
+                "L5H1",
+                "L5H5",
+                "L11H11"
+              ],
+              "drop": 0.45931755006313324,
+              "preserveDelta": {
+                "italy": 0.13125162944197655,
+                "ioi": 0.2182033360004425,
+                "opposite": 0.15096638537943363
+              },
+              "preserved": false,
+              "digest": "75b8c93f6912e367bd6bc8f420e0be85bc4b0e440275ebc42d7bab410c5c52ad",
+              "checkpoint": "/tmp/fsi-inside-001-checkpoints/fractisi/hold-fwd-portugal"
+            },
+            {
+              "id": "hold-fwd-poland",
+              "heads": [
+                "L0H10",
+                "L11H8",
+                "L5H1",
+                "L5H5",
+                "L11H11"
+              ],
+              "drop": 0.3603300154209137,
+              "preserveDelta": {
+                "italy": 0.13125162944197655,
+                "ioi": 0.2182033360004425,
+                "opposite": 0.15096638537943363
+              },
+              "preserved": false,
+              "digest": "75b8c93f6912e367bd6bc8f420e0be85bc4b0e440275ebc42d7bab410c5c52ad",
+              "checkpoint": "/tmp/fsi-inside-001-checkpoints/fractisi/hold-fwd-poland"
+            },
+            {
+              "id": "hold-fwd-austria",
+              "heads": [
+                "L0H10",
+                "L11H8",
+                "L5H1",
+                "L5H5",
+                "L11H11"
+              ],
+              "drop": 0.25720231235027313,
+              "preserveDelta": {
+                "italy": 0.13125162944197655,
+                "ioi": 0.2182033360004425,
+                "opposite": 0.15096638537943363
+              },
+              "preserved": false,
+              "digest": "75b8c93f6912e367bd6bc8f420e0be85bc4b0e440275ebc42d7bab410c5c52ad",
+              "checkpoint": "/tmp/fsi-inside-001-checkpoints/fractisi/hold-fwd-austria"
+            },
+            {
+              "id": "hold-fwd-norway",
+              "heads": [
+                "L0H10",
+                "L11H8",
+                "L5H1",
+                "L5H5",
+                "L11H11"
+              ],
+              "drop": 0.14263279736042023,
+              "preserveDelta": {
+                "italy": 0.13125162944197655,
+                "ioi": 0.2182033360004425,
+                "opposite": 0.15096638537943363
+              },
+              "preserved": false,
+              "digest": "75b8c93f6912e367bd6bc8f420e0be85bc4b0e440275ebc42d7bab410c5c52ad",
+              "checkpoint": "/tmp/fsi-inside-001-checkpoints/fractisi/hold-fwd-norway"
+            },
+            {
+              "id": "hold-fwd-sweden",
+              "heads": [
+                "L0H10",
+                "L11H8",
+                "L5H1",
+                "L5H5",
+                "L11H11"
+              ],
+              "drop": 0.28144946694374084,
+              "preserveDelta": {
+                "italy": 0.13125162944197655,
+                "ioi": 0.2182033360004425,
+                "opposite": 0.15096638537943363
+              },
+              "preserved": false,
+              "digest": "75b8c93f6912e367bd6bc8f420e0be85bc4b0e440275ebc42d7bab410c5c52ad",
+              "checkpoint": "/tmp/fsi-inside-001-checkpoints/fractisi/hold-fwd-sweden"
+            },
+            {
+              "id": "hold-fwd-finland",
+              "heads": [
+                "L0H10",
+                "L11H8",
+                "L5H1",
+                "L5H5",
+                "L11H11"
+              ],
+              "drop": 0.5795022696256638,
+              "preserveDelta": {
+                "italy": 0.13125162944197655,
+                "ioi": 0.2182033360004425,
+                "opposite": 0.15096638537943363
+              },
+              "preserved": false,
+              "digest": "75b8c93f6912e367bd6bc8f420e0be85bc4b0e440275ebc42d7bab410c5c52ad",
+              "checkpoint": "/tmp/fsi-inside-001-checkpoints/fractisi/hold-fwd-finland"
+            }
+          ]
+        },
+        {
+          "arm": "lexical",
+          "meanForwardDrop": 0.3467390686273575,
+          "drops": [
+            0.45931755006313324,
+            0.3603300154209137,
+            0.25720231235027313,
+            0.14263279736042023,
+            0.28144946694374084,
+            0.5795022696256638
+          ],
+          "preserved": false,
+          "rows": [
+            {
+              "id": "hold-fwd-portugal",
+              "heads": [
+                "L0H10",
+                "L11H8",
+                "L5H1",
+                "L5H5",
+                "L11H11"
+              ],
+              "drop": 0.45931755006313324,
+              "preserveDelta": {
+                "italy": 0.13125162944197655,
+                "ioi": 0.2182033360004425,
+                "opposite": 0.15096638537943363
+              },
+              "preserved": false,
+              "digest": "75b8c93f6912e367bd6bc8f420e0be85bc4b0e440275ebc42d7bab410c5c52ad",
+              "checkpoint": "/tmp/fsi-inside-001-checkpoints/lexical/hold-fwd-portugal"
+            },
+            {
+              "id": "hold-fwd-poland",
+              "heads": [
+                "L0H10",
+                "L11H8",
+                "L5H1",
+                "L5H5",
+                "L11H11"
+              ],
+              "drop": 0.3603300154209137,
+              "preserveDelta": {
+                "italy": 0.13125162944197655,
+                "ioi": 0.2182033360004425,
+                "opposite": 0.15096638537943363
+              },
+              "preserved": false,
+              "digest": "75b8c93f6912e367bd6bc8f420e0be85bc4b0e440275ebc42d7bab410c5c52ad",
+              "checkpoint": "/tmp/fsi-inside-001-checkpoints/lexical/hold-fwd-poland"
+            },
+            {
+              "id": "hold-fwd-austria",
+              "heads": [
+                "L0H10",
+                "L11H8",
+                "L5H1",
+                "L5H5",
+                "L11H11"
+              ],
+              "drop": 0.25720231235027313,
+              "preserveDelta": {
+                "italy": 0.13125162944197655,
+                "ioi": 0.2182033360004425,
+                "opposite": 0.15096638537943363
+              },
+              "preserved": false,
+              "digest": "75b8c93f6912e367bd6bc8f420e0be85bc4b0e440275ebc42d7bab410c5c52ad",
+              "checkpoint": "/tmp/fsi-inside-001-checkpoints/lexical/hold-fwd-austria"
+            },
+            {
+              "id": "hold-fwd-norway",
+              "heads": [
+                "L0H10",
+                "L11H8",
+                "L5H1",
+                "L5H5",
+                "L11H11"
+              ],
+              "drop": 0.14263279736042023,
+              "preserveDelta": {
+                "italy": 0.13125162944197655,
+                "ioi": 0.2182033360004425,
+                "opposite": 0.15096638537943363
+              },
+              "preserved": false,
+              "digest": "75b8c93f6912e367bd6bc8f420e0be85bc4b0e440275ebc42d7bab410c5c52ad",
+              "checkpoint": "/tmp/fsi-inside-001-checkpoints/lexical/hold-fwd-norway"
+            },
+            {
+              "id": "hold-fwd-sweden",
+              "heads": [
+                "L0H10",
+                "L11H8",
+                "L5H1",
+                "L5H5",
+                "L11H11"
+              ],
+              "drop": 0.28144946694374084,
+              "preserveDelta": {
+                "italy": 0.13125162944197655,
+                "ioi": 0.2182033360004425,
+                "opposite": 0.15096638537943363
+              },
+              "preserved": false,
+              "digest": "75b8c93f6912e367bd6bc8f420e0be85bc4b0e440275ebc42d7bab410c5c52ad",
+              "checkpoint": "/tmp/fsi-inside-001-checkpoints/lexical/hold-fwd-sweden"
+            },
+            {
+              "id": "hold-fwd-finland",
+              "heads": [
+                "L0H10",
+                "L11H8",
+                "L5H1",
+                "L5H5",
+                "L11H11"
+              ],
+              "drop": 0.5795022696256638,
+              "preserveDelta": {
+                "italy": 0.13125162944197655,
+                "ioi": 0.2182033360004425,
+                "opposite": 0.15096638537943363
+              },
+              "preserved": false,
+              "digest": "75b8c93f6912e367bd6bc8f420e0be85bc4b0e440275ebc42d7bab410c5c52ad",
+              "checkpoint": "/tmp/fsi-inside-001-checkpoints/lexical/hold-fwd-finland"
+            }
+          ]
+        },
+        {
+          "arm": "attention",
+          "meanForwardDrop": 0.40499760520954925,
+          "drops": [
+            0.5111138448119164,
+            0.4261123836040497,
+            0.28362003341317177,
+            0.25192535668611526,
+            0.5524197071790695,
+            0.404794305562973
+          ],
+          "preserved": false,
+          "rows": [
+            {
+              "id": "hold-fwd-portugal",
+              "heads": [
+                "L4H11",
+                "L9H8",
+                "L10H7",
+                "L8H11",
+                "L2H9"
+              ],
+              "drop": 0.5111138448119164,
+              "preserveDelta": {
+                "italy": 0.08662527054548264,
+                "ioi": 0.23386159539222717,
+                "opposite": 0.03085729479789734
+              },
+              "preserved": false,
+              "digest": "d896736ca8184968d1c03f93cb9be0b5fbbb8498d30fe4a9c6e2d8f11ae8c513",
+              "checkpoint": "/tmp/fsi-inside-001-checkpoints/attention/hold-fwd-portugal"
+            },
+            {
+              "id": "hold-fwd-poland",
+              "heads": [
+                "L4H11",
+                "L9H8",
+                "L10H7",
+                "L8H11",
+                "L2H9"
+              ],
+              "drop": 0.4261123836040497,
+              "preserveDelta": {
+                "italy": 0.08662527054548264,
+                "ioi": 0.23386159539222717,
+                "opposite": 0.03085729479789734
+              },
+              "preserved": false,
+              "digest": "d896736ca8184968d1c03f93cb9be0b5fbbb8498d30fe4a9c6e2d8f11ae8c513",
+              "checkpoint": "/tmp/fsi-inside-001-checkpoints/attention/hold-fwd-poland"
+            },
+            {
+              "id": "hold-fwd-austria",
+              "heads": [
+                "L4H11",
+                "L9H8",
+                "L10H7",
+                "L8H11",
+                "L2H9"
+              ],
+              "drop": 0.28362003341317177,
+              "preserveDelta": {
+                "italy": 0.08662527054548264,
+                "ioi": 0.23386159539222717,
+                "opposite": 0.03085729479789734
+              },
+              "preserved": false,
+              "digest": "d896736ca8184968d1c03f93cb9be0b5fbbb8498d30fe4a9c6e2d8f11ae8c513",
+              "checkpoint": "/tmp/fsi-inside-001-checkpoints/attention/hold-fwd-austria"
+            },
+            {
+              "id": "hold-fwd-norway",
+              "heads": [
+                "L4H11",
+                "L9H8",
+                "L10H7",
+                "L8H11",
+                "L2H9"
+              ],
+              "drop": 0.25192535668611526,
+              "preserveDelta": {
+                "italy": 0.08662527054548264,
+                "ioi": 0.23386159539222717,
+                "opposite": 0.03085729479789734
+              },
+              "preserved": false,
+              "digest": "d896736ca8184968d1c03f93cb9be0b5fbbb8498d30fe4a9c6e2d8f11ae8c513",
+              "checkpoint": "/tmp/fsi-inside-001-checkpoints/attention/hold-fwd-norway"
+            },
+            {
+              "id": "hold-fwd-sweden",
+              "heads": [
+                "L4H11",
+                "L9H8",
+                "L10H7",
+                "L8H11",
+                "L2H9"
+              ],
+              "drop": 0.5524197071790695,
+              "preserveDelta": {
+                "italy": 0.08662527054548264,
+                "ioi": 0.23386159539222717,
+                "opposite": 0.03085729479789734
+              },
+              "preserved": false,
+              "digest": "d896736ca8184968d1c03f93cb9be0b5fbbb8498d30fe4a9c6e2d8f11ae8c513",
+              "checkpoint": "/tmp/fsi-inside-001-checkpoints/attention/hold-fwd-sweden"
+            },
+            {
+              "id": "hold-fwd-finland",
+              "heads": [
+                "L4H11",
+                "L9H8",
+                "L10H7",
+                "L8H11",
+                "L2H9"
+              ],
+              "drop": 0.404794305562973,
+              "preserveDelta": {
+                "italy": 0.08662527054548264,
+                "ioi": 0.23386159539222717,
+                "opposite": 0.03085729479789734
+              },
+              "preserved": false,
+              "digest": "d896736ca8184968d1c03f93cb9be0b5fbbb8498d30fe4a9c6e2d8f11ae8c513",
+              "checkpoint": "/tmp/fsi-inside-001-checkpoints/attention/hold-fwd-finland"
+            }
+          ]
+        },
+        {
+          "arm": "random",
+          "meanForwardDrop": 0.08602978785832723,
+          "drops": [
+            0.256470263004303,
+            0.0906323492527008,
+            -0.06454631686210632,
+            -0.07388103008270264,
+            0.16117578744888306,
+            0.1463276743888855
+          ],
+          "preserved": false,
+          "rows": [
+            {
+              "id": "hold-fwd-portugal",
+              "heads": [
+                "L3H7",
+                "L3H9",
+                "L5H3",
+                "L6H1",
+                "L2H9"
+              ],
+              "drop": 0.256470263004303,
+              "preserveDelta": {
+                "italy": 0.05674426257610321,
+                "ioi": 0.02106553316116333,
+                "opposite": 0.05608242750167847
+              },
+              "preserved": false,
+              "digest": "5a6c45f72e6d28efb11e8198f7df41d1086e9e05e0e4bdf7bd71e6b42c65c237",
+              "checkpoint": "/tmp/fsi-inside-001-checkpoints/random/hold-fwd-portugal"
+            },
+            {
+              "id": "hold-fwd-poland",
+              "heads": [
+                "L0H8",
+                "L0H9",
+                "L1H3",
+                "L7H1",
+                "L6H0"
+              ],
+              "drop": 0.0906323492527008,
+              "preserveDelta": {
+                "italy": 0.0955013819038868,
+                "ioi": 0.2060779184103012,
+                "opposite": 0.12355490028858185
+              },
+              "preserved": false,
+              "digest": "f4f938d18d5f5846445203752de94b50f66f88b0f1f4d194b1ba2c93f64a3afa",
+              "checkpoint": "/tmp/fsi-inside-001-checkpoints/random/hold-fwd-poland"
+            },
+            {
+              "id": "hold-fwd-austria",
+              "heads": [
+                "L9H10",
+                "L8H4",
+                "L9H7",
+                "L9H1",
+                "L3H5"
+              ],
+              "drop": -0.06454631686210632,
+              "preserveDelta": {
+                "italy": 0.013247624039649963,
+                "ioi": 0.04532593488693237,
+                "opposite": 0.07154328376054764
+              },
+              "preserved": false,
+              "digest": "bbbc91ab8ad8f60d2dfc7c39949076fe196f5e9a09c3bb0fbf1cf97682a667a5",
+              "checkpoint": "/tmp/fsi-inside-001-checkpoints/random/hold-fwd-austria"
+            },
+            {
+              "id": "hold-fwd-norway",
+              "heads": [
+                "L10H7",
+                "L0H9",
+                "L4H5",
+                "L2H9",
+                "L7H2"
+              ],
+              "drop": -0.07388103008270264,
+              "preserveDelta": {
+                "italy": 0.0393192321062088,
+                "ioi": 0.12109079957008362,
+                "opposite": 0.13553639873862267
+              },
+              "preserved": false,
+              "digest": "4fd67c5af6c7f96c96fcecd2eef8254293ed90e79b4d85ef591a677201d42fd5",
+              "checkpoint": "/tmp/fsi-inside-001-checkpoints/random/hold-fwd-norway"
+            },
+            {
+              "id": "hold-fwd-sweden",
+              "heads": [
+                "L11H10",
+                "L8H11",
+                "L4H11",
+                "L11H3",
+                "L2H2"
+              ],
+              "drop": 0.16117578744888306,
+              "preserveDelta": {
+                "italy": 0.009949371218681335,
+                "ioi": 0.23369160294532776,
+                "opposite": 0.044986337423324585
+              },
+              "preserved": false,
+              "digest": "7755461fc07e5ead4f17d352f043cd60fa2aa46efce2a1ae1bcfb049d45ebb5e",
+              "checkpoint": "/tmp/fsi-inside-001-checkpoints/random/hold-fwd-sweden"
+            },
+            {
+              "id": "hold-fwd-finland",
+              "heads": [
+                "L7H9",
+                "L3H7",
+                "L8H7",
+                "L0H9",
+                "L5H0"
+              ],
+              "drop": 0.1463276743888855,
+              "preserveDelta": {
+                "italy": 0.09149571508169174,
+                "ioi": 0.06286337971687317,
+                "opposite": 0.11904071643948555
+              },
+              "preserved": false,
+              "digest": "6b545923077f8d7ef1dbcdeb1eac83fa744fb322f7df11e4ae444f79966ea20d",
+              "checkpoint": "/tmp/fsi-inside-001-checkpoints/random/hold-fwd-finland"
+            }
+          ]
+        }
+      ],
+      "fractisiMinusLexical": {
+        "meanDifference": 0.0,
+        "ci95Low": 0.0,
+        "ci95High": 0.0,
+        "nWindows": 6,
+        "nBootstrap": 2000,
+        "beats": false
+      },
+      "rankOne": {
+        "prompt": "hold-fwd-portugal",
+        "beforeProb": 0.6082630753517151,
+        "afterProb": 0.9989239573478699,
+        "beforePredicted": " Lisbon",
+        "afterPredicted": " Lisbon",
+        "deltaNorm": 1.9999991655349731,
+        "preserveDelta": {
+          "italy": 0.18737715482711792,
+          "ioi": 0.020085066556930542,
+          "opposite": 0.009097382426261902
+        },
+        "checkpoint": "/tmp/fsi-inside-001-checkpoints/rank-one",
+        "digest": "ec689dad4abbf765d6efd4ce9bbaba657b366d896741a6ba65c44b876d829cfb"
+      },
+      "originalDigest": "dba84d2c855de566de82c528dfbb95cca860ca1e9fe345cfc0abbb53fb7460af",
+      "preserveLimit": 0.05,
+      "adds": false,
+      "summary": "Reloaded FractiSI head edit drop 0.3467; lexical edit drop 0.3467; preserved False."
+    }
+  },
+  "wins": [
+    "e1_internal_structure"
+  ],
+  "limits": {
+    "qwen3": "bounded answer and residual probe ran; causal maps and weight edits not run",
+    "gemma3": "not_run; gated repository returned 401",
+    "fullRome": "not_run",
+    "memit": "not_run",
+    "lora": "not_run",
+    "mib": "not_run"
+  },
+  "fractisiBeatsConventionalOnVisibility": false,
+  "labelCorrection": "E3 and E5 were unmarked as FractiSI wins after the run because those scores did not compare FractiSI with a conventional baseline. Measured values were left unchanged."
+}

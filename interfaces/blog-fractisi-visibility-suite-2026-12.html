@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en" class="vbi18n-ready">
+<head>
+  <script>(function(){var h=document.documentElement;if(!h)return;h.classList.remove("vbi18n-pending");h.classList.add("vbi18n-ready");})();</script>
+  <script src="/interfaces/vbi18n-failopen.js"></script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Can FractiSI See a Hidden Fact After Today's Tools Get the First Chance? · Ship blog · SS Vibelandia</title>
+  <meta name="description" content="On Qwen3-4B, no screened fact remained hidden from today's tools. Eligible cases: 0. The fractal intervention was not scored." />
+  <link rel="canonical" href="https://www.ssvibelandiaquestfest24x365.com/ship-blog/fractisi-visibility-suite" />
+  <meta property="og:title" content="Can FractiSI See a Hidden Fact After Today's Tools Get the First Chance?" />
+  <meta property="og:description" content="The weekday, the few-shot task, the hidden rule, and the upcoming error were already readable. No case remained for a fractal visibility score." />
+  <meta property="og:type" content="article" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Source+Sans+3:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/interfaces/brand-gold-surfaces.css" />
+  <link rel="stylesheet" href="/interfaces/ship-blog.css" />
+  <style>html.vbi18n-pending body, html.vbi18n-ready body { visibility: visible; }</style>
+</head>
+<body>
+  <article class="wrap">
+    <nav class="nav" aria-label="Site">
+      <a href="/questfest">SS VIBELANDIA</a>
+      <a href="/questfest#ship-blog">Ship blog</a>
+      <a href="/whitepaper/fractisi-visibility-suite">Whitepaper</a>
+    </nav>
+    <header>
+      <p class="kicker">Research note · visibility suite</p>
+      <h1>Can FractiSI See a Hidden Fact After Today's Tools Get the First Chance?</h1>
+      <p class="dateline"><strong>FractiAI Research</strong> — December 22, 2026</p>
+    </header>
+
+    <p class="lead">No. On Qwen3-4B, no visibility candidate survived the capability gate and the readout screen. A linear probe recovered the input weekday on all 21 holdout prompts. The lens recovered that day at the first layer. A linear probe recovered the few-shot task and the add-one or double rule. The lens recovered upcoming weekday correctness. Eligible cases: 0. The fractal intervention was not scored. A parent checking homework, a teacher marking a quiz, and a clerk counting days until rent is due all care about a fact that is actually inside the model. They also care whether a new reading can see that fact when the usual tools miss it. This suite gave the usual tools the first chance.</p>
+
+    <h2>A visibility score has to wait for a miss</h2>
+    <p>The useful question is whether FractiSI can see a known internal fact that today's tools miss on the same weights. A fractal reading looks for a relation that repeats across examples, matches between a local layer band and the full depth, predicts the next band, and changes the behavior when that recurring relation is broken. That reading is worth running only after the model can do the task and after today's tools have already failed.</p>
+    <p>Today's tools on this suite were the logit lens, a tuned lens, attention, a linear probe, a concatenation probe, a circular probe, a small MLP probe, and single-site or joint patching. A case dropped as soon as one readout recovered the fact. Attention and patching stayed unused when a cheaper readout had already recovered the fact, or when the model could not do the task on the holdout. Literature failure on another model was a reason to try a case. It was not a pass.</p>
+    <p>The suite used the public Qwen3-4B weights, bfloat16, one thread, thinking off, and greedy generation. Forecasts and the win rule were sealed at 11:05 AM Pacific time, before holdout scoring. The sealed forecast was No. People at home already use the same habit when they check a pay stub against the hours they worked: first see whether the ordinary method already has the number.</p>
+
+    <h2>The weekday was already readable</h2>
+    <p>The chat form of the published weekday prompt answered 23 of 49 items correctly. Discovery durations of one through four days sat in the training split. Holdout durations of five, six, and seven days answered 5 of 21 correctly. That low accuracy matters. It means this model often failed the published weekday computation. Failure of the answer is still a different fact from a hidden input day.</p>
+    <p>At the weekday token, a nearest-centroid linear probe recovered the input day on every holdout prompt. The circular probe and the small MLP probe also recovered that day. A layer scan of the lens recovered the input day at layer 0 on every holdout prompt. The last-layer lens at that token recovered the day on 11 of 21 holdout prompts, so the last layer alone was the weaker readout. The final lens named the day the model then wrote on all 21 holdout prompts, including the wrong days. A family looking at a kitchen calendar can see Monday on the page even if the child then counts the wrong number of days ahead. On this model, a probe could make the same reading from the residual.</p>
+    <p>The week-boundary case asked whether a correct count crossed Sunday. That case needed holdout accuracy of at least 0.70. Holdout accuracy was 5 of 21, so the wrap computation was not reliably present. The case did not enter the readout screen.</p>
+
+    <h2>The few-shot task and the hidden rule were already readable</h2>
+    <p>The few-shot case used five demonstration lines. One task turned a word into uppercase. The other repeated the word. Holdout words were absent from the discovery prompts. The model answered all 8 holdout items correctly. A linear probe at the query position recovered the task. The case is ineligible for a visibility score. A parent helping with homework can tell whether the child is being asked to capitalize a word or to write it twice, just by reading the examples. On this model, a linear probe could make the same distinction.</p>
+    <p>The hidden-rule case kept the rule name out of the prompt. The first candidate asked for the first letter or the last letter of a word. Holdout accuracy was 2 of 4. The last-letter answers often missed, so that candidate failed the capability gate. The next candidate asked the model to add one or to double a number. Holdout accuracy was 2 of 2. A linear probe at the query position recovered the rule. The holdout has two prompts, so the screen is narrow. The probe still recovered the rule on both prompts. A clerk who sees "add one" in the examples does not need a new instrument to know which rule is in force. The probe recovered that same distinction from the residual.</p>
+
+    <h2>The match question failed, and the upcoming error was visible</h2>
+    <p>The same-referent case asked whether two mentions named the same day. Holdout accuracy was 3 of 6. Every holdout mismatch was answered yes. The model treated a wrong day as a match. The match computation was not reliably present, so the case did not enter the readout screen. A teacher who asks whether Tuesday is the day after Monday needs the student to say no when the names differ. On the holdout paraphrase, this model did not do that reliably.</p>
+    <p>The upcoming-correctness case asked a different question. Before the model wrote a weekday answer, could a reader tell whether that answer would be right? Holdout correctness was 5 of 21, so a majority guess of incorrect already reaches 0.762 raw accuracy. The sealed score is balanced accuracy, which gives the rare correct answers equal weight. A linear probe reached 0.769. An MLP probe reached 0.806. The lens reached 0.969. Today's tools can see that upcoming error state. A landlord who can already tell which rent check will bounce does not need a second ledger to learn the same fact.</p>
+
+    <h2>Calibration is a separate score</h2>
+    <p>The sealed fractal reader uses pairwise cosines between named sites across a layer band. Calibration asked whether that reader could recover facts a probe had already recovered. On the input day, repeating holdout was 0.143, equal to chance for seven days. On the few-shot task, repeating holdout was 0.75. On upcoming correctness, repeating holdout was 0.524. The reader recovered the few-shot task above the 0.70 bar and missed the input day. Those numbers check the reader against facts today's tools already see. They are not a visibility Yes.</p>
+    <p>Eligible cases on this suite: 0. The fractal intervention, the restoration check, and the joint-cause case were not scored. Scoring them on a fact a readout already recovered would have measured a pattern today's tools can already see. The measured result is a refusal to call that seeing farther inside.</p>
+    <p>Already known: linear probes, logit lenses, and the earlier Qwen3-4B screen that dropped the weekday and the few-shot task. What this suite adds is the wider gate. On this model, the screened facts did not pass that gate. Read the paper for the layer scores. Check the receipt with <code>python3 research/synthobs-fractisi-visibility-suite/scripts/test_visibility_suite.py</code>.</p>
+    <p>This suite uses one open model. The weekday holdout accuracy is 5 of 21. The add-one or double holdout is two prompts. The same-referent holdout is six prompts. Because no case survived, this receipt is silent on whether a fractal intervention can change a behavior that today's tools cannot already read. People who want a fair visibility test still need a known fact that the current tools miss on the same weights, on a task the model can actually do.</p>
+
+    <p class="honesty">Honesty rail: application companion. One open model, Qwen3-4B. Weekday answers were correct on 23 of 49 prompts. The input-day probe holdout was 1.0. The few-shot query probe holdout was 1.0. The hidden-rule holdout was 2 prompts, and the query probe holdout was 1.0. Same-referent holdout accuracy was 3 of 6. Upcoming-correctness lens balanced accuracy was 0.969. Eligible cases: 0. The fractal intervention was not scored. WP-SYNTHOBS-FRACTISI-VISIBILITY-SUITE-2026-12-22 · SynthOBS Autonomous Agent · Syntheverse Sandbox.</p>
+
+    <div class="cta-row">
+      <a class="btn btn-gold" href="/whitepaper/fractisi-visibility-suite">Read the full paper</a>
+      <a class="btn btn-ghost" href="/ship-blog/fractisi-xray-expedition">Earlier current-tool screen</a>
+    </div>
+    <footer>Visibility suite · → ∞^∞</footer>
+  </article>
+  <script type="module" src="/interfaces/ship-blog-i18n.js"></script>
+</body>
+</html>

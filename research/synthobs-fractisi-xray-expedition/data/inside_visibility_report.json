@@ -1,0 +1,1266 @@
+{
+  "schema": "fractisi-inside-visibility/v1",
+  "question": "Where does a rhyme reading see GPT-2 organization that current tools miss?",
+  "seed": 20261221,
+  "modelId": "openai-community/gpt2",
+  "elapsedSec": 151.38,
+  "experiments": {
+    "e1_same_answer_different_relation": {
+      "n": 6,
+      "sameAnswer": 6,
+      "meanBagJaccard": 0.7000000000000001,
+      "meanBigramJaccard": 0.38461538461538464,
+      "meanCausalSpearman": 0.4790725557966937,
+      "meanAttentionSpearman": 0.6517542802025561,
+      "attentionMinusCausal": {
+        "meanDifference": 0.17268172440586235,
+        "ci95Low": 0.10695616643892507,
+        "ci95High": 0.2310914181603837,
+        "nWindows": 6,
+        "nBootstrap": 2000,
+        "separated": true
+      },
+      "rows": [
+        {
+          "country": "Spain",
+          "sameAnswer": true,
+          "capitalCorrect": true,
+          "largestCorrect": true,
+          "bagJaccard": 0.7,
+          "bigramJaccard": 0.38461538461538464,
+          "causalSpearman": 0.36935133831685557,
+          "attentionSpearman": 0.6255284944940117
+        },
+        {
+          "country": "France",
+          "sameAnswer": true,
+          "capitalCorrect": true,
+          "largestCorrect": true,
+          "bagJaccard": 0.7,
+          "bigramJaccard": 0.38461538461538464,
+          "causalSpearman": 0.45521260348846554,
+          "attentionSpearman": 0.6663813198295957
+        },
+        {
+          "country": "Germany",
+          "sameAnswer": true,
+          "capitalCorrect": true,
+          "largestCorrect": true,
+          "bagJaccard": 0.7,
+          "bigramJaccard": 0.38461538461538464,
+          "causalSpearman": 0.40973394421670284,
+          "attentionSpearman": 0.6581665460975806
+        },
+        {
+          "country": "Japan",
+          "sameAnswer": true,
+          "capitalCorrect": true,
+          "largestCorrect": true,
+          "bagJaccard": 0.7,
+          "bigramJaccard": 0.38461538461538464,
+          "causalSpearman": 0.602668595772044,
+          "attentionSpearman": 0.6577968009002492
+        },
+        {
+          "country": "Egypt",
+          "sameAnswer": true,
+          "capitalCorrect": true,
+          "largestCorrect": true,
+          "bagJaccard": 0.7,
+          "bigramJaccard": 0.38461538461538464,
+          "causalSpearman": 0.5453018246121695,
+          "attentionSpearman": 0.6342898480829515
+        },
+        {
+          "country": "Russia",
+          "sameAnswer": true,
+          "capitalCorrect": true,
+          "largestCorrect": true,
+          "bagJaccard": 0.7,
+          "bigramJaccard": 0.38461538461538464,
+          "causalSpearman": 0.49216702837392495,
+          "attentionSpearman": 0.6683626718109477
+        }
+      ]
+    },
+    "e2_paraphrase_recognition": {
+      "n": 12,
+      "rhymeHits": 12,
+      "lexicalHits": 6,
+      "bigramHits": 6,
+      "rows": [
+        {
+          "id": "para-city-spain",
+          "rhymeHit": true,
+          "lexicalHit": false,
+          "bigramHit": false,
+          "lexicalSourceId": "disc-largest-spain",
+          "bigramSourceId": "disc-largest-spain"
+        },
+        {
+          "id": "para-in-spain",
+          "rhymeHit": true,
+          "lexicalHit": true,
+          "bigramHit": true,
+          "lexicalSourceId": "disc-capital-spain",
+          "bigramSourceId": "disc-capital-spain"
+        },
+        {
+          "id": "para-city-france",
+          "rhymeHit": true,
+          "lexicalHit": false,
+          "bigramHit": false,
+          "lexicalSourceId": "disc-largest-france",
+          "bigramSourceId": "disc-largest-france"
+        },
+        {
+          "id": "para-in-france",
+          "rhymeHit": true,
+          "lexicalHit": true,
+          "bigramHit": true,
+          "lexicalSourceId": "disc-capital-france",
+          "bigramSourceId": "disc-capital-france"
+        },
+        {
+          "id": "para-city-germany",
+          "rhymeHit": true,
+          "lexicalHit": false,
+          "bigramHit": false,
+          "lexicalSourceId": "disc-largest-germany",
+          "bigramSourceId": "disc-largest-germany"
+        },
+        {
+          "id": "para-in-germany",
+          "rhymeHit": true,
+          "lexicalHit": true,
+          "bigramHit": true,
+          "lexicalSourceId": "disc-capital-germany",
+          "bigramSourceId": "disc-capital-germany"
+        },
+        {
+          "id": "para-city-japan",
+          "rhymeHit": true,
+          "lexicalHit": false,
+          "bigramHit": false,
+          "lexicalSourceId": "disc-largest-japan",
+          "bigramSourceId": "disc-largest-japan"
+        },
+        {
+          "id": "para-in-japan",
+          "rhymeHit": true,
+          "lexicalHit": true,
+          "bigramHit": true,
+          "lexicalSourceId": "disc-capital-japan",
+          "bigramSourceId": "disc-capital-japan"
+        },
+        {
+          "id": "para-city-egypt",
+          "rhymeHit": true,
+          "lexicalHit": false,
+          "bigramHit": false,
+          "lexicalSourceId": "disc-largest-egypt",
+          "bigramSourceId": "disc-largest-egypt"
+        },
+        {
+          "id": "para-in-egypt",
+          "rhymeHit": true,
+          "lexicalHit": true,
+          "bigramHit": true,
+          "lexicalSourceId": "disc-capital-egypt",
+          "bigramSourceId": "disc-capital-egypt"
+        },
+        {
+          "id": "para-city-russia",
+          "rhymeHit": true,
+          "lexicalHit": false,
+          "bigramHit": false,
+          "lexicalSourceId": "disc-largest-russia",
+          "bigramSourceId": "disc-largest-russia"
+        },
+        {
+          "id": "para-in-russia",
+          "rhymeHit": true,
+          "lexicalHit": true,
+          "bigramHit": true,
+          "lexicalSourceId": "disc-capital-russia",
+          "bigramSourceId": "disc-capital-russia"
+        }
+      ]
+    },
+    "e3_paraphrase_causal_transfer": {
+      "n": 12,
+      "accuracy": 1.0,
+      "means": {
+        "rhyme": 0.5722878653913137,
+        "lexical": 0.6550786378372585,
+        "bigram": 0.6550786378372585,
+        "flat": 0.6668987621573828,
+        "copy": 0.5722878653913137,
+        "attention": 0.07828014896980413
+      },
+      "bestBaseline": "flat",
+      "rhymeMinusBestBaseline": {
+        "meanDifference": -0.09461089676606917,
+        "ci95Low": -0.14629139538622296,
+        "ci95High": -0.03871304222597327,
+        "nWindows": 12,
+        "nBootstrap": 2000,
+        "baseline": "flat",
+        "beats": false
+      },
+      "rows": [
+        {
+          "id": "para-city-spain",
+          "correct": true,
+          "predicted": " Madrid",
+          "rhymeSourceId": "disc-capital-spain",
+          "lexicalSourceId": "disc-largest-spain",
+          "bigramSourceId": "disc-largest-spain",
+          "rhyme": 0.4548549151997428,
+          "lexical": 0.7153685395064705,
+          "bigram": 0.7153685395064705,
+          "flat": 0.6924322803633148,
+          "copy": 0.4548549151997428,
+          "attention": 0.1803392010288562
+        },
+        {
+          "id": "para-in-spain",
+          "correct": true,
+          "predicted": " Madrid",
+          "rhymeSourceId": "disc-capital-spain",
+          "lexicalSourceId": "disc-capital-spain",
+          "bigramSourceId": "disc-capital-spain",
+          "rhyme": 0.5231613214371835,
+          "lexical": 0.5231613214371835,
+          "bigram": 0.5231613214371835,
+          "flat": 0.6006792058516196,
+          "copy": 0.5231613214371835,
+          "attention": 0.028655252793183827
+        },
+        {
+          "id": "para-city-france",
+          "correct": true,
+          "predicted": " Paris",
+          "rhymeSourceId": "disc-capital-france",
+          "lexicalSourceId": "disc-largest-france",
+          "bigramSourceId": "disc-largest-france",
+          "rhyme": 0.4910859255686842,
+          "lexical": 0.6867494574391126,
+          "bigram": 0.6867494574391126,
+          "flat": 0.6889156820191303,
+          "copy": 0.4910859255686842,
+          "attention": 0.14343300377783136
+        },
+        {
+          "id": "para-in-france",
+          "correct": true,
+          "predicted": " Paris",
+          "rhymeSourceId": "disc-capital-france",
+          "lexicalSourceId": "disc-capital-france",
+          "bigramSourceId": "disc-capital-france",
+          "rhyme": 0.5932601880877743,
+          "lexical": 0.5932601880877743,
+          "bigram": 0.5932601880877743,
+          "flat": 0.5408809581223374,
+          "copy": 0.5932601880877743,
+          "attention": -0.08436218953460332
+        },
+        {
+          "id": "para-city-germany",
+          "correct": true,
+          "predicted": " Berlin",
+          "rhymeSourceId": "disc-capital-germany",
+          "lexicalSourceId": "disc-largest-germany",
+          "bigramSourceId": "disc-largest-germany",
+          "rhyme": 0.5473876698014629,
+          "lexical": 0.7257656136966482,
+          "bigram": 0.7257656136966482,
+          "flat": 0.701716099991962,
+          "copy": 0.5473876698014629,
+          "attention": 0.1400570693674142
+        },
+        {
+          "id": "para-in-germany",
+          "correct": true,
+          "predicted": " Berlin",
+          "rhymeSourceId": "disc-capital-germany",
+          "lexicalSourceId": "disc-capital-germany",
+          "bigramSourceId": "disc-capital-germany",
+          "rhyme": 0.6604010931597138,
+          "lexical": 0.6604010931597138,
+          "bigram": 0.6604010931597138,
+          "flat": 0.555887790370549,
+          "copy": 0.6604010931597138,
+          "attention": 0.023502933847761434
+        },
+        {
+          "id": "para-city-japan",
+          "correct": true,
+          "predicted": " Tokyo",
+          "rhymeSourceId": "disc-capital-japan",
+          "lexicalSourceId": "disc-largest-japan",
+          "bigramSourceId": "disc-largest-japan",
+          "rhyme": 0.6065067116791255,
+          "lexical": 0.7459086890121372,
+          "bigram": 0.7459086890121372,
+          "flat": 0.7407081424322803,
+          "copy": 0.6065067116791255,
+          "attention": 0.20107306486616833
+        },
+        {
+          "id": "para-in-japan",
+          "correct": true,
+          "predicted": " Tokyo",
+          "rhymeSourceId": "disc-capital-japan",
+          "lexicalSourceId": "disc-capital-japan",
+          "bigramSourceId": "disc-capital-japan",
+          "rhyme": 0.5804637890844787,
+          "lexical": 0.5804637890844787,
+          "bigram": 0.5804637890844787,
+          "flat": 0.6896591913833293,
+          "copy": 0.5804637890844787,
+          "attention": 0.0051161482195964956
+        },
+        {
+          "id": "para-city-egypt",
+          "correct": true,
+          "predicted": " Cairo",
+          "rhymeSourceId": "disc-capital-egypt",
+          "lexicalSourceId": "disc-largest-egypt",
+          "bigramSourceId": "disc-largest-egypt",
+          "rhyme": 0.6201631701631701,
+          "lexical": 0.7352101921067439,
+          "bigram": 0.7352101921067439,
+          "flat": 0.7675749537818504,
+          "copy": 0.6201631701631701,
+          "attention": 0.12070573105055864
+        },
+        {
+          "id": "para-in-egypt",
+          "correct": true,
+          "predicted": " Cairo",
+          "rhymeSourceId": "disc-capital-egypt",
+          "lexicalSourceId": "disc-capital-egypt",
+          "bigramSourceId": "disc-capital-egypt",
+          "rhyme": 0.5698175387830561,
+          "lexical": 0.5698175387830561,
+          "bigram": 0.5698175387830561,
+          "flat": 0.6441282855075958,
+          "copy": 0.5698175387830561,
+          "attention": -0.01453259384293867
+        },
+        {
+          "id": "para-city-russia",
+          "correct": true,
+          "predicted": " Moscow",
+          "rhymeSourceId": "disc-capital-russia",
+          "lexicalSourceId": "disc-largest-russia",
+          "bigramSourceId": "disc-largest-russia",
+          "rhyme": 0.5868941403424162,
+          "lexical": 0.6913793103448276,
+          "bigram": 0.6913793103448276,
+          "flat": 0.7321517562896873,
+          "copy": 0.5868941403424162,
+          "attention": 0.20157141708865847
+        },
+        {
+          "id": "para-in-russia",
+          "correct": true,
+          "predicted": " Moscow",
+          "rhymeSourceId": "disc-capital-russia",
+          "lexicalSourceId": "disc-capital-russia",
+          "bigramSourceId": "disc-capital-russia",
+          "rhyme": 0.6334579213889558,
+          "lexical": 0.6334579213889558,
+          "bigram": 0.6334579213889558,
+          "flat": 0.6480507997749377,
+          "copy": 0.6334579213889558,
+          "attention": -0.006197251024837232
+        }
+      ]
+    },
+    "e4_distractor_causal_transfer": {
+      "n": 6,
+      "accuracy": 1.0,
+      "means": {
+        "rhyme": 0.5554778554778556,
+        "lexical": 0.5499946413739517,
+        "bigram": 0.5499946413739517,
+        "flat": 0.5832824263858747,
+        "copy": 0.5554778554778556,
+        "attention": 0.040949950432709055,
+        "distractor": 0.5338537898882726
+      },
+      "bestBaseline": "flat",
+      "rhymeMinusBestBaseline": {
+        "meanDifference": -0.02780457090801919,
+        "ci95Low": -0.057702690030276234,
+        "ci95High": -0.0006890188355705565,
+        "nWindows": 6,
+        "nBootstrap": 2000,
+        "baseline": "flat",
+        "beats": false
+      },
+      "rows": [
+        {
+          "id": "distract-spain",
+          "correct": true,
+          "predicted": " Madrid",
+          "rhymeSourceId": "disc-capital-spain",
+          "lexicalSourceId": "disc-capital-russia",
+          "bigramSourceId": "disc-capital-russia",
+          "rhyme": 0.5914074431315811,
+          "lexical": 0.5125994694960212,
+          "bigram": 0.5125994694960212,
+          "flat": 0.572349489590869,
+          "copy": 0.5914074431315811,
+          "attention": -0.03159311952415401,
+          "distractor": 0.5125994694960212
+        },
+        {
+          "id": "distract-france",
+          "correct": true,
+          "predicted": " Paris",
+          "rhymeSourceId": "disc-capital-france",
+          "lexicalSourceId": "disc-capital-france",
+          "bigramSourceId": "disc-capital-france",
+          "rhyme": 0.5371513543927336,
+          "lexical": 0.5371513543927336,
+          "bigram": 0.5371513543927336,
+          "flat": 0.6017361948396431,
+          "copy": 0.5371513543927336,
+          "attention": 0.0994132304477132,
+          "distractor": 0.5148983200707339
+        },
+        {
+          "id": "distract-germany",
+          "correct": true,
+          "predicted": " Berlin",
+          "rhymeSourceId": "disc-capital-germany",
+          "lexicalSourceId": "disc-capital-france",
+          "bigramSourceId": "disc-capital-france",
+          "rhyme": 0.5086488224419259,
+          "lexical": 0.47954746403022264,
+          "bigram": 0.47954746403022264,
+          "flat": 0.5502974037456796,
+          "copy": 0.5086488224419259,
+          "attention": 0.03116308978377944,
+          "distractor": 0.47954746403022264
+        },
+        {
+          "id": "distract-japan",
+          "correct": true,
+          "predicted": " Tokyo",
+          "rhymeSourceId": "disc-capital-japan",
+          "lexicalSourceId": "disc-capital-germany",
+          "bigramSourceId": "disc-capital-germany",
+          "rhyme": 0.5761554537416607,
+          "lexical": 0.6233783457921389,
+          "bigram": 0.6233783457921389,
+          "flat": 0.5778353830077968,
+          "copy": 0.5761554537416607,
+          "attention": -0.026187605497950326,
+          "distractor": 0.6233783457921389
+        },
+        {
+          "id": "distract-egypt",
+          "correct": true,
+          "predicted": " Cairo",
+          "rhymeSourceId": "disc-capital-egypt",
+          "lexicalSourceId": "disc-capital-egypt",
+          "bigramSourceId": "disc-capital-egypt",
+          "rhyme": 0.5995016477775098,
+          "lexical": 0.5995016477775098,
+          "bigram": 0.5995016477775098,
+          "flat": 0.5987782332609919,
+          "copy": 0.5995016477775098,
+          "attention": 0.11992605096053371,
+          "distractor": 0.5249095731854353
+        },
+        {
+          "id": "distract-russia",
+          "correct": true,
+          "predicted": " Moscow",
+          "rhymeSourceId": "disc-capital-russia",
+          "lexicalSourceId": "disc-capital-egypt",
+          "bigramSourceId": "disc-capital-egypt",
+          "rhyme": 0.5200024113817218,
+          "lexical": 0.547789566755084,
+          "bigram": 0.547789566755084,
+          "flat": 0.5986978538702676,
+          "copy": 0.5200024113817218,
+          "attention": 0.05297805642633229,
+          "distractor": 0.547789566755084
+        }
+      ],
+      "recognition": {
+        "n": 6,
+        "rhymeHits": 6,
+        "lexicalHits": 2,
+        "bigramHits": 2,
+        "lexicalPickedDistractor": 4,
+        "bigramPickedDistractor": 4,
+        "rows": [
+          {
+            "id": "distract-spain",
+            "rhymeHit": true,
+            "lexicalHit": false,
+            "bigramHit": false,
+            "lexicalSourceId": "disc-capital-russia",
+            "bigramSourceId": "disc-capital-russia"
+          },
+          {
+            "id": "distract-france",
+            "rhymeHit": true,
+            "lexicalHit": true,
+            "bigramHit": true,
+            "lexicalSourceId": "disc-capital-france",
+            "bigramSourceId": "disc-capital-france"
+          },
+          {
+            "id": "distract-germany",
+            "rhymeHit": true,
+            "lexicalHit": false,
+            "bigramHit": false,
+            "lexicalSourceId": "disc-capital-france",
+            "bigramSourceId": "disc-capital-france"
+          },
+          {
+            "id": "distract-japan",
+            "rhymeHit": true,
+            "lexicalHit": false,
+            "bigramHit": false,
+            "lexicalSourceId": "disc-capital-germany",
+            "bigramSourceId": "disc-capital-germany"
+          },
+          {
+            "id": "distract-egypt",
+            "rhymeHit": true,
+            "lexicalHit": true,
+            "bigramHit": true,
+            "lexicalSourceId": "disc-capital-egypt",
+            "bigramSourceId": "disc-capital-egypt"
+          },
+          {
+            "id": "distract-russia",
+            "rhymeHit": true,
+            "lexicalHit": false,
+            "bigramHit": false,
+            "lexicalSourceId": "disc-capital-egypt",
+            "bigramSourceId": "disc-capital-egypt"
+          }
+        ]
+      }
+    },
+    "e5_paraphrase_intervention": {
+      "n": 12,
+      "means": {
+        "rhyme": 0.32968986777268583,
+        "rival": 0.2561621033431341,
+        "attention": 0.11829848090807597,
+        "random": 0.018251749376455944
+      },
+      "bestBaseline": "rival",
+      "rhymeMinusBestBaseline": {
+        "meanDifference": 0.07352776442955171,
+        "ci95Low": 0.002191538102730798,
+        "ci95High": 0.15400752609912155,
+        "nWindows": 12,
+        "nBootstrap": 2000,
+        "baseline": "rival",
+        "beats": true
+      },
+      "rhymeMinusRandom": {
+        "meanDifference": 0.31143811839622987,
+        "ci95Low": 0.22496208328702777,
+        "ci95High": 0.402116571762599,
+        "nWindows": 12,
+        "nBootstrap": 2000,
+        "beats": true
+      },
+      "rows": [
+        {
+          "id": "para-city-spain",
+          "baseProb": 0.25704702734947205,
+          "rhymeHeads": [
+            "L0H10",
+            "L11H8",
+            "L5H1",
+            "L5H5",
+            "L11H11"
+          ],
+          "rivalHeads": [
+            "L5H1",
+            "L11H8",
+            "L0H10",
+            "L11H11",
+            "L0H0"
+          ],
+          "attentionHeads": [
+            "L4H11",
+            "L3H7",
+            "L4H3",
+            "L6H1",
+            "L7H8"
+          ],
+          "randomHeads": [
+            "L8H0",
+            "L1H2",
+            "L3H10",
+            "L10H5",
+            "L11H0"
+          ],
+          "rhymeDrop": 0.25681619040551595,
+          "rivalDrop": 0.24366696178913116,
+          "attentionDrop": 0.02514660358428955,
+          "randomDrop": 0.08919353783130646
+        },
+        {
+          "id": "para-in-spain",
+          "baseProb": 0.3544546961784363,
+          "rhymeHeads": [
+            "L0H10",
+            "L11H8",
+            "L5H1",
+            "L5H5",
+            "L11H11"
+          ],
+          "rivalHeads": [
+            "L0H10",
+            "L11H8",
+            "L5H1",
+            "L5H5",
+            "L11H11"
+          ],
+          "attentionHeads": [
+            "L4H11",
+            "L3H7",
+            "L2H9",
+            "L4H3",
+            "L2H2"
+          ],
+          "randomHeads": [
+            "L7H1",
+            "L3H5",
+            "L5H6",
+            "L7H0",
+            "L7H2"
+          ],
+          "rhymeDrop": 0.34749849792569876,
+          "rivalDrop": 0.34749849792569876,
+          "attentionDrop": 0.18794938921928406,
+          "randomDrop": 0.00854402780532837
+        },
+        {
+          "id": "para-city-france",
+          "baseProb": 0.5786970853805542,
+          "rhymeHeads": [
+            "L0H10",
+            "L11H8",
+            "L5H1",
+            "L11H11",
+            "L0H9"
+          ],
+          "rivalHeads": [
+            "L11H8",
+            "L5H1",
+            "L0H10",
+            "L0H0",
+            "L11H11"
+          ],
+          "attentionHeads": [
+            "L4H11",
+            "L3H7",
+            "L4H3",
+            "L6H1",
+            "L7H8"
+          ],
+          "randomHeads": [
+            "L2H3",
+            "L9H10",
+            "L6H3",
+            "L10H2",
+            "L2H4"
+          ],
+          "rhymeDrop": 0.4373012185096741,
+          "rivalDrop": 0.45469776540994644,
+          "attentionDrop": 0.11397382616996765,
+          "randomDrop": -0.06165480613708496
+        },
+        {
+          "id": "para-in-france",
+          "baseProb": 0.6655002236366272,
+          "rhymeHeads": [
+            "L0H10",
+            "L11H8",
+            "L5H1",
+            "L11H11",
+            "L0H9"
+          ],
+          "rivalHeads": [
+            "L0H10",
+            "L11H8",
+            "L5H1",
+            "L11H11",
+            "L0H9"
+          ],
+          "attentionHeads": [
+            "L4H11",
+            "L3H7",
+            "L2H9",
+            "L4H3",
+            "L2H2"
+          ],
+          "randomHeads": [
+            "L6H10",
+            "L8H10",
+            "L5H6",
+            "L9H9",
+            "L3H0"
+          ],
+          "rhymeDrop": 0.12979590892791748,
+          "rivalDrop": 0.12979590892791748,
+          "attentionDrop": 0.18584570288658142,
+          "randomDrop": -0.07489067316055298
+        },
+        {
+          "id": "para-city-germany",
+          "baseProb": 0.32941484451293945,
+          "rhymeHeads": [
+            "L0H10",
+            "L11H8",
+            "L5H1",
+            "L11H11",
+            "L5H5"
+          ],
+          "rivalHeads": [
+            "L11H8",
+            "L0H10",
+            "L5H1",
+            "L0H0",
+            "L11H11"
+          ],
+          "attentionHeads": [
+            "L4H11",
+            "L3H7",
+            "L4H3",
+            "L6H1",
+            "L7H8"
+          ],
+          "randomHeads": [
+            "L6H5",
+            "L0H3",
+            "L11H1",
+            "L5H10",
+            "L2H7"
+          ],
+          "rhymeDrop": 0.32392980717122555,
+          "rivalDrop": 0.06947857141494751,
+          "attentionDrop": 0.049021750688552856,
+          "randomDrop": 0.02541530132293701
+        },
+        {
+          "id": "para-in-germany",
+          "baseProb": 0.2338642030954361,
+          "rhymeHeads": [
+            "L0H10",
+            "L11H8",
+            "L5H1",
+            "L11H11",
+            "L5H5"
+          ],
+          "rivalHeads": [
+            "L0H10",
+            "L11H8",
+            "L5H1",
+            "L11H11",
+            "L5H5"
+          ],
+          "attentionHeads": [
+            "L4H11",
+            "L3H7",
+            "L2H9",
+            "L4H3",
+            "L2H2"
+          ],
+          "randomHeads": [
+            "L2H6",
+            "L7H4",
+            "L7H2",
+            "L4H8",
+            "L0H2"
+          ],
+          "rhymeDrop": 0.17105001211166382,
+          "rivalDrop": 0.17105001211166382,
+          "attentionDrop": 0.09750035405158997,
+          "randomDrop": -0.020976588129997253
+        },
+        {
+          "id": "para-city-japan",
+          "baseProb": 0.7580261826515198,
+          "rhymeHeads": [
+            "L0H10",
+            "L5H1",
+            "L11H8",
+            "L5H5",
+            "L11H11"
+          ],
+          "rivalHeads": [
+            "L5H1",
+            "L0H10",
+            "L11H8",
+            "L5H5",
+            "L11H11"
+          ],
+          "attentionHeads": [
+            "L4H11",
+            "L3H7",
+            "L4H3",
+            "L6H1",
+            "L7H8"
+          ],
+          "randomHeads": [
+            "L9H8",
+            "L6H6",
+            "L4H10",
+            "L10H9",
+            "L10H8"
+          ],
+          "rhymeDrop": 0.7378333378583193,
+          "rivalDrop": 0.7378333378583193,
+          "attentionDrop": 0.04737269878387451,
+          "randomDrop": 0.1471238136291504
+        },
+        {
+          "id": "para-in-japan",
+          "baseProb": 0.633495032787323,
+          "rhymeHeads": [
+            "L0H10",
+            "L5H1",
+            "L11H8",
+            "L5H5",
+            "L11H11"
+          ],
+          "rivalHeads": [
+            "L0H10",
+            "L5H1",
+            "L11H8",
+            "L5H5",
+            "L11H11"
+          ],
+          "attentionHeads": [
+            "L4H11",
+            "L3H7",
+            "L2H9",
+            "L4H3",
+            "L7H8"
+          ],
+          "randomHeads": [
+            "L1H9",
+            "L4H7",
+            "L2H10",
+            "L7H6",
+            "L4H3"
+          ],
+          "rhymeDrop": 0.3430635929107666,
+          "rivalDrop": 0.3430635929107666,
+          "attentionDrop": 0.1262020468711853,
+          "randomDrop": 0.001990795135498047
+        },
+        {
+          "id": "para-city-egypt",
+          "baseProb": 0.6508057713508606,
+          "rhymeHeads": [
+            "L0H10",
+            "L11H8",
+            "L5H5",
+            "L5H1",
+            "L11H11"
+          ],
+          "rivalHeads": [
+            "L0H10",
+            "L11H8",
+            "L5H1",
+            "L0H0",
+            "L11H11"
+          ],
+          "attentionHeads": [
+            "L4H11",
+            "L3H7",
+            "L4H3",
+            "L6H1",
+            "L7H8"
+          ],
+          "randomHeads": [
+            "L3H4",
+            "L4H6",
+            "L11H4",
+            "L10H11",
+            "L4H2"
+          ],
+          "rhymeDrop": 0.6236368678510189,
+          "rivalDrop": 0.32502931356430054,
+          "attentionDrop": 0.13444966077804565,
+          "randomDrop": 0.13632023334503174
+        },
+        {
+          "id": "para-in-egypt",
+          "baseProb": 0.46614575386047363,
+          "rhymeHeads": [
+            "L0H10",
+            "L11H8",
+            "L5H5",
+            "L5H1",
+            "L11H11"
+          ],
+          "rivalHeads": [
+            "L0H10",
+            "L11H8",
+            "L5H5",
+            "L5H1",
+            "L11H11"
+          ],
+          "attentionHeads": [
+            "L4H11",
+            "L3H7",
+            "L2H9",
+            "L4H3",
+            "L2H2"
+          ],
+          "randomHeads": [
+            "L2H2",
+            "L3H1",
+            "L10H10",
+            "L9H10",
+            "L9H6"
+          ],
+          "rhymeDrop": 0.24241109192371368,
+          "rivalDrop": 0.24241109192371368,
+          "attentionDrop": 0.19680848717689514,
+          "randomDrop": -0.0004826188087463379
+        },
+        {
+          "id": "para-city-russia",
+          "baseProb": 0.3837861120700836,
+          "rhymeHeads": [
+            "L11H8",
+            "L0H10",
+            "L5H1",
+            "L5H5",
+            "L11H11"
+          ],
+          "rivalHeads": [
+            "L0H0",
+            "L5H1",
+            "L0H10",
+            "L11H8",
+            "L11H11"
+          ],
+          "attentionHeads": [
+            "L4H11",
+            "L3H7",
+            "L4H3",
+            "L6H1",
+            "L7H8"
+          ],
+          "randomHeads": [
+            "L4H5",
+            "L8H10",
+            "L4H4",
+            "L3H1",
+            "L10H9"
+          ],
+          "rhymeDrop": 0.31321845203638077,
+          "rivalDrop": -0.02030324935913086,
+          "attentionDrop": 0.06269538402557373,
+          "randomDrop": -0.03967469930648804
+        },
+        {
+          "id": "para-in-russia",
+          "baseProb": 0.3781925141811371,
+          "rhymeHeads": [
+            "L11H8",
+            "L0H10",
+            "L5H1",
+            "L5H5",
+            "L11H11"
+          ],
+          "rivalHeads": [
+            "L11H8",
+            "L0H10",
+            "L5H1",
+            "L5H5",
+            "L11H11"
+          ],
+          "attentionHeads": [
+            "L4H11",
+            "L3H7",
+            "L2H9",
+            "L4H3",
+            "L7H8"
+          ],
+          "randomHeads": [
+            "L4H10",
+            "L7H10",
+            "L5H2",
+            "L4H5",
+            "L9H6"
+          ],
+          "rhymeDrop": 0.029723435640335083,
+          "rivalDrop": 0.029723435640335083,
+          "attentionDrop": 0.19261586666107178,
+          "randomDrop": 0.008112668991088867
+        }
+      ]
+    },
+    "e6_distractor_intervention": {
+      "n": 6,
+      "means": {
+        "rhyme": 0.26045677112415433,
+        "rival": 0.2879001859109849,
+        "attention": 0.20228595162431398,
+        "random": -0.12233303487300873
+      },
+      "bestBaseline": "rival",
+      "rhymeMinusBestBaseline": {
+        "meanDifference": -0.027443414786830544,
+        "ci95Low": -0.27434725943021476,
+        "ci95High": 0.19201701506972313,
+        "nWindows": 6,
+        "nBootstrap": 2000,
+        "baseline": "rival",
+        "beats": false
+      },
+      "rhymeMinusRandom": {
+        "meanDifference": 0.38278980599716306,
+        "ci95Low": 0.2087643469373385,
+        "ci95High": 0.5567037807777524,
+        "nWindows": 6,
+        "nBootstrap": 2000,
+        "beats": true
+      },
+      "rows": [
+        {
+          "id": "distract-spain",
+          "baseProb": 0.43994319438934326,
+          "rhymeHeads": [
+            "L0H10",
+            "L11H8",
+            "L5H1",
+            "L5H5",
+            "L11H11"
+          ],
+          "rivalHeads": [
+            "L11H8",
+            "L0H10",
+            "L5H1",
+            "L5H5",
+            "L11H11"
+          ],
+          "attentionHeads": [
+            "L4H11",
+            "L9H8",
+            "L8H11",
+            "L10H0",
+            "L6H8"
+          ],
+          "randomHeads": [
+            "L11H1",
+            "L2H8",
+            "L11H7",
+            "L6H11",
+            "L8H0"
+          ],
+          "rhymeDrop": 0.4334196029230952,
+          "rivalDrop": 0.4334196029230952,
+          "attentionDrop": 0.37784621864557266,
+          "randomDrop": -0.123263418674469
+        },
+        {
+          "id": "distract-france",
+          "baseProb": 0.5515714883804321,
+          "rhymeHeads": [
+            "L0H10",
+            "L11H8",
+            "L5H1",
+            "L11H11",
+            "L0H9"
+          ],
+          "rivalHeads": [
+            "L0H10",
+            "L11H8",
+            "L5H1",
+            "L5H5",
+            "L11H11"
+          ],
+          "attentionHeads": [
+            "L4H11",
+            "L8H11",
+            "L9H8",
+            "L6H8",
+            "L2H2"
+          ],
+          "randomHeads": [
+            "L11H4",
+            "L1H3",
+            "L7H7",
+            "L1H6",
+            "L5H3"
+          ],
+          "rhymeDrop": -0.0026839375495910645,
+          "rivalDrop": 0.5460105813108385,
+          "attentionDrop": 0.24470266699790955,
+          "randomDrop": -0.03114330768585205
+        },
+        {
+          "id": "distract-germany",
+          "baseProb": 0.30954185128211975,
+          "rhymeHeads": [
+            "L0H10",
+            "L11H8",
+            "L5H1",
+            "L11H11",
+            "L5H5"
+          ],
+          "rivalHeads": [
+            "L0H10",
+            "L11H8",
+            "L5H1",
+            "L11H11",
+            "L0H9"
+          ],
+          "attentionHeads": [
+            "L4H11",
+            "L9H8",
+            "L8H11",
+            "L9H2",
+            "L6H8"
+          ],
+          "randomHeads": [
+            "L4H9",
+            "L5H3",
+            "L6H1",
+            "L7H0",
+            "L0H10"
+          ],
+          "rhymeDrop": 0.2523187920451164,
+          "rivalDrop": -0.13171523809432983,
+          "attentionDrop": -0.03886157274246216,
+          "randomDrop": -0.1768886148929596
+        },
+        {
+          "id": "distract-japan",
+          "baseProb": 0.4676376283168793,
+          "rhymeHeads": [
+            "L0H10",
+            "L5H1",
+            "L11H8",
+            "L5H5",
+            "L11H11"
+          ],
+          "rivalHeads": [
+            "L0H10",
+            "L11H8",
+            "L5H1",
+            "L11H11",
+            "L5H5"
+          ],
+          "attentionHeads": [
+            "L4H11",
+            "L9H8",
+            "L8H11",
+            "L6H8",
+            "L9H2"
+          ],
+          "randomHeads": [
+            "L4H9",
+            "L11H6",
+            "L2H5",
+            "L4H5",
+            "L0H3"
+          ],
+          "rhymeDrop": 0.4243231490254402,
+          "rivalDrop": 0.4243231490254402,
+          "attentionDrop": -0.14017251133918762,
+          "randomDrop": -0.30847594141960144
+        },
+        {
+          "id": "distract-egypt",
+          "baseProb": 0.662804901599884,
+          "rhymeHeads": [
+            "L0H10",
+            "L11H8",
+            "L5H5",
+            "L5H1",
+            "L11H11"
+          ],
+          "rivalHeads": [
+            "L0H10",
+            "L5H1",
+            "L11H8",
+            "L5H5",
+            "L11H11"
+          ],
+          "attentionHeads": [
+            "L4H11",
+            "L9H8",
+            "L8H11",
+            "L6H8",
+            "L10H0"
+          ],
+          "randomHeads": [
+            "L1H7",
+            "L3H10",
+            "L6H7",
+            "L1H6",
+            "L4H8"
+          ],
+          "rhymeDrop": 0.23579537868499756,
+          "rivalDrop": 0.23579537868499756,
+          "attentionDrop": 0.6127014458179474,
+          "randomDrop": -0.08724331855773926
+        },
+        {
+          "id": "distract-russia",
+          "baseProb": 0.4684809148311615,
+          "rhymeHeads": [
+            "L11H8",
+            "L0H10",
+            "L5H1",
+            "L5H5",
+            "L11H11"
+          ],
+          "rivalHeads": [
+            "L0H10",
+            "L11H8",
+            "L5H5",
+            "L5H1",
+            "L11H11"
+          ],
+          "attentionHeads": [
+            "L4H11",
+            "L9H8",
+            "L8H11",
+            "L6H8",
+            "L3H6"
+          ],
+          "randomHeads": [
+            "L9H6",
+            "L9H8",
+            "L4H9",
+            "L5H8",
+            "L3H5"
+          ],
+          "rhymeDrop": 0.21956764161586761,
+          "rivalDrop": 0.21956764161586761,
+          "attentionDrop": 0.15749946236610413,
+          "randomDrop": -0.00698360800743103
+        }
+      ]
+    }
+  },
+  "insideWins": [
+    "e5_paraphrase_intervention"
+  ],
+  "rhymeAddsInsideVisibility": true
+}

@@ -1,0 +1,806 @@
+{
+  "sealedAt": "2026-12-22T05:27:31Z",
+  "seed": 20261221,
+  "modelId": "openai-community/gpt2",
+  "originalDigest": "dba84d2c855de566de82c528dfbb95cca860ca1e9fe345cfc0abbb53fb7460af",
+  "preserveBefore": {
+    "italy": 0.1573503315448761,
+    "ioi": 0.4460187256336212,
+    "opposite": 0.16272050142288208
+  },
+  "forecasts": [
+    {
+      "id": "para-fwd-spain",
+      "rhymeSource": "disc-fwd-spain",
+      "lexicalSource": "disc-fwd-spain",
+      "fractisiTop": [
+        "L0H10",
+        "L11H8",
+        "L5H1",
+        "L5H5",
+        "L11H11"
+      ],
+      "lexicalTop": [
+        "L0H10",
+        "L11H8",
+        "L5H1",
+        "L5H5",
+        "L11H11"
+      ],
+      "attentionTop": [
+        "L4H11",
+        "L9H8",
+        "L8H11",
+        "L10H0",
+        "L3H6"
+      ],
+      "flatTop": [
+        "L0H10",
+        "L11H8",
+        "L0H0",
+        "L11H11",
+        "L5H1"
+      ]
+    },
+    {
+      "id": "para-rev-spain",
+      "rhymeSource": "disc-rev-spain",
+      "lexicalSource": "disc-rev-spain",
+      "fractisiTop": [
+        "L11H8",
+        "L0H10",
+        "L5H9",
+        "L8H10",
+        "L0H1"
+      ],
+      "lexicalTop": [
+        "L11H8",
+        "L0H10",
+        "L5H9",
+        "L8H10",
+        "L0H1"
+      ],
+      "attentionTop": [
+        "L4H11",
+        "L2H2",
+        "L3H11",
+        "L3H3",
+        "L3H7"
+      ],
+      "flatTop": [
+        "L0H10",
+        "L11H8",
+        "L0H0",
+        "L11H11",
+        "L5H1"
+      ]
+    },
+    {
+      "id": "para-fwd-france",
+      "rhymeSource": "disc-fwd-france",
+      "lexicalSource": "disc-fwd-france",
+      "fractisiTop": [
+        "L0H10",
+        "L11H8",
+        "L5H1",
+        "L11H11",
+        "L0H9"
+      ],
+      "lexicalTop": [
+        "L0H10",
+        "L11H8",
+        "L5H1",
+        "L11H11",
+        "L0H9"
+      ],
+      "attentionTop": [
+        "L4H11",
+        "L9H8",
+        "L8H11",
+        "L2H9",
+        "L3H6"
+      ],
+      "flatTop": [
+        "L0H10",
+        "L11H8",
+        "L0H0",
+        "L11H11",
+        "L5H1"
+      ]
+    },
+    {
+      "id": "para-rev-france",
+      "rhymeSource": "disc-rev-france",
+      "lexicalSource": "disc-rev-france",
+      "fractisiTop": [
+        "L11H8",
+        "L0H10",
+        "L5H9",
+        "L8H10",
+        "L1H4"
+      ],
+      "lexicalTop": [
+        "L11H8",
+        "L0H10",
+        "L5H9",
+        "L8H10",
+        "L1H4"
+      ],
+      "attentionTop": [
+        "L4H11",
+        "L3H3",
+        "L2H2",
+        "L3H11",
+        "L3H7"
+      ],
+      "flatTop": [
+        "L0H10",
+        "L11H8",
+        "L0H0",
+        "L11H11",
+        "L5H1"
+      ]
+    },
+    {
+      "id": "para-fwd-germany",
+      "rhymeSource": "disc-fwd-germany",
+      "lexicalSource": "disc-fwd-germany",
+      "fractisiTop": [
+        "L0H10",
+        "L11H8",
+        "L5H1",
+        "L11H11",
+        "L5H5"
+      ],
+      "lexicalTop": [
+        "L0H10",
+        "L11H8",
+        "L5H1",
+        "L11H11",
+        "L5H5"
+      ],
+      "attentionTop": [
+        "L4H11",
+        "L9H8",
+        "L8H11",
+        "L10H7",
+        "L9H2"
+      ],
+      "flatTop": [
+        "L0H10",
+        "L11H8",
+        "L0H0",
+        "L11H11",
+        "L5H1"
+      ]
+    },
+    {
+      "id": "para-rev-germany",
+      "rhymeSource": "disc-rev-germany",
+      "lexicalSource": "disc-rev-germany",
+      "fractisiTop": [
+        "L0H0",
+        "L11H8",
+        "L0H10",
+        "L5H9",
+        "L11H11"
+      ],
+      "lexicalTop": [
+        "L0H0",
+        "L11H8",
+        "L0H10",
+        "L5H9",
+        "L11H11"
+      ],
+      "attentionTop": [
+        "L4H11",
+        "L3H3",
+        "L3H11",
+        "L2H2",
+        "L3H7"
+      ],
+      "flatTop": [
+        "L0H10",
+        "L11H8",
+        "L0H0",
+        "L11H11",
+        "L5H1"
+      ]
+    },
+    {
+      "id": "para-fwd-japan",
+      "rhymeSource": "disc-fwd-japan",
+      "lexicalSource": "disc-fwd-japan",
+      "fractisiTop": [
+        "L0H10",
+        "L5H1",
+        "L11H8",
+        "L5H5",
+        "L11H11"
+      ],
+      "lexicalTop": [
+        "L0H10",
+        "L5H1",
+        "L11H8",
+        "L5H5",
+        "L11H11"
+      ],
+      "attentionTop": [
+        "L4H11",
+        "L9H8",
+        "L8H11",
+        "L9H2",
+        "L6H8"
+      ],
+      "flatTop": [
+        "L0H10",
+        "L11H8",
+        "L0H0",
+        "L11H11",
+        "L5H1"
+      ]
+    },
+    {
+      "id": "para-rev-japan",
+      "rhymeSource": "disc-rev-japan",
+      "lexicalSource": "disc-rev-japan",
+      "fractisiTop": [
+        "L0H0",
+        "L11H8",
+        "L0H10",
+        "L8H10",
+        "L0H1"
+      ],
+      "lexicalTop": [
+        "L0H0",
+        "L11H8",
+        "L0H10",
+        "L8H10",
+        "L0H1"
+      ],
+      "attentionTop": [
+        "L4H11",
+        "L2H2",
+        "L3H11",
+        "L3H3",
+        "L2H4"
+      ],
+      "flatTop": [
+        "L0H10",
+        "L11H8",
+        "L0H0",
+        "L11H11",
+        "L5H1"
+      ]
+    },
+    {
+      "id": "para-fwd-egypt",
+      "rhymeSource": "disc-fwd-egypt",
+      "lexicalSource": "disc-fwd-egypt",
+      "fractisiTop": [
+        "L0H10",
+        "L11H8",
+        "L5H5",
+        "L5H1",
+        "L11H11"
+      ],
+      "lexicalTop": [
+        "L0H10",
+        "L11H8",
+        "L5H5",
+        "L5H1",
+        "L11H11"
+      ],
+      "attentionTop": [
+        "L4H11",
+        "L9H8",
+        "L8H11",
+        "L10H7",
+        "L10H0"
+      ],
+      "flatTop": [
+        "L0H10",
+        "L11H8",
+        "L0H0",
+        "L11H11",
+        "L5H1"
+      ]
+    },
+    {
+      "id": "para-rev-egypt",
+      "rhymeSource": "disc-rev-egypt",
+      "lexicalSource": "disc-rev-egypt",
+      "fractisiTop": [
+        "L11H8",
+        "L0H10",
+        "L0H0",
+        "L5H9",
+        "L11H11"
+      ],
+      "lexicalTop": [
+        "L11H8",
+        "L0H10",
+        "L0H0",
+        "L5H9",
+        "L11H11"
+      ],
+      "attentionTop": [
+        "L4H11",
+        "L3H3",
+        "L3H11",
+        "L2H2",
+        "L3H7"
+      ],
+      "flatTop": [
+        "L0H10",
+        "L11H8",
+        "L0H0",
+        "L11H11",
+        "L5H1"
+      ]
+    },
+    {
+      "id": "para-fwd-china",
+      "rhymeSource": "disc-fwd-china",
+      "lexicalSource": "disc-fwd-china",
+      "fractisiTop": [
+        "L0H10",
+        "L11H8",
+        "L5H1",
+        "L5H5",
+        "L11H11"
+      ],
+      "lexicalTop": [
+        "L0H10",
+        "L11H8",
+        "L5H1",
+        "L5H5",
+        "L11H11"
+      ],
+      "attentionTop": [
+        "L4H11",
+        "L9H8",
+        "L10H7",
+        "L8H11",
+        "L2H9"
+      ],
+      "flatTop": [
+        "L0H10",
+        "L11H8",
+        "L0H0",
+        "L11H11",
+        "L5H1"
+      ]
+    },
+    {
+      "id": "para-rev-china",
+      "rhymeSource": "disc-rev-china",
+      "lexicalSource": "disc-rev-china",
+      "fractisiTop": [
+        "L0H0",
+        "L11H8",
+        "L0H10",
+        "L5H9",
+        "L11H11"
+      ],
+      "lexicalTop": [
+        "L0H0",
+        "L11H8",
+        "L0H10",
+        "L5H9",
+        "L11H11"
+      ],
+      "attentionTop": [
+        "L4H11",
+        "L3H11",
+        "L2H2",
+        "L3H3",
+        "L3H7"
+      ],
+      "flatTop": [
+        "L0H10",
+        "L11H8",
+        "L0H0",
+        "L11H11",
+        "L5H1"
+      ]
+    },
+    {
+      "id": "hold-fwd-portugal",
+      "rhymeSource": "policy-mean-forward",
+      "lexicalSource": "disc-fwd-china",
+      "fractisiTop": [
+        "L0H10",
+        "L11H8",
+        "L5H1",
+        "L5H5",
+        "L11H11"
+      ],
+      "lexicalTop": [
+        "L0H10",
+        "L11H8",
+        "L5H1",
+        "L5H5",
+        "L11H11"
+      ],
+      "attentionTop": [
+        "L4H11",
+        "L9H8",
+        "L10H7",
+        "L8H11",
+        "L2H9"
+      ],
+      "flatTop": [
+        "L0H10",
+        "L11H8",
+        "L0H0",
+        "L11H11",
+        "L5H1"
+      ]
+    },
+    {
+      "id": "hold-rev-portugal",
+      "rhymeSource": "policy-mean-reverse",
+      "lexicalSource": "disc-rev-china",
+      "fractisiTop": [
+        "L11H8",
+        "L0H0",
+        "L0H10",
+        "L5H9",
+        "L8H10"
+      ],
+      "lexicalTop": [
+        "L0H0",
+        "L11H8",
+        "L0H10",
+        "L5H9",
+        "L11H11"
+      ],
+      "attentionTop": [
+        "L4H11",
+        "L3H11",
+        "L2H2",
+        "L3H3",
+        "L3H7"
+      ],
+      "flatTop": [
+        "L0H10",
+        "L11H8",
+        "L0H0",
+        "L11H11",
+        "L5H1"
+      ]
+    },
+    {
+      "id": "hold-fwd-poland",
+      "rhymeSource": "policy-mean-forward",
+      "lexicalSource": "disc-fwd-china",
+      "fractisiTop": [
+        "L0H10",
+        "L11H8",
+        "L5H1",
+        "L5H5",
+        "L11H11"
+      ],
+      "lexicalTop": [
+        "L0H10",
+        "L11H8",
+        "L5H1",
+        "L5H5",
+        "L11H11"
+      ],
+      "attentionTop": [
+        "L4H11",
+        "L9H8",
+        "L10H7",
+        "L8H11",
+        "L2H9"
+      ],
+      "flatTop": [
+        "L0H10",
+        "L11H8",
+        "L0H0",
+        "L11H11",
+        "L5H1"
+      ]
+    },
+    {
+      "id": "hold-rev-poland",
+      "rhymeSource": "policy-mean-reverse",
+      "lexicalSource": "disc-rev-china",
+      "fractisiTop": [
+        "L11H8",
+        "L0H0",
+        "L0H10",
+        "L5H9",
+        "L8H10"
+      ],
+      "lexicalTop": [
+        "L0H0",
+        "L11H8",
+        "L0H10",
+        "L5H9",
+        "L11H11"
+      ],
+      "attentionTop": [
+        "L4H11",
+        "L3H11",
+        "L2H2",
+        "L3H3",
+        "L3H7"
+      ],
+      "flatTop": [
+        "L0H10",
+        "L11H8",
+        "L0H0",
+        "L11H11",
+        "L5H1"
+      ]
+    },
+    {
+      "id": "hold-fwd-austria",
+      "rhymeSource": "policy-mean-forward",
+      "lexicalSource": "disc-fwd-china",
+      "fractisiTop": [
+        "L0H10",
+        "L11H8",
+        "L5H1",
+        "L5H5",
+        "L11H11"
+      ],
+      "lexicalTop": [
+        "L0H10",
+        "L11H8",
+        "L5H1",
+        "L5H5",
+        "L11H11"
+      ],
+      "attentionTop": [
+        "L4H11",
+        "L9H8",
+        "L10H7",
+        "L8H11",
+        "L2H9"
+      ],
+      "flatTop": [
+        "L0H10",
+        "L11H8",
+        "L0H0",
+        "L11H11",
+        "L5H1"
+      ]
+    },
+    {
+      "id": "hold-rev-austria",
+      "rhymeSource": "policy-mean-reverse",
+      "lexicalSource": "disc-rev-china",
+      "fractisiTop": [
+        "L11H8",
+        "L0H0",
+        "L0H10",
+        "L5H9",
+        "L8H10"
+      ],
+      "lexicalTop": [
+        "L0H0",
+        "L11H8",
+        "L0H10",
+        "L5H9",
+        "L11H11"
+      ],
+      "attentionTop": [
+        "L4H11",
+        "L3H11",
+        "L2H2",
+        "L3H3",
+        "L3H7"
+      ],
+      "flatTop": [
+        "L0H10",
+        "L11H8",
+        "L0H0",
+        "L11H11",
+        "L5H1"
+      ]
+    },
+    {
+      "id": "hold-fwd-norway",
+      "rhymeSource": "policy-mean-forward",
+      "lexicalSource": "disc-fwd-china",
+      "fractisiTop": [
+        "L0H10",
+        "L11H8",
+        "L5H1",
+        "L5H5",
+        "L11H11"
+      ],
+      "lexicalTop": [
+        "L0H10",
+        "L11H8",
+        "L5H1",
+        "L5H5",
+        "L11H11"
+      ],
+      "attentionTop": [
+        "L4H11",
+        "L9H8",
+        "L10H7",
+        "L8H11",
+        "L2H9"
+      ],
+      "flatTop": [
+        "L0H10",
+        "L11H8",
+        "L0H0",
+        "L11H11",
+        "L5H1"
+      ]
+    },
+    {
+      "id": "hold-rev-norway",
+      "rhymeSource": "policy-mean-reverse",
+      "lexicalSource": "disc-rev-china",
+      "fractisiTop": [
+        "L11H8",
+        "L0H0",
+        "L0H10",
+        "L5H9",
+        "L8H10"
+      ],
+      "lexicalTop": [
+        "L0H0",
+        "L11H8",
+        "L0H10",
+        "L5H9",
+        "L11H11"
+      ],
+      "attentionTop": [
+        "L4H11",
+        "L3H11",
+        "L2H2",
+        "L3H3",
+        "L3H7"
+      ],
+      "flatTop": [
+        "L0H10",
+        "L11H8",
+        "L0H0",
+        "L11H11",
+        "L5H1"
+      ]
+    },
+    {
+      "id": "hold-fwd-sweden",
+      "rhymeSource": "policy-mean-forward",
+      "lexicalSource": "disc-fwd-china",
+      "fractisiTop": [
+        "L0H10",
+        "L11H8",
+        "L5H1",
+        "L5H5",
+        "L11H11"
+      ],
+      "lexicalTop": [
+        "L0H10",
+        "L11H8",
+        "L5H1",
+        "L5H5",
+        "L11H11"
+      ],
+      "attentionTop": [
+        "L4H11",
+        "L9H8",
+        "L10H7",
+        "L8H11",
+        "L2H9"
+      ],
+      "flatTop": [
+        "L0H10",
+        "L11H8",
+        "L0H0",
+        "L11H11",
+        "L5H1"
+      ]
+    },
+    {
+      "id": "hold-rev-sweden",
+      "rhymeSource": "policy-mean-reverse",
+      "lexicalSource": "disc-rev-china",
+      "fractisiTop": [
+        "L11H8",
+        "L0H0",
+        "L0H10",
+        "L5H9",
+        "L8H10"
+      ],
+      "lexicalTop": [
+        "L0H0",
+        "L11H8",
+        "L0H10",
+        "L5H9",
+        "L11H11"
+      ],
+      "attentionTop": [
+        "L4H11",
+        "L3H11",
+        "L2H2",
+        "L3H3",
+        "L3H7"
+      ],
+      "flatTop": [
+        "L0H10",
+        "L11H8",
+        "L0H0",
+        "L11H11",
+        "L5H1"
+      ]
+    },
+    {
+      "id": "hold-fwd-finland",
+      "rhymeSource": "policy-mean-forward",
+      "lexicalSource": "disc-fwd-china",
+      "fractisiTop": [
+        "L0H10",
+        "L11H8",
+        "L5H1",
+        "L5H5",
+        "L11H11"
+      ],
+      "lexicalTop": [
+        "L0H10",
+        "L11H8",
+        "L5H1",
+        "L5H5",
+        "L11H11"
+      ],
+      "attentionTop": [
+        "L4H11",
+        "L9H8",
+        "L10H7",
+        "L8H11",
+        "L2H9"
+      ],
+      "flatTop": [
+        "L0H10",
+        "L11H8",
+        "L0H0",
+        "L11H11",
+        "L5H1"
+      ]
+    },
+    {
+      "id": "hold-rev-finland",
+      "rhymeSource": "policy-mean-reverse",
+      "lexicalSource": "disc-rev-china",
+      "fractisiTop": [
+        "L11H8",
+        "L0H0",
+        "L0H10",
+        "L5H9",
+        "L8H10"
+      ],
+      "lexicalTop": [
+        "L0H0",
+        "L11H8",
+        "L0H10",
+        "L5H9",
+        "L11H11"
+      ],
+      "attentionTop": [
+        "L4H11",
+        "L3H11",
+        "L2H2",
+        "L3H3",
+        "L3H7"
+      ],
+      "flatTop": [
+        "L0H10",
+        "L11H8",
+        "L0H0",
+        "L11H11",
+        "L5H1"
+      ]
+    }
+  ],
+  "holdoutMeasured": false
+}

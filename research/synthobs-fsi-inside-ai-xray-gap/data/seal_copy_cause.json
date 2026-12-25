@@ -1,0 +1,17 @@
+{
+  "schema": "fsi-inside-ai-copy-cause-seal/v1",
+  "sealedAt": "2026-12-23T23:15:15Z",
+  "whyCorrected": "The first causal map zeroed the last-token residual at each layer. That measures which layer state the final logit depends on. It does not measure when the repeated answer leaves the earlier answer token. On discovery, blocking the last token from reading that earlier token caused a clear GPT-2 drop at layer 5, and almost no Qwen drop at any single layer. The corrected map zeros the earlier answer token after each layer and records the drop in the answer logit.",
+  "question": "Can the GPT-2 discovery source-leave profile be carried to the Qwen holdout source-leave profile by relative depth?",
+  "map": "For each layer, zero the residual at the first earlier occurrence of the answer token after that layer, and record base answer logit minus the ablated logit.",
+  "transfer": "Map each Qwen layer to the GPT-2 layer at the same relative depth, using the GPT-2 discovery mean profile.",
+  "score": "Spearman correlation between the transferred profile and the Qwen holdout mean profile, on every layer except the final layer. The final layer is left out because the answer is read from the last position, so zeroing the earlier token after the final layer cannot change that logit.",
+  "answerLine": 0.5,
+  "alsoReport": [
+    "both models holdout hit rate",
+    "within-model discovery to holdout Spearman",
+    "layer where the mean drop first falls below half the early-layer mean"
+  ],
+  "prompts": "The repeated-sentence discovery and holdout prompts in data/seal_repair.json.",
+  "discoveryNote": "On discovery, relative-depth transfer of this corrected profile reached Spearman 0.68 with the final layer left out. That discovery score is not the holdout result."
+}

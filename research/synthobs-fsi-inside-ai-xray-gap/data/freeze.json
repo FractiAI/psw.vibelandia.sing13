@@ -1,0 +1,11 @@
+{
+  "sealedAt": "2026-12-23T17:46:00Z",
+  "frozenAt": "2026-12-23T17:50:14Z",
+  "directRhymeNorm": 2.961992193240824,
+  "reverseRhymeNorm": 2.9192021983425103,
+  "fractisiCauseLayer": 35,
+  "note": "Frozen before holdout ablation scores.",
+  "discoveryReversePeakLayer": 30,
+  "fractisiPredictedDrop": 21.989583333333332,
+  "frozenAfterDiscoveryAblationAt": "2026-12-23T17:54:21Z"
+}

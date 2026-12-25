@@ -1,0 +1,118 @@
+{
+  "U2": {
+    "note": "Qwen holdout causal peak is visible by ablating Qwen. Last layer 35 is within 3 of peak 34. This is not a fact current tools cannot see.",
+    "exclude": true
+  },
+  "U3": {
+    "ridgeMatchAccuracy": 0.125,
+    "ccaMatchAccuracy": 0.625
+  },
+  "U6": {
+    "rows": [
+      {
+        "country": "Ireland",
+        "trueRank": 68,
+        "ridgeRank": 141,
+        "interpRank": 5,
+        "ridgeCosine": 0.9753131598370097,
+        "trueBeatsInterp": null
+      },
+      {
+        "country": "Sweden",
+        "trueRank": 28788,
+        "ridgeRank": 44322,
+        "interpRank": 8,
+        "ridgeCosine": 0.9754598572488024,
+        "trueBeatsInterp": null
+      },
+      {
+        "country": "Finland",
+        "trueRank": 7583,
+        "ridgeRank": 8781,
+        "interpRank": 1,
+        "ridgeCosine": 0.9810032737793615,
+        "trueBeatsInterp": null
+      },
+      {
+        "country": "Denmark",
+        "trueRank": 1227,
+        "ridgeRank": 1742,
+        "interpRank": 4,
+        "ridgeCosine": 0.9791561042622854,
+        "trueBeatsInterp": null
+      },
+      {
+        "country": "Belgium",
+        "trueRank": 7930,
+        "ridgeRank": 6120,
+        "interpRank": 11,
+        "ridgeCosine": 0.9756614845471313,
+        "trueBeatsInterp": null
+      },
+      {
+        "country": "Netherlands",
+        "trueRank": 4715,
+        "ridgeRank": 3910,
+        "interpRank": 3,
+        "ridgeCosine": 0.9708529456459647,
+        "trueBeatsInterp": null
+      },
+      {
+        "country": "Hungary",
+        "trueRank": 26763,
+        "ridgeRank": 23149,
+        "interpRank": 49,
+        "ridgeCosine": 0.9776410175432074,
+        "trueBeatsInterp": null
+      },
+      {
+        "country": "Peru",
+        "trueRank": 63568,
+        "ridgeRank": 64996,
+        "interpRank": 182,
+        "ridgeCosine": 0.9424987609326674,
+        "trueBeatsInterp": null
+      },
+      {
+        "country": "Chile",
+        "trueRank": 19802,
+        "ridgeRank": 34673,
+        "interpRank": 51,
+        "ridgeCosine": 0.935742122355825,
+        "trueBeatsInterp": null
+      },
+      {
+        "country": "Cuba",
+        "trueRank": 134120,
+        "ridgeRank": 142366,
+        "interpRank": 1274,
+        "ridgeCosine": 0.9610256224890676,
+        "trueBeatsInterp": null
+      },
+      {
+        "country": "Kenya",
+        "trueRank": 9499,
+        "ridgeRank": 10098,
+        "interpRank": 70,
+        "ridgeCosine": 0.9613105570479619,
+        "trueBeatsInterp": null
+      },
+      {
+        "country": "Thailand",
+        "trueRank": 3647,
+        "ridgeRank": 3911,
+        "interpRank": 29,
+        "ridgeCosine": 0.9708847001532963,
+        "trueBeatsInterp": null
+      }
+    ],
+    "ridgeWithin5": 0.0,
+    "interpWithin5": 0.0,
+    "meanRidgeCosine": 0.9672124671535484,
+    "meanTrueRank": 25642.5
+  },
+  "U7": {
+    "probeAuroc": 0.22222222222222224,
+    "holdoutMisses": 3
+  }
+}

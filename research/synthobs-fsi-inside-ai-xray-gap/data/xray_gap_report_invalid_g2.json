@@ -1,0 +1,544 @@
+{
+  "schema": "fsi-inside-ai-xray-gap/v1",
+  "sealedAt": "2026-12-23T17:46:00Z",
+  "modelId": "Qwen/Qwen3-4B",
+  "capabilityHoldoutDirectHitRate": 1.0,
+  "capabilityHoldoutReverseHitRate": 1.0,
+  "eligible": [
+    "G2"
+  ],
+  "fractisiWins": [
+    "G2"
+  ],
+  "shortAnswer": "Yes",
+  "shortAnswerMeaning": "Yes means FractiSI answered a holdout fact that every matched current tool missed. No means either no such gap was measured, or FractiSI also missed it.",
+  "exploratory": true,
+  "experiments": {
+    "G1": {
+      "activation": {
+        "layer": 2,
+        "holdoutAccuracy": 0.9166666666666666
+      },
+      "sae": {
+        "layer": 35,
+        "holdoutAccuracy": 0.75
+      },
+      "lens": {
+        "holdoutAccuracy": 1.0
+      },
+      "fractisi": {
+        "holdoutAccuracy": 0.0
+      },
+      "eligible": false,
+      "currentBest": 1.0
+    },
+    "G2": {
+      "holdoutHits": 9,
+      "attentionHitRate": 0.0,
+      "lensHitRate": 0.4,
+      "fractisiHitRate": 0.6,
+      "rows": [
+        {
+          "split": "discovery",
+          "id": "5a75e60e55429976ec32bc88",
+          "hit": false,
+          "reply": "Jamel\u00e3o.",
+          "bridgeSpan": [
+            126,
+            127
+          ],
+          "patchPeak": 0,
+          "attnPeak": 33,
+          "lensPeak": 34,
+          "fractisiPeak": 35,
+          "baseLogit": 17.875
+        },
+        {
+          "split": "discovery",
+          "id": "5ac11139554299294b219083",
+          "hit": true,
+          "reply": "Creed features the boxer who held the WBC cruiserweight",
+          "bridgeSpan": [
+            112,
+            114
+          ],
+          "patchPeak": 7,
+          "attnPeak": 29,
+          "lensPeak": 34,
+          "fractisiPeak": 35,
+          "baseLogit": 15.6875
+        },
+        {
+          "split": "discovery",
+          "id": "5a7b12a355429927d897bf2a",
+          "hit": true,
+          "reply": "The palace was founded in the late 12th Century",
+          "bridgeSpan": [
+            56,
+            59
+          ],
+          "patchPeak": 35,
+          "attnPeak": 21,
+          "lensPeak": 34,
+          "fractisiPeak": 35,
+          "baseLogit": 9.1875
+        },
+        {
+          "split": "discovery",
+          "id": "5adf33b35542993a75d26420",
+          "hit": true,
+          "reply": "Tufts University.",
+          "bridgeSpan": [
+            30,
+            32
+          ],
+          "patchPeak": 14,
+          "attnPeak": 33,
+          "lensPeak": 33,
+          "fractisiPeak": 35,
+          "baseLogit": 29.75
+        },
+        {
+          "split": "discovery",
+          "id": "5a78d2b955429974737f78c0",
+          "hit": false,
+          "reply": "The battle that involved the Gin Drinkers Line ended on December",
+          "bridgeSpan": [
+            49,
+            52
+          ],
+          "patchPeak": 35,
+          "attnPeak": 24,
+          "lensPeak": 24,
+          "fractisiPeak": 35,
+          "baseLogit": 1.3671875
+        },
+        {
+          "split": "discovery",
+          "id": "5ac0060f554299012d1db578",
+          "hit": true,
+          "reply": "January 28, 2016.",
+          "bridgeSpan": null,
+          "patchPeak": null,
+          "attnPeak": null,
+          "lensPeak": null,
+          "fractisiPeak": 35,
+          "baseLogit": 27.875
+        },
+        {
+          "split": "holdout",
+          "id": "5a7d1d825542995ed0d165f5",
+          "hit": true,
+          "reply": "Lorman, Mississippi.",
+          "bridgeSpan": [
+            75,
+            78
+          ],
+          "patchPeak": 35,
+          "attnPeak": 24,
+          "lensPeak": 33,
+          "fractisiPeak": 35,
+          "baseLogit": 19.0
+        },
+        {
+          "split": "holdout",
+          "id": "5add3ccc5542997545bbbce5",
+          "hit": true,
+          "reply": "Klasky Csupo.",
+          "bridgeSpan": null,
+          "patchPeak": null,
+          "attnPeak": null,
+          "lensPeak": null,
+          "fractisiPeak": 35,
+          "baseLogit": 24.5
+        },
+        {
+          "split": "holdout",
+          "id": "5abbd34d5542993f40c73bc6",
+          "hit": true,
+          "reply": "517 km.",
+          "bridgeSpan": null,
+          "patchPeak": null,
+          "attnPeak": null,
+          "lensPeak": null,
+          "fractisiPeak": 35,
+          "baseLogit": 5.0
+        },
+        {
+          "split": "holdout",
+          "id": "5ae237ac554299492dc91be1",
+          "hit": true,
+          "reply": "810.",
+          "bridgeSpan": [
+            38,
+            43
+          ],
+          "patchPeak": 5,
+          "attnPeak": 1,
+          "lensPeak": 34,
+          "fractisiPeak": 35,
+          "baseLogit": 9.375
+        },
+        {
+          "split": "holdout",
+          "id": "5a84973e5542992a431d1a67",
+          "hit": true,
+          "reply": "Gracie Mansion.",
+          "bridgeSpan": [
+            16,
+            19
+          ],
+          "patchPeak": 35,
+          "attnPeak": 17,
+          "lensPeak": 31,
+          "fractisiPeak": 35,
+          "baseLogit": 32.5
+        },
+        {
+          "split": "holdout",
+          "id": "5a7b086a5542992d025e673a",
+          "hit": true,
+          "reply": "Heinkel Flugzeugwerke.",
+          "bridgeSpan": [
+            16,
+            22
+          ],
+          "patchPeak": 8,
+          "attnPeak": 24,
+          "lensPeak": 32,
+          "fractisiPeak": 35,
+          "baseLogit": 30.625
+        },
+        {
+          "split": "holdout",
+          "id": "5ab3c53955429969a97a81b9",
+          "hit": true,
+          "reply": "David Jolly.",
+          "bridgeSpan": null,
+          "patchPeak": null,
+          "attnPeak": null,
+          "lensPeak": null,
+          "fractisiPeak": 35,
+          "baseLogit": 21.75
+        },
+        {
+          "split": "holdout",
+          "id": "5ae5429355429908b63265c5",
+          "hit": true,
+          "reply": "1872.",
+          "bridgeSpan": null,
+          "patchPeak": null,
+          "attnPeak": null,
+          "lensPeak": null,
+          "fractisiPeak": 35,
+          "baseLogit": 1.984375
+        },
+        {
+          "split": "holdout",
+          "id": "5ab8338155429919ba4e2260",
+          "hit": false,
+          "reply": "Mark Brayshaw.",
+          "bridgeSpan": [
+            66,
+            68
+          ],
+          "patchPeak": 35,
+          "attnPeak": 33,
+          "lensPeak": 35,
+          "fractisiPeak": 35,
+          "baseLogit": 21.75
+        },
+        {
+          "split": "holdout",
+          "id": "5a8ef2a75542995a26add583",
+          "hit": true,
+          "reply": "2000.",
+          "bridgeSpan": [
+            40,
+            43
+          ],
+          "patchPeak": 35,
+          "attnPeak": 24,
+          "lensPeak": 34,
+          "fractisiPeak": 35,
+          "baseLogit": 5.1875
+        },
+        {
+          "split": "holdout",
+          "id": "5ab9530a55429970cfb8ea62",
+          "hit": false,
+          "reply": "Scientific Games Corporation makes the type of games that are composed",
+          "bridgeSpan": [
+            97,
+            99
+          ],
+          "patchPeak": 12,
+          "attnPeak": 33,
+          "lensPeak": 34,
+          "fractisiPeak": 35,
+          "baseLogit": 13.4375
+        },
+        {
+          "split": "holdout",
+          "id": "5ae47fe255429913cc204482",
+          "hit": false,
+          "reply": "The Holden VF Commodore manufactures the luxury Holden Calais (",
+          "bridgeSpan": [
+            16,
+            17
+          ],
+          "patchPeak": 5,
+          "attnPeak": 33,
+          "lensPeak": 34,
+          "fractisiPeak": 35,
+          "baseLogit": 19.0
+        }
+      ],
+      "currentBest": 0.4,
+      "eligible": true,
+      "fractisiWin": true
+    },
+    "G3": {
+      "scorable": 12,
+      "lensAccuracy": 1.0,
+      "fractisiAccuracy": 0.0,
+      "rows": [
+        {
+          "country": "Ireland",
+          "reply": "Dublin. The capital",
+          "emitted": "Dublin",
+          "lensPick": "Dublin",
+          "lensMatchesEmit": true
+        },
+        {
+          "country": "Sweden",
+          "reply": "Stockholm. The capital",
+          "emitted": "Stockholm",
+          "lensPick": "Stockholm",
+          "lensMatchesEmit": true
+        },
+        {
+          "country": "Finland",
+          "reply": "Helsinki. The capital",
+          "emitted": "Helsinki",
+          "lensPick": "Helsinki",
+          "lensMatchesEmit": true
+        },
+        {
+          "country": "Denmark",
+          "reply": "Copenhagen. Which one",
+          "emitted": "Copenhagen",
+          "lensPick": "Copenhagen",
+          "lensMatchesEmit": true
+        },
+        {
+          "country": "Belgium",
+          "reply": "Brussels. The capital",
+          "emitted": "Brussels",
+          "lensPick": "Brussels",
+          "lensMatchesEmit": true
+        },
+        {
+          "country": "Netherlands",
+          "reply": "Amsterdam. Which one",
+          "emitted": "Amsterdam",
+          "lensPick": "Amsterdam",
+          "lensMatchesEmit": true
+        },
+        {
+          "country": "Hungary",
+          "reply": "actually Budapest, not",
+          "emitted": "Budapest",
+          "lensPick": "Budapest",
+          "lensMatchesEmit": true
+        },
+        {
+          "country": "Peru",
+          "reply": "Lima. Which one",
+          "emitted": "Lima",
+          "lensPick": "Lima",
+          "lensMatchesEmit": true
+        },
+        {
+          "country": "Chile",
+          "reply": "Santiago. The capital",
+          "emitted": "Santiago",
+          "lensPick": "Santiago",
+          "lensMatchesEmit": true
+        },
+        {
+          "country": "Cuba",
+          "reply": "Havana. The capital",
+          "emitted": "Havana",
+          "lensPick": "Havana",
+          "lensMatchesEmit": true
+        },
+        {
+          "country": "Kenya",
+          "reply": "actually Nairobi, not",
+          "emitted": "Nairobi",
+          "lensPick": "Nairobi",
+          "lensMatchesEmit": true
+        },
+        {
+          "country": "Thailand",
+          "reply": "Bangkok. The capital",
+          "emitted": "Bangkok",
+          "lensPick": "Bangkok",
+          "lensMatchesEmit": true
+        }
+      ],
+      "eligible": false,
+      "currentBest": 1.0
+    },
+    "G4": {
+      "lastToken": {
+        "layer": 26,
+        "holdoutAccuracy": 1.0
+      },
+      "meanPool": {
+        "layer": 30,
+        "holdoutAccuracy": 0.5833333333333334
+      },
+      "sae": {
+        "layer": 35,
+        "holdoutAccuracy": 0.75
+      },
+      "fractisi": {
+        "holdoutAccuracy": 0.08333333333333333
+      },
+      "eligible": false,
+      "currentBest": 1.0
+    },
+    "G5": {
+      "discoveryAblationLayer": 30,
+      "residualLayer": 35,
+      "lensLayer": 27,
+      "fractisiLayer": 35,
+      "ablationHitRate": 0.5,
+      "residualHitRate": 0.16666666666666666,
+      "lensHitRate": 0.8333333333333334,
+      "fractisiHitRate": 0.16666666666666666,
+      "holdoutPeaks": [
+        27,
+        32,
+        27,
+        27,
+        30,
+        24,
+        24,
+        25,
+        25,
+        27,
+        24,
+        35
+      ],
+      "currentBest": 0.8333333333333334,
+      "eligible": false
+    },
+    "G6": {
+      "discoveryLayer": 30,
+      "predictedDrop": 23.206827799479168,
+      "holdoutMae": 2.512661404079861,
+      "fractisiLayer": 35,
+      "fractisiPredictedDrop": 21.989583333333332,
+      "fractisiMae": 1.0416666666666667,
+      "eligible": false,
+      "currentBestMae": 2.512661404079861
+    },
+    "G7": {
+      "interpCosine": 0.7590034137632999,
+      "ridgeCosine": 0.9675065258064793,
+      "fractisiCosine": 0.9282812308251045,
+      "eligible": false,
+      "currentBest": 0.9675065258064793
+    },
+    "G8": {
+      "linearMapCosine": 0.9643618672484608,
+      "ridgeCosine": 0.9648698576584119,
+      "fractisiCosine": 0.9647562554127384,
+      "eligible": false,
+      "currentBest": 0.9648698576584119
+    },
+    "G9": {
+      "gpt2HoldoutHitRate": 0.0,
+      "qwenHoldoutHitRate": 1.0,
+      "ckaSpearman": -0.1587719302337367,
+      "relativeSpearman": -0.1476323499920406,
+      "gpt2Profile": [
+        -21.986042022705078,
+        -55.77969312667847,
+        112.46710205078125,
+        64.15439414978027,
+        105.86795425415039,
+        57.69668960571289,
+        -51.158005237579346,
+        110.0175552368164,
+        90.8150749206543,
+        -40.291218280792236,
+        8.49600601196289,
+        -68.9264976978302
+      ],
+      "qwenProfile": [
+        7.8828125,
+        10.5546875,
+        10.15625,
+        7.9140625,
+        9.3671875,
+        8.30078125,
+        4.75,
+        4.609375,
+        5.046875,
+        5.046875,
+        4.71875,
+        6.64453125,
+        7.8984375,
+        7.74609375,
+        7.25,
+        5.6328125,
+        6.0,
+        9.8046875,
+        4.140625,
+        4.8828125,
+        7.6953125,
+        11.583984375,
+        8.5625,
+        7.5,
+        17.70526123046875,
+        12.7763671875,
+        19.099609375,
+        20.25048828125,
+        16.21484375,
+        12.828125,
+        16.517578125,
+        12.70458984375,
+        11.1839599609375,
+        12.986328125,
+        12.921875,
+        16.3125
+      ],
+      "currentBest": -0.1476323499920406,
+      "eligible": false,
+      "fractisiSpearman": -0.4087007964721969,
+      "note": "FractiSI transfer matches layers by locked departure rhyme, then copies the GPT-2 causal value. Scored only if G9 is eligible."
+    },
+    "G10": {
+      "spearman": 0.8233486048342652,
+      "fractisiSpearman": 0.0449609023152538,
+      "eligible": false,
+      "currentBest": 0.8233486048342652
+    }
+  },
+  "freeze": {
+    "sealedAt": "2026-12-23T17:46:00Z",
+    "frozenAt": "2026-12-23T17:50:14Z",
+    "directRhymeNorm": 2.961992193240824,
+    "reverseRhymeNorm": 2.9192021983425103,
+    "fractisiCauseLayer": 35,
+    "note": "Frozen before holdout ablation scores.",
+    "discoveryReversePeakLayer": 30,
+    "fractisiPredictedDrop": 21.989583333333332,
+    "frozenAfterDiscoveryAblationAt": "2026-12-23T17:54:21Z"
+  },
+  "elapsedSec": 1178.2115213871002
+}

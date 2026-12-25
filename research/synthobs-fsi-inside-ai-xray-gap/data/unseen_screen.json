@@ -1,0 +1,79 @@
+{
+  "schema": "fsi-inside-ai-xray-unseen/v1",
+  "sealedAt": "2026-12-23T22:04:00Z",
+  "screenedOut": [
+    "U4",
+    "U5"
+  ],
+  "included": [
+    "U1",
+    "U2",
+    "U3",
+    "U6",
+    "U7"
+  ],
+  "fractisiWins": [
+    "U2"
+  ],
+  "shortAnswer": "Yes",
+  "experiments": {
+    "U1": {
+      "gpt2HoldoutHitRate": 1.0,
+      "qwenHoldoutHitRate": 1.0,
+      "ckaSpearman": -0.24507568651038705,
+      "relativeSpearman": -0.6906261363037646,
+      "currentBest": -0.24507568651038705,
+      "missed": true,
+      "fractisiSpearman": 0.13638860000774308
+    },
+    "U2": {
+      "gpt2Peak": 4,
+      "qwenPeak": 34,
+      "ckaMappedPeak": 7,
+      "relativeMappedPeak": 13,
+      "ckaWithin": false,
+      "relativeWithin": false,
+      "missed": true,
+      "fractisiPeak": 33,
+      "fractisiWithin": true
+    },
+    "U3": {
+      "ridgeMatchAccuracy": 0.125,
+      "fractisiMatchAccuracy": 0.125,
+      "missed": true
+    },
+    "U4": {
+      "calibratedMae": 3.6233564387549593,
+      "fractisiMae": 3.418212890625,
+      "missed": false
+    },
+    "U5": {
+      "lastTokenAccuracy": 1.0,
+      "meanPoolAccuracy": 0.6666666666666666,
+      "saeAccuracy": 1.0,
+      "fractisiAccuracy": 0.3333333333333333,
+      "layers": {
+        "lastToken": 0,
+        "meanPool": 25,
+        "sae": 29
+      },
+      "currentBest": 1.0,
+      "missed": false
+    },
+    "U6": {
+      "ridgeRankRecovery": 0.0,
+      "fractisiRankRecovery": 0.0,
+      "missed": true
+    },
+    "U7": {
+      "holdoutMisses": 3,
+      "holdoutHits": 9,
+      "marginAuroc": 0.6666666666666666,
+      "distanceAuroc": 0.5555555555555556,
+      "fractisiAuroc": 0.4444444444444444,
+      "currentBest": 0.6666666666666666,
+      "missed": true
+    }
+  },
+  "elapsedSec": 336.52188205718994
+}

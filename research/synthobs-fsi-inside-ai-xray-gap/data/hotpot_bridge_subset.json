@@ -1,0 +1,1478 @@
+{
+  "discovery": [
+    {
+      "id": "5a75e60e55429976ec32bc88",
+      "question": "During the Carnival in Rio de Janeiro who is the official singer of the samba school Mangueira?",
+      "answer": "Jos\u00e9 Bispo Clementino dos Santos",
+      "bridgeTitle": "Rio Carnival",
+      "passages": [
+        {
+          "title": "Jamel\u00e3o",
+          "text": "Jos\u00e9 Bispo Clementino dos Santos (May 12, 1913 \u2013 June 14, 2008) was a Brazilian samba singer known as Jamel\u00e3o (] ).  He began in music as a tamborim player, but later became known as the official singer at samba school Mangueira's carnaval parades, performing in every Carnaval from 1949 to 2006.  He also toured Europe as a solo performer."
+        },
+        {
+          "title": "Rio Carnival",
+          "text": "The Carnival in Rio de Janeiro (Portuguese: Carnaval) is a festival held every year before Lent and considered the biggest carnival in the world with 2 million people per day on the streets.  The first festivals of Rio date back to 1723."
+        }
+      ],
+      "level": "hard",
+      "candidates": [
+        "Rio Carnival",
+        "Tony Bellew",
+        "Spynie Palace",
+        "Darrell Scott"
+      ]
+    },
+    {
+      "id": "5ac11139554299294b219083",
+      "question": "Creed features the boxer who held what WBC title from 2016 to 2017?",
+      "answer": "cruiserweight",
+      "bridgeTitle": "Tony Bellew",
+      "passages": [
+        {
+          "title": "Creed (film)",
+          "text": "Creed is a 2015 American sports drama film directed by Ryan Coogler and written by Coogler and Aaron Covington.  A spin-off and sequel to the \"Rocky\" film series, the film stars Michael B. Jordan as Adonis Johnson Creed, Apollo Creed's son, with Sylvester Stallone reprising the role of Rocky Balboa.  It also features Tessa Thompson, Phylicia Rash\u0101d, Tony Bellew and Graham McTavish.  The film reunites Jordan with \"Fruitvale Station\" writer/director Coogler, as well as Wood Harris, with whom Jordan had worked on \"The Wire\"."
+        },
+        {
+          "title": "Tony Bellew",
+          "text": "Anthony Bellew (born 30 November 1982) is a British professional boxer.  He held the WBC cruiserweight title from 2016 to 2017, and previously the British and Commonwealth light-heavyweight titles between 2010 and 2014, and the European cruiserweight title from 2015 to 2016.  As an amateur, Bellew is a three-time ABA heavyweight champion.  He made his acting debut with a supporting role in the 2015 sports drama and \"Rocky\" franchise spin-off, \"Creed\"."
+        }
+      ],
+      "level": "hard",
+      "candidates": [
+        "Tony Bellew",
+        "Spynie Palace",
+        "Darrell Scott",
+        "Battle of Hong Kong"
+      ]
+    },
+    {
+      "id": "5a7b12a355429927d897bf2a",
+      "question": "When was the palace founded at which Columba de Dunbar died in 1435?",
+      "answer": "the late 12th Century",
+      "bridgeTitle": "Spynie Palace",
+      "passages": [
+        {
+          "title": "Columba de Dunbar",
+          "text": "Columba de Dunbar ( 1386 \u2013 1435) was Bishop of Moray from 1422 until his death at Spynie Palace near Elgin sometime before 7 November 1435."
+        },
+        {
+          "title": "Spynie Palace",
+          "text": "Spynie Palace, also known as Spynie Castle, was the fortified seat of the Bishops of Moray for about 500 years.  The founding of the palace dates back to the late 12th Century.  It is situated at Grid Ref NJ 230658, about 500m from the location of the first officially settled Cathedral Church of the Diocese of Moray, in present-day Spynie Churchyard.  For most of its occupied history, the castle was not described as a \"palace\" \u2014 this term first appeared in the Registry of Moray in a writ of 1524."
+        }
+      ],
+      "level": "hard",
+      "candidates": [
+        "Spynie Palace",
+        "Darrell Scott",
+        "Battle of Hong Kong",
+        "Anti (album)"
+      ]
+    },
+    {
+      "id": "5adf33b35542993a75d26420",
+      "question": "Which university did the singer of \"Long Time Gone\" study?",
+      "answer": "Tufts University",
+      "bridgeTitle": "Darrell Scott",
+      "passages": [
+        {
+          "title": "Long Time Gone",
+          "text": "\"Long Time Gone\" is a country song by Darrell Scott, originally recorded by him on his 2000 album \"Real Time\" which Scott recorded together with Tim O'Brien."
+        },
+        {
+          "title": "Darrell Scott",
+          "text": "James Darrell Scott, known as Darrell Scott (born August 6, 1959), is an American singer-songwriter and multi-instrumentalist.  The son of musician Wayne Scott, he moved as a child to East Gary, Indiana (known today as Lake Station, Indiana).  He was playing professionally by his teens in Southern California.  Later, Darrell moved to Toronto then Boston.  He attended Tufts University, where he studied poetry and literature.  He has lived in Nashville, Tennessee since about 1995.  He has written several mainstream country hits, and he has also established himself as one of Nashville's premier session instrumentalists.  His younger brother, David Scott, occasionally accompanies Darrell on the keyboard."
+        }
+      ],
+      "level": "hard",
+      "candidates": [
+        "Darrell Scott",
+        "Battle of Hong Kong",
+        "Anti (album)",
+        "Thomas Suozzi"
+      ]
+    },
+    {
+      "id": "5a78d2b955429974737f78c0",
+      "question": "On what day did the battle that involved the Gin Drinkers Line end?",
+      "answer": "25 December 1941",
+      "bridgeTitle": "Battle of Hong Kong",
+      "passages": [
+        {
+          "title": "Gin Drinkers Line",
+          "text": "The Gin Drinkers Line () or Gin Drinkers' Line was a British military defensive line against the Japanese invasion of Hong Kong during the Battle of Hong Kong in December 1941, part of the Pacific War."
+        },
+        {
+          "title": "Battle of Hong Kong",
+          "text": "The Battle of Hong Kong (8\u201325 December 1941), also known as the Defence of Hong Kong and the Fall of Hong Kong, was one of the first battles of the Pacific War in World War II.  On the same morning as the attack on Pearl Harbor, forces of the Empire of Japan attacked the British Crown colony of Hong Kong.  The attack was in violation of international law as Japan had not declared war against the British Empire.  The Japanese attack was met with stiff resistance from the Hong Kong garrison, composed of local troops as well as British, Canadian and Indian units.  Within a week the defenders abandoned the mainland and less than two weeks later, with their position on the island untenable, the colony surrendered."
+        }
+      ],
+      "level": "hard",
+      "candidates": [
+        "Battle of Hong Kong",
+        "Anti (album)",
+        "Thomas Suozzi",
+        "Ontario Hockey League"
+      ]
+    },
+    {
+      "id": "5ac0060f554299012d1db578",
+      "question": "The album on which \"Desperado\" appeared released on what date?",
+      "answer": "January 28, 2016",
+      "bridgeTitle": "Anti (album)",
+      "passages": [
+        {
+          "title": "Desperado (Rihanna song)",
+          "text": "\"Desperado\" is a song recorded by Barbadian singer Rihanna for her eighth studio album, \"Anti\" (2016).  It was written and produced by Mick Schultz with an additional writing by Krystin \"Rook Monroe\" Watkins, Rihanna, James Fauntleroy and Derrus Rachel."
+        },
+        {
+          "title": "Anti (album)",
+          "text": "Anti is the eighth studio album by Barbadian singer Rihanna.  It was released on January 28, 2016, through Westbury Road and Roc Nation.  The singer began planning the record in 2014, at which time she left her previous label Def Jam and joined Roc Nation.  Work continued into 2015, during which she released three singles including \"FourFiveSeconds\", which reached the top 10 in several markets; they were ultimately removed from the final track listing.  \"Anti\" was made available for free digital download on January 28 through Tidal and was released to online music stores for paid purchase on January 29."
+        }
+      ],
+      "level": "hard",
+      "candidates": [
+        "Anti (album)",
+        "Thomas Suozzi",
+        "Ontario Hockey League",
+        "Battle of France"
+      ]
+    },
+    {
+      "id": "5a83cce95542996488c2e4d6",
+      "question": "Which position did Enid Blyton beat the man who is the U.S. Representative for New York's 3rd district to win?",
+      "answer": "Nassau County Executive",
+      "bridgeTitle": "Thomas Suozzi",
+      "passages": [
+        {
+          "title": "Ed Mangano",
+          "text": "Edward P. \"Ed\" Mangano (born March 24, 1962) is an American politician from the state of New York.  He is the County Executive and a former legislator in Nassau County, New York.  He was elected in 1995 and served seven terms as a county legislator.  He defeated incumbent Thomas R. Suozzi for Nassau County Executive in an election that was held on November 3, 2009.  In November 2013, he was re-elected as County Executive, again defeating Suozzi, by 59% to 41% to be elected to a second, consecutive, term."
+        },
+        {
+          "title": "Thomas Suozzi",
+          "text": "Thomas R. Suozzi (born August 31, 1962) is an American Democratic politician who is the U.S. Representative for New York's 3rd district."
+        }
+      ],
+      "level": "hard",
+      "candidates": [
+        "Thomas Suozzi",
+        "Ontario Hockey League",
+        "Battle of France",
+        "Vreni Schneider"
+      ]
+    },
+    {
+      "id": "5add16b65542990d50227dd2",
+      "question": "What is the age range of the league for which the Bobby Smith Trophy is awarded?",
+      "answer": "16\u201321",
+      "bridgeTitle": "Ontario Hockey League",
+      "passages": [
+        {
+          "title": "Bobby Smith Trophy",
+          "text": "The Bobby Smith Trophy is awarded annually to the Ontario Hockey League (OHL) Scholastic Player of the Year who best combines high standards of play and academic excellence."
+        },
+        {
+          "title": "Ontario Hockey League",
+          "text": "The Ontario Hockey League (OHL) is one of the three major junior ice hockey leagues which constitute the Canadian Hockey League.  The league is for players aged 16\u201321."
+        }
+      ],
+      "level": "hard",
+      "candidates": [
+        "Ontario Hockey League",
+        "Battle of France",
+        "Vreni Schneider",
+        "O (Cirque du Soleil)"
+      ]
+    },
+    {
+      "id": "5a8ed8b955429917b4a5bdd3",
+      "question": "North Midland Divisional Engineers took part in a battle during WWII that went on for how many weeks ?",
+      "answer": "six weeks",
+      "bridgeTitle": "Battle of France",
+      "passages": [
+        {
+          "title": "North Midland Divisional Engineers",
+          "text": "The North Midland Divisional Engineers was a Territorial Force unit of the British Royal Engineers created in 1908 by conversion of a volunteer infantry battalion from Staffordshire.  It saw action in World War I at the Hohenzollern Redoubt, Gommecourt, Ypres, Cambrai, the German Spring Offensive and the Hundred Days Offensive, culminating in the assault crossings of the St Quentin Canal, the Selle and the Sambre.  During World War II its component units saw action in the Battle of France, in Greece, Tunisia, Italy, Normandy and the Rhine crossing."
+        },
+        {
+          "title": "Battle of France",
+          "text": "The Battle of France, also known as the Fall of France, was the German invasion of France and the Low Countries during the Second World War.  In six weeks from 10 May 1940, German forces defeated Allied forces by mobile operations and conquered France, Belgium, Luxembourg and the Netherlands, bringing land operations on the Western Front to an end until 6 June 1944.  Italy entered the war on 10 June 1940 and attempted an invasion of France."
+        }
+      ],
+      "level": "hard",
+      "candidates": [
+        "Battle of France",
+        "Vreni Schneider",
+        "O (Cirque du Soleil)",
+        "Colleen Planeta"
+      ]
+    },
+    {
+      "id": "5ab503db5542990594ba9cc8",
+      "question": "What is the nationality of the most successful female ski racer ever?",
+      "answer": "American",
+      "bridgeTitle": "Vreni Schneider",
+      "passages": [
+        {
+          "title": "Vreni Schneider",
+          "text": "Verena \"Vreni\" Schneider (born 26 November 1964) is a retired ski racer from Switzerland.  She is the most successful alpine ski racer of her country, the third most successful female ski racer ever (after Lindsey Vonn and Annemarie Moser-Pr\u00f6ll) and was voted \"Swiss Sportswoman of the Century\"."
+        },
+        {
+          "title": "Lindsey Vonn",
+          "text": "Lindsey Caroline Vonn ( ) (n\u00e9e Kildow ; born October 18, 1984) is an American World Cup alpine ski racer on the US Ski Team.  She has won four World Cup overall championships\u2014one of only two female skiers to do so, along with Annemarie Moser-Pr\u00f6ll\u2014with three consecutive titles in 2008, 2009, and 2010, plus another in 2012.  Vonn won the gold medal in downhill at the 2010 Winter Olympics, the first ever in the event for an American woman.  She has also won a record eight World Cup season titles in the downhill discipline (2008\u20132013, 2015, 2016), five titles in super-G (2009\u20132012, 2015), and three consecutive titles in the combined (2010\u20132012)."
+        }
+      ],
+      "level": "hard",
+      "candidates": [
+        "Vreni Schneider",
+        "O (Cirque du Soleil)",
+        "Colleen Planeta",
+        "Monadnock-Sunapee Greenway"
+      ]
+    },
+    {
+      "id": "5abce85755429959677d6b3e",
+      "question": "Le R\u00eave was created by the director behind what Cirque du Soleil production from 1998 onward?",
+      "answer": "O",
+      "bridgeTitle": "O (Cirque du Soleil)",
+      "passages": [
+        {
+          "title": "Le R\u00eave (show)",
+          "text": "Le R\u00eave is a stage production in residence at the Wynn Las Vegas casino resort.  It is set in an aquatic stage with a one million-gallon water capacity and features diving and feats of strength with state-of-the-art special effects, where no seat is more than 40 feet (12 m) from the stage.  The production was created by Franco Dragone and is similar to the shows produced by Cirque du Soleil.  Dragone, who was the director behind \"O\", \"La Nouba\", \"Myst\u00e8re\", \"Alegr\u00eda\", and \"Quidam\", has not revealed the cost of the production.  However, major Las Vegas shows average around $30 to $40 million to produce.  The show features 90 performers and 250 cast and crew members."
+        },
+        {
+          "title": "O (Cirque du Soleil)",
+          "text": "O is a water-themed stage production by Cirque du Soleil, a Canadian circus and entertainment company.  The show has been in permanent residence at the Bellagio in Las Vegas, Nevada, United States, since October 1998.  \"O\", whose name is pronounced the same way as \"eau\", the French word for \"water\", takes place in, around and above a 1.5 e6USgal pool of water, featuring water acts such as synchronized swimming as well as aerial and ground acts.  The \"O\" theatre, which is designed to resemble a 14th-century European opera house, has 1,800 seats, thus allowing the performance to be watched by 3,600 people a night since the performance usually plays twice in a given day, also designed to meet the special demands of the show."
+        }
+      ],
+      "level": "hard",
+      "candidates": [
+        "O (Cirque du Soleil)",
+        "Colleen Planeta",
+        "Monadnock-Sunapee Greenway",
+        "Benty Grange helmet"
+      ]
+    },
+    {
+      "id": "5a75377c55429929fddd8514",
+      "question": "Which Australian professional women's basketball team has an American playing in it?",
+      "answer": "Adelaide Lightning",
+      "bridgeTitle": "Colleen Planeta",
+      "passages": [
+        {
+          "title": "Colleen Planeta",
+          "text": "Colleen Planeta (born September 3, 1988) is an American professional basketball player.  She currently plays for the Adelaide Lightning in the WNBL."
+        },
+        {
+          "title": "Adelaide Lightning",
+          "text": "The Adelaide Lightning are an Australian professional women's basketball team competing in the Women's National Basketball League (WNBL).  The club is based in the city of Adelaide, South Australia.  The club was formed in 1993 and they play in the 8,000-seat Titanium Security Arena."
+        }
+      ],
+      "level": "hard",
+      "candidates": [
+        "Colleen Planeta",
+        "Monadnock-Sunapee Greenway",
+        "Benty Grange helmet",
+        "Brea Mall"
+      ]
+    },
+    {
+      "id": "5a8ce584554299585d9e375c",
+      "question": "Which town in New Hampshire with a population of 5,457 in 2010 is located by Mount Monadnock?",
+      "answer": "Jaffrey",
+      "bridgeTitle": "Monadnock-Sunapee Greenway",
+      "passages": [
+        {
+          "title": "Monadnock-Sunapee Greenway",
+          "text": "The Monadnock-Sunapee Greenway (MSG) is a 50 mi hiking trail that traverses the highlands of southern New Hampshire from Mount Monadnock in Jaffrey to Mount Sunapee in Newbury.  Located approximately 27 mi from the city of Concord, New Hampshire, the trail traverses a rural, heavily glaciated and metamorphic upland studded with lakes, heath barrens, the rocky summits of several monadnocks, and dense woodland of the northern hardwood forest type.  The trail is maintained primarily through the efforts of the Monadnock-Sunapee Greenway Trail Club."
+        },
+        {
+          "title": "Jaffrey, New Hampshire",
+          "text": "Jaffrey is a town in Cheshire County, New Hampshire, United States.  The population was 5,457 at the 2010 census."
+        }
+      ],
+      "level": "hard",
+      "candidates": [
+        "Monadnock-Sunapee Greenway",
+        "Benty Grange helmet",
+        "Brea Mall",
+        "Averill Park, New York"
+      ]
+    },
+    {
+      "id": "5a796bfd55429970f5fffeac",
+      "question": "What adorns the archaeological artefact excavated by Thomas Bateman on 3 May 1848?",
+      "answer": "A simple iron boar crest",
+      "bridgeTitle": "Benty Grange helmet",
+      "passages": [
+        {
+          "title": "Pioneer Helmet",
+          "text": "The Pioneer Helmet (also known as Wollaston Helmet or Northamptonshire Helmet) is a 7th-century Anglo-Saxon boar-crested helm found by archaeologists from Northamptonshire Archaeology at a quarry site operated by Pioneer Aggregates.  This helmet is very similar in its basic design to the Coppergate Helmet, although it is much larger, and was likely to have had two cheek plates (of which only one remained) and a nasal (which was bent inwards at the time of deposition to render the piece unwearable).  A simple iron boar crest adorns the top of this helmet associating it with the Benty Grange helmet and the Guilden Morden boar from the same period, and descriptions in the poem Beowulf.  The helmet accompanied the burial of a young male, possibly laid on a bed with a pattern welded sword, small knife, hanging bowl, three iron buckles and a copper alloy clothes hook."
+        },
+        {
+          "title": "Benty Grange helmet",
+          "text": "The Benty Grange helmet is an archaeological artefact excavated by Thomas Bateman on 3 May 1848 from an Anglo-Saxon tumulus (or \"barrow\") at the Benty Grange Farm in the civil parish of Monyash in the English county of Derbyshire."
+        }
+      ],
+      "level": "hard",
+      "candidates": [
+        "Benty Grange helmet",
+        "Brea Mall",
+        "Averill Park, New York",
+        "Flydubai"
+      ]
+    },
+    {
+      "id": "5a79d8ec5542996c55b2dc7e",
+      "question": "In what California city was the first Torrid location opened?",
+      "answer": "Brea, California",
+      "bridgeTitle": "Brea Mall",
+      "passages": [
+        {
+          "title": "Torrid (clothing retailer)",
+          "text": "Torrid is an American women's retail chain formerly owned by Hot Topic.  While it is still under the same parent umbrella as Hot Topic, in 2015 the company branched off to become Torrid, LLC.  The store offers plus-size clothing and accessories for women and teenage girls sizes 10- 30.  Torrid began operations in April 2001.  The first location opened in the Brea Mall in Brea, California.  As of 2016, Torrid has over 400 stores in operation across 36 states in the United States.  Torrid opened its first store location in Canada (Toronto) in August 2015."
+        },
+        {
+          "title": "Brea Mall",
+          "text": "The Brea Mall is a shopping mall located in the Orange County city of Brea, California.  Since 1998 the mall has been owned and operated by the Simon Property Group.  It is home to four major department stores, over 175 specialty shops and boutiques, and a food court.  It is approximately 1,310,000 square feet (1.31 million)."
+        }
+      ],
+      "level": "hard",
+      "candidates": [
+        "Brea Mall",
+        "Averill Park, New York",
+        "Flydubai",
+        "2010\u201311 Celtic F.C. season"
+      ]
+    },
+    {
+      "id": "5ab87fa255429934fafe6e00",
+      "question": "Sand Lake Baptist Church is located in a hamlet with a population of what at the 2010 census?",
+      "answer": "1,693",
+      "bridgeTitle": "Averill Park, New York",
+      "passages": [
+        {
+          "title": "Sand Lake Baptist Church",
+          "text": "Sand Lake Baptist Church is a historic Baptist church at 2960 State Route 43 in Averill Park, Rensselaer County, New York.  The church was built in 1805 and is a Federal period frame building.  It is a rectangular, two-story, heavy wood frame building set on a stone foundation.  The church has a gable roof and features a two-stage, semi-engaged Greek Revival style tower added in 1840.  The front facade features a Palladian window.  Also on the property is a contributing parsonage (1846) and garage (1939)."
+        },
+        {
+          "title": "Averill Park, New York",
+          "text": "Averill Park is a hamlet (and census-designated place) in Rensselaer County, New York, United States.  The population was 1,693 at the 2010 census."
+        }
+      ],
+      "level": "hard",
+      "candidates": [
+        "Averill Park, New York",
+        "Flydubai",
+        "2010\u201311 Celtic F.C. season",
+        "Jacksonville Jaguars"
+      ]
+    },
+    {
+      "id": "5ae67def5542991bbc9760f3",
+      "question": "Kenneth L. Gile is the Chief Operating Officer of an airline with its head office in what airport?",
+      "answer": "Dubai International Airport",
+      "bridgeTitle": "Flydubai",
+      "passages": [
+        {
+          "title": "Kenneth L. Gile",
+          "text": "Kenneth \"Ken\" Gile (born 1947) is the Chief Operating Officer of Flydubai, the low-cost carrier owned by the Dubai government.  Prior to joining Flydubai, Ken was the President and COO of now defunct Skybus Airlines and a former pilot and Director of Operations for Southwest Airlines.  Ken was also a pilot in the US Air Force, as well as for Saudi Arabian Airlines prior to his career with Southwest."
+        },
+        {
+          "title": "Flydubai",
+          "text": "flydubai (Arabic: \u0641\u0644\u0627\u064a \u062f\u0628\u064a\u200e \u200e ), legally Dubai Aviation Corporation (Arabic: \u0645\u0624\u0633\u0633\u0629 \u062f\u0628\u064a \u0644\u0644\u0637\u064a\u0631\u0627\u0646\u200e \u200e ), is a government-owned low-cost airline with its head office and flight operations in Terminal 2 of Dubai International Airport.  The airline operates between a total of 95 destinations, serving the Middle East, Africa, Asia and Europe from Dubai."
+        }
+      ],
+      "level": "hard",
+      "candidates": [
+        "Flydubai",
+        "2010\u201311 Celtic F.C. season",
+        "Jacksonville Jaguars",
+        "Rescue of Bat 21 Bravo"
+      ]
+    },
+    {
+      "id": "5a80762a5542996402f6a536",
+      "question": "What team does the new manager who made considerable changes to the Celtic team for the 2010-11 season head coach for?",
+      "answer": "Scottish Premiership club Hibernian",
+      "bridgeTitle": "2010\u201311 Celtic F.C. season",
+      "passages": [
+        {
+          "title": "2010\u201311 Celtic F.C. season",
+          "text": "The 2010\u201311 season was the 122nd season of competitive football by Celtic.  New manager Neil Lennon made considerable changes to the Celtic team for the 2010-11 season.  He sold Aiden McGeady for a then Scottish record \u00a39.5 million along with captain Stephen McManus and fan favourite Artur Boruc.  13 other players also left the club, this gave Lennon enough funds to re-build for the new season.  He looked to sign talented, young, cheap, relatively unknown players, from smaller leagues around the world.  This paid off with players such as Gary Hooper, Beram Kayal and Emilio Izaguirre all having excellent seasons and earning many plaudits.  Lennon also signed several experienced players on free transfers.  Charlie Mulgrew, Joe Ledley, and Daniel Majstorovi\u0107 all went into the first team.  In addition to these Lennon also signed five other players, including Fraser Forster on loan from Newcastle who became first choice 'keeper and helped set a new SPL record for most clean sheets."
+        },
+        {
+          "title": "Neil Lennon",
+          "text": "Neil Francis Lennon (born 25 June 1971) is a Northern Irish football coach and former player, who is the head coach of Scottish Premiership club Hibernian."
+        }
+      ],
+      "level": "hard",
+      "candidates": [
+        "2010\u201311 Celtic F.C. season",
+        "Jacksonville Jaguars",
+        "Rescue of Bat 21 Bravo",
+        "Gustavus Adolphus of Sweden"
+      ]
+    },
+    {
+      "id": "5ab29e87554299194fa9346e",
+      "question": "When Jeris Pendleton was first drafted out of college, what was the name of the field that him and his teammates played their home games on?",
+      "answer": "EverBank Field",
+      "bridgeTitle": "Jacksonville Jaguars",
+      "passages": [
+        {
+          "title": "Jeris Pendleton",
+          "text": "Jeris Pendleton (born November 7, 1983) is an American football defensive tackle who is currently a free agent.  He played college football at Joliet Junior College and Ashland University, and was drafted by the Jacksonville Jaguars in the seventh round of the 2012 NFL Draft."
+        },
+        {
+          "title": "Jacksonville Jaguars",
+          "text": "The Jacksonville Jaguars are an American professional football franchise based in Jacksonville, Florida.  The Jaguars compete in the National Football League (NFL) as a member club of the American Football Conference (AFC) South division.  The team plays its home games at EverBank Field."
+        }
+      ],
+      "level": "hard",
+      "candidates": [
+        "Jacksonville Jaguars",
+        "Rescue of Bat 21 Bravo",
+        "Gustavus Adolphus of Sweden",
+        "William Ewart Gladstone"
+      ]
+    },
+    {
+      "id": "5a7fc8d05542992e7d278d86",
+      "question": "Which Air Force member was behind enemy lines for 11 1/2 days and had the largest,longest and most complex rescue mission?",
+      "answer": "Lieutenant Colonel Iceal E. \"Gene\" Hambleton",
+      "bridgeTitle": "Rescue of Bat 21 Bravo",
+      "passages": [
+        {
+          "title": "Rescue of Bat 21 Bravo",
+          "text": "The rescue of Bat 21 Bravo, the call sign for Iceal \"Gene\" Hambleton, from behind North Vietnamese lines was the \"largest, longest, and most complex search-and-rescue\" operation during the Vietnam War."
+        },
+        {
+          "title": "Iceal Hambleton",
+          "text": "Lieutenant Colonel Iceal E. \"Gene\" Hambleton, USAF (November 16, 1918 \u2013 September 19, 2004) was a United States Air Force navigator and electronic warfare officer who was shot down over South Vietnam during the 1972 Easter Offensive.  He was aboard an EB-66 aircraft whose call sign was Bat 21.  As the ranking navigator/EWO on the aircraft, he was seated immediately behind the pilot, giving him the call sign \"Bat 21 Bravo\".  He survived for 11\u00bd days behind enemy lines until he was retrieved in a daring ground operation.  His rescue was the longest and most costly search and rescue mission during the Vietnam War.  He received the Silver Star, the Distinguished Flying Cross, the Air Medal, the Meritorious Service Medal and a Purple Heart for his actions during this mission."
+        }
+      ],
+      "level": "hard",
+      "candidates": [
+        "Rescue of Bat 21 Bravo",
+        "Gustavus Adolphus of Sweden",
+        "William Ewart Gladstone",
+        "Compa\u00f1\u00eda Nacional de Subsistencias Populares"
+      ]
+    },
+    {
+      "id": "5a829c1d55429966c78a6a67",
+      "question": "What did  the man who  led Sweden to military supremacy during the Thirty Years' War found in 1623?",
+      "answer": "court in \u00c5bo",
+      "bridgeTitle": "Gustavus Adolphus of Sweden",
+      "passages": [
+        {
+          "title": "Hovr\u00e4tt",
+          "text": "Hovr\u00e4tt (Finnish: Hovioikeus ) (literally \"Royal Court\") was the highest judicial body in Sweden until King Gustav III founded the Supreme Court of Sweden in 1789.  The first hovr\u00e4tt, Svea hovr\u00e4tt, was founded 1614 in Stockholm.  In Finland, then a part of Sweden, the court in \u00c5bo was founded in 1623 by Gustavus Adolphus, mainly due to the distance to Stockholm.  Today, these courts mostly function as an appellate court, the second highest judicial body in both Sweden and Finland."
+        },
+        {
+          "title": "Gustavus Adolphus of Sweden",
+          "text": "Gustav II Adolf (9 December 1594 \u2013 6 November 1632, O.S.), widely known in English by his Latinised name Gustavus Adolphus or as Gustav II Adolph, was the King of Sweden from 1611 to 1632 and is credited as the founder of Sweden as a Great Power (Swedish: \"Stormaktstiden\" ).  He led Sweden to military supremacy during the Thirty Years' War, helping to determine the political as well as the religious balance of power in Europe.  He was formally and posthumously given the name Gustavus Adolphus the Great (Swedish: \"Gustav Adolf den store\" , Latin: \"Gustavus Adolphus Magnus\" ) by the Riksdag of the Estates in 1634."
+        }
+      ],
+      "level": "hard",
+      "candidates": [
+        "Gustavus Adolphus of Sweden",
+        "William Ewart Gladstone",
+        "Compa\u00f1\u00eda Nacional de Subsistencias Populares",
+        "Harlem Globetrotters"
+      ]
+    },
+    {
+      "id": "5a8d7f2b554299068b959d0c",
+      "question": "When William Gladstone successfully relaunched his political career in Scotland in advance of the 1880 General Election, which party did he lead?",
+      "answer": "Liberal Party",
+      "bridgeTitle": "William Ewart Gladstone",
+      "passages": [
+        {
+          "title": "Midlothian campaign",
+          "text": "The Midlothian campaign of 1878\u201380 was a series of foreign policy speeches given by William Ewart Gladstone, leader of Britain's Liberal Party.  It is often cited as the first modern political campaign.  It also set the stage for Gladstone's comeback as a politician.  It takes its name from the Midlothian constituency in Scotland where Gladstone (of Scottish ancestry) successfully stood in the 1880 election."
+        },
+        {
+          "title": "William Ewart Gladstone",
+          "text": "William Ewart Gladstone, ( ; 29 December 1809 \u2013 19 May 1898) was a British Liberal statesman and earlier Conservative politician.  In a career lasting over 60 years, he served as Prime Minister four separate times (1868\u201374, 1880\u201385, February\u2013July 1886 and 1892\u201394), more than any other person, and served as Chancellor of the Exchequer four times.  Gladstone was also Britain's oldest Prime Minister; he resigned for the final time when he was 84 years old."
+        }
+      ],
+      "level": "hard",
+      "candidates": [
+        "William Ewart Gladstone",
+        "Compa\u00f1\u00eda Nacional de Subsistencias Populares",
+        "Harlem Globetrotters",
+        "Rio Carnival"
+      ]
+    },
+    {
+      "id": "5a7effeb5542994959419aa0",
+      "question": "Which crop first domesticated in Mexico has its price regulated by a Mexican parastatal created in 1962?",
+      "answer": "Maize",
+      "bridgeTitle": "Compa\u00f1\u00eda Nacional de Subsistencias Populares",
+      "passages": [
+        {
+          "title": "Compa\u00f1\u00eda Nacional de Subsistencias Populares",
+          "text": "The National Company of Popular Subsistences (Spanish: Compa\u00f1\u00eda Nacional de Subsistencias Populares, CONASUPO) was a Mexican parastatal in charge of developing actions related with the system of supply and the Mexican alimentary security.  It was created in 1962 with the intention of guaranteeing the purchase and regulation of prices in products of the basic diet, particularly the corn. "
+        },
+        {
+          "title": "Maize",
+          "text": "Maize ( ; \"Zea mays\" subsp.  \"mays\", from Spanish: \"ma\u00edz\" after Ta\u00edno \"mahiz\"), also known as corn, is a large grain plant first domesticated by indigenous peoples in southern Mexico about 10,000 years ago.  The leafy stalk of the plant produces separate pollen and ovuliferous inflorescences or ears, which are fruits, yielding kernels or seeds."
+        }
+      ],
+      "level": "hard",
+      "candidates": [
+        "Compa\u00f1\u00eda Nacional de Subsistencias Populares",
+        "Harlem Globetrotters",
+        "Rio Carnival",
+        "Tony Bellew"
+      ]
+    },
+    {
+      "id": "5ac2610455429951e9e68592",
+      "question": "How many exhibition games has the basketball team with which Louis Dunbar played, played? ",
+      "answer": "more than 26,000",
+      "bridgeTitle": "Harlem Globetrotters",
+      "passages": [
+        {
+          "title": "Louis Dunbar",
+          "text": "Louis \"Sweet Lou\" Dunbar (born August 8, 1953) is the Director of Player Personnel, a coach, and a former 27-year veteran basketball player for the Harlem Globetrotters."
+        },
+        {
+          "title": "Harlem Globetrotters",
+          "text": "The Harlem Globetrotters are an exhibition basketball team that combines athleticism, theater, and comedy.  Over the years they have played more than 26,000 exhibition games in 122 countries and territories.  The team's signature song is Brother Bones's whistled version of \"Sweet Georgia Brown\".  Their mascot is an anthropomorphized globe named Globie.  The team plays over 450 live events worldwide each year.  The team is currently owned by Herschend Family Entertainment.  The executive offices for the team are located in suburban Atlanta."
+        }
+      ],
+      "level": "hard",
+      "candidates": [
+        "Harlem Globetrotters",
+        "Rio Carnival",
+        "Tony Bellew",
+        "Spynie Palace"
+      ]
+    }
+  ],
+  "holdout": [
+    {
+      "id": "5a7d1d825542995ed0d165f5",
+      "question": "In what city did Charlie Spiller play college football?",
+      "answer": "Lorman",
+      "bridgeTitle": "Alcorn State University",
+      "passages": [
+        {
+          "title": "Charlie Spiller",
+          "text": "Charlie Spiller (born October 18, 1983) is a former American football wide receiver.  He was signed by the Tampa Bay Buccaneers as a street free agent in 2008.  He played college football at Alcorn State."
+        },
+        {
+          "title": "Alcorn State University",
+          "text": "Alcorn State University (Alcorn) is a historically black comprehensive land-grant institution located northwest of Lorman, Mississippi in rural Claiborne County.  It was founded in 1871 by the Reconstruction-era legislature to provide higher education for freedmen.  It is the first black land grant college established in the United States.  The university is counted as a census-designated place and had a resident population of 1,017 at the 2010 census."
+        }
+      ],
+      "level": "hard",
+      "candidates": [
+        "Alcorn State University",
+        "G\u00e1bor Csup\u00f3",
+        "Inn (river)",
+        "Goshen, New Hampshire"
+      ]
+    },
+    {
+      "id": "5add3ccc5542997545bbbce5",
+      "question": "The Secret of Moonacre was directed by the founder of which animation studio?",
+      "answer": "Klasky Csupo",
+      "bridgeTitle": "G\u00e1bor Csup\u00f3",
+      "passages": [
+        {
+          "title": "The Secret of Moonacre",
+          "text": "The Secret of Moonacre is a 2009 fantasy film based on the novel \"The Little White Horse\" by Elizabeth Goudge.  The film was directed by G\u00e1bor Csup\u00f3 and starred Dakota Blue Richards in the leading role.  The film premiered at the 2008 Toronto International Film Festival and was released in the United Kingdom on 6 February 2009 by Warner Bros."
+        },
+        {
+          "title": "G\u00e1bor Csup\u00f3",
+          "text": "G\u00e1bor Csup\u00f3 ( ; ] ; born September 29, 1952) is a Hungarian animator, writer, director, producer and graphic designer.  He is co-founder of the animation studio Klasky Csupo, which has produced shows like \"Rugrats\", \"Duckman\", and \"Aaahh!!!  Real Monsters\"."
+        }
+      ],
+      "level": "hard",
+      "candidates": [
+        "G\u00e1bor Csup\u00f3",
+        "Inn (river)",
+        "Goshen, New Hampshire",
+        "Stokely Webster"
+      ]
+    },
+    {
+      "id": "5abbd34d5542993f40c73bc6",
+      "question": "The Innviertel is a traditional Austrian region southeast of a river that is how many km long?",
+      "answer": "517 km",
+      "bridgeTitle": "Inn (river)",
+      "passages": [
+        {
+          "title": "Innviertel",
+          "text": "The Innviertel (literally German for \"Inn quarter\") is a traditional Austrian region southeast of the Inn river.  It forms the western part of the state of Upper Austria and borders the German state of Bavaria.  The Innviertel is one of the four traditional \"quarters\" of Upper Austria, the others being Hausruckviertel, M\u00fchlviertel, and Traunviertel."
+        },
+        {
+          "title": "Inn (river)",
+          "text": "The Inn (Latin: \"Aenus\" ; Romansh: \"En\" ) is a river in Switzerland, Austria and Germany.  It is a right tributary of the Danube and is 517 km long.  The highest point of its drainage basin is the summit of Piz Bernina, at 4049 m .  The Engadine, the valley of the En, is the only Swiss valley from which its waters ends in the Black Sea (via the Danube)."
+        }
+      ],
+      "level": "hard",
+      "candidates": [
+        "Inn (river)",
+        "Goshen, New Hampshire",
+        "Stokely Webster",
+        "Heinkel He 178"
+      ]
+    },
+    {
+      "id": "5ae237ac554299492dc91be1",
+      "question": "What was the population in 2010 of the town where The Stelljes House is located ?",
+      "answer": "810",
+      "bridgeTitle": "Goshen, New Hampshire",
+      "passages": [
+        {
+          "title": "Stelljes House",
+          "text": "The Stelljes House is a historic house on New Hampshire Route 31 in Goshen, New Hampshire.  This 1-1/2 story Cape style house was built c. 1800, and is one of the oldest of a cluster of plank-frame houses in Goshen.  The framing is three-inch planking attached to sills, which rests on a rubble and granite stone foundation.  The main facade was probably five bays wide originally; the right side bays have been replaced by a 20th-century picture window.  A chimney rises off-center through the front slope of the roof.  An ell extends from the southern portion of the rear of the main block."
+        },
+        {
+          "title": "Goshen, New Hampshire",
+          "text": "Goshen is a town in Sullivan County, New Hampshire, United States.  The population was 810 at the 2010 census."
+        }
+      ],
+      "level": "hard",
+      "candidates": [
+        "Goshen, New Hampshire",
+        "Stokely Webster",
+        "Heinkel He 178",
+        "Rod Smith (politician)"
+      ]
+    },
+    {
+      "id": "5a84973e5542992a431d1a67",
+      "question": "Stockely Webster has paintings hanging in what home (that serves as the residence for the Mayor of New York)?",
+      "answer": "Gracie Mansion",
+      "bridgeTitle": "Stokely Webster",
+      "passages": [
+        {
+          "title": "Stokely Webster",
+          "text": "Stokely Webster (1912 \u2013 2001) was best known as an American impressionist painter who studied in Paris.  His paintings can be found in the permanent collections of many museums, including the Metropolitan Museum of Art in New York, the National Museum of American Art, the Smithsonian Institution, the White House, Gracie Mansion in New York, the Senate Office Building, and the Museum of the City of New York."
+        },
+        {
+          "title": "Gracie Mansion",
+          "text": "Archibald Gracie Mansion (commonly called Gracie Mansion) is the official residence of the Mayor of the City of New York.  Built in 1799, it is located in Carl Schurz Park, at East End Avenue and 88th Street in the Yorkville neighborhood of Manhattan.  The mansion overlooks Hell Gate channel in the East River."
+        }
+      ],
+      "level": "hard",
+      "candidates": [
+        "Stokely Webster",
+        "Heinkel He 178",
+        "Rod Smith (politician)",
+        "Quai Louis-Bl\u00e9riot"
+      ]
+    },
+    {
+      "id": "5a7b086a5542992d025e673a",
+      "question": "What was the name of the company that produced  the first practical jet aircraft that first flew on 27 August 1939?",
+      "answer": "Heinkel Flugzeugwerke",
+      "bridgeTitle": "Heinkel He 178",
+      "passages": [
+        {
+          "title": "Heinkel He 178",
+          "text": "The Heinkel He 178 was the world's first aircraft to fly under turbojet power, and the first practical jet aircraft.  It was a private venture by the German Heinkel company in accordance with director Ernst Heinkel's emphasis on developing technology for high-speed flight.  It first flew on 27 August 1939, piloted by Erich Warsitz.  This flight had been preceded by a short hop three days earlier."
+        },
+        {
+          "title": "Ernst Heinkel",
+          "text": "Dr. Ernst Heinkel (January 24, 1888 \u2013 January 30, 1958) was a German aircraft designer, manufacturer, Wehrwirtschaftsf\u00fchrer in the Third Reich, and member of the Nazi party.  His company Heinkel Flugzeugwerke produced the Heinkel He 178, the world's first turbojet aircraft and jet plane, and the Heinkel He 176, the first rocket aircraft.  He was awarded the German National Prize for Art and Science in 1938."
+        }
+      ],
+      "level": "hard",
+      "candidates": [
+        "Heinkel He 178",
+        "Rod Smith (politician)",
+        "Quai Louis-Bl\u00e9riot",
+        "Ian Brayshaw"
+      ]
+    },
+    {
+      "id": "5ab3c53955429969a97a81b9",
+      "question": "Who won the special election in 2014 to replace Bill Young?",
+      "answer": "David Jolly",
+      "bridgeTitle": "Rod Smith (politician)",
+      "passages": [
+        {
+          "title": "Rod Smith (politician)",
+          "text": "Rodney Warren Smith (born November 15, 1949) is an American politician from the U.S. state of Florida.  A Democrat, Smith was a member of the Florida Senate from Gainesville from 2001 until 2006.  Smith ran for the Democratic nomination for Governor of Florida in the 2006 election but lost to Congressman Jim Davis.  In 2010, Smith was the Democratic nominee for Lieutenant Governor of Florida as the running mate of Alex Sink in her campaign for Governor of Florida.  From November 2010 through January 2013 Smith served as chairman of the Florida Democratic Party.  In 2016, Smith again ran for a seat in the Florida Senate but was ultimately defeated by Keith Perry, a Republican and former State Representative."
+        },
+        {
+          "title": "Alex Sink",
+          "text": "Adelaide Alexander \"Alex\" Sink (born June 5, 1948) is an American politician and financier.  A member of the Democratic Party, Sink was the Chief Financial Officer for the state of Florida and treasurer on the board of trustees of the Florida State Board of Administration.  She was the Democratic nominee for Governor of Florida and faced Republican nominee Rick Scott in the 2010 Florida gubernatorial election, losing to Scott by a 1% margin.  Sink was the unsuccessful Democratic candidate in the special election, losing to Republican David Jolly on March 11, 2014, in a race to fill the vacancy created by the death in 2013 of U.S. Representative Bill Young."
+        }
+      ],
+      "level": "hard",
+      "candidates": [
+        "Rod Smith (politician)",
+        "Quai Louis-Bl\u00e9riot",
+        "Ian Brayshaw",
+        "Carlo Rovelli"
+      ]
+    },
+    {
+      "id": "5ae5429355429908b63265c5",
+      "question": "In what year was the aviator in whose honour the Quai d'Auteuil was renamed born?",
+      "answer": "1872",
+      "bridgeTitle": "Quai Louis-Bl\u00e9riot",
+      "passages": [
+        {
+          "title": "Quai Louis-Bl\u00e9riot",
+          "text": "The Quai Louis-Bl\u00e9riot is a quay alongside the Seine in the 16th arrondissement of Paris, France.  It was known as the Quai d'Auteuil until it was renamed in honour of French aviator Louis Bl\u00e9riot in 1937."
+        },
+        {
+          "title": "Louis Bl\u00e9riot",
+          "text": "Louis Charles Joseph Bl\u00e9riot (1 July 1872 \u2013 1 August 1936) was a French aviator, inventor and engineer.  He developed the first practical headlamp for trucks and established a profitable business manufacturing them, using much of the money he made to finance his attempts to build a successful aircraft.  In 1909 he became world-famous for making the first flight across the English Channel in a heavier than air aircraft, winning the prize of \u00a31,000 offered by the \"Daily Mail\" newspaper.  Bl\u00e9riot was also the first to make a working, powered, piloted monoplane and was the founder of a successful aircraft manufacturing company."
+        }
+      ],
+      "level": "hard",
+      "candidates": [
+        "Quai Louis-Bl\u00e9riot",
+        "Ian Brayshaw",
+        "Carlo Rovelli",
+        "Scratchcard"
+      ]
+    },
+    {
+      "id": "5ab8338155429919ba4e2260",
+      "question": "What is the name of a member of the North Melbourne Football Club, whose brother Rob has starred in Bridgetowns Cricket Clubs Premiership in 2016/7?",
+      "answer": "Mark Andrew Brayshaw",
+      "bridgeTitle": "Ian Brayshaw",
+      "passages": [
+        {
+          "title": "Mark Brayshaw",
+          "text": "Mark Andrew Brayshaw (born 5 February 1966) is a former Australian rules footballer who played for North Melbourne Football Club in the AFL.  He is the brother of James Brayshaw and the son of Ian Brayshaw.  Angus Brayshaw is Mark's son.  Thus continuing into a third generation of footballers in the Brayshaw family."
+        },
+        {
+          "title": "Ian Brayshaw",
+          "text": "Ian James Brayshaw (born 14 January 1942) is a former Australian sportsman.  He played both Australian rules football and cricket.  Both his sons, Mark Brayshaw and James Brayshaw were noted athletes in their respective sports; Mark playing football and James playing cricket.  Other son Rob is an all round cricketer who bowls a heavy ball and starred in Bridgetowns Cricket Clubs Premiership in 2016/17.  Mark's son, Angus Brayshaw is forging a career at Melbourne Football Club."
+        }
+      ],
+      "level": "hard",
+      "candidates": [
+        "Ian Brayshaw",
+        "Carlo Rovelli",
+        "Scratchcard",
+        "James Courtney"
+      ]
+    },
+    {
+      "id": "5a8ef2a75542995a26add583",
+      "question": "Seven Brief Lessons on Physics was written by an Italian physicist that has worked in France since what year?",
+      "answer": "2000",
+      "bridgeTitle": "Carlo Rovelli",
+      "passages": [
+        {
+          "title": "Seven Brief Lessons on Physics",
+          "text": "Seven Brief Lessons on Physics (Italian: \"\" ) is a short book by the Italian physicist Carlo Rovelli.  Originally published in Italian in 2014, the book has been translated into 41 languages.  It is an Italian bestseller, with more than 300,000 copies sold in Rovelli's home country."
+        },
+        {
+          "title": "Carlo Rovelli",
+          "text": "Carlo Rovelli (born 3 May 1956) is an Italian theoretical physicist and writer who has worked in Italy, the United States and since 2000, in France.  His work is mainly in the field of quantum gravity, where he is among the founders of the loop quantum gravity theory.  He has also worked in the history and philosophy of science.  He collaborates regularly with several Italian newspapers, in particular the cultural supplements of \"Il Corriere della Sera\", \"Il Sole 24 Ore\" and \"La Repubblica\"."
+        }
+      ],
+      "level": "hard",
+      "candidates": [
+        "Carlo Rovelli",
+        "Scratchcard",
+        "James Courtney",
+        "Ouachita Baptist University"
+      ]
+    },
+    {
+      "id": "5ab9530a55429970cfb8ea62",
+      "question": "Scientific Games Corporation makes the type of games that are composed of what?",
+      "answer": "paper-based",
+      "bridgeTitle": "Scratchcard",
+      "passages": [
+        {
+          "title": "Scientific Games Corporation",
+          "text": "Scientific Games Corporation is an American company that provides gambling products and services to lottery and gambling organizations worldwide.  The company is headquartered in Las Vegas, Nevada.  Products include electronic gaming machines, table games, iGaming and iLottery products, instant lottery games, lottery gaming systems, terminals and services, internet applications, server-based interactive gambling terminals, and gambling control systems."
+        },
+        {
+          "title": "Scratchcard",
+          "text": "A scratchcard (also called a scratch off, scratch ticket, scratcher, scratchie, scratch-it, scratch game, scratch-and-win, instant game or instant lottery in different places) is a small card, often made of thin paper-based card for competitions and plastic to conceal PINs, where one or more areas contain concealed information which can be revealed by scratching off an opaque covering."
+        }
+      ],
+      "level": "hard",
+      "candidates": [
+        "Scratchcard",
+        "James Courtney",
+        "Ouachita Baptist University",
+        "Tourism in Argentina"
+      ]
+    },
+    {
+      "id": "5ae47fe255429913cc204482",
+      "question": "This Australian racing driver currently drives the No. 22 Holden VF Commodore produced by Holden Commodore which manufactures what other models?",
+      "answer": "sedan and station wagon",
+      "bridgeTitle": "James Courtney",
+      "passages": [
+        {
+          "title": "James Courtney",
+          "text": "James Anthony Courtney (born 29 June, 1980) is an Australian racing driver competing in the Virgin Australia Supercars Championship.  He currently drives the No. 22 Holden VF Commodore for Walkinshaw Racing.  Courtney won the 2010 V8 Supercar Championship Series driving for the Dick Johnson Racing team."
+        },
+        {
+          "title": "Holden Commodore (VF)",
+          "text": "The Holden Commodore (VF) is an executive car that has been produced by Holden since June 2013.  It is the second and last significant restyled iteration of the final fourth generation of the Holden Commodore to be manufactured in Australia.  Its range includes the sedan and station wagon variants that sell under the luxury Holden Calais (VF) nameplate.  Also available is the commercial utility variant that sells under the Holden Ute (VF) nameplate."
+        }
+      ],
+      "level": "hard",
+      "candidates": [
+        "James Courtney",
+        "Ouachita Baptist University",
+        "Tourism in Argentina",
+        "Hayley Mills"
+      ]
+    },
+    {
+      "id": "5adf99065542992d7e9f93b0",
+      "question": "Approximately what percent male is the student body of the University for which the Ouachita Baptist Tigers football program is the intercollegiate American football team?",
+      "answer": "45%",
+      "bridgeTitle": "Ouachita Baptist University",
+      "passages": [
+        {
+          "title": "Ouachita Baptist Tigers football",
+          "text": "The Ouachita Baptist Tigers football program is the intercollegiate American football team for Ouachita Baptist University located in the U.S. state of Arkansas.  The team competes in NCAA Division II and are members of the Great American Conference.  Ouachita Baptist's first football team was fielded in 1896.  The team plays its home games at A.U. Williams Field in Arkadelphia, Arkansas.  The Tigers are coached by Todd Knight."
+        },
+        {
+          "title": "Ouachita Baptist University",
+          "text": "Ouachita Baptist University (OBU) is a private, liberal arts, undergraduate college located in Arkadelphia, Arkansas, which is about 65 miles southwest of Little Rock.  The university's name is taken from the Ouachita (pronounced Wash'-uh-taw) River, which forms the eastern campus boundary.  It is affiliated with the Arkansas Baptist State Convention.  The student body is approximately 45% male and 55% female."
+        }
+      ],
+      "level": "hard",
+      "candidates": [
+        "Ouachita Baptist University",
+        "Tourism in Argentina",
+        "Hayley Mills",
+        "Joely Richardson"
+      ]
+    },
+    {
+      "id": "5ab3c48755429969a97a81b8",
+      "question": "What cuisine is described as a cultural blending of Mediterranean influences (such as those created by Italian and Spanish populations)?",
+      "answer": "Argentine cuisine",
+      "bridgeTitle": "Tourism in Argentina",
+      "passages": [
+        {
+          "title": "Tourism in Argentina",
+          "text": "Argentina is provided with a vast territory and a huge variety of climates and microclimates ranging from tundra and polar in the south to the tropical climate in the north, through a vast expanse of temperate climate and natural wonders like the Aconcagua, the highest mountain in the world outside the Himalayas, the widest river and estuary of the planet (the River Plate), the huge and very mighty Iguaz\u00fa Falls, some of the flattest and wide meadows-plains of planet Earth (as the Humid Pampas, a large ocean-sea coast in the Argentine Sea), culture, customs and gastronomies famous internationally, a higher degree of development (very high compared to other Latin American countries), good quality of life and people, and relatively well prepared infrastructure make this country one of the most visited of America."
+        },
+        {
+          "title": "Argentine cuisine",
+          "text": "Argentine cuisine is described as a cultural blending of Mediterranean influences (such as those created by Italian and Spanish populations) with and very small inflows (mainly in border areas), Indigenous, within the wide scope of agricultural products that are abundant in the country.  Argentine annual consumption of beef has averaged 100 kg (220 lbs) per capita, approaching 180 kg (396 lbs) per capita during the 19th century; consumption averaged 67.7 kg (149 lbs) in 2007.  Beyond \"asado\" (the Argentine barbecue), no other dish more genuinely matches the national identity.  Nevertheless, the country's vast area, and its cultural diversity, have led to a local cuisine of various dishes.  The great immigratory waves consequently imprinted a large influence in the Argentine cuisine, after all Argentina was the second country in the world with the most immigrants with 6.6 million, only second to the United States with 27 million, and ahead of other immigratory receptor countries such as Canada, Brazil, Australia, etc."
+        }
+      ],
+      "level": "hard",
+      "candidates": [
+        "Tourism in Argentina",
+        "Hayley Mills",
+        "Joely Richardson",
+        "Thoughts on Machiavelli"
+      ]
+    },
+    {
+      "id": "5a7c8e7955429935c91b521a",
+      "question": "Back Home is a children's historical novel adapted into a TV drama starring what English actress born in 1946?",
+      "answer": "Hayley Catherine Rose Vivien Mills",
+      "bridgeTitle": "Hayley Mills",
+      "passages": [
+        {
+          "title": "Back Home (novel)",
+          "text": "Back Home is a children's historical novel by Michelle Magorian, first published in 1984.  The novel was adapted into a TV drama, \"Back Home\" (1990), starring Hayley Mills and Haley Carr, and again in 2001 starring Sarah Lancashire, Stephanie Cole and Jessica Fox."
+        },
+        {
+          "title": "Hayley Mills",
+          "text": "Hayley Catherine Rose Vivien Mills (born 18 April 1946) is an English actress.  The daughter of Sir John Mills and Mary Hayley Bell, and younger sister of actress Juliet Mills, Mills began her acting career as a child and was hailed as a promising newcomer, winning the BAFTA Award for Most Promising Newcomer for her performance in the British crime drama film \"Tiger Bay\" (1959), the Academy Juvenile Award for Disney's \"Pollyanna\" (1960) and Golden Globe Award for New Star of the Year \u2013 Actress in 1961.  During her early career, she appeared in six films for Walt Disney, including her dual role as twins Susan and Sharon in the Disney film \"The Parent Trap\" (1961).  Her performance in \"Whistle Down the Wind\" (a 1961 adaptation of the novel written by her mother) saw Mills nominated for BAFTA Award for Best British Actress."
+        }
+      ],
+      "level": "hard",
+      "candidates": [
+        "Hayley Mills",
+        "Joely Richardson",
+        "Thoughts on Machiavelli",
+        "Masta Killa"
+      ]
+    },
+    {
+      "id": "5ae4accf5542995ad6573e19",
+      "question": "The actress that plays Julia McNamara in the series \"Nip/Tuck\" also appears with Laurence Fishburne in a 1997 horror film directed by who?",
+      "answer": "Paul W. S. Anderson",
+      "bridgeTitle": "Joely Richardson",
+      "passages": [
+        {
+          "title": "Joely Richardson",
+          "text": "Joely Kim Richardson (born 9 January 1965) is an English actress, known for her role as Julia McNamara in the FX drama series \"Nip/Tuck\" (2003\u201310), and Queen Catherine Parr in the Showtime series \"The Tudors\" (2010).  She has also appeared in films such as \"101 Dalmatians\" (1996), \"Event Horizon\" (1997), \"The Patriot\" (2000), \"Return to Me\" (2000), \"Anonymous\" (2011), the Hollywood film adaptation \"The Girl with the Dragon Tattoo\" (2011), and the remake of \"Endless Love\" (2014)."
+        },
+        {
+          "title": "Event Horizon (film)",
+          "text": "Event Horizon is a 1997 British-American science fiction horror film directed by Paul W. S. Anderson.  The screenplay was written by Philip Eisner, with an uncredited rewrite by Andrew Kevin Walker.  The film stars Laurence Fishburne and Sam Neill."
+        }
+      ],
+      "level": "hard",
+      "candidates": [
+        "Joely Richardson",
+        "Thoughts on Machiavelli",
+        "Masta Killa",
+        "Max Mosley"
+      ]
+    },
+    {
+      "id": "5a8242c155429940e5e1a81d",
+      "question": "Where was the author of Thoughts of Machiavelli born?",
+      "answer": "Germany",
+      "bridgeTitle": "Thoughts on Machiavelli",
+      "passages": [
+        {
+          "title": "Thoughts on Machiavelli",
+          "text": "Thoughts on Machiavelli is a book by Leo Strauss first published in 1958.  The book is a collection of lectures he gave at the University of Chicago in which he dissects the work of Niccol\u00f2 Machiavelli.  The book contains commentary on Machiavelli's \"The Prince\" and the \"Discourses on Livy\"."
+        },
+        {
+          "title": "Leo Strauss",
+          "text": "Leo Strauss ( ; ] ; September 20, 1899 \u2013 October 18, 1973) was a German-American political philosopher and classicist who specialized in classical political philosophy.  He was born in Germany to Jewish parents and later emigrated from Germany to the United States.  He spent most of his career as a professor of political science at the University of Chicago, where he taught several generations of students and published fifteen books."
+        }
+      ],
+      "level": "hard",
+      "candidates": [
+        "Thoughts on Machiavelli",
+        "Masta Killa",
+        "Max Mosley",
+        "Tim Allen"
+      ]
+    },
+    {
+      "id": "5a78c66e55429974737f787b",
+      "question": "Which group did Masta Kill released Selling My Soul under?",
+      "answer": "Wu-Tang Clan",
+      "bridgeTitle": "Masta Killa",
+      "passages": [
+        {
+          "title": "Selling My Soul",
+          "text": "Selling My Soul is the third solo studio album by Wu-Tang Clan member Masta Killa, it was released on December 11, 2012 on Nature Sounds Records and Royal Lion Music.  Production was handled by 9th Wonder, Mathematics, PF Cuttin, as well as guest appearances from Kurupt and Ol' Dirty Bastard."
+        },
+        {
+          "title": "Masta Killa",
+          "text": "Jamel Irief (born Elgin Turner; August 18, 1969), better known by his stage name Masta Killa, is an American rapper and member of the Wu-Tang Clan.  Though one of the lesser-known members of the group (he was featured on only one track on their 1993 debut album \"Enter the Wu-Tang (36 Chambers)\"), he has been prolific on Clan group albums and solo projects since the mid-1990s.  He released his debut album \"No Said Date\" in 2004 to positive reviews, and has since released three additional albums."
+        }
+      ],
+      "level": "hard",
+      "candidates": [
+        "Masta Killa",
+        "Max Mosley",
+        "Tim Allen",
+        "Montgomery Clift"
+      ]
+    },
+    {
+      "id": "5a78f26055429970f5fffdeb",
+      "question": "Which former president of the F\u00e9d\u00e9ration Internationale de l'Automobile (FIA) cofounded Simtek Research?",
+      "answer": "Max Rufus Mosley",
+      "bridgeTitle": "Max Mosley",
+      "passages": [
+        {
+          "title": "Simtek",
+          "text": "Simtek (Simulation Technology) was an engineering consultancy firm and Formula One racing team.  The Formula One (F1) engineering consultancy arm, Simtek Research, was founded in 1989 by Max Mosley and Nick Wirth.  It originally was involved in many areas of Formula One, including wind tunnel construction and chassis building for third parties.  Simtek Grand Prix, the racing team, launched in 1993 and competed in the 1994 and 1995 seasons achieving a best result of ninth place.  With large debts and a lack of sponsorship money, Simtek went into voluntary liquidation in June 1995."
+        },
+        {
+          "title": "Max Mosley",
+          "text": "Max Rufus Mosley (born 13 April 1940) is the former president of the F\u00e9d\u00e9ration Internationale de l'Automobile (FIA), a non-profit association that represents the interests of motoring organisations and car users worldwide.  The FIA is also the governing body for Formula One and other international motorsports."
+        }
+      ],
+      "level": "hard",
+      "candidates": [
+        "Max Mosley",
+        "Tim Allen",
+        "Montgomery Clift",
+        "We Found Love"
+      ]
+    },
+    {
+      "id": "5ab7ba4155429928e1fe38b2",
+      "question": "Who is Cletis Tout? was a comedy film that starred which \"Home Improvement\" cast member?",
+      "answer": "Timothy Allen Dick",
+      "bridgeTitle": "Tim Allen",
+      "passages": [
+        {
+          "title": "Who Is Cletis Tout?",
+          "text": "Who is Cletis Tout?  is a 2001 American-Canadian action comedy film written and directed by Chris Ver Wiel and starring Christian Slater, Richard Dreyfuss, and Tim Allen.  The film is about mistaken identity getting in the way of recovering a stash of diamonds that was stolen and subsequently hidden more than 20 years earlier."
+        },
+        {
+          "title": "Tim Allen",
+          "text": "Timothy Allen Dick (born June 13, 1953), better known as Tim Allen, is an American actor and comedian.  He is known for his television roles as Tim \"The Toolman\" Taylor on the television show \"Home Improvement\" (1991\u20131999), and Mike Baxter on the television series \"Last Man Standing\" (2011-2017); as well as voicing Buzz Lightyear in the \"Toy Story franchise\" since 1995, and as Scott Calvin/Santa Claus in \"The Santa Clause trilogy\" (1994-2006).  Allen's other films include \"For Richer or Poorer\" (1997), \"Jungle 2 Jungle\" (1997), \"Galaxy Quest\" (1999), \"Big Trouble\" (2002), \"Christmas with the Kranks\" (2004), \"The Shaggy Dog\" (2006), \"Redbelt\" (2008), and \"Crazy on the Outside\" (2010)."
+        }
+      ],
+      "level": "hard",
+      "candidates": [
+        "Tim Allen",
+        "Montgomery Clift",
+        "We Found Love",
+        "Runge\u2013Kutta methods"
+      ]
+    },
+    {
+      "id": "5a80e03e55429938b614222c",
+      "question": "This American film and stage actor played the self-destructive soldier Prewitt in Fred Zinnemann's 1953 film that centers around which event?",
+      "answer": "the attack on Pearl Harbor",
+      "bridgeTitle": "Montgomery Clift",
+      "passages": [
+        {
+          "title": "Montgomery Clift",
+          "text": "Edward Montgomery \"Monty\" Clift ( ; October 17, 1920July 23, 1966) was an American film and stage actor. \" The New York Times\"\u2019 obituary of Clift noted his portrayal of \"moody, sensitive young men\".  He is best remembered for roles in \"Red River\" (1948), \"The Heiress\" (1949), George Stevens's \"A Place in the Sun\" (1951), as a Catholic priest in Alfred Hitchcock's \"I Confess\" (1952), as the self-destructive soldier Prewitt in Fred Zinnemann's \"From Here to Eternity\" (1953), in Edward Dmytryk's \"The Young Lions\" (1958), and as a mentally challenged, sterilized concentration camp survivor in Stanley Kramer's \"Judgment at Nuremberg\" (1961).  He received four Academy Award nominations during his career: three for Best Actor and one for Best Supporting Actor."
+        },
+        {
+          "title": "From Here to Eternity",
+          "text": "From Here to Eternity is a 1953 drama film directed by Fred Zinnemann and based on the novel of the same name by James Jones.  The picture deals with the tribulations of three U.S. Army soldiers, played by Burt Lancaster, Montgomery Clift, and Frank Sinatra, stationed on Hawaii in the months leading up to the attack on Pearl Harbor.  Deborah Kerr and Donna Reed portray the women in their lives and the supporting cast includes Ernest Borgnine, Philip Ober, Jack Warden, Mickey Shaughnessy, Claude Akins, and George Reeves."
+        }
+      ],
+      "level": "hard",
+      "candidates": [
+        "Montgomery Clift",
+        "We Found Love",
+        "Runge\u2013Kutta methods",
+        "Godiva Chocolatier"
+      ]
+    },
+    {
+      "id": "5adec62a55429975fa854f89",
+      "question": "The song that came out ahead of The Wanted's \"Lightning\" on the UK Singles Chart was featured on which album?",
+      "answer": "\"Talk That Talk\"",
+      "bridgeTitle": "We Found Love",
+      "passages": [
+        {
+          "title": "Lightning (song)",
+          "text": "\"Lightning\" is a song by British-Irish boy band The Wanted, taken as the third single from their second studio album, \"Battleground\".  It was released on 16 October 2011.  The song was written by Steve Mac, Wayne Hector and Ed Drewett, the same team responsible for the band's number-one single, \"Glad You Came\".  The song debuted at number two on the UK Singles Chart, behind Rihanna's \"We Found Love\".  The single was originally intended for release in the United States, following the success of \"Glad You Came\", and a promotional remix single was issued, however, its release was cancelled."
+        },
+        {
+          "title": "We Found Love",
+          "text": "\"We Found Love\" is a song recorded by Barbadian singer Rihanna from her sixth studio album, \"Talk That Talk\" (2011).  It was written and produced by, and features Scottish DJ Calvin Harris; the song was also featured on his third album \"18 Months\" (2012).  \"We Found Love\" premiered on September 22, 2011, on the Capital FM radio station in the United Kingdom, and was made available to download on the same day as the lead single from \"Talk That Talk\".  \"We Found Love\" is an uptempo electro house song, with elements of techno and Europop.  The song's lyrics speak of a couple who \"found love in a hopeless place\"."
+        }
+      ],
+      "level": "hard",
+      "candidates": [
+        "We Found Love",
+        "Runge\u2013Kutta methods",
+        "Godiva Chocolatier",
+        "Jake Zyrus"
+      ]
+    },
+    {
+      "id": "5ae73c00554299572ea5478a",
+      "question": "The Runge-Kutta methods were developed by M.W. Kutta and a German mathematician, physicist, and Spectroscopist that was born in what year?",
+      "answer": "1856",
+      "bridgeTitle": "Runge\u2013Kutta methods",
+      "passages": [
+        {
+          "title": "Runge\u2013Kutta methods",
+          "text": "In numerical analysis, the Runge\u2013Kutta methods are a family of implicit and explicit iterative methods, which include the well-known routine called the Euler Method, used in temporal discretization for the approximate solutions of ordinary differential equations.  These methods were developed around 1900 by the German mathematicians C. Runge and M. W. Kutta."
+        },
+        {
+          "title": "Carl David Tolm\u00e9 Runge",
+          "text": "Carl David Tolm\u00e9 Runge (] ; 30 August 1856 \u2013 3 January 1927) was a German mathematician, physicist, and spectroscopist."
+        }
+      ],
+      "level": "hard",
+      "candidates": [
+        "Runge\u2013Kutta methods",
+        "Godiva Chocolatier",
+        "Jake Zyrus",
+        "Rupert Murdoch"
+      ]
+    },
+    {
+      "id": "5adfe6c455429906c02daa85",
+      "question": "Which store in Gurney Paragon was founded in Belgium in 1926?",
+      "answer": "Godiva",
+      "bridgeTitle": "Godiva Chocolatier",
+      "passages": [
+        {
+          "title": "Gurney Paragon",
+          "text": "Gurney Paragon is a shopping mall at Gurney Drive, George Town, Penang, Malaysia.  The shopping mall also carries 1st luxury brands shops in Penang like Victoria's Secret, Michael Kors, H&M, Sephora, Fred Perry, Canali and Godiva."
+        },
+        {
+          "title": "Godiva Chocolatier",
+          "text": "Godiva Chocolatier is a manufacturer of premium fine chocolates and related products.  Godiva, founded in Belgium in 1926, was purchased by the Turkish Y\u0131ld\u0131z Holding, owner of the \u00dclker Group, on November 20, 2007.  Godiva owns and operates more than 600 retail boutiques and shops in the United States, Canada, Europe, and Asia and is available via over 10,000 specialty retailers."
+        }
+      ],
+      "level": "hard",
+      "candidates": [
+        "Godiva Chocolatier",
+        "Jake Zyrus",
+        "Rupert Murdoch",
+        "Sophie Monk"
+      ]
+    },
+    {
+      "id": "5ae641f65542992ae0d162a3",
+      "question": "What is the mononym of the Fillipino singer that released the album \"My Inspiration\"?",
+      "answer": "Charice",
+      "bridgeTitle": "Jake Zyrus",
+      "passages": [
+        {
+          "title": "My Inspiration",
+          "text": "My Inspiration is a full-length studio album, released in the Philippines only, by Filipino singer Jake Zyrus.  It was released on May 1, 2009 and is credited under the name Charice, which Zyrus used prior to his gender transition.  It is a concept cover album dedicated to his mother Racquel Pempengco.  However, despite its ten cover versions (one of which is a remix), this second album by Zyrus features one original song (in both a single and extended version), called \"Always You\", written by the Metropop Song Festival and Awit Award-winning songwriter Jonathan Manalo.  The album has been certified platinum.  Like his previous release, the album was also made available for digital download through Amazon.com MP3 Download on June 23, 2009.  Some package versions include a second CD, which features a karaoke version of every song, very popular in Asian countries."
+        },
+        {
+          "title": "Jake Zyrus",
+          "text": "Jake Zyrus (born Charmaine Clarice Relucio Pempengco; May 10, 1992), who performed under the mononym Charice until his gender transition to male, is a Filipino singer who rose to popularity through YouTube."
+        }
+      ],
+      "level": "hard",
+      "candidates": [
+        "Jake Zyrus",
+        "Rupert Murdoch",
+        "Sophie Monk",
+        "Biohazard (band)"
+      ]
+    },
+    {
+      "id": "5a90b43455429916514e7523",
+      "question": "What town host an annual media finance conference that has featured an Australian-born American media mogul?",
+      "answer": "Sun Valley, Idaho",
+      "bridgeTitle": "Rupert Murdoch",
+      "passages": [
+        {
+          "title": "Allen &amp; Company Sun Valley Conference",
+          "text": "The Allen & Company Sun Valley Conference is an annual media finance conference hosted and wholly independently funded by private investment firm Allen & Company.  The conference has taken place in Sun Valley, Idaho for one week each July since 1983.  The conference typically features business leaders, political figures, and major figures in the philanthropic and cultural spheres.  Previous conference guests have included Bill and Melinda Gates, Warren and Susan Buffett, Tony Blair, Google founders Larry Page and Sergey Brin, Allen alumnus and former Philippine Senator Mar Roxas, Google Chairman Eric Schmidt, Yahoo! co-founder Jerry Yang, Facebook founder Mark Zuckerberg, Media Mogul Rupert Murdoch, eBay CEO Meg Whitman, BET founder Robert Johnson, Time Warner Chairman Richard Parsons, NBA player LeBron James, Governor Chris Christie, entertainer Dan Chan, Katharine Graham of \"The Washington Post\", Diane Sawyer, InterActiveCorp Chairman Barry Diller, Linkedin co-founder Reid Hoffman, Sandro Salsano from Salsano Group, and Washington Post CEO Donald E. Graham, and Oprah."
+        },
+        {
+          "title": "Rupert Murdoch",
+          "text": "Keith Rupert Murdoch, {'1': \", '2': 'AC KCSG', '3': \", '4': \"} ( ; born 11 March 1931) is an Australian-born American media mogul.  His father, Sir Keith Murdoch, had been a reporter, editor, and senior executive of the \"Herald\" and \"Weekly Times\" newspaper publishing company, covering all Australian states except New South Wales.  After his father's death in 1952, Murdoch declined to join his late father's registered public company and created his own private company, News Limited.  Murdoch thus had full control as Chairman and CEO of global media holding company News Corporation, now the world's second-largest media conglomerate, and its successors, News Corp and 21st Century Fox, after the conglomerate split on 28 June 2013."
+        }
+      ],
+      "level": "hard",
+      "candidates": [
+        "Rupert Murdoch",
+        "Sophie Monk",
+        "Biohazard (band)",
+        "The Journalist and the Murderer"
+      ]
+    },
+    {
+      "id": "5a75d9c05542992db94736f6",
+      "question": "Which English-born Australian singer/songwriter was a judge on season 8 of Australia's Got Talent?",
+      "answer": "Sophie Charlene Akland Monk",
+      "bridgeTitle": "Sophie Monk",
+      "passages": [
+        {
+          "title": "Australia's Got Talent",
+          "text": "Australia's Got Talent is an Australian reality television talent show which premiered on 18 February 2007 on the Seven Network.  The show is based on the \"Got Talent\" series format that originated in the United Kingdom with Simon Cowell.  The original judges were Tom Burlinson, Red Symons and Dannii Minogue.  Burlinson and Symons did not return for season four and were replaced by Brian McFadden and Kyle Sandilands.  Dawn French, Timomatic and Geri Halliwell joined the panel in season seven as replacements for McFadden and Minogue.  All four judges from season seven will be replaced by Kelly Osbourne, Ian \"Dicko\" Dickson, Sophie Monk and Eddie Perfect in season eight."
+        },
+        {
+          "title": "Sophie Monk",
+          "text": "Sophie Charlene Akland Monk (born 14 December 1979) is an English-born Australian singer, songwriter, actress, model and radio personality.  Monk was a member of the girl group Bardot and released a solo album called \"Calendar Girl\" (2003).  She has appeared in films such as \"Date Movie\" (2006), \"Click\" (2006), and \"Spring Breakdown\" (2009)."
+        }
+      ],
+      "level": "hard",
+      "candidates": [
+        "Sophie Monk",
+        "Biohazard (band)",
+        "The Journalist and the Murderer",
+        "WrestleMania XXIV"
+      ]
+    },
+    {
+      "id": "5a7af32e55429931da12c99c",
+      "question": "The song \"Judgment Night\" was a collaboration between Onyx and the heavy metal band formed in which city?",
+      "answer": "Brooklyn, New York",
+      "bridgeTitle": "Biohazard (band)",
+      "passages": [
+        {
+          "title": "Judgment Night (soundtrack)",
+          "text": "Judgment Night is the soundtrack to the 1993 film of the same name.  It was released on September 14, 1993 through Immortal Records and Epic Records and was produced by many of the album's performers.  Every song on the soundtrack was a collaboration between hip-hop artists and alternative rock/alternative metal/industrial metal/industrial rock/experimental rock/experimental metal artists.  The album peaked at #17 on the \"Billboard\" 200 and spawned four singles, \"Fallin'\" by Teenage Fanclub and De La Soul, \"Another Body Murdered\" by Faith No More and Boo-Yaa T.R.I.B.E., \"Just Another Victim\" by Helmet and House of Pain, and \"Judgment Night\" by Biohazard and Onyx."
+        },
+        {
+          "title": "Biohazard (band)",
+          "text": "Biohazard is an American heavy metal band formed in Brooklyn, New York in 1987.  They are acknowledged as one of the earliest bands to fuse hardcore punk and heavy metal with elements of hip hop.  The earliest lineup consisted of bassist/vocalist Evan Seinfeld, guitarist Bobby Hambel, and drummer Anthony Meo.  Guitarist/vocalist Billy Graziadei would join the band soon after, changing the band to a four-piece.  Since February 2016, the lineup has consisted of Billy Graziadei, Bobby Hambel and Danny Schuler."
+        }
+      ],
+      "level": "hard",
+      "candidates": [
+        "Biohazard (band)",
+        "The Journalist and the Murderer",
+        "WrestleMania XXIV",
+        "Ron Dermer"
+      ]
+    },
+    {
+      "id": "5a821c95554299676cceb219",
+      "question": "The subject of McGinniss' 1983 book \"Fatal Vision\" was convicted of murder in what year?",
+      "answer": "1979",
+      "bridgeTitle": "The Journalist and the Murderer",
+      "passages": [
+        {
+          "title": "The Journalist and the Murderer",
+          "text": "The Journalist and the Murderer is a study by Janet Malcolm about the ethics of journalism, published by Alfred A. Knopf/Random House in 1990.  It is an examination of the professional choices that shape a work of non-fiction, as well as a rumination on the morality that underpins the journalistic enterprise.  The journalist in question is Joe McGinniss; the murderer is the former Special Forces captain Dr. Jeffrey R. MacDonald, who became the subject of McGinniss' 1983 book \"Fatal Vision\"."
+        },
+        {
+          "title": "Jeffrey R. MacDonald",
+          "text": "Jeffrey Robert MacDonald (born October 12, 1943) is an American medical doctor who was convicted in 1979 of murdering his pregnant wife and two daughters in February 1970."
+        }
+      ],
+      "level": "hard",
+      "candidates": [
+        "The Journalist and the Murderer",
+        "WrestleMania XXIV",
+        "Ron Dermer",
+        "Northern Lights (novel)"
+      ]
+    },
+    {
+      "id": "5a7e36815542995ed0d166d4",
+      "question": "What two casinos border the hotel that hosted WrestleMania IX?",
+      "answer": "Bellagio and The Mirage",
+      "bridgeTitle": "WrestleMania XXIV",
+      "passages": [
+        {
+          "title": "WrestleMania XXIV",
+          "text": "WrestleMania XXIV was the twenty-fourth annual WrestleMania professional wrestling pay-per-view (PPV) event produced by World Wrestling Entertainment (WWE).  The event took place on March 30, 2008, at the Florida Citrus Bowl in Orlando, Florida and was the first WrestleMania to be held in the state of Florida.  WrestleMania XXIV was the second WrestleMania to be held outdoors, with the first being WrestleMania IX, held in Caesars Palace in Las Vegas, Nevada."
+        },
+        {
+          "title": "Caesars Palace",
+          "text": "Caesars Palace is a AAA Four Diamond luxury hotel and casino in Paradise, Nevada, United States.  The hotel is situated on the west side of the Las Vegas Strip between Bellagio and The Mirage.  It is one of the most prestigious casino hotels in the world and one of Las Vegas's largest and best known landmarks."
+        }
+      ],
+      "level": "hard",
+      "candidates": [
+        "WrestleMania XXIV",
+        "Ron Dermer",
+        "Northern Lights (novel)",
+        "Al Gore"
+      ]
+    },
+    {
+      "id": "5a84f5195542994c784dda9d",
+      "question": "What is the current position held by the Nathan Sharansky's co-author of the book The Case for Democracy?",
+      "answer": "Israeli Ambassador",
+      "bridgeTitle": "Ron Dermer",
+      "passages": [
+        {
+          "title": "The Case for Democracy",
+          "text": "The Case for Democracy is a foreign policy manifesto written by one-time Soviet political prisoner and former Israeli Member of the Knesset, Natan Sharansky.  Sharansky's friend Ron Dermer is the book's co-author.  The book achieved the bestsellers list of the \"New York Times\", \"Washington Post\" and \"Foreign Affairs\"."
+        },
+        {
+          "title": "Ron Dermer",
+          "text": "Ron Dermer (Hebrew: \u05e8\u05d5\u05df \u05d3\u05e8\u05de\u05e8\u200e \u200e , born April 16, 1971) is an American-born Israeli political consultant and diplomat who currently serves as the Israeli Ambassador to the United States.  He previously served as Israel's economic envoy to the United States from 2005 to 2008, a position requiring him to give up his American citizenship, and subsequently served as senior adviser to current Israeli Prime Minister Benjamin Netanyahu for four years.  On July 9, 2013 Dermer was confirmed by the government of Israel as Israel's ambassador to the United States, replacing Michael Oren.  He began serving as Israel's Ambassador to the United States in October 2013."
+        }
+      ],
+      "level": "hard",
+      "candidates": [
+        "Ron Dermer",
+        "Northern Lights (novel)",
+        "Al Gore",
+        "John Malkovich"
+      ]
+    },
+    {
+      "id": "5ae7b271554299540e5a564d",
+      "question": "Phillip Pullman's book set in a parallel universe featuring a character named Lyra Belacqua was put into audio in what year?",
+      "answer": "2002",
+      "bridgeTitle": "Northern Lights (novel)",
+      "passages": [
+        {
+          "title": "Northern Lights Audio",
+          "text": "Northern Lights is a book by Philip Pullman, written in 1995.  The BBC and Cavalcade audiobook was first recorded in 2002"
+        },
+        {
+          "title": "Northern Lights (novel)",
+          "text": "Northern Lights (known as The Golden Compass in North America and some other countries) is a young-adult fantasy novel by Philip Pullman, published by Scholastic UK in 1995.  Set in a parallel universe, it features the journey of Lyra Belacqua to the Arctic in search of her missing friend, Roger Parslow, and her imprisoned uncle, Lord Asriel, who has been conducting experiments with a mysterious substance known as \"Dust\"."
+        }
+      ],
+      "level": "hard",
+      "candidates": [
+        "Northern Lights (novel)",
+        "Al Gore",
+        "John Malkovich",
+        "Fitzroya"
+      ]
+    },
+    {
+      "id": "5addd41b5542990dbb2f7e94",
+      "question": "In what capacity did the author of the book,  An Inconvenient Truth,  serve in the United States government ? ",
+      "answer": "Vice President",
+      "bridgeTitle": "Al Gore",
+      "passages": [
+        {
+          "title": "An Inconvenient Truth (book)",
+          "text": "An Inconvenient Truth: The Planetary Emergency of Global Warming and What We Can Do About It is a 2006 book by Al Gore released in conjunction with the film \"An Inconvenient Truth\".  It is published by Rodale Press in Emmaus, Pennsylvania, in the United States."
+        },
+        {
+          "title": "Al Gore",
+          "text": "Albert Arnold Gore Jr. (born March 31, 1948) is an American politician and environmentalist who served as the 45th Vice President of the United States from 1993 to 2001.  Gore was Bill Clinton's running mate in their successful campaign in 1992, and the pair were re-elected in 1996.  Near the end of President Clinton's second term, Gore was selected as the Democratic nominee for the 2000 presidential election but did not win the election.  After his term as vice-president ended in 2001, Gore remained prominent as an author and environmental activist, whose work in climate change activism earned him (jointly with the IPCC) the Nobel Peace Prize in 2007."
+        }
+      ],
+      "level": "hard",
+      "candidates": [
+        "Al Gore",
+        "John Malkovich",
+        "Fitzroya",
+        "The Jungle Book"
+      ]
+    },
+    {
+      "id": "5ac2a75755429967731025dc",
+      "question": "What movie did John Gavin Malkovich play in with Matt Damon and Edward Norton?",
+      "answer": "Rounders",
+      "bridgeTitle": "John Malkovich",
+      "passages": [
+        {
+          "title": "John Malkovich",
+          "text": "John Gavin Malkovich (born December 9, 1953) is an American actor, director, and producer.  He has appeared in more than 70 films.  For his roles in \"Places in the Heart\" and \"In the Line of Fire\", he received Academy Award nominations.  He has also appeared in films such as \"Empire of the Sun\", \"The Killing Fields\", \"Con Air\", \"Of Mice and Men\", \"Rounders\", \"Ripley's Game\", \"Knockaround Guys\", \"Being John Malkovich\", \"Shadow of the Vampire\", \"Burn After Reading\", \"RED\", \"Mulholland Falls\", \"Dangerous Liaisons\", and \"Warm Bodies\", as well as producing films such as \"Ghost World\", \"Juno\", and \"The Perks of Being a Wallflower\"."
+        },
+        {
+          "title": "Rounders (film)",
+          "text": "Rounders is a 1998 American drama film about the underground world of high-stakes poker, directed by John Dahl, and starring Matt Damon and Edward Norton.  The film follows two friends who need to quickly earn enough cash playing poker to pay off a large debt.  The term \"rounder\" refers to a person traveling around from city to city seeking high-stakes cash games."
+        }
+      ],
+      "level": "hard",
+      "candidates": [
+        "John Malkovich",
+        "Fitzroya",
+        "The Jungle Book",
+        "Jatin\u2013Lalit"
+      ]
+    },
+    {
+      "id": "5abe9c1a5542993f32c2a183",
+      "question": "Who was a species of Alerce tree native to the Andes mountains named after?",
+      "answer": "Robert FitzRoy",
+      "bridgeTitle": "Fitzroya",
+      "passages": [
+        {
+          "title": "Alerce",
+          "text": "Alerce is the Spanish word for two unrelated trees \"Larix\" (larch) and \"Fitzroya\", albeit the name was first applied to the larch."
+        },
+        {
+          "title": "Fitzroya",
+          "text": "Fitzroya is a monotypic genus in the cypress family.  The single living species, Fitzroya cupressoides, is a tall, long-lived conifer native to the Andes mountains of southern Chile and Argentina, where it is an important member of the Valdivian temperate rain forests. Common names include alerce (\"larch\" in Spanish), lahu\u00e1n (Spanish, from the Mapuche Native American name \"lawal\"), and Patagonian cypress.  The genus was named in honour of Robert FitzRoy."
+        }
+      ],
+      "level": "hard",
+      "candidates": [
+        "Fitzroya",
+        "The Jungle Book",
+        "Jatin\u2013Lalit",
+        "Dele Alli"
+      ]
+    },
+    {
+      "id": "5a8740ee5542994846c1cd35",
+      "question": "Which KaBoom! Entertainment Inc. film is based on a story by Rudyard Kipling?",
+      "answer": "The Jungle Book (1894)",
+      "bridgeTitle": "The Jungle Book",
+      "passages": [
+        {
+          "title": "KaBoom! Entertainment Inc.",
+          "text": "kaboom!  Entertainment is a kids & family label of Phase 4 Films.  Established in 2000, the label focuses on curating feature film content that includes \"Pac-Man\", \"The Jungle Book\", \"Mike the Knight\", \"The Gruffalo\", \"The Boxcar Children\", \"The Wiggles\", and \"Horrid Henry\"."
+        },
+        {
+          "title": "The Jungle Book",
+          "text": "The Jungle Book (1894) is a collection of stories by English author Rudyard Kipling.  The stories are fables, using animals in an anthropomorphic manner to give moral lessons.  A principal character is the boy or \"man-cub\" Mowgli, who is raised in the jungle by wolves.  Other characters include Shere Khan the tiger and Baloo the bear.  The book has been adapted many times for film and other media."
+        }
+      ],
+      "level": "hard",
+      "candidates": [
+        "The Jungle Book",
+        "Jatin\u2013Lalit",
+        "Dele Alli",
+        "Briana Corrigan"
+      ]
+    },
+    {
+      "id": "5add114a5542994734353826",
+      "question": "Which is the younger brother in the composer duo that composed Aati Kya Khandala?",
+      "answer": "Lalit",
+      "bridgeTitle": "Jatin\u2013Lalit",
+      "passages": [
+        {
+          "title": "Aati Kya Khandala",
+          "text": "Aati Kya Khandala (Hindi: \u0906\u0924\u0940 \u0915\u094d\u092f\u093e \u0916\u0902\u0921\u093e\u0932\u093e, Urdu: \u0622\u062a\u06cc \u06a9\u06cc\u0627 \u06a9\u06be\u0646\u0688\u0627\u0644\u0627) is a Hindi song sung by Indian actor Aamir Khan & playback singer Alka Yagnik and composed by Jatin\u2013Lalit.  It was a part of the soundtrack of the 1998 Hindi film \"Ghulam\".  The lyrics were written by Nitin Raikwar."
+        },
+        {
+          "title": "Jatin\u2013Lalit",
+          "text": "Jatin\u2013Lalit are a Bollywood film composer duo consisting of Jatin Pandit and his younger brother Lalit.  They have written the scores for films such as \"Khiladi\", \"Jo Jeeta Wohi Sikandar\", \"\", \"Dilwale Dulhania Le Jayenge\", \"Yes Boss\", \"Jab Pyaar Kisise Hota Hai\", \"Kuch Kuch Hota Hai\", \"Mohabbatein\", \"Kabhi Khushi Kabhi Gham\" and \"Fanaa\" ."
+        }
+      ],
+      "level": "hard",
+      "candidates": [
+        "Jatin\u2013Lalit",
+        "Dele Alli",
+        "Briana Corrigan",
+        "Ibn Khaldun"
+      ]
+    },
+    {
+      "id": "5abd74c95542993062266ca2",
+      "question": "Who does the current PFA Young Player of the Year currently play for?",
+      "answer": "Premier League club",
+      "bridgeTitle": "Dele Alli",
+      "passages": [
+        {
+          "title": "PFA Young Player of the Year",
+          "text": "The Professional Footballers' Association Young Player of the Year (often called the PFA Young Player of the Year, or simply the Young Player of the Year) is an annual award given to the player aged 23 or under at the start of the season who is adjudged to have been the best of the season in English football.  The award has been presented since the 1973\u201374 season and the winner is chosen by a vote amongst the members of the players' trade union, the Professional Footballers' Association (PFA).  The first winner of the award was Ipswich Town defender Kevin Beattie.  The current holder is Dele Alli, who won the award for his performances throughout the 2016\u201317 campaign for Tottenham Hotspur."
+        },
+        {
+          "title": "Dele Alli",
+          "text": "Bamidele Jermaine Alli (born 11 April 1996) is an English professional footballer who plays as a midfielder for Premier League club Tottenham Hotspur and the England national team."
+        }
+      ],
+      "level": "hard",
+      "candidates": [
+        "Dele Alli",
+        "Briana Corrigan",
+        "Ibn Khaldun",
+        "Alcorn State University"
+      ]
+    },
+    {
+      "id": "5a8cc08455429941ae14deea",
+      "question": "What country is the singer from, who duets with Dave Hemingway on the song \"A Little Time\"?",
+      "answer": "Northern Irish",
+      "bridgeTitle": "Briana Corrigan",
+      "passages": [
+        {
+          "title": "A Little Time",
+          "text": "\"A Little Time\" is a song by The Beautiful South, and is the band's only single to reach number 1 in the UK Singles Chart.  It consists of a duet featuring vocalists Dave Hemingway and Briana Corrigan."
+        },
+        {
+          "title": "Briana Corrigan",
+          "text": "Briana Corrigan (born 30 May 1965) is a Northern Irish singer.  She was the first female singer for The Beautiful South, from 1988 to 1992."
+        }
+      ],
+      "level": "hard",
+      "candidates": [
+        "Briana Corrigan",
+        "Ibn Khaldun",
+        "Alcorn State University",
+        "G\u00e1bor Csup\u00f3"
+      ]
+    },
+    {
+      "id": "5aba65a055429939ce03dcd2",
+      "question": "Georges-Henri Bousquet translated the work of a historian who is of what heritage?",
+      "answer": "North African Arab",
+      "bridgeTitle": "Ibn Khaldun",
+      "passages": [
+        {
+          "title": "Georges-Henri Bousquet",
+          "text": "Georges-Henri Bousquet (21 June 1900, Meudon \u2013 23 January 1978, Latresne) was a 20th-century French jurist, economist and Islamologist.  He was Professor of law at the Faculty of Law of the University of Algiers where he was a specialist in the sociology of North Africa (Berbers, Islam).  He is also known for his translation work of the great Muslim authors, Al-Ghazali, a theologian who died in 1111 and Tunisian historian Ibn Khaldun (1332-1406).  He was known as a polyglot, spoke several European languages (Dutch, his second mother tongue, English, German, Italian, but also Spanish, Danish, Norwegian ...) and Eastern ones (Arab, Malay ...)."
+        },
+        {
+          "title": "Ibn Khaldun",
+          "text": "Ibn Khaldun ( ; Arabic: \u0623\u0628\u0648 \u0632\u064a\u062f \u0639\u0628\u062f \u0627\u0644\u0631\u062d\u0645\u0646 \u0628\u0646 \u0645\u062d\u0645\u062f \u0628\u0646 \u062e\u0644\u062f\u0648\u0646 \u0627\u0644\u062d\u0636\u0631\u0645\u064a\u200e \u200e , \"Ab\u016b Zayd \u2018Abd ar-Ra\u1e25m\u0101n ibn Mu\u1e25ammad ibn Khald\u016bn al-\u1e24a\u1e0dram\u012b\" ; 27 May 1332 \u2013 17 March 1406) was a North African Arab historiographer and historian."
+        }
+      ],
+      "level": "hard",
+      "candidates": [
+        "Ibn Khaldun",
+        "Alcorn State University",
+        "G\u00e1bor Csup\u00f3",
+        "Inn (river)"
+      ]
+    }
+  ]
+}

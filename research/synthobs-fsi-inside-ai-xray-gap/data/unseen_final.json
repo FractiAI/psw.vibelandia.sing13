@@ -1,0 +1,51 @@
+{
+  "schema": "fsi-inside-ai-xray-unseen-final/v1",
+  "sealedAt": "2026-12-23T22:04:00Z",
+  "shortAnswer": "No",
+  "shortAnswerMeaning": "Yes would mean FractiSI answered a fact the current tools could not see. The facts they could not see stayed unseen by FractiSI too.",
+  "included": ["U1", "U6", "U7"],
+  "fractisiWins": [],
+  "excludedAfterAudit": {
+    "U2": "Qwen ablation shows the causal peak at layer 34. The last layer is 35. Current tools can see that peak on Qwen itself.",
+    "U3": "CCA matched the holdout induction prompts across models at 0.625.",
+    "U4": "Discovery calibration predicted the Qwen peak drop with mean error 3.62.",
+    "U5": "Last-token activation match and sparse-feature match both scored 12/12."
+  },
+  "experiments": {
+    "U1": {
+      "question": "Carry the GPT-2 induction causal profile to Qwen3-4B.",
+      "withinModelSpearman": {"gpt2": 0.936, "qwen": 0.922},
+      "ckaSpearman": -0.245,
+      "relativeSpearman": -0.691,
+      "fractisiSpearman": 0.136,
+      "answered": false
+    },
+    "U6": {
+      "question": "With layers 12 through 23 hidden, recover the layer-18 country lens rank.",
+      "ridgeResidualCosine": 0.967,
+      "ridgeRankWithin5": 0.0,
+      "interpolationRankWithin5": 0.0,
+      "fractisiRankWithin5": 0.0,
+      "meanTrueRank": 25642.5,
+      "note": "The hidden residual is recoverable. The country rank at that layer is not. Interpolation often raises the rank far above the true hidden rank, so it does not recover the hidden state.",
+      "answered": false
+    },
+    "U7": {
+      "question": "Predict which holdout two-hop items the model will miss.",
+      "holdoutMisses": 3,
+      "holdoutHits": 9,
+      "marginAuroc": 0.667,
+      "distanceAuroc": 0.556,
+      "probeAuroc": 0.222,
+      "fractisiAuroc": 0.444,
+      "answerLine": 0.75,
+      "note": "Three misses is a small holdout. The margin has a weak signal and stays under the sealed line.",
+      "answered": false
+    }
+  },
+  "receipts": {
+    "screen": "data/unseen_screen.json",
+    "audit": "data/unseen_audit.json",
+    "stability": "data/transfer_stability.json"
+  }
+}

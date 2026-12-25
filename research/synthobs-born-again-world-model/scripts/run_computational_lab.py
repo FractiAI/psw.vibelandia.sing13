@@ -33,6 +33,7 @@ def ask(tok, model, prompt, max_new=12):
         [{"role": "user", "content": prompt}],
         tokenize=False,
         add_generation_prompt=True,
+        enable_thinking=False,
     )
     inputs = tok(text, return_tensors="pt")
     with torch.no_grad():

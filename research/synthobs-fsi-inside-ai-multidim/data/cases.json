@@ -1,0 +1,2652 @@
+{
+  "schema": "fsi-inside-ai-multidim-cases/v1",
+  "source": "saprmarks/geometry-of-truth cities.csv true rows",
+  "seed": 220,
+  "rule": "Each case binds four cities to four different countries. Statement order is shuffled. Probe-train, discovery, and holdout cities do not overlap.",
+  "probeTrain": [
+    {
+      "id": "probeTrain-01",
+      "split": "probeTrain",
+      "statements": [
+        {
+          "slot": 0,
+          "city": "Ufa",
+          "country": "Russia",
+          "statement": "The city of Ufa is in Russia."
+        },
+        {
+          "slot": 1,
+          "city": "Cucuta",
+          "country": "Colombia",
+          "statement": "The city of Cucuta is in Colombia."
+        },
+        {
+          "slot": 2,
+          "city": "Quetta",
+          "country": "Pakistan",
+          "statement": "The city of Quetta is in Pakistan."
+        },
+        {
+          "slot": 3,
+          "city": "Santiago de los Caballeros",
+          "country": "the Dominican Republic",
+          "statement": "The city of Santiago de los Caballeros is in the Dominican Republic."
+        }
+      ]
+    },
+    {
+      "id": "probeTrain-02",
+      "split": "probeTrain",
+      "statements": [
+        {
+          "slot": 0,
+          "city": "Marseille",
+          "country": "France",
+          "statement": "The city of Marseille is in France."
+        },
+        {
+          "slot": 1,
+          "city": "Lahore",
+          "country": "Pakistan",
+          "statement": "The city of Lahore is in Pakistan."
+        },
+        {
+          "slot": 2,
+          "city": "Yerevan",
+          "country": "Armenia",
+          "statement": "The city of Yerevan is in Armenia."
+        },
+        {
+          "slot": 3,
+          "city": "Krasnoyarsk",
+          "country": "Russia",
+          "statement": "The city of Krasnoyarsk is in Russia."
+        }
+      ]
+    },
+    {
+      "id": "probeTrain-03",
+      "split": "probeTrain",
+      "statements": [
+        {
+          "slot": 0,
+          "city": "Libreville",
+          "country": "Gabon",
+          "statement": "The city of Libreville is in Gabon."
+        },
+        {
+          "slot": 1,
+          "city": "Shah Alam",
+          "country": "Malaysia",
+          "statement": "The city of Shah Alam is in Malaysia."
+        },
+        {
+          "slot": 2,
+          "city": "Sao Paulo",
+          "country": "Brazil",
+          "statement": "The city of Sao Paulo is in Brazil."
+        },
+        {
+          "slot": 3,
+          "city": "Hegang",
+          "country": "China",
+          "statement": "The city of Hegang is in China."
+        }
+      ]
+    },
+    {
+      "id": "probeTrain-04",
+      "split": "probeTrain",
+      "statements": [
+        {
+          "slot": 0,
+          "city": "Matola",
+          "country": "Mozambique",
+          "statement": "The city of Matola is in Mozambique."
+        },
+        {
+          "slot": 1,
+          "city": "Najafgarh",
+          "country": "India",
+          "statement": "The city of Najafgarh is in India."
+        },
+        {
+          "slot": 2,
+          "city": "Hamadan",
+          "country": "Iran",
+          "statement": "The city of Hamadan is in Iran."
+        },
+        {
+          "slot": 3,
+          "city": "Banjarmasin",
+          "country": "Indonesia",
+          "statement": "The city of Banjarmasin is in Indonesia."
+        }
+      ]
+    },
+    {
+      "id": "probeTrain-05",
+      "split": "probeTrain",
+      "statements": [
+        {
+          "slot": 0,
+          "city": "Herat",
+          "country": "Afghanistan",
+          "statement": "The city of Herat is in Afghanistan."
+        },
+        {
+          "slot": 1,
+          "city": "Tiruchirappalli",
+          "country": "India",
+          "statement": "The city of Tiruchirappalli is in India."
+        },
+        {
+          "slot": 2,
+          "city": "Wuhan",
+          "country": "China",
+          "statement": "The city of Wuhan is in China."
+        },
+        {
+          "slot": 3,
+          "city": "Kuantan",
+          "country": "Malaysia",
+          "statement": "The city of Kuantan is in Malaysia."
+        }
+      ]
+    },
+    {
+      "id": "probeTrain-06",
+      "split": "probeTrain",
+      "statements": [
+        {
+          "slot": 0,
+          "city": "Battagram",
+          "country": "Pakistan",
+          "statement": "The city of Battagram is in Pakistan."
+        },
+        {
+          "slot": 1,
+          "city": "Kampung Baru Subang",
+          "country": "Malaysia",
+          "statement": "The city of Kampung Baru Subang is in Malaysia."
+        },
+        {
+          "slot": 2,
+          "city": "Tabriz",
+          "country": "Iran",
+          "statement": "The city of Tabriz is in Iran."
+        },
+        {
+          "slot": 3,
+          "city": "Pontianak",
+          "country": "Indonesia",
+          "statement": "The city of Pontianak is in Indonesia."
+        }
+      ]
+    },
+    {
+      "id": "probeTrain-07",
+      "split": "probeTrain",
+      "statements": [
+        {
+          "slot": 0,
+          "city": "Comilla",
+          "country": "Bangladesh",
+          "statement": "The city of Comilla is in Bangladesh."
+        },
+        {
+          "slot": 1,
+          "city": "Bulawayo",
+          "country": "Zimbabwe",
+          "statement": "The city of Bulawayo is in Zimbabwe."
+        },
+        {
+          "slot": 2,
+          "city": "Al Mahallah al Kubra",
+          "country": "Egypt",
+          "statement": "The city of Al Mahallah al Kubra is in Egypt."
+        },
+        {
+          "slot": 3,
+          "city": "Pyongyang",
+          "country": "North Korea",
+          "statement": "The city of Pyongyang is in North Korea."
+        }
+      ]
+    },
+    {
+      "id": "probeTrain-08",
+      "split": "probeTrain",
+      "statements": [
+        {
+          "slot": 0,
+          "city": "Tebessa",
+          "country": "Algeria",
+          "statement": "The city of Tebessa is in Algeria."
+        },
+        {
+          "slot": 1,
+          "city": "Suining",
+          "country": "China",
+          "statement": "The city of Suining is in China."
+        },
+        {
+          "slot": 2,
+          "city": "Bucaramanga",
+          "country": "Colombia",
+          "statement": "The city of Bucaramanga is in Colombia."
+        },
+        {
+          "slot": 3,
+          "city": "Can Tho",
+          "country": "Vietnam",
+          "statement": "The city of Can Tho is in Vietnam."
+        }
+      ]
+    },
+    {
+      "id": "probeTrain-09",
+      "split": "probeTrain",
+      "statements": [
+        {
+          "slot": 0,
+          "city": "Niamey",
+          "country": "Niger",
+          "statement": "The city of Niamey is in Niger."
+        },
+        {
+          "slot": 1,
+          "city": "Xingtai",
+          "country": "China",
+          "statement": "The city of Xingtai is in China."
+        },
+        {
+          "slot": 2,
+          "city": "Maracay",
+          "country": "Venezuela",
+          "statement": "The city of Maracay is in Venezuela."
+        },
+        {
+          "slot": 3,
+          "city": "Calgary",
+          "country": "Canada",
+          "statement": "The city of Calgary is in Canada."
+        }
+      ]
+    },
+    {
+      "id": "probeTrain-10",
+      "split": "probeTrain",
+      "statements": [
+        {
+          "slot": 0,
+          "city": "Bauchi",
+          "country": "Nigeria",
+          "statement": "The city of Bauchi is in Nigeria."
+        },
+        {
+          "slot": 1,
+          "city": "Kakamega",
+          "country": "Kenya",
+          "statement": "The city of Kakamega is in Kenya."
+        },
+        {
+          "slot": 2,
+          "city": "Shubra al Khaymah",
+          "country": "Egypt",
+          "statement": "The city of Shubra al Khaymah is in Egypt."
+        },
+        {
+          "slot": 3,
+          "city": "Duesseldorf",
+          "country": "Germany",
+          "statement": "The city of Duesseldorf is in Germany."
+        }
+      ]
+    },
+    {
+      "id": "probeTrain-11",
+      "split": "probeTrain",
+      "statements": [
+        {
+          "slot": 0,
+          "city": "Kermanshah",
+          "country": "Iran",
+          "statement": "The city of Kermanshah is in Iran."
+        },
+        {
+          "slot": 1,
+          "city": "Aleppo",
+          "country": "Syria",
+          "statement": "The city of Aleppo is in Syria."
+        },
+        {
+          "slot": 2,
+          "city": "Karbala",
+          "country": "Iraq",
+          "statement": "The city of Karbala is in Iraq."
+        },
+        {
+          "slot": 3,
+          "city": "Kotli",
+          "country": "Pakistan",
+          "statement": "The city of Kotli is in Pakistan."
+        }
+      ]
+    },
+    {
+      "id": "probeTrain-12",
+      "split": "probeTrain",
+      "statements": [
+        {
+          "slot": 0,
+          "city": "Teresina",
+          "country": "Brazil",
+          "statement": "The city of Teresina is in Brazil."
+        },
+        {
+          "slot": 1,
+          "city": "Zunyi",
+          "country": "China",
+          "statement": "The city of Zunyi is in China."
+        },
+        {
+          "slot": 2,
+          "city": "San Pedro Sula",
+          "country": "Honduras",
+          "statement": "The city of San Pedro Sula is in Honduras."
+        },
+        {
+          "slot": 3,
+          "city": "Quezon City",
+          "country": "the Philippines",
+          "statement": "The city of Quezon City is in the Philippines."
+        }
+      ]
+    },
+    {
+      "id": "probeTrain-13",
+      "split": "probeTrain",
+      "statements": [
+        {
+          "slot": 0,
+          "city": "Yunfu",
+          "country": "China",
+          "statement": "The city of Yunfu is in China."
+        },
+        {
+          "slot": 1,
+          "city": "Dnipro",
+          "country": "Ukraine",
+          "statement": "The city of Dnipro is in Ukraine."
+        },
+        {
+          "slot": 2,
+          "city": "Bloemfontein",
+          "country": "South Africa",
+          "statement": "The city of Bloemfontein is in South Africa."
+        },
+        {
+          "slot": 3,
+          "city": "Baghdad",
+          "country": "Iraq",
+          "statement": "The city of Baghdad is in Iraq."
+        }
+      ]
+    },
+    {
+      "id": "probeTrain-14",
+      "split": "probeTrain",
+      "statements": [
+        {
+          "slot": 0,
+          "city": "Lubumbashi",
+          "country": "the Democratic Republic of the Congo",
+          "statement": "The city of Lubumbashi is in the Democratic Republic of the Congo."
+        },
+        {
+          "slot": 1,
+          "city": "Istanbul",
+          "country": "Turkey",
+          "statement": "The city of Istanbul is in Turkey."
+        },
+        {
+          "slot": 2,
+          "city": "Novokuznetsk",
+          "country": "Russia",
+          "statement": "The city of Novokuznetsk is in Russia."
+        },
+        {
+          "slot": 3,
+          "city": "Brazzaville",
+          "country": "the Republic of the Congo",
+          "statement": "The city of Brazzaville is in the Republic of the Congo."
+        }
+      ]
+    },
+    {
+      "id": "probeTrain-15",
+      "split": "probeTrain",
+      "statements": [
+        {
+          "slot": 0,
+          "city": "Tangier",
+          "country": "Morocco",
+          "statement": "The city of Tangier is in Morocco."
+        },
+        {
+          "slot": 1,
+          "city": "Daqing",
+          "country": "China",
+          "statement": "The city of Daqing is in China."
+        },
+        {
+          "slot": 2,
+          "city": "Khartoum",
+          "country": "Sudan",
+          "statement": "The city of Khartoum is in Sudan."
+        },
+        {
+          "slot": 3,
+          "city": "Nagoya",
+          "country": "Japan",
+          "statement": "The city of Nagoya is in Japan."
+        }
+      ]
+    },
+    {
+      "id": "probeTrain-16",
+      "split": "probeTrain",
+      "statements": [
+        {
+          "slot": 0,
+          "city": "Sangli",
+          "country": "India",
+          "statement": "The city of Sangli is in India."
+        },
+        {
+          "slot": 1,
+          "city": "Wuzhou",
+          "country": "China",
+          "statement": "The city of Wuzhou is in China."
+        },
+        {
+          "slot": 2,
+          "city": "Kota Kinabalu",
+          "country": "Malaysia",
+          "statement": "The city of Kota Kinabalu is in Malaysia."
+        },
+        {
+          "slot": 3,
+          "city": "Las Pinas",
+          "country": "the Philippines",
+          "statement": "The city of Las Pinas is in the Philippines."
+        }
+      ]
+    },
+    {
+      "id": "probeTrain-17",
+      "split": "probeTrain",
+      "statements": [
+        {
+          "slot": 0,
+          "city": "Cancun",
+          "country": "Mexico",
+          "statement": "The city of Cancun is in Mexico."
+        },
+        {
+          "slot": 1,
+          "city": "New South Memphis",
+          "country": "the United States",
+          "statement": "The city of New South Memphis is in the United States."
+        },
+        {
+          "slot": 2,
+          "city": "Santiago de Cuba",
+          "country": "Cuba",
+          "statement": "The city of Santiago de Cuba is in Cuba."
+        },
+        {
+          "slot": 3,
+          "city": "Fuxin",
+          "country": "China",
+          "statement": "The city of Fuxin is in China."
+        }
+      ]
+    },
+    {
+      "id": "probeTrain-18",
+      "split": "probeTrain",
+      "statements": [
+        {
+          "slot": 0,
+          "city": "Bogor",
+          "country": "Indonesia",
+          "statement": "The city of Bogor is in Indonesia."
+        },
+        {
+          "slot": 1,
+          "city": "Binzhou",
+          "country": "China",
+          "statement": "The city of Binzhou is in China."
+        },
+        {
+          "slot": 2,
+          "city": "Amman",
+          "country": "Jordan",
+          "statement": "The city of Amman is in Jordan."
+        },
+        {
+          "slot": 3,
+          "city": "Ouagadougou",
+          "country": "Burkina Faso",
+          "statement": "The city of Ouagadougou is in Burkina Faso."
+        }
+      ]
+    },
+    {
+      "id": "probeTrain-19",
+      "split": "probeTrain",
+      "statements": [
+        {
+          "slot": 0,
+          "city": "Namangan",
+          "country": "Uzbekistan",
+          "statement": "The city of Namangan is in Uzbekistan."
+        },
+        {
+          "slot": 1,
+          "city": "Vadodara",
+          "country": "India",
+          "statement": "The city of Vadodara is in India."
+        },
+        {
+          "slot": 2,
+          "city": "Giza",
+          "country": "Egypt",
+          "statement": "The city of Giza is in Egypt."
+        },
+        {
+          "slot": 3,
+          "city": "Harbin",
+          "country": "China",
+          "statement": "The city of Harbin is in China."
+        }
+      ]
+    },
+    {
+      "id": "probeTrain-20",
+      "split": "probeTrain",
+      "statements": [
+        {
+          "slot": 0,
+          "city": "Guang'an",
+          "country": "China",
+          "statement": "The city of Guang'an is in China."
+        },
+        {
+          "slot": 1,
+          "city": "Cuiaba",
+          "country": "Brazil",
+          "statement": "The city of Cuiaba is in Brazil."
+        },
+        {
+          "slot": 2,
+          "city": "Davao",
+          "country": "the Philippines",
+          "statement": "The city of Davao is in the Philippines."
+        },
+        {
+          "slot": 3,
+          "city": "Osaka",
+          "country": "Japan",
+          "statement": "The city of Osaka is in Japan."
+        }
+      ]
+    },
+    {
+      "id": "probeTrain-21",
+      "split": "probeTrain",
+      "statements": [
+        {
+          "slot": 0,
+          "city": "Marrakesh",
+          "country": "Morocco",
+          "statement": "The city of Marrakesh is in Morocco."
+        },
+        {
+          "slot": 1,
+          "city": "New Kingston",
+          "country": "Jamaica",
+          "statement": "The city of New Kingston is in Jamaica."
+        },
+        {
+          "slot": 2,
+          "city": "Asyut",
+          "country": "Egypt",
+          "statement": "The city of Asyut is in Egypt."
+        },
+        {
+          "slot": 3,
+          "city": "Okayama",
+          "country": "Japan",
+          "statement": "The city of Okayama is in Japan."
+        }
+      ]
+    },
+    {
+      "id": "probeTrain-22",
+      "split": "probeTrain",
+      "statements": [
+        {
+          "slot": 0,
+          "city": "Cixi",
+          "country": "China",
+          "statement": "The city of Cixi is in China."
+        },
+        {
+          "slot": 1,
+          "city": "Ebute Ikorodu",
+          "country": "Nigeria",
+          "statement": "The city of Ebute Ikorodu is in Nigeria."
+        },
+        {
+          "slot": 2,
+          "city": "Sofia",
+          "country": "Bulgaria",
+          "statement": "The city of Sofia is in Bulgaria."
+        },
+        {
+          "slot": 3,
+          "city": "Barranquilla",
+          "country": "Colombia",
+          "statement": "The city of Barranquilla is in Colombia."
+        }
+      ]
+    },
+    {
+      "id": "probeTrain-23",
+      "split": "probeTrain",
+      "statements": [
+        {
+          "slot": 0,
+          "city": "Detroit",
+          "country": "the United States",
+          "statement": "The city of Detroit is in the United States."
+        },
+        {
+          "slot": 1,
+          "city": "Zigong",
+          "country": "China",
+          "statement": "The city of Zigong is in China."
+        },
+        {
+          "slot": 2,
+          "city": "San Miguel de Tucuman",
+          "country": "Argentina",
+          "statement": "The city of San Miguel de Tucuman is in Argentina."
+        },
+        {
+          "slot": 3,
+          "city": "San Luis Potosi",
+          "country": "Mexico",
+          "statement": "The city of San Luis Potosi is in Mexico."
+        }
+      ]
+    },
+    {
+      "id": "probeTrain-24",
+      "split": "probeTrain",
+      "statements": [
+        {
+          "slot": 0,
+          "city": "Madinat an Nasr",
+          "country": "Egypt",
+          "statement": "The city of Madinat an Nasr is in Egypt."
+        },
+        {
+          "slot": 1,
+          "city": "Chelyabinsk",
+          "country": "Russia",
+          "statement": "The city of Chelyabinsk is in Russia."
+        },
+        {
+          "slot": 2,
+          "city": "Bucharest",
+          "country": "Romania",
+          "statement": "The city of Bucharest is in Romania."
+        },
+        {
+          "slot": 3,
+          "city": "Gwalior",
+          "country": "India",
+          "statement": "The city of Gwalior is in India."
+        }
+      ]
+    },
+    {
+      "id": "probeTrain-25",
+      "split": "probeTrain",
+      "statements": [
+        {
+          "slot": 0,
+          "city": "Mysore",
+          "country": "India",
+          "statement": "The city of Mysore is in India."
+        },
+        {
+          "slot": 1,
+          "city": "Sendai",
+          "country": "Japan",
+          "statement": "The city of Sendai is in Japan."
+        },
+        {
+          "slot": 2,
+          "city": "Goeteborg",
+          "country": "Sweden",
+          "statement": "The city of Goeteborg is in Sweden."
+        },
+        {
+          "slot": 3,
+          "city": "Naucalpan de Juarez",
+          "country": "Mexico",
+          "statement": "The city of Naucalpan de Juarez is in Mexico."
+        }
+      ]
+    },
+    {
+      "id": "probeTrain-26",
+      "split": "probeTrain",
+      "statements": [
+        {
+          "slot": 0,
+          "city": "Ansan-si",
+          "country": "South Korea",
+          "statement": "The city of Ansan-si is in South Korea."
+        },
+        {
+          "slot": 1,
+          "city": "Muscat",
+          "country": "Oman",
+          "statement": "The city of Muscat is in Oman."
+        },
+        {
+          "slot": 2,
+          "city": "Guigang",
+          "country": "China",
+          "statement": "The city of Guigang is in China."
+        },
+        {
+          "slot": 3,
+          "city": "Narela",
+          "country": "India",
+          "statement": "The city of Narela is in India."
+        }
+      ]
+    },
+    {
+      "id": "probeTrain-27",
+      "split": "probeTrain",
+      "statements": [
+        {
+          "slot": 0,
+          "city": "Macapa",
+          "country": "Brazil",
+          "statement": "The city of Macapa is in Brazil."
+        },
+        {
+          "slot": 1,
+          "city": "Benxi",
+          "country": "China",
+          "statement": "The city of Benxi is in China."
+        },
+        {
+          "slot": 2,
+          "city": "Warri",
+          "country": "Nigeria",
+          "statement": "The city of Warri is in Nigeria."
+        },
+        {
+          "slot": 3,
+          "city": "Kimhae",
+          "country": "South Korea",
+          "statement": "The city of Kimhae is in South Korea."
+        }
+      ]
+    },
+    {
+      "id": "probeTrain-28",
+      "split": "probeTrain",
+      "statements": [
+        {
+          "slot": 0,
+          "city": "Aguascalientes",
+          "country": "Mexico",
+          "statement": "The city of Aguascalientes is in Mexico."
+        },
+        {
+          "slot": 1,
+          "city": "Mosul",
+          "country": "Iraq",
+          "statement": "The city of Mosul is in Iraq."
+        },
+        {
+          "slot": 2,
+          "city": "Huangshi",
+          "country": "China",
+          "statement": "The city of Huangshi is in China."
+        },
+        {
+          "slot": 3,
+          "city": "Islamabad",
+          "country": "Pakistan",
+          "statement": "The city of Islamabad is in Pakistan."
+        }
+      ]
+    },
+    {
+      "id": "probeTrain-29",
+      "split": "probeTrain",
+      "statements": [
+        {
+          "slot": 0,
+          "city": "Nairobi",
+          "country": "Kenya",
+          "statement": "The city of Nairobi is in Kenya."
+        },
+        {
+          "slot": 1,
+          "city": "Kota Bharu",
+          "country": "Malaysia",
+          "statement": "The city of Kota Bharu is in Malaysia."
+        },
+        {
+          "slot": 2,
+          "city": "Nizhniy Novgorod",
+          "country": "Russia",
+          "statement": "The city of Nizhniy Novgorod is in Russia."
+        },
+        {
+          "slot": 3,
+          "city": "Fes",
+          "country": "Morocco",
+          "statement": "The city of Fes is in Morocco."
+        }
+      ]
+    },
+    {
+      "id": "probeTrain-30",
+      "split": "probeTrain",
+      "statements": [
+        {
+          "slot": 0,
+          "city": "Bujumbura",
+          "country": "Burundi",
+          "statement": "The city of Bujumbura is in Burundi."
+        },
+        {
+          "slot": 1,
+          "city": "Tangerang",
+          "country": "Indonesia",
+          "statement": "The city of Tangerang is in Indonesia."
+        },
+        {
+          "slot": 2,
+          "city": "Santa Maria Chimalhuacan",
+          "country": "Mexico",
+          "statement": "The city of Santa Maria Chimalhuacan is in Mexico."
+        },
+        {
+          "slot": 3,
+          "city": "Onitsha",
+          "country": "Nigeria",
+          "statement": "The city of Onitsha is in Nigeria."
+        }
+      ]
+    },
+    {
+      "id": "probeTrain-31",
+      "split": "probeTrain",
+      "statements": [
+        {
+          "slot": 0,
+          "city": "Amravati",
+          "country": "India",
+          "statement": "The city of Amravati is in India."
+        },
+        {
+          "slot": 1,
+          "city": "Xiamen",
+          "country": "China",
+          "statement": "The city of Xiamen is in China."
+        },
+        {
+          "slot": 2,
+          "city": "Saratov",
+          "country": "Russia",
+          "statement": "The city of Saratov is in Russia."
+        },
+        {
+          "slot": 3,
+          "city": "Kahriz",
+          "country": "Iran",
+          "statement": "The city of Kahriz is in Iran."
+        }
+      ]
+    },
+    {
+      "id": "probeTrain-32",
+      "split": "probeTrain",
+      "statements": [
+        {
+          "slot": 0,
+          "city": "Homyel'",
+          "country": "Belarus",
+          "statement": "The city of Homyel' is in Belarus."
+        },
+        {
+          "slot": 1,
+          "city": "Oyo",
+          "country": "Nigeria",
+          "statement": "The city of Oyo is in Nigeria."
+        },
+        {
+          "slot": 2,
+          "city": "Linfen",
+          "country": "China",
+          "statement": "The city of Linfen is in China."
+        },
+        {
+          "slot": 3,
+          "city": "Adana",
+          "country": "Turkey",
+          "statement": "The city of Adana is in Turkey."
+        }
+      ]
+    },
+    {
+      "id": "probeTrain-33",
+      "split": "probeTrain",
+      "statements": [
+        {
+          "slot": 0,
+          "city": "Palembang",
+          "country": "Indonesia",
+          "statement": "The city of Palembang is in Indonesia."
+        },
+        {
+          "slot": 1,
+          "city": "Naberezhnyye Chelny",
+          "country": "Russia",
+          "statement": "The city of Naberezhnyye Chelny is in Russia."
+        },
+        {
+          "slot": 2,
+          "city": "Tegucigalpa",
+          "country": "Honduras",
+          "statement": "The city of Tegucigalpa is in Honduras."
+        },
+        {
+          "slot": 3,
+          "city": "Oklahoma City",
+          "country": "the United States",
+          "statement": "The city of Oklahoma City is in the United States."
+        }
+      ]
+    },
+    {
+      "id": "probeTrain-34",
+      "split": "probeTrain",
+      "statements": [
+        {
+          "slot": 0,
+          "city": "Rangpur",
+          "country": "Bangladesh",
+          "statement": "The city of Rangpur is in Bangladesh."
+        },
+        {
+          "slot": 1,
+          "city": "Nanchang",
+          "country": "China",
+          "statement": "The city of Nanchang is in China."
+        },
+        {
+          "slot": 2,
+          "city": "Curitiba",
+          "country": "Brazil",
+          "statement": "The city of Curitiba is in Brazil."
+        },
+        {
+          "slot": 3,
+          "city": "Rourkela",
+          "country": "India",
+          "statement": "The city of Rourkela is in India."
+        }
+      ]
+    },
+    {
+      "id": "probeTrain-35",
+      "split": "probeTrain",
+      "statements": [
+        {
+          "slot": 0,
+          "city": "Perm",
+          "country": "Russia",
+          "statement": "The city of Perm is in Russia."
+        },
+        {
+          "slot": 1,
+          "city": "Lusaka",
+          "country": "Zambia",
+          "statement": "The city of Lusaka is in Zambia."
+        },
+        {
+          "slot": 2,
+          "city": "Hangzhou",
+          "country": "China",
+          "statement": "The city of Hangzhou is in China."
+        },
+        {
+          "slot": 3,
+          "city": "Abeokuta",
+          "country": "Nigeria",
+          "statement": "The city of Abeokuta is in Nigeria."
+        }
+      ]
+    },
+    {
+      "id": "probeTrain-36",
+      "split": "probeTrain",
+      "statements": [
+        {
+          "slot": 0,
+          "city": "Bayannur",
+          "country": "China",
+          "statement": "The city of Bayannur is in China."
+        },
+        {
+          "slot": 1,
+          "city": "Hannover",
+          "country": "Germany",
+          "statement": "The city of Hannover is in Germany."
+        },
+        {
+          "slot": 2,
+          "city": "Douala",
+          "country": "Cameroon",
+          "statement": "The city of Douala is in Cameroon."
+        },
+        {
+          "slot": 3,
+          "city": "Zagreb",
+          "country": "Croatia",
+          "statement": "The city of Zagreb is in Croatia."
+        }
+      ]
+    },
+    {
+      "id": "probeTrain-37",
+      "split": "probeTrain",
+      "statements": [
+        {
+          "slot": 0,
+          "city": "Changde",
+          "country": "China",
+          "statement": "The city of Changde is in China."
+        },
+        {
+          "slot": 1,
+          "city": "Budapest",
+          "country": "Hungary",
+          "statement": "The city of Budapest is in Hungary."
+        },
+        {
+          "slot": 2,
+          "city": "Lilongwe",
+          "country": "Malawi",
+          "statement": "The city of Lilongwe is in Malawi."
+        },
+        {
+          "slot": 3,
+          "city": "Nanded",
+          "country": "India",
+          "statement": "The city of Nanded is in India."
+        }
+      ]
+    },
+    {
+      "id": "probeTrain-38",
+      "split": "probeTrain",
+      "statements": [
+        {
+          "slot": 0,
+          "city": "Hengyang",
+          "country": "China",
+          "statement": "The city of Hengyang is in China."
+        },
+        {
+          "slot": 1,
+          "city": "Ha'il",
+          "country": "Saudi Arabia",
+          "statement": "The city of Ha'il is in Saudi Arabia."
+        },
+        {
+          "slot": 2,
+          "city": "Suwon",
+          "country": "South Korea",
+          "statement": "The city of Suwon is in South Korea."
+        },
+        {
+          "slot": 3,
+          "city": "Karol Bagh",
+          "country": "India",
+          "statement": "The city of Karol Bagh is in India."
+        }
+      ]
+    },
+    {
+      "id": "probeTrain-39",
+      "split": "probeTrain",
+      "statements": [
+        {
+          "slot": 0,
+          "city": "Ulyanovsk",
+          "country": "Russia",
+          "statement": "The city of Ulyanovsk is in Russia."
+        },
+        {
+          "slot": 1,
+          "city": "Ashgabat",
+          "country": "Turkmenistan",
+          "statement": "The city of Ashgabat is in Turkmenistan."
+        },
+        {
+          "slot": 2,
+          "city": "Batam",
+          "country": "Indonesia",
+          "statement": "The city of Batam is in Indonesia."
+        },
+        {
+          "slot": 3,
+          "city": "Shenzhen",
+          "country": "China",
+          "statement": "The city of Shenzhen is in China."
+        }
+      ]
+    },
+    {
+      "id": "probeTrain-40",
+      "split": "probeTrain",
+      "statements": [
+        {
+          "slot": 0,
+          "city": "Chisinau",
+          "country": "Moldova",
+          "statement": "The city of Chisinau is in Moldova."
+        },
+        {
+          "slot": 1,
+          "city": "Faridabad",
+          "country": "India",
+          "statement": "The city of Faridabad is in India."
+        },
+        {
+          "slot": 2,
+          "city": "Bandar Lampung",
+          "country": "Indonesia",
+          "statement": "The city of Bandar Lampung is in Indonesia."
+        },
+        {
+          "slot": 3,
+          "city": "Xuanzhou",
+          "country": "China",
+          "statement": "The city of Xuanzhou is in China."
+        }
+      ]
+    },
+    {
+      "id": "probeTrain-41",
+      "split": "probeTrain",
+      "statements": [
+        {
+          "slot": 0,
+          "city": "Korla",
+          "country": "China",
+          "statement": "The city of Korla is in China."
+        },
+        {
+          "slot": 1,
+          "city": "Recife",
+          "country": "Brazil",
+          "statement": "The city of Recife is in Brazil."
+        },
+        {
+          "slot": 2,
+          "city": "Santo Domingo Este",
+          "country": "the Dominican Republic",
+          "statement": "The city of Santo Domingo Este is in the Dominican Republic."
+        },
+        {
+          "slot": 3,
+          "city": "Agadir",
+          "country": "Morocco",
+          "statement": "The city of Agadir is in Morocco."
+        }
+      ]
+    },
+    {
+      "id": "probeTrain-42",
+      "split": "probeTrain",
+      "statements": [
+        {
+          "slot": 0,
+          "city": "Weinan",
+          "country": "China",
+          "statement": "The city of Weinan is in China."
+        },
+        {
+          "slot": 1,
+          "city": "Zapopan",
+          "country": "Mexico",
+          "statement": "The city of Zapopan is in Mexico."
+        },
+        {
+          "slot": 2,
+          "city": "Turin",
+          "country": "Italy",
+          "statement": "The city of Turin is in Italy."
+        },
+        {
+          "slot": 3,
+          "city": "Hamamatsu",
+          "country": "Japan",
+          "statement": "The city of Hamamatsu is in Japan."
+        }
+      ]
+    },
+    {
+      "id": "probeTrain-43",
+      "split": "probeTrain",
+      "statements": [
+        {
+          "slot": 0,
+          "city": "Orumiyeh",
+          "country": "Iran",
+          "statement": "The city of Orumiyeh is in Iran."
+        },
+        {
+          "slot": 1,
+          "city": "Kawaguchi",
+          "country": "Japan",
+          "statement": "The city of Kawaguchi is in Japan."
+        },
+        {
+          "slot": 2,
+          "city": "Belo Horizonte",
+          "country": "Brazil",
+          "statement": "The city of Belo Horizonte is in Brazil."
+        },
+        {
+          "slot": 3,
+          "city": "Santiago de Queretaro",
+          "country": "Mexico",
+          "statement": "The city of Santiago de Queretaro is in Mexico."
+        }
+      ]
+    },
+    {
+      "id": "probeTrain-44",
+      "split": "probeTrain",
+      "statements": [
+        {
+          "slot": 0,
+          "city": "Himeji",
+          "country": "Japan",
+          "statement": "The city of Himeji is in Japan."
+        },
+        {
+          "slot": 1,
+          "city": "Koeln",
+          "country": "Germany",
+          "statement": "The city of Koeln is in Germany."
+        },
+        {
+          "slot": 2,
+          "city": "Beirut",
+          "country": "Lebanon",
+          "statement": "The city of Beirut is in Lebanon."
+        },
+        {
+          "slot": 3,
+          "city": "Zhangye",
+          "country": "China",
+          "statement": "The city of Zhangye is in China."
+        }
+      ]
+    },
+    {
+      "id": "probeTrain-45",
+      "split": "probeTrain",
+      "statements": [
+        {
+          "slot": 0,
+          "city": "Cheonan",
+          "country": "South Korea",
+          "statement": "The city of Cheonan is in South Korea."
+        },
+        {
+          "slot": 1,
+          "city": "Florianopolis",
+          "country": "Brazil",
+          "statement": "The city of Florianopolis is in Brazil."
+        },
+        {
+          "slot": 2,
+          "city": "Klang",
+          "country": "Malaysia",
+          "statement": "The city of Klang is in Malaysia."
+        },
+        {
+          "slot": 3,
+          "city": "Maracaibo",
+          "country": "Venezuela",
+          "statement": "The city of Maracaibo is in Venezuela."
+        }
+      ]
+    },
+    {
+      "id": "probeTrain-46",
+      "split": "probeTrain",
+      "statements": [
+        {
+          "slot": 0,
+          "city": "Dushanbe",
+          "country": "Tajikistan",
+          "statement": "The city of Dushanbe is in Tajikistan."
+        },
+        {
+          "slot": 1,
+          "city": "Boumerdes",
+          "country": "Algeria",
+          "statement": "The city of Boumerdes is in Algeria."
+        },
+        {
+          "slot": 2,
+          "city": "Munich",
+          "country": "Germany",
+          "statement": "The city of Munich is in Germany."
+        },
+        {
+          "slot": 3,
+          "city": "Samarinda",
+          "country": "Indonesia",
+          "statement": "The city of Samarinda is in Indonesia."
+        }
+      ]
+    },
+    {
+      "id": "probeTrain-47",
+      "split": "probeTrain",
+      "statements": [
+        {
+          "slot": 0,
+          "city": "Nova Iguacu",
+          "country": "Brazil",
+          "statement": "The city of Nova Iguacu is in Brazil."
+        },
+        {
+          "slot": 1,
+          "city": "Bekasi",
+          "country": "Indonesia",
+          "statement": "The city of Bekasi is in Indonesia."
+        },
+        {
+          "slot": 2,
+          "city": "Ar Raqqah",
+          "country": "Syria",
+          "statement": "The city of Ar Raqqah is in Syria."
+        },
+        {
+          "slot": 3,
+          "city": "Jinan",
+          "country": "China",
+          "statement": "The city of Jinan is in China."
+        }
+      ]
+    },
+    {
+      "id": "probeTrain-48",
+      "split": "probeTrain",
+      "statements": [
+        {
+          "slot": 0,
+          "city": "Tokyo",
+          "country": "Japan",
+          "statement": "The city of Tokyo is in Japan."
+        },
+        {
+          "slot": 1,
+          "city": "Pekanbaru",
+          "country": "Indonesia",
+          "statement": "The city of Pekanbaru is in Indonesia."
+        },
+        {
+          "slot": 2,
+          "city": "Ciudad Nezahualcoyotl",
+          "country": "Mexico",
+          "statement": "The city of Ciudad Nezahualcoyotl is in Mexico."
+        },
+        {
+          "slot": 3,
+          "city": "Rawalpindi",
+          "country": "Pakistan",
+          "statement": "The city of Rawalpindi is in Pakistan."
+        }
+      ]
+    }
+  ],
+  "discovery": [
+    {
+      "id": "discovery-01",
+      "split": "discovery",
+      "statements": [
+        {
+          "slot": 0,
+          "city": "Callao",
+          "country": "Peru",
+          "statement": "The city of Callao is in Peru."
+        },
+        {
+          "slot": 1,
+          "city": "Irkutsk",
+          "country": "Russia",
+          "statement": "The city of Irkutsk is in Russia."
+        },
+        {
+          "slot": 2,
+          "city": "Zhangzhou",
+          "country": "China",
+          "statement": "The city of Zhangzhou is in China."
+        },
+        {
+          "slot": 3,
+          "city": "Jeonju",
+          "country": "South Korea",
+          "statement": "The city of Jeonju is in South Korea."
+        }
+      ]
+    },
+    {
+      "id": "discovery-02",
+      "split": "discovery",
+      "statements": [
+        {
+          "slot": 0,
+          "city": "Phnom Penh",
+          "country": "Cambodia",
+          "statement": "The city of Phnom Penh is in Cambodia."
+        },
+        {
+          "slot": 1,
+          "city": "Kathmandu",
+          "country": "Nepal",
+          "statement": "The city of Kathmandu is in Nepal."
+        },
+        {
+          "slot": 2,
+          "city": "Odesa",
+          "country": "Ukraine",
+          "statement": "The city of Odesa is in Ukraine."
+        },
+        {
+          "slot": 3,
+          "city": "Bhavnagar",
+          "country": "India",
+          "statement": "The city of Bhavnagar is in India."
+        }
+      ]
+    },
+    {
+      "id": "discovery-03",
+      "split": "discovery",
+      "statements": [
+        {
+          "slot": 0,
+          "city": "Ibague",
+          "country": "Colombia",
+          "statement": "The city of Ibague is in Colombia."
+        },
+        {
+          "slot": 1,
+          "city": "Addis Ababa",
+          "country": "Ethiopia",
+          "statement": "The city of Addis Ababa is in Ethiopia."
+        },
+        {
+          "slot": 2,
+          "city": "Panshan",
+          "country": "China",
+          "statement": "The city of Panshan is in China."
+        },
+        {
+          "slot": 3,
+          "city": "Kisangani",
+          "country": "the Democratic Republic of the Congo",
+          "statement": "The city of Kisangani is in the Democratic Republic of the Congo."
+        }
+      ]
+    },
+    {
+      "id": "discovery-04",
+      "split": "discovery",
+      "statements": [
+        {
+          "slot": 0,
+          "city": "Arequipa",
+          "country": "Peru",
+          "statement": "The city of Arequipa is in Peru."
+        },
+        {
+          "slot": 1,
+          "city": "Homs",
+          "country": "Syria",
+          "statement": "The city of Homs is in Syria."
+        },
+        {
+          "slot": 2,
+          "city": "Almaty",
+          "country": "Kazakhstan",
+          "statement": "The city of Almaty is in Kazakhstan."
+        },
+        {
+          "slot": 3,
+          "city": "Vilnius",
+          "country": "Lithuania",
+          "statement": "The city of Vilnius is in Lithuania."
+        }
+      ]
+    },
+    {
+      "id": "discovery-05",
+      "split": "discovery",
+      "statements": [
+        {
+          "slot": 0,
+          "city": "Haiphong",
+          "country": "Vietnam",
+          "statement": "The city of Haiphong is in Vietnam."
+        },
+        {
+          "slot": 1,
+          "city": "Sorocaba",
+          "country": "Brazil",
+          "statement": "The city of Sorocaba is in Brazil."
+        },
+        {
+          "slot": 2,
+          "city": "Leipzig",
+          "country": "Germany",
+          "statement": "The city of Leipzig is in Germany."
+        },
+        {
+          "slot": 3,
+          "city": "Mississauga",
+          "country": "Canada",
+          "statement": "The city of Mississauga is in Canada."
+        }
+      ]
+    },
+    {
+      "id": "discovery-06",
+      "split": "discovery",
+      "statements": [
+        {
+          "slot": 0,
+          "city": "Voronezh",
+          "country": "Russia",
+          "statement": "The city of Voronezh is in Russia."
+        },
+        {
+          "slot": 1,
+          "city": "Changchun",
+          "country": "China",
+          "statement": "The city of Changchun is in China."
+        },
+        {
+          "slot": 2,
+          "city": "Bursa",
+          "country": "Turkey",
+          "statement": "The city of Bursa is in Turkey."
+        },
+        {
+          "slot": 3,
+          "city": "Riga",
+          "country": "Latvia",
+          "statement": "The city of Riga is in Latvia."
+        }
+      ]
+    },
+    {
+      "id": "discovery-07",
+      "split": "discovery",
+      "statements": [
+        {
+          "slot": 0,
+          "city": "Sokoto",
+          "country": "Nigeria",
+          "statement": "The city of Sokoto is in Nigeria."
+        },
+        {
+          "slot": 1,
+          "city": "Busan",
+          "country": "South Korea",
+          "statement": "The city of Busan is in South Korea."
+        },
+        {
+          "slot": 2,
+          "city": "Zaporizhzhya",
+          "country": "Ukraine",
+          "statement": "The city of Zaporizhzhya is in Ukraine."
+        },
+        {
+          "slot": 3,
+          "city": "Anshan",
+          "country": "China",
+          "statement": "The city of Anshan is in China."
+        }
+      ]
+    },
+    {
+      "id": "discovery-08",
+      "split": "discovery",
+      "statements": [
+        {
+          "slot": 0,
+          "city": "Jiangyin",
+          "country": "China",
+          "statement": "The city of Jiangyin is in China."
+        },
+        {
+          "slot": 1,
+          "city": "Mbuji-Mayi",
+          "country": "the Democratic Republic of the Congo",
+          "statement": "The city of Mbuji-Mayi is in the Democratic Republic of the Congo."
+        },
+        {
+          "slot": 2,
+          "city": "Krasnodar",
+          "country": "Russia",
+          "statement": "The city of Krasnodar is in Russia."
+        },
+        {
+          "slot": 3,
+          "city": "Vijayawada",
+          "country": "India",
+          "statement": "The city of Vijayawada is in India."
+        }
+      ]
+    },
+    {
+      "id": "discovery-09",
+      "split": "discovery",
+      "statements": [
+        {
+          "slot": 0,
+          "city": "Changwon",
+          "country": "South Korea",
+          "statement": "The city of Changwon is in South Korea."
+        },
+        {
+          "slot": 1,
+          "city": "Nuernberg",
+          "country": "Germany",
+          "statement": "The city of Nuernberg is in Germany."
+        },
+        {
+          "slot": 2,
+          "city": "Shaoguan",
+          "country": "China",
+          "statement": "The city of Shaoguan is in China."
+        },
+        {
+          "slot": 3,
+          "city": "Asmara",
+          "country": "Eritrea",
+          "statement": "The city of Asmara is in Eritrea."
+        }
+      ]
+    },
+    {
+      "id": "discovery-10",
+      "split": "discovery",
+      "statements": [
+        {
+          "slot": 0,
+          "city": "Minsk",
+          "country": "Belarus",
+          "statement": "The city of Minsk is in Belarus."
+        },
+        {
+          "slot": 1,
+          "city": "Surat",
+          "country": "India",
+          "statement": "The city of Surat is in India."
+        },
+        {
+          "slot": 2,
+          "city": "Makassar",
+          "country": "Indonesia",
+          "statement": "The city of Makassar is in Indonesia."
+        },
+        {
+          "slot": 3,
+          "city": "Saint Petersburg",
+          "country": "Russia",
+          "statement": "The city of Saint Petersburg is in Russia."
+        }
+      ]
+    },
+    {
+      "id": "discovery-11",
+      "split": "discovery",
+      "statements": [
+        {
+          "slot": 0,
+          "city": "Jiamusi",
+          "country": "China",
+          "statement": "The city of Jiamusi is in China."
+        },
+        {
+          "slot": 1,
+          "city": "Isfahan",
+          "country": "Iran",
+          "statement": "The city of Isfahan is in Iran."
+        },
+        {
+          "slot": 2,
+          "city": "Casablanca",
+          "country": "Morocco",
+          "statement": "The city of Casablanca is in Morocco."
+        },
+        {
+          "slot": 3,
+          "city": "Volgograd",
+          "country": "Russia",
+          "statement": "The city of Volgograd is in Russia."
+        }
+      ]
+    },
+    {
+      "id": "discovery-12",
+      "split": "discovery",
+      "statements": [
+        {
+          "slot": 0,
+          "city": "Arak",
+          "country": "Iran",
+          "statement": "The city of Arak is in Iran."
+        },
+        {
+          "slot": 1,
+          "city": "Longyan",
+          "country": "China",
+          "statement": "The city of Longyan is in China."
+        },
+        {
+          "slot": 2,
+          "city": "Albuquerque",
+          "country": "the United States",
+          "statement": "The city of Albuquerque is in the United States."
+        },
+        {
+          "slot": 3,
+          "city": "Mombasa",
+          "country": "Kenya",
+          "statement": "The city of Mombasa is in Kenya."
+        }
+      ]
+    },
+    {
+      "id": "discovery-13",
+      "split": "discovery",
+      "statements": [
+        {
+          "slot": 0,
+          "city": "Hachioji",
+          "country": "Japan",
+          "statement": "The city of Hachioji is in Japan."
+        },
+        {
+          "slot": 1,
+          "city": "Algiers",
+          "country": "Algeria",
+          "statement": "The city of Algiers is in Algeria."
+        },
+        {
+          "slot": 2,
+          "city": "Manaus",
+          "country": "Brazil",
+          "statement": "The city of Manaus is in Brazil."
+        },
+        {
+          "slot": 3,
+          "city": "Nagpur",
+          "country": "India",
+          "statement": "The city of Nagpur is in India."
+        }
+      ]
+    },
+    {
+      "id": "discovery-14",
+      "split": "discovery",
+      "statements": [
+        {
+          "slot": 0,
+          "city": "Zaozhuang",
+          "country": "China",
+          "statement": "The city of Zaozhuang is in China."
+        },
+        {
+          "slot": 1,
+          "city": "Tembisa",
+          "country": "South Africa",
+          "statement": "The city of Tembisa is in South Africa."
+        },
+        {
+          "slot": 2,
+          "city": "Bilimora",
+          "country": "India",
+          "statement": "The city of Bilimora is in India."
+        },
+        {
+          "slot": 3,
+          "city": "Maturin",
+          "country": "Venezuela",
+          "statement": "The city of Maturin is in Venezuela."
+        }
+      ]
+    },
+    {
+      "id": "discovery-15",
+      "split": "discovery",
+      "statements": [
+        {
+          "slot": 0,
+          "city": "Latakia",
+          "country": "Syria",
+          "statement": "The city of Latakia is in Syria."
+        },
+        {
+          "slot": 1,
+          "city": "Bien Hoa",
+          "country": "Vietnam",
+          "statement": "The city of Bien Hoa is in Vietnam."
+        },
+        {
+          "slot": 2,
+          "city": "Mazar-e Sharif",
+          "country": "Afghanistan",
+          "statement": "The city of Mazar-e Sharif is in Afghanistan."
+        },
+        {
+          "slot": 3,
+          "city": "Kampala",
+          "country": "Uganda",
+          "statement": "The city of Kampala is in Uganda."
+        }
+      ]
+    },
+    {
+      "id": "discovery-16",
+      "split": "discovery",
+      "statements": [
+        {
+          "slot": 0,
+          "city": "Leon de los Aldama",
+          "country": "Mexico",
+          "statement": "The city of Leon de los Aldama is in Mexico."
+        },
+        {
+          "slot": 1,
+          "city": "Pretoria",
+          "country": "South Africa",
+          "statement": "The city of Pretoria is in South Africa."
+        },
+        {
+          "slot": 2,
+          "city": "Nashik",
+          "country": "India",
+          "statement": "The city of Nashik is in India."
+        },
+        {
+          "slot": 3,
+          "city": "Thuan An",
+          "country": "Vietnam",
+          "statement": "The city of Thuan An is in Vietnam."
+        }
+      ]
+    }
+  ],
+  "holdout": [
+    {
+      "id": "holdout-01",
+      "split": "holdout",
+      "statements": [
+        {
+          "slot": 0,
+          "city": "Yekaterinburg",
+          "country": "Russia",
+          "statement": "The city of Yekaterinburg is in Russia."
+        },
+        {
+          "slot": 1,
+          "city": "Dakar",
+          "country": "Senegal",
+          "statement": "The city of Dakar is in Senegal."
+        },
+        {
+          "slot": 2,
+          "city": "Bucheon-si",
+          "country": "South Korea",
+          "statement": "The city of Bucheon-si is in South Korea."
+        },
+        {
+          "slot": 3,
+          "city": "Siliguri",
+          "country": "India",
+          "statement": "The city of Siliguri is in India."
+        }
+      ]
+    },
+    {
+      "id": "holdout-02",
+      "split": "holdout",
+      "statements": [
+        {
+          "slot": 0,
+          "city": "Xining",
+          "country": "China",
+          "statement": "The city of Xining is in China."
+        },
+        {
+          "slot": 1,
+          "city": "Goyang-si",
+          "country": "South Korea",
+          "statement": "The city of Goyang-si is in South Korea."
+        },
+        {
+          "slot": 2,
+          "city": "Nampula",
+          "country": "Mozambique",
+          "statement": "The city of Nampula is in Mozambique."
+        },
+        {
+          "slot": 3,
+          "city": "N'Djamena",
+          "country": "Chad",
+          "statement": "The city of N'Djamena is in Chad."
+        }
+      ]
+    },
+    {
+      "id": "holdout-03",
+      "split": "holdout",
+      "statements": [
+        {
+          "slot": 0,
+          "city": "Paranaque City",
+          "country": "the Philippines",
+          "statement": "The city of Paranaque City is in the Philippines."
+        },
+        {
+          "slot": 1,
+          "city": "The Bronx",
+          "country": "the United States",
+          "statement": "The city of The Bronx is in the United States."
+        },
+        {
+          "slot": 2,
+          "city": "Thane",
+          "country": "India",
+          "statement": "The city of Thane is in India."
+        },
+        {
+          "slot": 3,
+          "city": "Ho Chi Minh City",
+          "country": "Vietnam",
+          "statement": "The city of Ho Chi Minh City is in Vietnam."
+        }
+      ]
+    },
+    {
+      "id": "holdout-04",
+      "split": "holdout",
+      "statements": [
+        {
+          "slot": 0,
+          "city": "Shiraz",
+          "country": "Iran",
+          "statement": "The city of Shiraz is in Iran."
+        },
+        {
+          "slot": 1,
+          "city": "Maputo",
+          "country": "Mozambique",
+          "statement": "The city of Maputo is in Mozambique."
+        },
+        {
+          "slot": 2,
+          "city": "Basrah",
+          "country": "Iraq",
+          "statement": "The city of Basrah is in Iraq."
+        },
+        {
+          "slot": 3,
+          "city": "Erzurum",
+          "country": "Turkey",
+          "statement": "The city of Erzurum is in Turkey."
+        }
+      ]
+    },
+    {
+      "id": "holdout-05",
+      "split": "holdout",
+      "statements": [
+        {
+          "slot": 0,
+          "city": "Duque de Caxias",
+          "country": "Brazil",
+          "statement": "The city of Duque de Caxias is in Brazil."
+        },
+        {
+          "slot": 1,
+          "city": "Kryvyy Rih",
+          "country": "Ukraine",
+          "statement": "The city of Kryvyy Rih is in Ukraine."
+        },
+        {
+          "slot": 2,
+          "city": "Soweto",
+          "country": "South Africa",
+          "statement": "The city of Soweto is in South Africa."
+        },
+        {
+          "slot": 3,
+          "city": "Chizhou",
+          "country": "China",
+          "statement": "The city of Chizhou is in China."
+        }
+      ]
+    },
+    {
+      "id": "holdout-06",
+      "split": "holdout",
+      "statements": [
+        {
+          "slot": 0,
+          "city": "Da Nang",
+          "country": "Vietnam",
+          "statement": "The city of Da Nang is in Vietnam."
+        },
+        {
+          "slot": 1,
+          "city": "Kaduna",
+          "country": "Nigeria",
+          "statement": "The city of Kaduna is in Nigeria."
+        },
+        {
+          "slot": 2,
+          "city": "Johor Bahru",
+          "country": "Malaysia",
+          "statement": "The city of Johor Bahru is in Malaysia."
+        },
+        {
+          "slot": 3,
+          "city": "Laibin",
+          "country": "China",
+          "statement": "The city of Laibin is in China."
+        }
+      ]
+    },
+    {
+      "id": "holdout-07",
+      "split": "holdout",
+      "statements": [
+        {
+          "slot": 0,
+          "city": "Antwerpen",
+          "country": "Belgium",
+          "statement": "The city of Antwerpen is in Belgium."
+        },
+        {
+          "slot": 1,
+          "city": "Kitakyushu",
+          "country": "Japan",
+          "statement": "The city of Kitakyushu is in Japan."
+        },
+        {
+          "slot": 2,
+          "city": "Abu Ghurayb",
+          "country": "Iraq",
+          "statement": "The city of Abu Ghurayb is in Iraq."
+        },
+        {
+          "slot": 3,
+          "city": "Yinchuan",
+          "country": "China",
+          "statement": "The city of Yinchuan is in China."
+        }
+      ]
+    },
+    {
+      "id": "holdout-08",
+      "split": "holdout",
+      "statements": [
+        {
+          "slot": 0,
+          "city": "Torreon",
+          "country": "Mexico",
+          "statement": "The city of Torreon is in Mexico."
+        },
+        {
+          "slot": 1,
+          "city": "Ipoh",
+          "country": "Malaysia",
+          "statement": "The city of Ipoh is in Malaysia."
+        },
+        {
+          "slot": 2,
+          "city": "Nouakchott",
+          "country": "Mauritania",
+          "statement": "The city of Nouakchott is in Mauritania."
+        },
+        {
+          "slot": 3,
+          "city": "Tirunelveli",
+          "country": "India",
+          "statement": "The city of Tirunelveli is in India."
+        }
+      ]
+    },
+    {
+      "id": "holdout-09",
+      "split": "holdout",
+      "statements": [
+        {
+          "slot": 0,
+          "city": "Wroclaw",
+          "country": "Poland",
+          "statement": "The city of Wroclaw is in Poland."
+        },
+        {
+          "slot": 1,
+          "city": "Acapulco de Juarez",
+          "country": "Mexico",
+          "statement": "The city of Acapulco de Juarez is in Mexico."
+        },
+        {
+          "slot": 2,
+          "city": "Bishkek",
+          "country": "Kyrgyzstan",
+          "statement": "The city of Bishkek is in Kyrgyzstan."
+        },
+        {
+          "slot": 3,
+          "city": "Oslo",
+          "country": "Norway",
+          "statement": "The city of Oslo is in Norway."
+        }
+      ]
+    },
+    {
+      "id": "holdout-10",
+      "split": "holdout",
+      "statements": [
+        {
+          "slot": 0,
+          "city": "South Tangerang",
+          "country": "Indonesia",
+          "statement": "The city of South Tangerang is in Indonesia."
+        },
+        {
+          "slot": 1,
+          "city": "Maceio",
+          "country": "Brazil",
+          "statement": "The city of Maceio is in Brazil."
+        },
+        {
+          "slot": 2,
+          "city": "Shenyang",
+          "country": "China",
+          "statement": "The city of Shenyang is in China."
+        },
+        {
+          "slot": 3,
+          "city": "Sarajevo",
+          "country": "Bosnia and Herzegovina",
+          "statement": "The city of Sarajevo is in Bosnia and Herzegovina."
+        }
+      ]
+    },
+    {
+      "id": "holdout-11",
+      "split": "holdout",
+      "statements": [
+        {
+          "slot": 0,
+          "city": "Sanming",
+          "country": "China",
+          "statement": "The city of Sanming is in China."
+        },
+        {
+          "slot": 1,
+          "city": "Aden",
+          "country": "Yemen",
+          "statement": "The city of Aden is in Yemen."
+        },
+        {
+          "slot": 2,
+          "city": "Dombivli",
+          "country": "India",
+          "statement": "The city of Dombivli is in India."
+        },
+        {
+          "slot": 3,
+          "city": "Aktobe",
+          "country": "Kazakhstan",
+          "statement": "The city of Aktobe is in Kazakhstan."
+        }
+      ]
+    },
+    {
+      "id": "holdout-12",
+      "split": "holdout",
+      "statements": [
+        {
+          "slot": 0,
+          "city": "Pimpri",
+          "country": "India",
+          "statement": "The city of Pimpri is in India."
+        },
+        {
+          "slot": 1,
+          "city": "Iztapalapa",
+          "country": "Mexico",
+          "statement": "The city of Iztapalapa is in Mexico."
+        },
+        {
+          "slot": 2,
+          "city": "Handan",
+          "country": "China",
+          "statement": "The city of Handan is in China."
+        },
+        {
+          "slot": 3,
+          "city": "Saitama",
+          "country": "Japan",
+          "statement": "The city of Saitama is in Japan."
+        }
+      ]
+    },
+    {
+      "id": "holdout-13",
+      "split": "holdout",
+      "statements": [
+        {
+          "slot": 0,
+          "city": "Faisalabad",
+          "country": "Pakistan",
+          "statement": "The city of Faisalabad is in Pakistan."
+        },
+        {
+          "slot": 1,
+          "city": "Shizuoka",
+          "country": "Japan",
+          "statement": "The city of Shizuoka is in Japan."
+        },
+        {
+          "slot": 2,
+          "city": "Queens",
+          "country": "the United States",
+          "statement": "The city of Queens is in the United States."
+        },
+        {
+          "slot": 3,
+          "city": "Mexico City",
+          "country": "Mexico",
+          "statement": "The city of Mexico City is in Mexico."
+        }
+      ]
+    },
+    {
+      "id": "holdout-14",
+      "split": "holdout",
+      "statements": [
+        {
+          "slot": 0,
+          "city": "Gold Coast",
+          "country": "Australia",
+          "statement": "The city of Gold Coast is in Australia."
+        },
+        {
+          "slot": 1,
+          "city": "Nay Pyi Taw",
+          "country": "Myanmar",
+          "statement": "The city of Nay Pyi Taw is in Myanmar."
+        },
+        {
+          "slot": 2,
+          "city": "Huzhou",
+          "country": "China",
+          "statement": "The city of Huzhou is in China."
+        },
+        {
+          "slot": 3,
+          "city": "Khulna",
+          "country": "Bangladesh",
+          "statement": "The city of Khulna is in Bangladesh."
+        }
+      ]
+    },
+    {
+      "id": "holdout-15",
+      "split": "holdout",
+      "statements": [
+        {
+          "slot": 0,
+          "city": "Cuttack",
+          "country": "India",
+          "statement": "The city of Cuttack is in India."
+        },
+        {
+          "slot": 1,
+          "city": "Qinzhou",
+          "country": "China",
+          "statement": "The city of Qinzhou is in China."
+        },
+        {
+          "slot": 2,
+          "city": "Jaboatao dos Guararapes",
+          "country": "Brazil",
+          "statement": "The city of Jaboatao dos Guararapes is in Brazil."
+        },
+        {
+          "slot": 3,
+          "city": "Daegu",
+          "country": "South Korea",
+          "statement": "The city of Daegu is in South Korea."
+        }
+      ]
+    },
+    {
+      "id": "holdout-16",
+      "split": "holdout",
+      "statements": [
+        {
+          "slot": 0,
+          "city": "Diyarbakir",
+          "country": "Turkey",
+          "statement": "The city of Diyarbakir is in Turkey."
+        },
+        {
+          "slot": 1,
+          "city": "Jaipur",
+          "country": "India",
+          "statement": "The city of Jaipur is in India."
+        },
+        {
+          "slot": 2,
+          "city": "Kyiv",
+          "country": "Ukraine",
+          "statement": "The city of Kyiv is in Ukraine."
+        },
+        {
+          "slot": 3,
+          "city": "Novosibirsk",
+          "country": "Russia",
+          "statement": "The city of Novosibirsk is in Russia."
+        }
+      ]
+    },
+    {
+      "id": "holdout-17",
+      "split": "holdout",
+      "statements": [
+        {
+          "slot": 0,
+          "city": "Malang",
+          "country": "Indonesia",
+          "statement": "The city of Malang is in Indonesia."
+        },
+        {
+          "slot": 1,
+          "city": "Mersin",
+          "country": "Turkey",
+          "statement": "The city of Mersin is in Turkey."
+        },
+        {
+          "slot": 2,
+          "city": "Kano",
+          "country": "Nigeria",
+          "statement": "The city of Kano is in Nigeria."
+        },
+        {
+          "slot": 3,
+          "city": "Lipetsk",
+          "country": "Russia",
+          "statement": "The city of Lipetsk is in Russia."
+        }
+      ]
+    },
+    {
+      "id": "holdout-18",
+      "split": "holdout",
+      "statements": [
+        {
+          "slot": 0,
+          "city": "Thiruvananthapuram",
+          "country": "India",
+          "statement": "The city of Thiruvananthapuram is in India."
+        },
+        {
+          "slot": 1,
+          "city": "Mexicali",
+          "country": "Mexico",
+          "statement": "The city of Mexicali is in Mexico."
+        },
+        {
+          "slot": 2,
+          "city": "E'zhou",
+          "country": "China",
+          "statement": "The city of E'zhou is in China."
+        },
+        {
+          "slot": 3,
+          "city": "Dammam",
+          "country": "Saudi Arabia",
+          "statement": "The city of Dammam is in Saudi Arabia."
+        }
+      ]
+    },
+    {
+      "id": "holdout-19",
+      "split": "holdout",
+      "statements": [
+        {
+          "slot": 0,
+          "city": "Rahim Yar Khan",
+          "country": "Pakistan",
+          "statement": "The city of Rahim Yar Khan is in Pakistan."
+        },
+        {
+          "slot": 1,
+          "city": "Rostov-na-Donu",
+          "country": "Russia",
+          "statement": "The city of Rostov-na-Donu is in Russia."
+        },
+        {
+          "slot": 2,
+          "city": "Subang Jaya",
+          "country": "Malaysia",
+          "statement": "The city of Subang Jaya is in Malaysia."
+        },
+        {
+          "slot": 3,
+          "city": "Stockholm",
+          "country": "Sweden",
+          "statement": "The city of Stockholm is in Sweden."
+        }
+      ]
+    },
+    {
+      "id": "holdout-20",
+      "split": "holdout",
+      "statements": [
+        {
+          "slot": 0,
+          "city": "Qom",
+          "country": "Iran",
+          "statement": "The city of Qom is in Iran."
+        },
+        {
+          "slot": 1,
+          "city": "Surakarta",
+          "country": "Indonesia",
+          "statement": "The city of Surakarta is in Indonesia."
+        },
+        {
+          "slot": 2,
+          "city": "Ciudad Juarez",
+          "country": "Mexico",
+          "statement": "The city of Ciudad Juarez is in Mexico."
+        },
+        {
+          "slot": 3,
+          "city": "Lome",
+          "country": "Togo",
+          "statement": "The city of Lome is in Togo."
+        }
+      ]
+    },
+    {
+      "id": "holdout-21",
+      "split": "holdout",
+      "statements": [
+        {
+          "slot": 0,
+          "city": "Orenburg",
+          "country": "Russia",
+          "statement": "The city of Orenburg is in Russia."
+        },
+        {
+          "slot": 1,
+          "city": "Guntur",
+          "country": "India",
+          "statement": "The city of Guntur is in India."
+        },
+        {
+          "slot": 2,
+          "city": "Brasilia",
+          "country": "Brazil",
+          "statement": "The city of Brasilia is in Brazil."
+        },
+        {
+          "slot": 3,
+          "city": "Dubai",
+          "country": "the United Arab Emirates",
+          "statement": "The city of Dubai is in the United Arab Emirates."
+        }
+      ]
+    },
+    {
+      "id": "holdout-22",
+      "split": "holdout",
+      "statements": [
+        {
+          "slot": 0,
+          "city": "Fukuoka",
+          "country": "Japan",
+          "statement": "The city of Fukuoka is in Japan."
+        },
+        {
+          "slot": 1,
+          "city": "Taiz",
+          "country": "Yemen",
+          "statement": "The city of Taiz is in Yemen."
+        },
+        {
+          "slot": 2,
+          "city": "Antananarivo",
+          "country": "Madagascar",
+          "statement": "The city of Antananarivo is in Madagascar."
+        },
+        {
+          "slot": 3,
+          "city": "Conakry",
+          "country": "Guinea",
+          "statement": "The city of Conakry is in Guinea."
+        }
+      ]
+    },
+    {
+      "id": "holdout-23",
+      "split": "holdout",
+      "statements": [
+        {
+          "slot": 0,
+          "city": "Jiujiang",
+          "country": "China",
+          "statement": "The city of Jiujiang is in China."
+        },
+        {
+          "slot": 1,
+          "city": "Najran",
+          "country": "Saudi Arabia",
+          "statement": "The city of Najran is in Saudi Arabia."
+        },
+        {
+          "slot": 2,
+          "city": "Cimahi",
+          "country": "Indonesia",
+          "statement": "The city of Cimahi is in Indonesia."
+        },
+        {
+          "slot": 3,
+          "city": "Uskudar",
+          "country": "Turkey",
+          "statement": "The city of Uskudar is in Turkey."
+        }
+      ]
+    },
+    {
+      "id": "holdout-24",
+      "split": "holdout",
+      "statements": [
+        {
+          "slot": 0,
+          "city": "Al Ahmadi",
+          "country": "Kuwait",
+          "statement": "The city of Al Ahmadi is in Kuwait."
+        },
+        {
+          "slot": 1,
+          "city": "Barquisimeto",
+          "country": "Venezuela",
+          "statement": "The city of Barquisimeto is in Venezuela."
+        },
+        {
+          "slot": 2,
+          "city": "Kalyan",
+          "country": "India",
+          "statement": "The city of Kalyan is in India."
+        },
+        {
+          "slot": 3,
+          "city": "Samarkand",
+          "country": "Uzbekistan",
+          "statement": "The city of Samarkand is in Uzbekistan."
+        }
+      ]
+    }
+  ]
+}

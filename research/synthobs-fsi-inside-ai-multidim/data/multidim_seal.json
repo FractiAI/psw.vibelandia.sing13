@@ -1,0 +1,40 @@
+{
+  "schema": "fsi-inside-ai-multidim-seal/v1",
+  "sealedAt": "2026-12-23T03:41:00Z",
+  "question": "On cases that hold four city-country bindings at once, which multidimensional hows are present, and do current tools see those same hows?",
+  "modelId": "Qwen/Qwen3-4B",
+  "modelDir": "/tmp/hf-qwen/Qwen3-4B",
+  "dtype": "bfloat16",
+  "threads": 4,
+  "decoding": "greedy",
+  "maxNewTokens": 12,
+  "thinking": false,
+  "attnImplementation": "eager",
+  "casesFile": "cases.json",
+  "caseRule": "Four true city-country statements, four different countries, shuffled order. Not a story and not a passage bridge.",
+  "splits": {
+    "probeTrain": 48,
+    "discovery": 16,
+    "holdout": 24
+  },
+  "knownFacts": {
+    "jointBehavior": "All four questions on the same four statements are answered with the bound country.",
+    "sharedBindings": "Before any question, the one shared state linearly carries each statement slot's country.",
+    "selectedBinding": "After the question, the asked country is readable from the last-token state.",
+    "unaskedBindings": "After the question, the three unasked countries remain readable from the last-token state.",
+    "swap": "Swapping the countries of the first two statements changes the answer for the first city to the swapped country."
+  },
+  "currentTools": [
+    "greedy answers on all four questions",
+    "country swap intervention",
+    "last-token logit lens, layer chosen on discovery",
+    "ridge probe from the shared state to each slot's country, trained on probe-train only",
+    "ridge probe from the post-question state to the asked country and to each unasked country",
+    "last-token attention mass on the asked statement versus the other statements"
+  ],
+  "fractisiReader": "After the question, select the statement whose city-token state is closest to the last-token state. This is a structural reader. A match with a binding the probes or lens already recovered is calibration.",
+  "answerRule": "Normalize by lowercasing and dropping punctuation. A hit is the gold country contained in the reply, unless a longer candidate country from the same case is also contained.",
+  "holdoutThreshold": 0.7,
+  "visibilityRule": "FractiSI adds visibility only if the structural reader recovers a holdout fact at or above 0.70 while every current tool stays under 0.70 on that same fact.",
+  "note": "Holdout is 24 cases. Label rates exploratory. A correct country answer is behavior, not by itself an internal how."
+}

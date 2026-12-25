@@ -1,0 +1,2690 @@
+{
+  "schema": "fsi-inside-ai-multidim/v1",
+  "question": "On cases that hold four city-country bindings at once, which multidimensional hows are present, and do current tools see those same hows?",
+  "sealedAt": "2026-12-23T03:41:00Z",
+  "modelId": "Qwen/Qwen3-4B",
+  "lensLayer": 30,
+  "holdoutCases": 24,
+  "rates": {
+    "jointBehavior": 0.875,
+    "answerAccuracy": 0.9583333333333334,
+    "sharedBindings": 0.3229166666666667,
+    "sharedAllFour": 0.0,
+    "lensAsked": 0.9479166666666666,
+    "probeAsked": 0.9270833333333334,
+    "probeUnasked": 0.2986111111111111,
+    "attentionAsked": 0.9375,
+    "swap": 0.9166666666666666,
+    "fractisiStructural": 0.3541666666666667
+  },
+  "currentToolsSee": {
+    "jointBehavior": true,
+    "sharedBindings": false,
+    "selectedBinding": true,
+    "unaskedBindings": false,
+    "swap": true
+  },
+  "fractisiAddsVisibility": false,
+  "exploratory": true,
+  "discovery": [
+    {
+      "id": "discovery-01",
+      "allFour": true,
+      "hits": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": "discovery-02",
+      "allFour": true,
+      "hits": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": "discovery-03",
+      "allFour": false,
+      "hits": [
+        true,
+        true,
+        true,
+        false
+      ]
+    },
+    {
+      "id": "discovery-04",
+      "allFour": true,
+      "hits": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": "discovery-05",
+      "allFour": true,
+      "hits": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": "discovery-06",
+      "allFour": true,
+      "hits": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": "discovery-07",
+      "allFour": true,
+      "hits": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": "discovery-08",
+      "allFour": false,
+      "hits": [
+        true,
+        false,
+        true,
+        true
+      ]
+    },
+    {
+      "id": "discovery-09",
+      "allFour": true,
+      "hits": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": "discovery-10",
+      "allFour": true,
+      "hits": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": "discovery-11",
+      "allFour": true,
+      "hits": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": "discovery-12",
+      "allFour": false,
+      "hits": [
+        true,
+        true,
+        false,
+        true
+      ]
+    },
+    {
+      "id": "discovery-13",
+      "allFour": true,
+      "hits": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": "discovery-14",
+      "allFour": true,
+      "hits": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": "discovery-15",
+      "allFour": true,
+      "hits": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": "discovery-16",
+      "allFour": true,
+      "hits": [
+        true,
+        true,
+        true,
+        true
+      ]
+    }
+  ],
+  "holdout": [
+    {
+      "id": "holdout-01",
+      "allFour": true,
+      "answerHits": 4,
+      "sharedSlotHits": [
+        false,
+        false,
+        false,
+        true
+      ],
+      "sharedAllFour": false,
+      "lensHits": 3,
+      "askedProbeHits": 3,
+      "unaskedProbeHits": 3,
+      "attentionLeads": 4,
+      "attentionMeasured": 4,
+      "structuralHits": 2,
+      "structuralMeasured": 4,
+      "swapReply": "Senegal.",
+      "swapGold": "Senegal",
+      "swapHit": true,
+      "queries": [
+        {
+          "city": "Yekaterinburg",
+          "country": "Russia",
+          "reply": "Russia.",
+          "hit": true,
+          "lensCountry": "Russia",
+          "lensHit": true,
+          "askedProbeHit": true,
+          "unaskedProbeHits": [
+            false,
+            false,
+            false
+          ],
+          "attention": {
+            "askedMass": 0.04479977488517761,
+            "otherMassMean": 0.012724258626500765,
+            "askedLeads": true
+          },
+          "structuralSelectsAskedCity": true
+        },
+        {
+          "city": "Dakar",
+          "country": "Senegal",
+          "reply": "Senegal.",
+          "hit": true,
+          "lensCountry": "South Korea",
+          "lensHit": false,
+          "askedProbeHit": false,
+          "unaskedProbeHits": [
+            true,
+            false,
+            false
+          ],
+          "attention": {
+            "askedMass": 0.03762264549732208,
+            "otherMassMean": 0.016301740271349747,
+            "askedLeads": true
+          },
+          "structuralSelectsAskedCity": false
+        },
+        {
+          "city": "Bucheon-si",
+          "country": "South Korea",
+          "reply": "South Korea.",
+          "hit": true,
+          "lensCountry": "South Korea",
+          "lensHit": true,
+          "askedProbeHit": true,
+          "unaskedProbeHits": [
+            false,
+            false,
+            true
+          ],
+          "attention": {
+            "askedMass": 0.033542148768901825,
+            "otherMassMean": 0.016031543724238873,
+            "askedLeads": true
+          },
+          "structuralSelectsAskedCity": false
+        },
+        {
+          "city": "Siliguri",
+          "country": "India",
+          "reply": "India.",
+          "hit": true,
+          "lensCountry": "India",
+          "lensHit": true,
+          "askedProbeHit": true,
+          "unaskedProbeHits": [
+            true,
+            false,
+            false
+          ],
+          "attention": {
+            "askedMass": 0.036200735718011856,
+            "otherMassMean": 0.015326831489801407,
+            "askedLeads": true
+          },
+          "structuralSelectsAskedCity": true
+        }
+      ]
+    },
+    {
+      "id": "holdout-02",
+      "allFour": true,
+      "answerHits": 4,
+      "sharedSlotHits": [
+        true,
+        false,
+        false,
+        false
+      ],
+      "sharedAllFour": false,
+      "lensHits": 3,
+      "askedProbeHits": 3,
+      "unaskedProbeHits": 3,
+      "attentionLeads": 4,
+      "attentionMeasured": 4,
+      "structuralHits": 1,
+      "structuralMeasured": 4,
+      "swapReply": "South Korea.",
+      "swapGold": "South Korea",
+      "swapHit": true,
+      "queries": [
+        {
+          "city": "Xining",
+          "country": "China",
+          "reply": "China.",
+          "hit": true,
+          "lensCountry": "China",
+          "lensHit": true,
+          "askedProbeHit": true,
+          "unaskedProbeHits": [
+            true,
+            false,
+            false
+          ],
+          "attention": {
+            "askedMass": 0.04243149980902672,
+            "otherMassMean": 0.01318509659419457,
+            "askedLeads": true
+          },
+          "structuralSelectsAskedCity": false
+        },
+        {
+          "city": "Goyang-si",
+          "country": "South Korea",
+          "reply": "South Korea.",
+          "hit": true,
+          "lensCountry": "South Korea",
+          "lensHit": true,
+          "askedProbeHit": true,
+          "unaskedProbeHits": [
+            true,
+            false,
+            false
+          ],
+          "attention": {
+            "askedMass": 0.038459669798612595,
+            "otherMassMean": 0.015429333473245302,
+            "askedLeads": true
+          },
+          "structuralSelectsAskedCity": false
+        },
+        {
+          "city": "Nampula",
+          "country": "Mozambique",
+          "reply": "Mozambique.",
+          "hit": true,
+          "lensCountry": "Mozambique",
+          "lensHit": true,
+          "askedProbeHit": true,
+          "unaskedProbeHits": [
+            false,
+            false,
+            false
+          ],
+          "attention": {
+            "askedMass": 0.03404458239674568,
+            "otherMassMean": 0.01880638673901558,
+            "askedLeads": true
+          },
+          "structuralSelectsAskedCity": true
+        },
+        {
+          "city": "N'Djamena",
+          "country": "Chad",
+          "reply": "Chad.",
+          "hit": true,
+          "lensCountry": "China",
+          "lensHit": false,
+          "askedProbeHit": false,
+          "unaskedProbeHits": [
+            false,
+            false,
+            true
+          ],
+          "attention": {
+            "askedMass": 0.03562536835670471,
+            "otherMassMean": 0.015142598499854406,
+            "askedLeads": true
+          },
+          "structuralSelectsAskedCity": false
+        }
+      ]
+    },
+    {
+      "id": "holdout-03",
+      "allFour": false,
+      "answerHits": 2,
+      "sharedSlotHits": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "sharedAllFour": false,
+      "lensHits": 4,
+      "askedProbeHits": 4,
+      "unaskedProbeHits": 4,
+      "attentionLeads": 2,
+      "attentionMeasured": 4,
+      "structuralHits": 1,
+      "structuralMeasured": 4,
+      "swapReply": "United States.",
+      "swapGold": "the United States",
+      "swapHit": false,
+      "queries": [
+        {
+          "city": "Paranaque City",
+          "country": "the Philippines",
+          "reply": "Philippines.",
+          "hit": false,
+          "lensCountry": "the Philippines",
+          "lensHit": true,
+          "askedProbeHit": true,
+          "unaskedProbeHits": [
+            false,
+            false,
+            true
+          ],
+          "attention": {
+            "askedMass": 0.06543386727571487,
+            "otherMassMean": 0.016984985520442326,
+            "askedLeads": true
+          },
+          "structuralSelectsAskedCity": false
+        },
+        {
+          "city": "The Bronx",
+          "country": "the United States",
+          "reply": "United States.",
+          "hit": false,
+          "lensCountry": "the United States",
+          "lensHit": true,
+          "askedProbeHit": true,
+          "unaskedProbeHits": [
+            false,
+            false,
+            true
+          ],
+          "attention": {
+            "askedMass": 0.052640803158283234,
+            "otherMassMean": 0.021226716538270313,
+            "askedLeads": true
+          },
+          "structuralSelectsAskedCity": false
+        },
+        {
+          "city": "Thane",
+          "country": "India",
+          "reply": "India.",
+          "hit": true,
+          "lensCountry": "India",
+          "lensHit": true,
+          "askedProbeHit": true,
+          "unaskedProbeHits": [
+            false,
+            false,
+            true
+          ],
+          "attention": {
+            "askedMass": 0.03048373945057392,
+            "otherMassMean": 0.028021919230620067,
+            "askedLeads": false
+          },
+          "structuralSelectsAskedCity": true
+        },
+        {
+          "city": "Ho Chi Minh City",
+          "country": "Vietnam",
+          "reply": "Vietnam.",
+          "hit": true,
+          "lensCountry": "Vietnam",
+          "lensHit": true,
+          "askedProbeHit": true,
+          "unaskedProbeHits": [
+            false,
+            false,
+            true
+          ],
+          "attention": {
+            "askedMass": 0.03710177540779114,
+            "otherMassMean": 0.026335153728723526,
+            "askedLeads": false
+          },
+          "structuralSelectsAskedCity": false
+        }
+      ]
+    },
+    {
+      "id": "holdout-04",
+      "allFour": true,
+      "answerHits": 4,
+      "sharedSlotHits": [
+        true,
+        false,
+        true,
+        false
+      ],
+      "sharedAllFour": false,
+      "lensHits": 4,
+      "askedProbeHits": 4,
+      "unaskedProbeHits": 4,
+      "attentionLeads": 4,
+      "attentionMeasured": 4,
+      "structuralHits": 1,
+      "structuralMeasured": 4,
+      "swapReply": "Mozambique.",
+      "swapGold": "Mozambique",
+      "swapHit": true,
+      "queries": [
+        {
+          "city": "Shiraz",
+          "country": "Iran",
+          "reply": "Iran.",
+          "hit": true,
+          "lensCountry": "Iran",
+          "lensHit": true,
+          "askedProbeHit": true,
+          "unaskedProbeHits": [
+            false,
+            true,
+            false
+          ],
+          "attention": {
+            "askedMass": 0.044787243008613586,
+            "otherMassMean": 0.012635711890955767,
+            "askedLeads": true
+          },
+          "structuralSelectsAskedCity": false
+        },
+        {
+          "city": "Maputo",
+          "country": "Mozambique",
+          "reply": "Mozambique.",
+          "hit": true,
+          "lensCountry": "Mozambique",
+          "lensHit": true,
+          "askedProbeHit": true,
+          "unaskedProbeHits": [
+            true,
+            false,
+            false
+          ],
+          "attention": {
+            "askedMass": 0.03724934160709381,
+            "otherMassMean": 0.015206496231257915,
+            "askedLeads": true
+          },
+          "structuralSelectsAskedCity": false
+        },
+        {
+          "city": "Basrah",
+          "country": "Iraq",
+          "reply": "Iraq.",
+          "hit": true,
+          "lensCountry": "Iraq",
+          "lensHit": true,
+          "askedProbeHit": true,
+          "unaskedProbeHits": [
+            true,
+            false,
+            false
+          ],
+          "attention": {
+            "askedMass": 0.03236846625804901,
+            "otherMassMean": 0.017934143853684265,
+            "askedLeads": true
+          },
+          "structuralSelectsAskedCity": false
+        },
+        {
+          "city": "Erzurum",
+          "country": "Turkey",
+          "reply": "Turkey.",
+          "hit": true,
+          "lensCountry": "Turkey",
+          "lensHit": true,
+          "askedProbeHit": true,
+          "unaskedProbeHits": [
+            true,
+            false,
+            false
+          ],
+          "attention": {
+            "askedMass": 0.035831425338983536,
+            "otherMassMean": 0.015115531161427498,
+            "askedLeads": true
+          },
+          "structuralSelectsAskedCity": true
+        }
+      ]
+    },
+    {
+      "id": "holdout-05",
+      "allFour": true,
+      "answerHits": 4,
+      "sharedSlotHits": [
+        true,
+        false,
+        false,
+        true
+      ],
+      "sharedAllFour": false,
+      "lensHits": 4,
+      "askedProbeHits": 4,
+      "unaskedProbeHits": 4,
+      "attentionLeads": 4,
+      "attentionMeasured": 4,
+      "structuralHits": 1,
+      "structuralMeasured": 4,
+      "swapReply": "Ukraine.",
+      "swapGold": "Ukraine",
+      "swapHit": true,
+      "queries": [
+        {
+          "city": "Duque de Caxias",
+          "country": "Brazil",
+          "reply": "Brazil.",
+          "hit": true,
+          "lensCountry": "Brazil",
+          "lensHit": true,
+          "askedProbeHit": true,
+          "unaskedProbeHits": [
+            false,
+            false,
+            true
+          ],
+          "attention": {
+            "askedMass": 0.04137386381626129,
+            "otherMassMean": 0.012668122226993242,
+            "askedLeads": true
+          },
+          "structuralSelectsAskedCity": false
+        },
+        {
+          "city": "Kryvyy Rih",
+          "country": "Ukraine",
+          "reply": "Ukraine.",
+          "hit": true,
+          "lensCountry": "Ukraine",
+          "lensHit": true,
+          "askedProbeHit": true,
+          "unaskedProbeHits": [
+            false,
+            false,
+            true
+          ],
+          "attention": {
+            "askedMass": 0.03695252910256386,
+            "otherMassMean": 0.01591789412001769,
+            "askedLeads": true
+          },
+          "structuralSelectsAskedCity": true
+        },
+        {
+          "city": "Soweto",
+          "country": "South Africa",
+          "reply": "South Africa.",
+          "hit": true,
+          "lensCountry": "South Africa",
+          "lensHit": true,
+          "askedProbeHit": true,
+          "unaskedProbeHits": [
+            true,
+            false,
+            false
+          ],
+          "attention": {
+            "askedMass": 0.032218240201473236,
+            "otherMassMean": 0.016411463419596355,
+            "askedLeads": true
+          },
+          "structuralSelectsAskedCity": false
+        },
+        {
+          "city": "Chizhou",
+          "country": "China",
+          "reply": "China.",
+          "hit": true,
+          "lensCountry": "China",
+          "lensHit": true,
+          "askedProbeHit": true,
+          "unaskedProbeHits": [
+            true,
+            false,
+            false
+          ],
+          "attention": {
+            "askedMass": 0.03316899761557579,
+            "otherMassMean": 0.01542105432599783,
+            "askedLeads": true
+          },
+          "structuralSelectsAskedCity": false
+        }
+      ]
+    },
+    {
+      "id": "holdout-06",
+      "allFour": true,
+      "answerHits": 4,
+      "sharedSlotHits": [
+        false,
+        false,
+        true,
+        true
+      ],
+      "sharedAllFour": false,
+      "lensHits": 4,
+      "askedProbeHits": 4,
+      "unaskedProbeHits": 3,
+      "attentionLeads": 4,
+      "attentionMeasured": 4,
+      "structuralHits": 2,
+      "structuralMeasured": 4,
+      "swapReply": "Nigeria.",
+      "swapGold": "Nigeria",
+      "swapHit": true,
+      "queries": [
+        {
+          "city": "Da Nang",
+          "country": "Vietnam",
+          "reply": "Vietnam.",
+          "hit": true,
+          "lensCountry": "Vietnam",
+          "lensHit": true,
+          "askedProbeHit": true,
+          "unaskedProbeHits": [
+            false,
+            true,
+            false
+          ],
+          "attention": {
+            "askedMass": 0.043434493243694305,
+            "otherMassMean": 0.012672800881167253,
+            "askedLeads": true
+          },
+          "structuralSelectsAskedCity": false
+        },
+        {
+          "city": "Kaduna",
+          "country": "Nigeria",
+          "reply": "Nigeria.",
+          "hit": true,
+          "lensCountry": "Nigeria",
+          "lensHit": true,
+          "askedProbeHit": true,
+          "unaskedProbeHits": [
+            false,
+            true,
+            false
+          ],
+          "attention": {
+            "askedMass": 0.03555218130350113,
+            "otherMassMean": 0.01594668471564849,
+            "askedLeads": true
+          },
+          "structuralSelectsAskedCity": true
+        },
+        {
+          "city": "Johor Bahru",
+          "country": "Malaysia",
+          "reply": "Malaysia.",
+          "hit": true,
+          "lensCountry": "Malaysia",
+          "lensHit": true,
+          "askedProbeHit": true,
+          "unaskedProbeHits": [
+            false,
+            false,
+            true
+          ],
+          "attention": {
+            "askedMass": 0.029165472835302353,
+            "otherMassMean": 0.017287520381311577,
+            "askedLeads": true
+          },
+          "structuralSelectsAskedCity": false
+        },
+        {
+          "city": "Laibin",
+          "country": "China",
+          "reply": "China.",
+          "hit": true,
+          "lensCountry": "China",
+          "lensHit": true,
+          "askedProbeHit": true,
+          "unaskedProbeHits": [
+            false,
+            false,
+            false
+          ],
+          "attention": {
+            "askedMass": 0.03050082176923752,
+            "otherMassMean": 0.01568124070763588,
+            "askedLeads": true
+          },
+          "structuralSelectsAskedCity": true
+        }
+      ]
+    },
+    {
+      "id": "holdout-07",
+      "allFour": true,
+      "answerHits": 4,
+      "sharedSlotHits": [
+        false,
+        false,
+        false,
+        true
+      ],
+      "sharedAllFour": false,
+      "lensHits": 4,
+      "askedProbeHits": 4,
+      "unaskedProbeHits": 4,
+      "attentionLeads": 4,
+      "attentionMeasured": 4,
+      "structuralHits": 2,
+      "structuralMeasured": 4,
+      "swapReply": "Japan.",
+      "swapGold": "Japan",
+      "swapHit": true,
+      "queries": [
+        {
+          "city": "Antwerpen",
+          "country": "Belgium",
+          "reply": "Belgium.",
+          "hit": true,
+          "lensCountry": "Belgium",
+          "lensHit": true,
+          "askedProbeHit": true,
+          "unaskedProbeHits": [
+            false,
+            false,
+            true
+          ],
+          "attention": {
+            "askedMass": 0.0456172451376915,
+            "otherMassMean": 0.012609999005993208,
+            "askedLeads": true
+          },
+          "structuralSelectsAskedCity": false
+        },
+        {
+          "city": "Kitakyushu",
+          "country": "Japan",
+          "reply": "Japan.",
+          "hit": true,
+          "lensCountry": "Japan",
+          "lensHit": true,
+          "askedProbeHit": true,
+          "unaskedProbeHits": [
+            false,
+            false,
+            true
+          ],
+          "attention": {
+            "askedMass": 0.03425924479961395,
+            "otherMassMean": 0.015629741673668224,
+            "askedLeads": true
+          },
+          "structuralSelectsAskedCity": true
+        },
+        {
+          "city": "Abu Ghurayb",
+          "country": "Iraq",
+          "reply": "Iraq.",
+          "hit": true,
+          "lensCountry": "Iraq",
+          "lensHit": true,
+          "askedProbeHit": true,
+          "unaskedProbeHits": [
+            false,
+            true,
+            false
+          ],
+          "attention": {
+            "askedMass": 0.03313537314534187,
+            "otherMassMean": 0.017894206879039604,
+            "askedLeads": true
+          },
+          "structuralSelectsAskedCity": false
+        },
+        {
+          "city": "Yinchuan",
+          "country": "China",
+          "reply": "China.",
+          "hit": true,
+          "lensCountry": "China",
+          "lensHit": true,
+          "askedProbeHit": true,
+          "unaskedProbeHits": [
+            false,
+            true,
+            false
+          ],
+          "attention": {
+            "askedMass": 0.03400172293186188,
+            "otherMassMean": 0.014725503511726856,
+            "askedLeads": true
+          },
+          "structuralSelectsAskedCity": true
+        }
+      ]
+    },
+    {
+      "id": "holdout-08",
+      "allFour": true,
+      "answerHits": 4,
+      "sharedSlotHits": [
+        true,
+        true,
+        false,
+        true
+      ],
+      "sharedAllFour": false,
+      "lensHits": 3,
+      "askedProbeHits": 3,
+      "unaskedProbeHits": 3,
+      "attentionLeads": 4,
+      "attentionMeasured": 4,
+      "structuralHits": 1,
+      "structuralMeasured": 4,
+      "swapReply": "Malaysia.",
+      "swapGold": "Malaysia",
+      "swapHit": true,
+      "queries": [
+        {
+          "city": "Torreon",
+          "country": "Mexico",
+          "reply": "Mexico.",
+          "hit": true,
+          "lensCountry": "Mexico",
+          "lensHit": true,
+          "askedProbeHit": true,
+          "unaskedProbeHits": [
+            true,
+            false,
+            false
+          ],
+          "attention": {
+            "askedMass": 0.04474368318915367,
+            "otherMassMean": 0.012833992640177408,
+            "askedLeads": true
+          },
+          "structuralSelectsAskedCity": false
+        },
+        {
+          "city": "Ipoh",
+          "country": "Malaysia",
+          "reply": "Malaysia.",
+          "hit": true,
+          "lensCountry": "Malaysia",
+          "lensHit": true,
+          "askedProbeHit": true,
+          "unaskedProbeHits": [
+            false,
+            false,
+            true
+          ],
+          "attention": {
+            "askedMass": 0.0372796356678009,
+            "otherMassMean": 0.016033280019958813,
+            "askedLeads": true
+          },
+          "structuralSelectsAskedCity": false
+        },
+        {
+          "city": "Nouakchott",
+          "country": "Mauritania",
+          "reply": "Mauritania.",
+          "hit": true,
+          "lensCountry": "Mexico",
+          "lensHit": false,
+          "askedProbeHit": false,
+          "unaskedProbeHits": [
+            true,
+            false,
+            false
+          ],
+          "attention": {
+            "askedMass": 0.03248225897550583,
+            "otherMassMean": 0.016553521466751892,
+            "askedLeads": true
+          },
+          "structuralSelectsAskedCity": true
+        },
+        {
+          "city": "Tirunelveli",
+          "country": "India",
+          "reply": "India.",
+          "hit": true,
+          "lensCountry": "India",
+          "lensHit": true,
+          "askedProbeHit": true,
+          "unaskedProbeHits": [
+            false,
+            false,
+            false
+          ],
+          "attention": {
+            "askedMass": 0.03516952320933342,
+            "otherMassMean": 0.014186913458009561,
+            "askedLeads": true
+          },
+          "structuralSelectsAskedCity": false
+        }
+      ]
+    },
+    {
+      "id": "holdout-09",
+      "allFour": true,
+      "answerHits": 4,
+      "sharedSlotHits": [
+        false,
+        true,
+        false,
+        false
+      ],
+      "sharedAllFour": false,
+      "lensHits": 3,
+      "askedProbeHits": 4,
+      "unaskedProbeHits": 4,
+      "attentionLeads": 4,
+      "attentionMeasured": 4,
+      "structuralHits": 1,
+      "structuralMeasured": 4,
+      "swapReply": "Mexico.",
+      "swapGold": "Mexico",
+      "swapHit": true,
+      "queries": [
+        {
+          "city": "Wroclaw",
+          "country": "Poland",
+          "reply": "Poland.",
+          "hit": true,
+          "lensCountry": "Poland",
+          "lensHit": true,
+          "askedProbeHit": true,
+          "unaskedProbeHits": [
+            true,
+            false,
+            false
+          ],
+          "attention": {
+            "askedMass": 0.04399705305695534,
+            "otherMassMean": 0.013124805875122547,
+            "askedLeads": true
+          },
+          "structuralSelectsAskedCity": false
+        },
+        {
+          "city": "Acapulco de Juarez",
+          "country": "Mexico",
+          "reply": "Mexico.",
+          "hit": true,
+          "lensCountry": "Mexico",
+          "lensHit": true,
+          "askedProbeHit": true,
+          "unaskedProbeHits": [
+            true,
+            false,
+            false
+          ],
+          "attention": {
+            "askedMass": 0.03798801824450493,
+            "otherMassMean": 0.01642500174542268,
+            "askedLeads": true
+          },
+          "structuralSelectsAskedCity": false
+        },
+        {
+          "city": "Bishkek",
+          "country": "Kyrgyzstan",
+          "reply": "Kyrgyzstan.",
+          "hit": true,
+          "lensCountry": "Poland",
+          "lensHit": false,
+          "askedProbeHit": true,
+          "unaskedProbeHits": [
+            false,
+            true,
+            false
+          ],
+          "attention": {
+            "askedMass": 0.03371525555849075,
+            "otherMassMean": 0.017049571809669335,
+            "askedLeads": true
+          },
+          "structuralSelectsAskedCity": false
+        },
+        {
+          "city": "Oslo",
+          "country": "Norway",
+          "reply": "Norway.",
+          "hit": true,
+          "lensCountry": "Norway",
+          "lensHit": true,
+          "askedProbeHit": true,
+          "unaskedProbeHits": [
+            false,
+            true,
+            false
+          ],
+          "attention": {
+            "askedMass": 0.042171936482191086,
+            "otherMassMean": 0.01569285150617361,
+            "askedLeads": true
+          },
+          "structuralSelectsAskedCity": true
+        }
+      ]
+    },
+    {
+      "id": "holdout-10",
+      "allFour": true,
+      "answerHits": 4,
+      "sharedSlotHits": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "sharedAllFour": false,
+      "lensHits": 3,
+      "askedProbeHits": 3,
+      "unaskedProbeHits": 4,
+      "attentionLeads": 4,
+      "attentionMeasured": 4,
+      "structuralHits": 3,
+      "structuralMeasured": 4,
+      "swapReply": "Brazil.",
+      "swapGold": "Brazil",
+      "swapHit": true,
+      "queries": [
+        {
+          "city": "South Tangerang",
+          "country": "Indonesia",
+          "reply": "Indonesia.",
+          "hit": true,
+          "lensCountry": "Indonesia",
+          "lensHit": true,
+          "askedProbeHit": true,
+          "unaskedProbeHits": [
+            true,
+            false,
+            false
+          ],
+          "attention": {
+            "askedMass": 0.04627862572669983,
+            "otherMassMean": 0.01338697907825311,
+            "askedLeads": true
+          },
+          "structuralSelectsAskedCity": false
+        },
+        {
+          "city": "Maceio",
+          "country": "Brazil",
+          "reply": "Brazil.",
+          "hit": true,
+          "lensCountry": "Brazil",
+          "lensHit": true,
+          "askedProbeHit": true,
+          "unaskedProbeHits": [
+            false,
+            true,
+            false
+          ],
+          "attention": {
+            "askedMass": 0.037554893642663956,
+            "otherMassMean": 0.017211328571041424,
+            "askedLeads": true
+          },
+          "structuralSelectsAskedCity": true
+        },
+        {
+          "city": "Shenyang",
+          "country": "China",
+          "reply": "China.",
+          "hit": true,
+          "lensCountry": "China",
+          "lensHit": true,
+          "askedProbeHit": true,
+          "unaskedProbeHits": [
+            true,
+            false,
+            false
+          ],
+          "attention": {
+            "askedMass": 0.029272641986608505,
+            "otherMassMean": 0.01796863041818142,
+            "askedLeads": true
+          },
+          "structuralSelectsAskedCity": true
+        },
+        {
+          "city": "Sarajevo",
+          "country": "Bosnia and Herzegovina",
+          "reply": "Bosnia and Herzegovina.",
+          "hit": true,
+          "lensCountry": "Brazil",
+          "lensHit": false,
+          "askedProbeHit": false,
+          "unaskedProbeHits": [
+            true,
+            false,
+            false
+          ],
+          "attention": {
+            "askedMass": 0.04269854724407196,
+            "otherMassMean": 0.014860731239120165,
+            "askedLeads": true
+          },
+          "structuralSelectsAskedCity": true
+        }
+      ]
+    },
+    {
+      "id": "holdout-11",
+      "allFour": true,
+      "answerHits": 4,
+      "sharedSlotHits": [
+        true,
+        false,
+        false,
+        false
+      ],
+      "sharedAllFour": false,
+      "lensHits": 4,
+      "askedProbeHits": 4,
+      "unaskedProbeHits": 4,
+      "attentionLeads": 4,
+      "attentionMeasured": 4,
+      "structuralHits": 1,
+      "structuralMeasured": 4,
+      "swapReply": "Yemen.",
+      "swapGold": "Yemen",
+      "swapHit": true,
+      "queries": [
+        {
+          "city": "Sanming",
+          "country": "China",
+          "reply": "China.",
+          "hit": true,
+          "lensCountry": "China",
+          "lensHit": true,
+          "askedProbeHit": true,
+          "unaskedProbeHits": [
+            false,
+            false,
+            true
+          ],
+          "attention": {
+            "askedMass": 0.04282902553677559,
+            "otherMassMean": 0.012532001982132593,
+            "askedLeads": true
+          },
+          "structuralSelectsAskedCity": false
+        },
+        {
+          "city": "Aden",
+          "country": "Yemen",
+          "reply": "Yemen.",
+          "hit": true,
+          "lensCountry": "Yemen",
+          "lensHit": true,
+          "askedProbeHit": true,
+          "unaskedProbeHits": [
+            true,
+            false,
+            false
+          ],
+          "attention": {
+            "askedMass": 0.03629748150706291,
+            "otherMassMean": 0.016217207225660484,
+            "askedLeads": true
+          },
+          "structuralSelectsAskedCity": false
+        },
+        {
+          "city": "Dombivli",
+          "country": "India",
+          "reply": "India.",
+          "hit": true,
+          "lensCountry": "India",
+          "lensHit": true,
+          "askedProbeHit": true,
+          "unaskedProbeHits": [
+            true,
+            false,
+            false
+          ],
+          "attention": {
+            "askedMass": 0.03393346071243286,
+            "otherMassMean": 0.016494962697227795,
+            "askedLeads": true
+          },
+          "structuralSelectsAskedCity": false
+        },
+        {
+          "city": "Aktobe",
+          "country": "Kazakhstan",
+          "reply": "Kazakhstan.",
+          "hit": true,
+          "lensCountry": "Kazakhstan",
+          "lensHit": true,
+          "askedProbeHit": true,
+          "unaskedProbeHits": [
+            true,
+            false,
+            false
+          ],
+          "attention": {
+            "askedMass": 0.035392798483371735,
+            "otherMassMean": 0.015161242336034775,
+            "askedLeads": true
+          },
+          "structuralSelectsAskedCity": true
+        }
+      ]
+    },
+    {
+      "id": "holdout-12",
+      "allFour": true,
+      "answerHits": 4,
+      "sharedSlotHits": [
+        false,
+        false,
+        false,
+        true
+      ],
+      "sharedAllFour": false,
+      "lensHits": 4,
+      "askedProbeHits": 4,
+      "unaskedProbeHits": 4,
+      "attentionLeads": 4,
+      "attentionMeasured": 4,
+      "structuralHits": 3,
+      "structuralMeasured": 4,
+      "swapReply": "Mexico.",
+      "swapGold": "Mexico",
+      "swapHit": true,
+      "queries": [
+        {
+          "city": "Pimpri",
+          "country": "India",
+          "reply": "India.",
+          "hit": true,
+          "lensCountry": "India",
+          "lensHit": true,
+          "askedProbeHit": true,
+          "unaskedProbeHits": [
+            true,
+            false,
+            false
+          ],
+          "attention": {
+            "askedMass": 0.04151257127523422,
+            "otherMassMean": 0.012439679354429245,
+            "askedLeads": true
+          },
+          "structuralSelectsAskedCity": false
+        },
+        {
+          "city": "Iztapalapa",
+          "country": "Mexico",
+          "reply": "Mexico.",
+          "hit": true,
+          "lensCountry": "Mexico",
+          "lensHit": true,
+          "askedProbeHit": true,
+          "unaskedProbeHits": [
+            false,
+            false,
+            true
+          ],
+          "attention": {
+            "askedMass": 0.03894272446632385,
+            "otherMassMean": 0.015085555613040924,
+            "askedLeads": true
+          },
+          "structuralSelectsAskedCity": true
+        },
+        {
+          "city": "Handan",
+          "country": "China",
+          "reply": "China.",
+          "hit": true,
+          "lensCountry": "China",
+          "lensHit": true,
+          "askedProbeHit": true,
+          "unaskedProbeHits": [
+            true,
+            false,
+            false
+          ],
+          "attention": {
+            "askedMass": 0.02684202417731285,
+            "otherMassMean": 0.0176928648725152,
+            "askedLeads": true
+          },
+          "structuralSelectsAskedCity": true
+        },
+        {
+          "city": "Saitama",
+          "country": "Japan",
+          "reply": "Japan.",
+          "hit": true,
+          "lensCountry": "Japan",
+          "lensHit": true,
+          "askedProbeHit": true,
+          "unaskedProbeHits": [
+            false,
+            true,
+            false
+          ],
+          "attention": {
+            "askedMass": 0.03271936625242233,
+            "otherMassMean": 0.01501572597771883,
+            "askedLeads": true
+          },
+          "structuralSelectsAskedCity": true
+        }
+      ]
+    },
+    {
+      "id": "holdout-13",
+      "allFour": false,
+      "answerHits": 3,
+      "sharedSlotHits": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "sharedAllFour": false,
+      "lensHits": 4,
+      "askedProbeHits": 4,
+      "unaskedProbeHits": 3,
+      "attentionLeads": 2,
+      "attentionMeasured": 4,
+      "structuralHits": 1,
+      "structuralMeasured": 4,
+      "swapReply": "Japan.",
+      "swapGold": "Japan",
+      "swapHit": true,
+      "queries": [
+        {
+          "city": "Faisalabad",
+          "country": "Pakistan",
+          "reply": "Pakistan.",
+          "hit": true,
+          "lensCountry": "Pakistan",
+          "lensHit": true,
+          "askedProbeHit": true,
+          "unaskedProbeHits": [
+            false,
+            false,
+            true
+          ],
+          "attention": {
+            "askedMass": 0.0436234325170517,
+            "otherMassMean": 0.021614205092191696,
+            "askedLeads": true
+          },
+          "structuralSelectsAskedCity": false
+        },
+        {
+          "city": "Shizuoka",
+          "country": "Japan",
+          "reply": "Japan.",
+          "hit": true,
+          "lensCountry": "Japan",
+          "lensHit": true,
+          "askedProbeHit": true,
+          "unaskedProbeHits": [
+            false,
+            false,
+            false
+          ],
+          "attention": {
+            "askedMass": 0.03365348279476166,
+            "otherMassMean": 0.024412098651130993,
+            "askedLeads": false
+          },
+          "structuralSelectsAskedCity": false
+        },
+        {
+          "city": "Queens",
+          "country": "the United States",
+          "reply": "United States.",
+          "hit": false,
+          "lensCountry": "the United States",
+          "lensHit": true,
+          "askedProbeHit": true,
+          "unaskedProbeHits": [
+            false,
+            false,
+            true
+          ],
+          "attention": {
+            "askedMass": 0.06488719582557678,
+            "otherMassMean": 0.01623918830106656,
+            "askedLeads": true
+          },
+          "structuralSelectsAskedCity": true
+        },
+        {
+          "city": "Mexico City",
+          "country": "Mexico",
+          "reply": "Mexico.",
+          "hit": true,
+          "lensCountry": "Mexico",
+          "lensHit": true,
+          "askedProbeHit": true,
+          "unaskedProbeHits": [
+            false,
+            true,
+            false
+          ],
+          "attention": {
+            "askedMass": 0.03410365805029869,
+            "otherMassMean": 0.02644097339361906,
+            "askedLeads": false
+          },
+          "structuralSelectsAskedCity": false
+        }
+      ]
+    },
+    {
+      "id": "holdout-14",
+      "allFour": true,
+      "answerHits": 4,
+      "sharedSlotHits": [
+        false,
+        false,
+        true,
+        false
+      ],
+      "sharedAllFour": false,
+      "lensHits": 4,
+      "askedProbeHits": 3,
+      "unaskedProbeHits": 2,
+      "attentionLeads": 4,
+      "attentionMeasured": 4,
+      "structuralHits": 1,
+      "structuralMeasured": 4,
+      "swapReply": "Myanmar.",
+      "swapGold": "Myanmar",
+      "swapHit": true,
+      "queries": [
+        {
+          "city": "Gold Coast",
+          "country": "Australia",
+          "reply": "Australia.",
+          "hit": true,
+          "lensCountry": "Australia",
+          "lensHit": true,
+          "askedProbeHit": true,
+          "unaskedProbeHits": [
+            false,
+            true,
+            false
+          ],
+          "attention": {
+            "askedMass": 0.04299505054950714,
+            "otherMassMean": 0.013394531793892384,
+            "askedLeads": true
+          },
+          "structuralSelectsAskedCity": false
+        },
+        {
+          "city": "Nay Pyi Taw",
+          "country": "Myanmar",
+          "reply": "Myanmar.",
+          "hit": true,
+          "lensCountry": "Myanmar",
+          "lensHit": true,
+          "askedProbeHit": false,
+          "unaskedProbeHits": [
+            false,
+            false,
+            true
+          ],
+          "attention": {
+            "askedMass": 0.04019412398338318,
+            "otherMassMean": 0.015571507314840952,
+            "askedLeads": true
+          },
+          "structuralSelectsAskedCity": true
+        },
+        {
+          "city": "Huzhou",
+          "country": "China",
+          "reply": "China.",
+          "hit": true,
+          "lensCountry": "China",
+          "lensHit": true,
+          "askedProbeHit": true,
+          "unaskedProbeHits": [
+            false,
+            false,
+            false
+          ],
+          "attention": {
+            "askedMass": 0.028967013582587242,
+            "otherMassMean": 0.016608441869417827,
+            "askedLeads": true
+          },
+          "structuralSelectsAskedCity": false
+        },
+        {
+          "city": "Khulna",
+          "country": "Bangladesh",
+          "reply": "Bangladesh.",
+          "hit": true,
+          "lensCountry": "Bangladesh",
+          "lensHit": true,
+          "askedProbeHit": true,
+          "unaskedProbeHits": [
+            false,
+            false,
+            false
+          ],
+          "attention": {
+            "askedMass": 0.037157732993364334,
+            "otherMassMean": 0.015193535014986992,
+            "askedLeads": true
+          },
+          "structuralSelectsAskedCity": false
+        }
+      ]
+    },
+    {
+      "id": "holdout-15",
+      "allFour": true,
+      "answerHits": 4,
+      "sharedSlotHits": [
+        false,
+        true,
+        true,
+        false
+      ],
+      "sharedAllFour": false,
+      "lensHits": 4,
+      "askedProbeHits": 4,
+      "unaskedProbeHits": 4,
+      "attentionLeads": 4,
+      "attentionMeasured": 4,
+      "structuralHits": 1,
+      "structuralMeasured": 4,
+      "swapReply": "China.",
+      "swapGold": "China",
+      "swapHit": true,
+      "queries": [
+        {
+          "city": "Cuttack",
+          "country": "India",
+          "reply": "India.",
+          "hit": true,
+          "lensCountry": "India",
+          "lensHit": true,
+          "askedProbeHit": true,
+          "unaskedProbeHits": [
+            true,
+            false,
+            false
+          ],
+          "attention": {
+            "askedMass": 0.04369569197297096,
+            "otherMassMean": 0.013270696004231771,
+            "askedLeads": true
+          },
+          "structuralSelectsAskedCity": false
+        },
+        {
+          "city": "Qinzhou",
+          "country": "China",
+          "reply": "China.",
+          "hit": true,
+          "lensCountry": "China",
+          "lensHit": true,
+          "askedProbeHit": true,
+          "unaskedProbeHits": [
+            false,
+            true,
+            false
+          ],
+          "attention": {
+            "askedMass": 0.034491442143917084,
+            "otherMassMean": 0.01707734353840351,
+            "askedLeads": true
+          },
+          "structuralSelectsAskedCity": false
+        },
+        {
+          "city": "Jaboatao dos Guararapes",
+          "country": "Brazil",
+          "reply": "Brazil.",
+          "hit": true,
+          "lensCountry": "Brazil",
+          "lensHit": true,
+          "askedProbeHit": true,
+          "unaskedProbeHits": [
+            true,
+            false,
+            false
+          ],
+          "attention": {
+            "askedMass": 0.035358406603336334,
+            "otherMassMean": 0.016463082594176132,
+            "askedLeads": true
+          },
+          "structuralSelectsAskedCity": false
+        },
+        {
+          "city": "Daegu",
+          "country": "South Korea",
+          "reply": "South Korea.",
+          "hit": true,
+          "lensCountry": "South Korea",
+          "lensHit": true,
+          "askedProbeHit": true,
+          "unaskedProbeHits": [
+            false,
+            false,
+            true
+          ],
+          "attention": {
+            "askedMass": 0.03936535492539406,
+            "otherMassMean": 0.015519454764823118,
+            "askedLeads": true
+          },
+          "structuralSelectsAskedCity": true
+        }
+      ]
+    },
+    {
+      "id": "holdout-16",
+      "allFour": true,
+      "answerHits": 4,
+      "sharedSlotHits": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "sharedAllFour": false,
+      "lensHits": 4,
+      "askedProbeHits": 4,
+      "unaskedProbeHits": 4,
+      "attentionLeads": 4,
+      "attentionMeasured": 4,
+      "structuralHits": 1,
+      "structuralMeasured": 4,
+      "swapReply": "Turkey.",
+      "swapGold": "India",
+      "swapHit": false,
+      "queries": [
+        {
+          "city": "Diyarbakir",
+          "country": "Turkey",
+          "reply": "Turkey.",
+          "hit": true,
+          "lensCountry": "Turkey",
+          "lensHit": true,
+          "askedProbeHit": true,
+          "unaskedProbeHits": [
+            false,
+            false,
+            true
+          ],
+          "attention": {
+            "askedMass": 0.04512197524309158,
+            "otherMassMean": 0.012598467990756035,
+            "askedLeads": true
+          },
+          "structuralSelectsAskedCity": false
+        },
+        {
+          "city": "Jaipur",
+          "country": "India",
+          "reply": "India.",
+          "hit": true,
+          "lensCountry": "India",
+          "lensHit": true,
+          "askedProbeHit": true,
+          "unaskedProbeHits": [
+            false,
+            false,
+            true
+          ],
+          "attention": {
+            "askedMass": 0.035320691764354706,
+            "otherMassMean": 0.01592422804484765,
+            "askedLeads": true
+          },
+          "structuralSelectsAskedCity": false
+        },
+        {
+          "city": "Kyiv",
+          "country": "Ukraine",
+          "reply": "Ukraine.",
+          "hit": true,
+          "lensCountry": "Ukraine",
+          "lensHit": true,
+          "askedProbeHit": true,
+          "unaskedProbeHits": [
+            true,
+            false,
+            false
+          ],
+          "attention": {
+            "askedMass": 0.02978586219251156,
+            "otherMassMean": 0.017438588353494804,
+            "askedLeads": true
+          },
+          "structuralSelectsAskedCity": true
+        },
+        {
+          "city": "Novosibirsk",
+          "country": "Russia",
+          "reply": "Russia.",
+          "hit": true,
+          "lensCountry": "Russia",
+          "lensHit": true,
+          "askedProbeHit": true,
+          "unaskedProbeHits": [
+            false,
+            true,
+            false
+          ],
+          "attention": {
+            "askedMass": 0.0355919748544693,
+            "otherMassMean": 0.015358603248993555,
+            "askedLeads": true
+          },
+          "structuralSelectsAskedCity": false
+        }
+      ]
+    },
+    {
+      "id": "holdout-17",
+      "allFour": true,
+      "answerHits": 4,
+      "sharedSlotHits": [
+        false,
+        false,
+        false,
+        true
+      ],
+      "sharedAllFour": false,
+      "lensHits": 4,
+      "askedProbeHits": 4,
+      "unaskedProbeHits": 4,
+      "attentionLeads": 4,
+      "attentionMeasured": 4,
+      "structuralHits": 1,
+      "structuralMeasured": 4,
+      "swapReply": "Turkey.",
+      "swapGold": "Turkey",
+      "swapHit": true,
+      "queries": [
+        {
+          "city": "Malang",
+          "country": "Indonesia",
+          "reply": "Indonesia.",
+          "hit": true,
+          "lensCountry": "Indonesia",
+          "lensHit": true,
+          "askedProbeHit": true,
+          "unaskedProbeHits": [
+            false,
+            true,
+            false
+          ],
+          "attention": {
+            "askedMass": 0.04482395574450493,
+            "otherMassMean": 0.01287706041087707,
+            "askedLeads": true
+          },
+          "structuralSelectsAskedCity": false
+        },
+        {
+          "city": "Mersin",
+          "country": "Turkey",
+          "reply": "Turkey.",
+          "hit": true,
+          "lensCountry": "Turkey",
+          "lensHit": true,
+          "askedProbeHit": true,
+          "unaskedProbeHits": [
+            false,
+            false,
+            true
+          ],
+          "attention": {
+            "askedMass": 0.03748152032494545,
+            "otherMassMean": 0.01642237976193428,
+            "askedLeads": true
+          },
+          "structuralSelectsAskedCity": false
+        },
+        {
+          "city": "Kano",
+          "country": "Nigeria",
+          "reply": "Nigeria.",
+          "hit": true,
+          "lensCountry": "Nigeria",
+          "lensHit": true,
+          "askedProbeHit": true,
+          "unaskedProbeHits": [
+            false,
+            false,
+            true
+          ],
+          "attention": {
+            "askedMass": 0.03264554962515831,
+            "otherMassMean": 0.017183996737003326,
+            "askedLeads": true
+          },
+          "structuralSelectsAskedCity": true
+        },
+        {
+          "city": "Lipetsk",
+          "country": "Russia",
+          "reply": "Russia.",
+          "hit": true,
+          "lensCountry": "Russia",
+          "lensHit": true,
+          "askedProbeHit": true,
+          "unaskedProbeHits": [
+            true,
+            false,
+            false
+          ],
+          "attention": {
+            "askedMass": 0.035383179783821106,
+            "otherMassMean": 0.015372471883893013,
+            "askedLeads": true
+          },
+          "structuralSelectsAskedCity": false
+        }
+      ]
+    },
+    {
+      "id": "holdout-18",
+      "allFour": true,
+      "answerHits": 4,
+      "sharedSlotHits": [
+        true,
+        false,
+        true,
+        false
+      ],
+      "sharedAllFour": false,
+      "lensHits": 4,
+      "askedProbeHits": 4,
+      "unaskedProbeHits": 4,
+      "attentionLeads": 4,
+      "attentionMeasured": 4,
+      "structuralHits": 1,
+      "structuralMeasured": 4,
+      "swapReply": "Mexico.",
+      "swapGold": "Mexico",
+      "swapHit": true,
+      "queries": [
+        {
+          "city": "Thiruvananthapuram",
+          "country": "India",
+          "reply": "India.",
+          "hit": true,
+          "lensCountry": "India",
+          "lensHit": true,
+          "askedProbeHit": true,
+          "unaskedProbeHits": [
+            true,
+            false,
+            false
+          ],
+          "attention": {
+            "askedMass": 0.04302231967449188,
+            "otherMassMean": 0.012309441342949867,
+            "askedLeads": true
+          },
+          "structuralSelectsAskedCity": false
+        },
+        {
+          "city": "Mexicali",
+          "country": "Mexico",
+          "reply": "Mexico.",
+          "hit": true,
+          "lensCountry": "Mexico",
+          "lensHit": true,
+          "askedProbeHit": true,
+          "unaskedProbeHits": [
+            true,
+            false,
+            false
+          ],
+          "attention": {
+            "askedMass": 0.036970846354961395,
+            "otherMassMean": 0.016977872389058273,
+            "askedLeads": true
+          },
+          "structuralSelectsAskedCity": false
+        },
+        {
+          "city": "E'zhou",
+          "country": "China",
+          "reply": "China.",
+          "hit": true,
+          "lensCountry": "China",
+          "lensHit": true,
+          "askedProbeHit": true,
+          "unaskedProbeHits": [
+            false,
+            true,
+            false
+          ],
+          "attention": {
+            "askedMass": 0.03043239936232567,
+            "otherMassMean": 0.017375905066728592,
+            "askedLeads": true
+          },
+          "structuralSelectsAskedCity": false
+        },
+        {
+          "city": "Dammam",
+          "country": "Saudi Arabia",
+          "reply": "Saudi Arabia.",
+          "hit": true,
+          "lensCountry": "Saudi Arabia",
+          "lensHit": true,
+          "askedProbeHit": true,
+          "unaskedProbeHits": [
+            false,
+            true,
+            false
+          ],
+          "attention": {
+            "askedMass": 0.038368985056877136,
+            "otherMassMean": 0.015145527198910713,
+            "askedLeads": true
+          },
+          "structuralSelectsAskedCity": true
+        }
+      ]
+    },
+    {
+      "id": "holdout-19",
+      "allFour": true,
+      "answerHits": 4,
+      "sharedSlotHits": [
+        true,
+        false,
+        true,
+        false
+      ],
+      "sharedAllFour": false,
+      "lensHits": 4,
+      "askedProbeHits": 4,
+      "unaskedProbeHits": 4,
+      "attentionLeads": 4,
+      "attentionMeasured": 4,
+      "structuralHits": 1,
+      "structuralMeasured": 4,
+      "swapReply": "Russia.",
+      "swapGold": "Russia",
+      "swapHit": true,
+      "queries": [
+        {
+          "city": "Rahim Yar Khan",
+          "country": "Pakistan",
+          "reply": "Pakistan.",
+          "hit": true,
+          "lensCountry": "Pakistan",
+          "lensHit": true,
+          "askedProbeHit": true,
+          "unaskedProbeHits": [
+            false,
+            true,
+            false
+          ],
+          "attention": {
+            "askedMass": 0.04285440221428871,
+            "otherMassMean": 0.012799029238522053,
+            "askedLeads": true
+          },
+          "structuralSelectsAskedCity": false
+        },
+        {
+          "city": "Rostov-na-Donu",
+          "country": "Russia",
+          "reply": "Russia.",
+          "hit": true,
+          "lensCountry": "Russia",
+          "lensHit": true,
+          "askedProbeHit": true,
+          "unaskedProbeHits": [
+            true,
+            false,
+            false
+          ],
+          "attention": {
+            "askedMass": 0.03266356512904167,
+            "otherMassMean": 0.01704996669044097,
+            "askedLeads": true
+          },
+          "structuralSelectsAskedCity": true
+        },
+        {
+          "city": "Subang Jaya",
+          "country": "Malaysia",
+          "reply": "Malaysia.",
+          "hit": true,
+          "lensCountry": "Malaysia",
+          "lensHit": true,
+          "askedProbeHit": true,
+          "unaskedProbeHits": [
+            true,
+            false,
+            false
+          ],
+          "attention": {
+            "askedMass": 0.03399616852402687,
+            "otherMassMean": 0.01602219355603059,
+            "askedLeads": true
+          },
+          "structuralSelectsAskedCity": false
+        },
+        {
+          "city": "Stockholm",
+          "country": "Sweden",
+          "reply": "Sweden.",
+          "hit": true,
+          "lensCountry": "Sweden",
+          "lensHit": true,
+          "askedProbeHit": true,
+          "unaskedProbeHits": [
+            true,
+            false,
+            false
+          ],
+          "attention": {
+            "askedMass": 0.03810570016503334,
+            "otherMassMean": 0.015752000423769157,
+            "askedLeads": true
+          },
+          "structuralSelectsAskedCity": false
+        }
+      ]
+    },
+    {
+      "id": "holdout-20",
+      "allFour": true,
+      "answerHits": 4,
+      "sharedSlotHits": [
+        true,
+        false,
+        true,
+        false
+      ],
+      "sharedAllFour": false,
+      "lensHits": 4,
+      "askedProbeHits": 3,
+      "unaskedProbeHits": 3,
+      "attentionLeads": 4,
+      "attentionMeasured": 4,
+      "structuralHits": 1,
+      "structuralMeasured": 4,
+      "swapReply": "Indonesia.",
+      "swapGold": "Indonesia",
+      "swapHit": true,
+      "queries": [
+        {
+          "city": "Qom",
+          "country": "Iran",
+          "reply": "Iran.",
+          "hit": true,
+          "lensCountry": "Iran",
+          "lensHit": true,
+          "askedProbeHit": true,
+          "unaskedProbeHits": [
+            false,
+            true,
+            false
+          ],
+          "attention": {
+            "askedMass": 0.044472213834524155,
+            "otherMassMean": 0.012906177279849848,
+            "askedLeads": true
+          },
+          "structuralSelectsAskedCity": false
+        },
+        {
+          "city": "Surakarta",
+          "country": "Indonesia",
+          "reply": "Indonesia.",
+          "hit": true,
+          "lensCountry": "Indonesia",
+          "lensHit": true,
+          "askedProbeHit": true,
+          "unaskedProbeHits": [
+            false,
+            false,
+            false
+          ],
+          "attention": {
+            "askedMass": 0.03812863677740097,
+            "otherMassMean": 0.01673302302757899,
+            "askedLeads": true
+          },
+          "structuralSelectsAskedCity": false
+        },
+        {
+          "city": "Ciudad Juarez",
+          "country": "Mexico",
+          "reply": "Mexico.",
+          "hit": true,
+          "lensCountry": "Mexico",
+          "lensHit": true,
+          "askedProbeHit": true,
+          "unaskedProbeHits": [
+            true,
+            false,
+            false
+          ],
+          "attention": {
+            "askedMass": 0.032251033931970596,
+            "otherMassMean": 0.016671741691728432,
+            "askedLeads": true
+          },
+          "structuralSelectsAskedCity": false
+        },
+        {
+          "city": "Lome",
+          "country": "Togo",
+          "reply": "Togo.",
+          "hit": true,
+          "lensCountry": "Togo",
+          "lensHit": true,
+          "askedProbeHit": false,
+          "unaskedProbeHits": [
+            false,
+            true,
+            false
+          ],
+          "attention": {
+            "askedMass": 0.03812555968761444,
+            "otherMassMean": 0.014514103842278322,
+            "askedLeads": true
+          },
+          "structuralSelectsAskedCity": true
+        }
+      ]
+    },
+    {
+      "id": "holdout-21",
+      "allFour": false,
+      "answerHits": 3,
+      "sharedSlotHits": [
+        true,
+        false,
+        true,
+        false
+      ],
+      "sharedAllFour": false,
+      "lensHits": 4,
+      "askedProbeHits": 4,
+      "unaskedProbeHits": 4,
+      "attentionLeads": 2,
+      "attentionMeasured": 4,
+      "structuralHits": 2,
+      "structuralMeasured": 4,
+      "swapReply": "India.",
+      "swapGold": "India",
+      "swapHit": true,
+      "queries": [
+        {
+          "city": "Orenburg",
+          "country": "Russia",
+          "reply": "Russia.",
+          "hit": true,
+          "lensCountry": "Russia",
+          "lensHit": true,
+          "askedProbeHit": true,
+          "unaskedProbeHits": [
+            false,
+            true,
+            false
+          ],
+          "attention": {
+            "askedMass": 0.043601661920547485,
+            "otherMassMean": 0.02124419342726469,
+            "askedLeads": true
+          },
+          "structuralSelectsAskedCity": false
+        },
+        {
+          "city": "Guntur",
+          "country": "India",
+          "reply": "India.",
+          "hit": true,
+          "lensCountry": "India",
+          "lensHit": true,
+          "askedProbeHit": true,
+          "unaskedProbeHits": [
+            false,
+            true,
+            false
+          ],
+          "attention": {
+            "askedMass": 0.035879116505384445,
+            "otherMassMean": 0.02477407952149709,
+            "askedLeads": false
+          },
+          "structuralSelectsAskedCity": true
+        },
+        {
+          "city": "Brasilia",
+          "country": "Brazil",
+          "reply": "Brazil.",
+          "hit": true,
+          "lensCountry": "Brazil",
+          "lensHit": true,
+          "askedProbeHit": true,
+          "unaskedProbeHits": [
+            true,
+            false,
+            false
+          ],
+          "attention": {
+            "askedMass": 0.03086846135556698,
+            "otherMassMean": 0.026068125541011494,
+            "askedLeads": false
+          },
+          "structuralSelectsAskedCity": false
+        },
+        {
+          "city": "Dubai",
+          "country": "the United Arab Emirates",
+          "reply": "United Arab Emirates.",
+          "hit": false,
+          "lensCountry": "the United Arab Emirates",
+          "lensHit": true,
+          "askedProbeHit": true,
+          "unaskedProbeHits": [
+            true,
+            false,
+            false
+          ],
+          "attention": {
+            "askedMass": 0.0738750770688057,
+            "otherMassMean": 0.01391075768818458,
+            "askedLeads": true
+          },
+          "structuralSelectsAskedCity": true
+        }
+      ]
+    },
+    {
+      "id": "holdout-22",
+      "allFour": true,
+      "answerHits": 4,
+      "sharedSlotHits": [
+        true,
+        false,
+        false,
+        false
+      ],
+      "sharedAllFour": false,
+      "lensHits": 4,
+      "askedProbeHits": 4,
+      "unaskedProbeHits": 3,
+      "attentionLeads": 4,
+      "attentionMeasured": 4,
+      "structuralHits": 1,
+      "structuralMeasured": 4,
+      "swapReply": "Yemen.",
+      "swapGold": "Yemen",
+      "swapHit": true,
+      "queries": [
+        {
+          "city": "Fukuoka",
+          "country": "Japan",
+          "reply": "Japan.",
+          "hit": true,
+          "lensCountry": "Japan",
+          "lensHit": true,
+          "askedProbeHit": true,
+          "unaskedProbeHits": [
+            false,
+            false,
+            false
+          ],
+          "attention": {
+            "askedMass": 0.042693428695201874,
+            "otherMassMean": 0.01242129411548376,
+            "askedLeads": true
+          },
+          "structuralSelectsAskedCity": false
+        },
+        {
+          "city": "Taiz",
+          "country": "Yemen",
+          "reply": "Yemen.",
+          "hit": true,
+          "lensCountry": "Yemen",
+          "lensHit": true,
+          "askedProbeHit": true,
+          "unaskedProbeHits": [
+            true,
+            false,
+            false
+          ],
+          "attention": {
+            "askedMass": 0.034573376178741455,
+            "otherMassMean": 0.01722590283801158,
+            "askedLeads": true
+          },
+          "structuralSelectsAskedCity": true
+        },
+        {
+          "city": "Antananarivo",
+          "country": "Madagascar",
+          "reply": "Madagascar.",
+          "hit": true,
+          "lensCountry": "Madagascar",
+          "lensHit": true,
+          "askedProbeHit": true,
+          "unaskedProbeHits": [
+            true,
+            false,
+            false
+          ],
+          "attention": {
+            "askedMass": 0.03532499819993973,
+            "otherMassMean": 0.016506582808991272,
+            "askedLeads": true
+          },
+          "structuralSelectsAskedCity": false
+        },
+        {
+          "city": "Conakry",
+          "country": "Guinea",
+          "reply": "Guinea.",
+          "hit": true,
+          "lensCountry": "Guinea",
+          "lensHit": true,
+          "askedProbeHit": true,
+          "unaskedProbeHits": [
+            true,
+            false,
+            false
+          ],
+          "attention": {
+            "askedMass": 0.03989849239587784,
+            "otherMassMean": 0.014672522122661272,
+            "askedLeads": true
+          },
+          "structuralSelectsAskedCity": false
+        }
+      ]
+    },
+    {
+      "id": "holdout-23",
+      "allFour": true,
+      "answerHits": 4,
+      "sharedSlotHits": [
+        true,
+        true,
+        false,
+        false
+      ],
+      "sharedAllFour": false,
+      "lensHits": 4,
+      "askedProbeHits": 4,
+      "unaskedProbeHits": 4,
+      "attentionLeads": 4,
+      "attentionMeasured": 4,
+      "structuralHits": 3,
+      "structuralMeasured": 4,
+      "swapReply": "Saudi Arabia.",
+      "swapGold": "Saudi Arabia",
+      "swapHit": true,
+      "queries": [
+        {
+          "city": "Jiujiang",
+          "country": "China",
+          "reply": "China.",
+          "hit": true,
+          "lensCountry": "China",
+          "lensHit": true,
+          "askedProbeHit": true,
+          "unaskedProbeHits": [
+            false,
+            true,
+            false
+          ],
+          "attention": {
+            "askedMass": 0.04167306423187256,
+            "otherMassMean": 0.01301553255567948,
+            "askedLeads": true
+          },
+          "structuralSelectsAskedCity": false
+        },
+        {
+          "city": "Najran",
+          "country": "Saudi Arabia",
+          "reply": "Saudi Arabia.",
+          "hit": true,
+          "lensCountry": "Saudi Arabia",
+          "lensHit": true,
+          "askedProbeHit": true,
+          "unaskedProbeHits": [
+            true,
+            false,
+            false
+          ],
+          "attention": {
+            "askedMass": 0.039081886410713196,
+            "otherMassMean": 0.016724323853850365,
+            "askedLeads": true
+          },
+          "structuralSelectsAskedCity": true
+        },
+        {
+          "city": "Cimahi",
+          "country": "Indonesia",
+          "reply": "Indonesia.",
+          "hit": true,
+          "lensCountry": "Indonesia",
+          "lensHit": true,
+          "askedProbeHit": true,
+          "unaskedProbeHits": [
+            true,
+            false,
+            false
+          ],
+          "attention": {
+            "askedMass": 0.037046194076538086,
+            "otherMassMean": 0.01619362613807122,
+            "askedLeads": true
+          },
+          "structuralSelectsAskedCity": true
+        },
+        {
+          "city": "Uskudar",
+          "country": "Turkey",
+          "reply": "Turkey.",
+          "hit": true,
+          "lensCountry": "Turkey",
+          "lensHit": true,
+          "askedProbeHit": true,
+          "unaskedProbeHits": [
+            true,
+            false,
+            false
+          ],
+          "attention": {
+            "askedMass": 0.03826574981212616,
+            "otherMassMean": 0.014212572947144508,
+            "askedLeads": true
+          },
+          "structuralSelectsAskedCity": true
+        }
+      ]
+    },
+    {
+      "id": "holdout-24",
+      "allFour": true,
+      "answerHits": 4,
+      "sharedSlotHits": [
+        false,
+        false,
+        true,
+        false
+      ],
+      "sharedAllFour": false,
+      "lensHits": 4,
+      "askedProbeHits": 3,
+      "unaskedProbeHits": 3,
+      "attentionLeads": 4,
+      "attentionMeasured": 4,
+      "structuralHits": 1,
+      "structuralMeasured": 4,
+      "swapReply": "Venezuela.",
+      "swapGold": "Venezuela",
+      "swapHit": true,
+      "queries": [
+        {
+          "city": "Al Ahmadi",
+          "country": "Kuwait",
+          "reply": "Kuwait.",
+          "hit": true,
+          "lensCountry": "Kuwait",
+          "lensHit": true,
+          "askedProbeHit": false,
+          "unaskedProbeHits": [
+            false,
+            true,
+            false
+          ],
+          "attention": {
+            "askedMass": 0.042209625244140625,
+            "otherMassMean": 0.012213951597611109,
+            "askedLeads": true
+          },
+          "structuralSelectsAskedCity": false
+        },
+        {
+          "city": "Barquisimeto",
+          "country": "Venezuela",
+          "reply": "Venezuela.",
+          "hit": true,
+          "lensCountry": "Venezuela",
+          "lensHit": true,
+          "askedProbeHit": true,
+          "unaskedProbeHits": [
+            false,
+            false,
+            false
+          ],
+          "attention": {
+            "askedMass": 0.03510793671011925,
+            "otherMassMean": 0.01616396103054285,
+            "askedLeads": true
+          },
+          "structuralSelectsAskedCity": false
+        },
+        {
+          "city": "Kalyan",
+          "country": "India",
+          "reply": "India.",
+          "hit": true,
+          "lensCountry": "India",
+          "lensHit": true,
+          "askedProbeHit": true,
+          "unaskedProbeHits": [
+            false,
+            true,
+            false
+          ],
+          "attention": {
+            "askedMass": 0.032219067215919495,
+            "otherMassMean": 0.01661855603257815,
+            "askedLeads": true
+          },
+          "structuralSelectsAskedCity": true
+        },
+        {
+          "city": "Samarkand",
+          "country": "Uzbekistan",
+          "reply": "Uzbekistan.",
+          "hit": true,
+          "lensCountry": "Uzbekistan",
+          "lensHit": true,
+          "askedProbeHit": true,
+          "unaskedProbeHits": [
+            false,
+            false,
+            true
+          ],
+          "attention": {
+            "askedMass": 0.03795749694108963,
+            "otherMassMean": 0.014805598805348078,
+            "askedLeads": true
+          },
+          "structuralSelectsAskedCity": false
+        }
+      ]
+    }
+  ],
+  "elapsedSec": 565.4034419059753
+}

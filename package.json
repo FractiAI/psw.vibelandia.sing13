@@ -267,6 +267,8 @@
     "publish:standalone:fractisi-lean-rhyming:create": "node scripts/publish-standalone-suite.mjs synthobs-fractisi-lean-rhyming --create-repo",
     "research:synthobs-model7-xray-expedition": "node research/synthobs-model7-xray-expedition/scripts/run_empirical_pipeline.mjs",
     "research:synthobs-outsider-friction-expedition": "node research/synthobs-outsider-friction-expedition/scripts/run_empirical_pipeline.mjs",
+    "research:synthobs-born-again-world-model": "python3 research/synthobs-born-again-world-model/scripts/run_computational_lab.py",
+    "publish:standalone:born-again-world-model": "node scripts/publish-standalone-suite.mjs synthobs-born-again-world-model",
     "research:synthobs-neutron-world-model": "node research/synthobs-neutron-world-model/scripts/run_empirical_pipeline.mjs",
     "research:shared-world-empirical": "node research/shared_world_empirical/harness/run_experiment.mjs",
     "research:shared-world-empirical:reuse": "node research/shared_world_empirical/harness/run_reuse_amortization.mjs",

@@ -1,0 +1,67 @@
+{
+  "schema": "fsi-inside-ai-001-historical-check/v1",
+  "note": "These values are read from saved receipts. This script does not rerun GPT-2.",
+  "firstBoard": {
+    "receipt": "research/synthobs-fractisi-xray-expedition/data/real_xray_empirical_report.2026-12-14.json",
+    "seed": 20261214,
+    "modelId": "openai-community/gpt2",
+    "spearmanGateway": 0.9628,
+    "spearmanFlat": 0.9628,
+    "topFiveOverlap": 1.0,
+    "flatTopOverlap": 1.0,
+    "holdAccuracy": 0.9583,
+    "ablationTopHead": "L5H5",
+    "ablationBottomHead": "L4H11",
+    "ablationTop": 12.4241,
+    "ablationBottom": 2.7153,
+    "contested": [
+      "L5H5",
+      "L7H10"
+    ],
+    "contestedPredictedWinner": "L5H5",
+    "contestedMeasuredWinner": "L5H5",
+    "contestedTop": 12.4241,
+    "contestedOther": 0.3365,
+    "flatTop": [
+      "L5H5",
+      "L7H10",
+      "L5H1",
+      "L6H9",
+      "L10H7"
+    ],
+    "gatewayTop": [
+      "L5H5",
+      "L7H10",
+      "L5H1",
+      "L6H9",
+      "L10H7"
+    ],
+    "gatewayEqualsFlat": true,
+    "flatTopEqualsGatewayTop": true,
+    "reuseRule": "The ranking numbers are present. FractiSI and the flat forecast tied, so this board is not evidence that FractiSI saw farther."
+  },
+  "laterInductionBoard": {
+    "receipt": "research/synthobs-fractisi-xray-expedition/data/real_xray_empirical_report.induction-v2.json",
+    "spearmanFlat": 0.9496,
+    "spearmanGateway": 0.9448,
+    "beatsFlat": false
+  },
+  "seeInsideBookText": {
+    "receipt": "research/synthobs-fractisi-xray-expedition/data/see_inside_report.json",
+    "question": "Can we see better inside an AI model using FractiSI?",
+    "spearmanFlat": 0.8088,
+    "spearmanGateway": 0.8085,
+    "beatsFlat": false
+  },
+  "rhymeVisibility": {
+    "receipt": "research/synthobs-fractisi-xray-expedition/data/rhyme_visibility_report.json",
+    "question": "Where does rhyme-based awareness see GPT-2 organization that current tools miss?",
+    "rhymeHits": 12,
+    "lexicalHits": 6,
+    "n": 12,
+    "rhymeMean": 0.5722878653913137,
+    "lexicalMean": 0.6550786378372585,
+    "flatMean": 0.5965011521046004,
+    "beatsBestBaseline": false
+  }
+}

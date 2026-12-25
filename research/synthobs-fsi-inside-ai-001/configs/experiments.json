@@ -1,0 +1,15 @@
+{
+  "expedition": "FSI-INSIDE-AI-001",
+  "status": "not_run",
+  "experiments": [
+    {"id": "fractal-xray", "question": "Can FractiSI recognize the same organizational rhyme across scales and predict where it will recur?", "status": "not_run", "priority": 2},
+    {"id": "experiment-1-hidden-structure", "question": "Can FractiSI identify organizational structures that feature extraction and clustering do not independently identify?", "status": "not_run", "priority": 3},
+    {"id": "experiment-2-communication", "question": "Can FractiSI reveal information exchange between internal structures that intervention then confirms?", "status": "not_run", "priority": 4},
+    {"id": "experiment-7-predictive-intervention", "question": "Can FractiSI predict intervention effects before the intervention?", "status": "not_run", "priority": 5},
+    {"id": "experiment-3-persistence", "question": "Can FractiSI track an organizational identity after the prompt and activations change?", "status": "not_run", "priority": 6},
+    {"id": "experiment-4-attention-policies", "question": "Can two attention policies leave two distinguishable internal patterns across switching?", "status": "not_run", "priority": 6},
+    {"id": "experiment-5-coordination", "question": "Can two internal organizations exchange information that coordinated behavior depends on?", "status": "not_run", "priority": 6},
+    {"id": "experiment-6-third-skin", "question": "Can two interacting organizations generate a third persistent structure with a non-additive contribution?", "status": "not_run", "priority": 7},
+    {"id": "experiment-8-cross-model", "question": "Can FractiSI find cross-model organizational rhymes that predict causal behavior beyond CKA and feature matching?", "status": "not_run", "priority": 8}
+  ]
+}

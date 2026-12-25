@@ -297,7 +297,7 @@ Listing of ship UI HTML entry points under `interfaces/`.
 
 <!-- interfaces-index:start -->
 
-> Auto-generated **2026-12-22** · **435** HTML pages under `interfaces/`.
+> Auto-generated **2026-12-23** · **436** HTML pages under `interfaces/`.
 > Regenerate: `npm run sync:interfaces-index` (also runs from the Cursor interfaces-index hook when interfaces HTML changes).
 > Skips `assets/`, `partials/`, and `node_modules/`. Live page: [`/interfaces/`](/interfaces/).
 
@@ -354,6 +354,7 @@ Listing of ship UI HTML entry points under `interfaces/`.
 | [`/interfaces/blog-frontier-agent-convergence-2026-10.html`](/interfaces/blog-frontier-agent-convergence-2026-10.html) | If You Ask Five AIs Whether They Agree with You, Did You Measure Assent Rather Than Truth? · Ship blog · SS Vibelandia |
 | [`/interfaces/blog-frontier-world-model-fractisi-2026-12.html`](/interfaces/blog-frontier-world-model-fractisi-2026-12.html) | Can Upgrading Our World Model Make Superintelligence Safer, More Efficient, and More Beneficial? · Ship blog · SS Vibela |
 | [`/interfaces/blog-frontiersman-voyage-2026-08.html`](/interfaces/blog-frontiersman-voyage-2026-08.html) | Frontiersman Voyage — One Tribe, Many Homes · Ship blog · SS Vibelandia |
+| [`/interfaces/blog-fsi-inside-ai-001-2026-12.html`](/interfaces/blog-fsi-inside-ai-001-2026-12.html) | Can FractiSI Reveal Internal Organization That Current Interpretability Tools Miss? · Ship blog · SS Vibelandia |
 | [`/interfaces/blog-galactosphere-hypothesis-2026-10.html`](/interfaces/blog-galactosphere-hypothesis-2026-10.html) | If the Sun Has a Heliosphere, Does a Galaxy Have a Softer Edge — Or Only a Catalog of Separate Winds? · Ship blog · SS V |
 | [`/interfaces/blog-generative-matrix-phi-egs-2026-09.html`](/interfaces/blog-generative-matrix-phi-egs-2026-09.html) | Can Φ_EGS Serve as a Generative Matrix Instead of Paying for Twenty Origin Stories? · Ship blog · SS Vibelandia |
 | [`/interfaces/blog-geomagnetic-herbivore-2026.html`](/interfaces/blog-geomagnetic-herbivore-2026.html) | Do Bison and Other Large Herbivores Show Movement Patterns Tied to Geomagnetic Activity? · Ship blog · SS Vibelandia |

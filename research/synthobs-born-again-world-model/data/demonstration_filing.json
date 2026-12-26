@@ -1,0 +1,9 @@
+{
+  "filedAt": "2026-12-26T23:01:00Z",
+  "standard": "demonstration",
+  "not": "proof",
+  "receiptUnchanged": "research/synthobs-born-again-world-model/data/computational_receipt.json",
+  "publicAnswer": "Yes",
+  "why": "After the corrected run, the filing standard was set to demonstration. The nested ledger kept the training cases, replaced the organizing rule, and scored 1.000 on holdout and transfer after the labeled examples were removed. The no-example baseline holdout was 0.500.",
+  "limits": "One local Qwen3-4B model and one two-feature rule world. This demonstration is not a proof that the machine is superintelligent, and it is not an ENGINE_SHELF pin."
+}

@@ -1,0 +1,37 @@
+{
+  "schema": "fsi-inside-ai-xray-gap-final/v1",
+  "sealedAt": "2026-12-23T17:46:00Z",
+  "repairSealedAt": "2026-12-23T18:14:00Z",
+  "modelId": "Qwen/Qwen3-4B",
+  "transferModelId": "openai-community/gpt2",
+  "shortAnswer": "No",
+  "shortAnswerMeaning": "Yes would mean FractiSI answered a holdout fact that every matched current tool missed. Current tools missed one stable fact, cross-model transfer of the induction causal profile. FractiSI missed that fact too.",
+  "eligibleGaps": ["G9"],
+  "fractisiWins": [],
+  "xrayStagesUsed": ["XR-01 Observe", "XR-02 Encode", "XR-03 Detect", "XR-04 Match", "XR-05 Reconstruct", "XR-06 Predict", "XR-07 Intervene", "XR-08 Observe consequence"],
+  "capability": {
+    "qwenHoldoutDirectHitRate": 1.0,
+    "qwenHoldoutReverseHitRate": 1.0,
+    "gpt2RepairHoldoutHitRate": 1.0,
+    "qwenRepairInductionHoldoutHitRate": 1.0
+  },
+  "candidates": {
+    "G1": {"gap": "meaning", "currentBest": 1.0, "tool": "city-token lens", "fractisi": 0.0, "eligible": false},
+    "G2": {"gap": "path", "currentBest": 0.625, "tool": "last layer", "fractisi": 0.625, "eligible": false, "note": "Repaired score. First Yes is invalid."},
+    "G3": {"gap": "combination", "currentBest": 1.0, "tool": "last-token lens", "fractisi": 0.0, "eligible": false},
+    "G4": {"gap": "persistence", "currentBest": 1.0, "tool": "last-token match", "fractisi": 0.083, "eligible": false},
+    "G5": {"gap": "cause", "currentBest": 0.833, "tool": "lens lock", "fractisi": 0.167, "eligible": false},
+    "G6": {"gap": "prediction", "currentBestMae": 2.513, "tool": "discovery ablation", "fractisiMae": 1.042, "eligible": false},
+    "G7": {"gap": "reconstruction", "currentBest": 0.968, "tool": "ridge", "fractisi": 0.928, "eligible": false},
+    "G8": {"gap": "reconstruction", "currentBest": 0.965, "tool": "ridge", "fractisi": 0.965, "eligible": false},
+    "G9": {"gap": "transfer", "currentBest": -0.142, "tool": "CKA", "relativeDepth": -0.668, "fractisi": 0.169, "eligible": true, "fractisiWin": false, "withinModel": {"gpt2": 0.936, "qwen": 0.922}},
+    "G10": {"gap": "transfer", "currentBest": 0.823, "tool": "direct-to-reverse profile Spearman", "fractisi": 0.045, "eligible": false}
+  },
+  "receipts": {
+    "first": "data/xray_gap_report_invalid_g2.json",
+    "repair": "data/xray_gap_repair_report.json",
+    "stability": "data/transfer_stability.json",
+    "audit": "data/audit.json"
+  },
+  "exploratory": true
+}

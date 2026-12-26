@@ -1,0 +1,54 @@
+{
+  "prompt": "The car stopped at the gate. The car stopped at the",
+  "target": "gate",
+  "gpt2": {
+    "baseLogit": -65.84355163574219,
+    "rows": [
+      {
+        "layer": 10,
+        "head": 7,
+        "drop": -2.3246803283691406
+      },
+      {
+        "layer": 5,
+        "head": 1,
+        "drop": 0.29962158203125
+      },
+      {
+        "layer": 3,
+        "head": 0,
+        "drop": 4.568473815917969
+      },
+      {
+        "layer": 0,
+        "head": 0,
+        "drop": -0.845916748046875
+      }
+    ]
+  },
+  "qwen": {
+    "baseLogit": 23.625,
+    "rows": [
+      {
+        "layer": 24,
+        "head": 22,
+        "drop": 1.125
+      },
+      {
+        "layer": 29,
+        "head": 11,
+        "drop": 1.0
+      },
+      {
+        "layer": 23,
+        "head": 0,
+        "drop": 0.75
+      },
+      {
+        "layer": 34,
+        "head": 0,
+        "drop": 0.875
+      }
+    ]
+  }
+}

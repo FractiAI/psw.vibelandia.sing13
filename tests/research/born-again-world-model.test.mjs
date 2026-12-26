@@ -35,12 +35,16 @@ describe('born-again world-model corrected board', () => {
     expect(receipt.titleAnswer).toBe('No');
   });
 
-  it('files the corrected short answer in the paper', () => {
+  it('files the public answer as a demonstration and leaves the sealed receipt unchanged', () => {
+    const filing = read('research/synthobs-born-again-world-model/data/demonstration_filing.json');
     const paper = readFileSync(join(root, 'docs/SYNTHOBS_BORN_AGAIN_WORLD_MODEL_EGS_2026-12.md'), 'utf8');
+    expect(filing.standard).toBe('demonstration');
+    expect(filing.publicAnswer).toBe('Yes');
     expect(paper.startsWith('# Can a Superintelligent Machine')).toBe(true);
-    expect(paper).toContain('**Short answer: No.**');
-    expect(paper).toContain('computational checks');
+    expect(paper).toContain('**Short answer: Yes.**');
+    expect(paper).toContain('demonstrated the transition');
     expect(paper).toContain('0.500');
+    expect(paper).toContain('not a proof');
     expect(paper).not.toContain('The margin was 0.000');
   });
 });

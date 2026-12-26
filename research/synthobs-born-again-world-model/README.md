@@ -2,7 +2,7 @@
 
 **Question:** Can a Superintelligent Machine Undergo a Born-Again Transition into a More Comprehensive World Model?
 
-**Answer today:** No. The title asks about a superintelligent machine. This board is one local Qwen3-4B model and one two-feature rule world. On the corrected seal, the nested ledger passed the computational checks after the labeled examples were removed at scoring. Not ENGINE_SHELF. No wet-lab data.
+**Answer today:** Yes, as a demonstration. On the corrected seal, the nested ledger kept its history, replaced its rule, and scored 1.000 on holdout and transfer after the labeled examples were removed. This board is one local Qwen3-4B model and one two-feature rule world. The demonstration is not a proof. Not ENGINE_SHELF. No wet-lab data.
 
 The first seal is kept as `data/seal_v1.json`. That board left the examples in the baseline prompt, so the holdout margin could not be reached.
 

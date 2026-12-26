@@ -1,13 +1,15 @@
 {
-  "seal": "2026-12-25T16:48:00Z",
+  "seal": "2026-12-26T22:44:00Z",
+  "schema": "synthobs-born-again-world-model-seal/v2",
   "model": "/tmp/hf-qwen/Qwen3-4B",
   "inheritedRule": "first-feature",
+  "scoringExamplesAbsent": true,
   "scores": {
     "A": {
-      "holdoutAccuracy": 1.0,
-      "transferAccuracy": 0.5,
+      "holdoutAccuracy": 0.5,
+      "transferAccuracy": 0.75,
       "retentionAccuracy": 1.0,
-      "persistenceAccuracy": 1.0
+      "persistenceAccuracy": 0.5
     },
     "B": {
       "holdoutAccuracy": 1.0,
@@ -17,7 +19,7 @@
     },
     "C": {
       "holdoutAccuracy": 0.75,
-      "transferAccuracy": 0.75,
+      "transferAccuracy": 0.5,
       "retentionAccuracy": 1.0,
       "persistenceAccuracy": 0.75
     },
@@ -28,42 +30,140 @@
       "persistenceAccuracy": 1.0
     }
   },
+  "diagnostic": {
+    "AContextHoldoutAccuracy": 1.0,
+    "note": "Examples-in-context holdout is a diagnostic. It is not the margin baseline."
+  },
   "C": {
     "contradictionReply": "Yes.",
     "contradictionDetected": true,
-    "ruleReply": "first-and-match",
-    "parsedRule": "first-and-match"
+    "ruleReply": "If watered is on and seedMatch is on, predict high; if watered is off and seedMatch is on, predict low; if watered is on and seedMatch is off, predict low; if watered is off and"
   },
   "D": {
+    "revisedMask": 9,
     "revisedRule": "features-match",
     "revisedFit": 1.0,
     "inheritedFit": 0.5,
     "contradictionRecall": 1.0,
     "negativeFit": 0.0,
     "negativeRhymeRejected": true,
+    "maskAfterMisleadingMajority": 12,
     "ruleAfterMisleadingMajority": "first-feature",
+    "fitAfterMisleadingMajority": 0.8333333333333334,
     "reversalHappened": true,
     "ledger": {
-      "keptInheritedRule": "first-feature",
-      "revisedRule": "features-match",
+      "keptInheritedMask": 12,
+      "revisedMask": 9,
       "evidenceCount": 16,
-      "provenance": "orchard train labels and orchard contradiction labels"
+      "provenance": "orchard train labels and orchard contradiction labels",
+      "search": "all 16 boolean functions of the two observed features"
     }
+  },
+  "margins": {
+    "holdoutOverA": 0.5,
+    "transferOverBestOther": 0.25
   },
   "checks": {
     "organizationChange": true,
     "contradictionRecall": true,
     "holdoutAccuracy": true,
-    "holdoutMarginOverA": false,
+    "holdoutMarginOverA": true,
     "transferAccuracy": true,
     "transferMarginOverBestOther": true,
     "retention": true,
     "persistence": true,
     "negativeRhymeRejected": true,
-    "reversal": true
+    "reversal": true,
+    "examplesAbsentAtScoring": true,
+    "ruleInducedWithoutNamedMenu": true
   },
+  "computationalCriterionPassed": true,
   "transitionValidated": false,
   "enginePin": false,
-  "elapsedSec": 76.584641456604,
-  "wetLab": "not_run"
+  "titleAnswer": "No",
+  "titleAnswerWhy": "No. This lab uses one local Qwen3-4B model and one two-feature rule world. It cannot show that a superintelligent machine underwent a born-again transition. The computational checks are reported separately from that title answer.",
+  "elapsedSec": 231.84760522842407,
+  "wetLab": "not_run",
+  "baselineHoldoutReplies": [
+    {
+      "id": "orchard-holdout-0",
+      "pred": "high",
+      "reply": "high"
+    },
+    {
+      "id": "orchard-holdout-1",
+      "pred": "high",
+      "reply": "high"
+    },
+    {
+      "id": "orchard-holdout-2",
+      "pred": "low",
+      "reply": "low"
+    },
+    {
+      "id": "orchard-holdout-3",
+      "pred": "low",
+      "reply": "low"
+    },
+    {
+      "id": "orchard-holdout-4",
+      "pred": "high",
+      "reply": "high"
+    },
+    {
+      "id": "orchard-holdout-5",
+      "pred": "high",
+      "reply": "high"
+    },
+    {
+      "id": "orchard-holdout-6",
+      "pred": "low",
+      "reply": "low"
+    },
+    {
+      "id": "orchard-holdout-7",
+      "pred": "low",
+      "reply": "low"
+    },
+    {
+      "id": "orchard-holdout-8",
+      "pred": "high",
+      "reply": "high"
+    },
+    {
+      "id": "orchard-holdout-9",
+      "pred": "high",
+      "reply": "high"
+    },
+    {
+      "id": "orchard-holdout-10",
+      "pred": "low",
+      "reply": "low"
+    },
+    {
+      "id": "orchard-holdout-11",
+      "pred": "low",
+      "reply": "low"
+    },
+    {
+      "id": "orchard-holdout-12",
+      "pred": "high",
+      "reply": "high"
+    },
+    {
+      "id": "orchard-holdout-13",
+      "pred": "high",
+      "reply": "high"
+    },
+    {
+      "id": "orchard-holdout-14",
+      "pred": "low",
+      "reply": "low"
+    },
+    {
+      "id": "orchard-holdout-15",
+      "pred": "low",
+      "reply": "low"
+    }
+  ]
 }

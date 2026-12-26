@@ -17,6 +17,7 @@ describe('standalone-suite-manifest', () => {
       'synthobs-attention-awareness-downstream-activation',
       'synthobs-awareness-vs-brute-force-leverage',
       'synthobs-beyond-crispr-biological-discovery',
+      'synthobs-born-again-world-model',
       'synthobs-chart-compass-holographic-goldilocks-si',
       'synthobs-computation-workhorse-science',
       'synthobs-consciousness-moat',

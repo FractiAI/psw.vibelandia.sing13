@@ -1,0 +1,11 @@
+{
+  "correctedAt": "2026-12-26T22:44:00Z",
+  "firstSeal": "research/synthobs-born-again-world-model/data/seal_v1.json",
+  "firstReceipt": "research/synthobs-born-again-world-model/data/computational_receipt_v1.json",
+  "faults": [
+    "The margin baseline kept the labeled examples in the scoring prompt and scored 1.000, so the 0.20 holdout margin could not be reached.",
+    "The nested ledger chose among four named rules, and the hidden rule was one of those names.",
+    "The holdout margin was treated as the decision even though the baseline was already at ceiling."
+  ],
+  "correction": "Score with the labeled examples absent. Keep an examples-in-context holdout only as a diagnostic. Induce the rule from all boolean functions of the two features. Keep the title answer separate from the computational checks."
+}

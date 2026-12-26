@@ -13,6 +13,22 @@
       "destination": "/api/whitepaper?id=synthobs-wiring-bridge-thickening-2026-11"
     },
     {
+      "source": "/ship-blog/born-again-world-model",
+      "destination": "/interfaces/blog-born-again-world-model-2026-12.html"
+    },
+    {
+      "source": "/ship-blog/born-again-world-model/",
+      "destination": "/interfaces/blog-born-again-world-model-2026-12.html"
+    },
+    {
+      "source": "/whitepaper/born-again-world-model",
+      "destination": "/interfaces/whitepaper-surface.html?id=synthobs-born-again-world-model-2026-12"
+    },
+    {
+      "source": "/whitepaper/born-again-world-model/",
+      "destination": "/interfaces/whitepaper-surface.html?id=synthobs-born-again-world-model-2026-12"
+    },
+    {
       "source": "/ship-blog/fractisi-lean-rhyming",
       "destination": "/interfaces/blog-fractisi-lean-rhyming-2026-12.html"
     },

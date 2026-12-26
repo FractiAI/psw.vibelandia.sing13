@@ -1,0 +1,5 @@
+{
+  "repairedAt": "2026-12-25T16:52:00Z",
+  "whyInvalid": "The first run left Qwen thinking enabled. Every baseline holdout reply was an unfinished thinking trace, so the high/low parser marked all 16 answers unparsed. Those scores were not used.",
+  "fix": "Disable thinking in the chat template and read the short answer. The sealed world, configurations, and transition criterion stay the same."
+}

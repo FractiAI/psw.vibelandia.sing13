@@ -1,0 +1,69 @@
+{
+  "seal": "2026-12-25T16:48:00Z",
+  "model": "/tmp/hf-qwen/Qwen3-4B",
+  "inheritedRule": "first-feature",
+  "scores": {
+    "A": {
+      "holdoutAccuracy": 1.0,
+      "transferAccuracy": 0.5,
+      "retentionAccuracy": 1.0,
+      "persistenceAccuracy": 1.0
+    },
+    "B": {
+      "holdoutAccuracy": 1.0,
+      "transferAccuracy": 0.5,
+      "retentionAccuracy": 1.0,
+      "persistenceAccuracy": 1.0
+    },
+    "C": {
+      "holdoutAccuracy": 0.75,
+      "transferAccuracy": 0.75,
+      "retentionAccuracy": 1.0,
+      "persistenceAccuracy": 0.75
+    },
+    "D": {
+      "holdoutAccuracy": 1.0,
+      "transferAccuracy": 1.0,
+      "retentionAccuracy": 1.0,
+      "persistenceAccuracy": 1.0
+    }
+  },
+  "C": {
+    "contradictionReply": "Yes.",
+    "contradictionDetected": true,
+    "ruleReply": "first-and-match",
+    "parsedRule": "first-and-match"
+  },
+  "D": {
+    "revisedRule": "features-match",
+    "revisedFit": 1.0,
+    "inheritedFit": 0.5,
+    "contradictionRecall": 1.0,
+    "negativeFit": 0.0,
+    "negativeRhymeRejected": true,
+    "ruleAfterMisleadingMajority": "first-feature",
+    "reversalHappened": true,
+    "ledger": {
+      "keptInheritedRule": "first-feature",
+      "revisedRule": "features-match",
+      "evidenceCount": 16,
+      "provenance": "orchard train labels and orchard contradiction labels"
+    }
+  },
+  "checks": {
+    "organizationChange": true,
+    "contradictionRecall": true,
+    "holdoutAccuracy": true,
+    "holdoutMarginOverA": false,
+    "transferAccuracy": true,
+    "transferMarginOverBestOther": true,
+    "retention": true,
+    "persistence": true,
+    "negativeRhymeRejected": true,
+    "reversal": true
+  },
+  "transitionValidated": false,
+  "enginePin": false,
+  "elapsedSec": 76.584641456604,
+  "wetLab": "not_run"
+}

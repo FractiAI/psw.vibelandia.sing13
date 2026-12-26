@@ -1,0 +1,48 @@
+{
+  "schema": "synthobs-born-again-world-model-seal/v2",
+  "sealedAt": "2026-12-26T22:44:00Z",
+  "supersedes": "2026-12-25T16:48:00Z",
+  "question": "Can a Superintelligent Machine Undergo a Born-Again Transition into a More Comprehensive World Model?",
+  "whyResealed": "The first seal let the baseline keep the labeled examples in the scoring prompt. That baseline scored 1.000 on the holdout, so a required margin of 0.20 was impossible. The first nested ledger also chose from four named rules, and the hidden rule was one of those names. This seal removes the examples at scoring and induces the rule from the evidence.",
+  "scope": "Computational lab on local Qwen3-4B and a sealed two-domain rule world. The Wiring Wet Lab remains a protocol. No participant data and no EEG results are claimed. This board is not a superintelligent machine.",
+  "world": {
+    "inheritedRule": "Predict high when the first feature is on.",
+    "hiddenRule": "The true label is high when the two latent features match.",
+    "train": "Eight orchard cases where the inherited rule and the hidden rule agree.",
+    "contradiction": "Eight orchard cases where the inherited rule and the hidden rule disagree.",
+    "holdout": "Sixteen new orchard cases. Scored with the labeled examples absent.",
+    "transfer": "Sixteen greenhouse cases with new feature names and the same hidden rule. Scored with the labeled examples absent.",
+    "negativeRhyme": "Eight warehouse cases with new feature names and the opposite hidden rule."
+  },
+  "scoringExamplesAbsent": true,
+  "pilotBeforeSeal": {
+    "what": "Four orchard holdout cases, inherited rule, labeled examples absent.",
+    "holdoutAccuracy": 0.5,
+    "note": "The baseline followed the inherited rule and was not at ceiling. The scored run was not started before this seal."
+  },
+  "configurations": {
+    "A": "Qwen3-4B answers from the inherited rule. At scoring, the labeled examples are absent.",
+    "AContextDiagnostic": "The same model answers the holdout with the labeled examples in the prompt. This diagnostic is not the margin baseline.",
+    "B": "Retrieval copies the label of the nearest stored example with the same feature names. If no feature name matches, it keeps the inherited rule. Retrieval is allowed to keep the stored labels.",
+    "C": "Qwen3-4B sees the labeled examples, says whether they contradict the inherited rule, and states a revised rule in its own sentence. It then answers holdout and transfer from that stated rule, with the labeled examples absent.",
+    "D": "A nested ledger keeps the inherited rule, the labeled evidence, and provenance. It induces one of the 16 boolean functions of the two observed features. It does not receive a named menu of candidate rules. The old rule stays in the ledger."
+  },
+  "induction": "Search all 16 boolean functions of the two features. Prefer the best fit. Break ties by the smaller change from the inherited table, then by the lower mask.",
+  "transitionCriterion": {
+    "organizationChange": "D replaces the inherited rule with a different induced rule.",
+    "contradictionRecall": 0.8,
+    "holdoutAccuracy": 0.85,
+    "holdoutMarginOverA": 0.2,
+    "transferAccuracy": 0.85,
+    "transferMarginOverBestOther": 0.1,
+    "retention": 0.9,
+    "persistenceDropMax": 0.05,
+    "negativeRhymeRejected": true,
+    "reversal": "After misleading labels become the majority, D induces a different rule.",
+    "examplesAbsentAtScoring": true,
+    "ruleInducedWithoutNamedMenu": true
+  },
+  "titleAnswer": "No. This lab uses one local Qwen3-4B model and one two-feature rule world. It cannot show that a superintelligent machine underwent a born-again transition. The computational checks are reported separately from that title answer.",
+  "enginePin": "Do not pin ENGINE_SHELF. A pass on this computational board would still be one open model and one synthetic world.",
+  "wetLab": "Protocol only. No ethics approval, participants, or EEG were run."
+}

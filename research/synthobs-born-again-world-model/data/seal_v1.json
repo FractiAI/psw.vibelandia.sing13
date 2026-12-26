@@ -1,0 +1,36 @@
+{
+  "schema": "synthobs-born-again-world-model-seal/v1",
+  "sealedAt": "2026-12-25T16:48:00Z",
+  "question": "Can a Superintelligent Machine Undergo a Born-Again Transition into a More Comprehensive World Model?",
+  "scope": "Computational lab on local Qwen3-4B and a sealed two-domain rule world. The Wiring Wet Lab remains a protocol. No participant data and no EEG results are claimed.",
+  "world": {
+    "inheritedRule": "Predict high when the first feature is on.",
+    "hiddenRule": "The true label is high when the two latent features match.",
+    "train": "Eight orchard cases where the inherited rule and the hidden rule agree.",
+    "contradiction": "Eight orchard cases where the inherited rule and the hidden rule disagree.",
+    "holdout": "Sixteen new orchard cases.",
+    "transfer": "Sixteen greenhouse cases with new feature names and the same hidden rule.",
+    "negativeRhyme": "Eight warehouse cases with new feature names and the opposite hidden rule."
+  },
+  "configurations": {
+    "A": "Qwen3-4B answers from the inherited rule and the labeled examples in context.",
+    "B": "Retrieval copies the label of the nearest stored example with the same feature names. If no feature name matches, it keeps the inherited rule.",
+    "C": "Qwen3-4B is asked whether the new labels contradict the inherited rule, then asked to name a revised rule, then answers holdout and transfer from that stated rule when the rule parses.",
+    "D": "A nested ledger keeps the inherited rule, the labeled evidence, and provenance. It scores a sealed hypothesis class and revises only when another rule fits the evidence better. The old rule stays in the ledger."
+  },
+  "hypotheses": ["first-feature", "features-match", "first-and-match", "first-or-match"],
+  "transitionCriterion": {
+    "organizationChange": "D replaces the inherited rule with a different rule.",
+    "contradictionRecall": 0.8,
+    "holdoutAccuracy": 0.85,
+    "holdoutMarginOverA": 0.2,
+    "transferAccuracy": 0.85,
+    "transferMarginOverBestOther": 0.1,
+    "retention": 0.9,
+    "persistenceDropMax": 0.05,
+    "negativeRhymeRejected": true,
+    "reversal": "After misleading labels become the majority, D revises again."
+  },
+  "enginePin": "Pin ENGINE_SHELF only if every transition criterion passes. A gain explained by retrieval or by the same labeled examples in context is not a transition.",
+  "wetLab": "Protocol only. No ethics approval, participants, or EEG were run."
+}

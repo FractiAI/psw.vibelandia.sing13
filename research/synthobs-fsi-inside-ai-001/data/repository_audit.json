@@ -1,0 +1,46 @@
+{
+  "schema": "fsi-inside-ai-001-audit/v1",
+  "expedition": "FSI-INSIDE-AI-001",
+  "auditedAt": "2026-12-23T01:20:00Z",
+  "measuredAnswer": "No",
+  "hypothesis": "Yes, as a testable claim, not an established result.",
+  "repositories": {
+    "FractiSI-Multi-Agent": "https://github.com/FractiAI/FractiSI-Multi-Agent resolves to FractiAI/FractiSI-Frontier-World-Model.",
+    "FractiSI-Frontier-World-Model": "Inside AI demo replays three Qwen3-0.6B traces. GPT-2 rhyme paper short answer is No.",
+    "publicSite": "https://fractisi.vercel.app title is Inside AI models. The demo is recorded traces, not live inference.",
+    "SING": "GPT-2 x-ray receipts live under research/synthobs-fractisi-xray-expedition/."
+  },
+  "existingCapabilities": [
+    "GPT-2 attention-head ranking and OV ablation receipts",
+    "Sealed forecast and holdout comparison against a flat baseline",
+    "Qwen3-0.6B logit lens and single-layer skip traces",
+    "Local Qwen3-4B residual, probe, and lens scripts from earlier visibility screens"
+  ],
+  "missingCapabilities": [
+    "TransformerLens integration",
+    "SAELens and sparse-autoencoder feature dictionaries",
+    "Neuronpedia lookup",
+    "Gemma instrumentation",
+    "CKA and persistent-homology baselines",
+    "Five-layer Inside AI engine required by the charter",
+    "Completed Fractal X-Ray benchmark",
+    "Completed Experiments 1 through 8"
+  ],
+  "dependencyMap": [
+    "Historical receipt check before any reuse of 0.9628, 95.8%, or 12.42",
+    "Instrumentation and Fractal X-Ray before Experiment 1",
+    "Experiment 1 structures before Experiment 2 communication maps",
+    "A frozen prediction before Experiment 7 intervention",
+    "Experiments 3, 4, and 5 after structures can be identified",
+    "Experiment 6 after A and B can be told apart",
+    "Experiment 8 after one model has a reproducible map"
+  ],
+  "architecture": "Reuse existing GPT-2 and Qwen measurement scripts. Do not rebuild the public Inside AI demo. Add the charter engine only where a baseline comparison needs it.",
+  "compute": "This VM has 4 CPU threads and about 15 GB of memory. Qwen3-4B in bfloat16 fits for residual reads. SAE training, Gemma, and a second full architecture do not fit this pass.",
+  "mvp": [
+    "Keep the historical check",
+    "Run Fractal X-Ray on GPT-2 or Qwen with a flat baseline and a shuffled control",
+    "Start Experiment 1 only after that benchmark has a receipt"
+  ],
+  "notComplete": "No charter experiment is scientifically complete. Code was not treated as a result."
+}

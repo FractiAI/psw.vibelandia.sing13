@@ -93,6 +93,22 @@
       "destination": "/interfaces/whitepaper-surface.html?id=synthobs-neutron-world-model-2026-12"
     },
     {
+      "source": "/ship-blog/fractisi-visibility-suite",
+      "destination": "/interfaces/blog-fractisi-visibility-suite-2026-12.html"
+    },
+    {
+      "source": "/ship-blog/fractisi-visibility-suite/",
+      "destination": "/interfaces/blog-fractisi-visibility-suite-2026-12.html"
+    },
+    {
+      "source": "/whitepaper/fractisi-visibility-suite",
+      "destination": "/interfaces/whitepaper-surface.html?id=synthobs-fractisi-visibility-suite-2026-12"
+    },
+    {
+      "source": "/whitepaper/fractisi-visibility-suite/",
+      "destination": "/interfaces/whitepaper-surface.html?id=synthobs-fractisi-visibility-suite-2026-12"
+    },
+    {
       "source": "/ship-blog/fractisi-xray-expedition",
       "destination": "/interfaces/blog-fractisi-xray-expedition-2026-12.html"
     },

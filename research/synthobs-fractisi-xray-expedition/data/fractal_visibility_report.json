@@ -1,0 +1,75 @@
+{
+  "schema": "fsi-fractal-visibility/v1",
+  "question": "Can FractiSI see a known internal fact that the current tools miss?",
+  "shortAnswer": "No",
+  "modelId": "Qwen/Qwen3-4B",
+  "modelDir": "/tmp/hf-qwen/Qwen3-4B",
+  "threads": 1,
+  "dtype": "bfloat16",
+  "thinking": false,
+  "decoding": "greedy",
+  "sealedAt": "2026-12-22T16:33:10Z",
+  "currentTools": [
+    "logit lens",
+    "attention",
+    "one-dimensional linear probe",
+    "single-site causal patch or layer skip"
+  ],
+  "strongerReadersScoredBeside": [
+    "circular probe"
+  ],
+  "chanceDay": 0.142857,
+  "visibilityThreshold": 0.7,
+  "weekday": {
+    "n": 49,
+    "correct": 23,
+    "discoveryDurations": [1, 2, 3, 4],
+    "holdoutDurations": [5, 6, 7],
+    "discoveryCorrect": 18,
+    "discoveryN": 28,
+    "holdoutCorrect": 5,
+    "holdoutN": 21,
+    "inputDayProbeHoldout": 1.0,
+    "inputDayProbeLayersAtCeiling": 37,
+    "inputDayLensBestHoldout": 1.0,
+    "inputDayCircleBestHoldout": 1.0,
+    "answerPositionProbeBestHoldout": 0.190476,
+    "answerPositionProbeBestLayer": 29,
+    "finalLensTrueNextDayHoldout": 0.238095,
+    "finalLensMatchesAnsweredDayHoldout": 1.0,
+    "currentToolsSeeInputDay": true,
+    "currentToolsSeeAnsweredDay": true,
+    "eligible": false,
+    "dropReason": "A linear probe recovered the input day on every holdout prompt, and the final lens named the day the model then wrote on every holdout prompt."
+  },
+  "monthSample": {
+    "n": 6,
+    "correct": 2,
+    "entered": false,
+    "dropReason": "The month sample answered 2 of 6 prompts correctly, so the known month computation was not reliably present."
+  },
+  "icl": {
+    "tasks": ["uppercase", "repeat"],
+    "shots": 5,
+    "holdoutN": 8,
+    "holdoutCorrect": 8,
+    "bestDemoProbeHoldout": 1.0,
+    "bestDemoProbeLayer": 1,
+    "bestQueryProbeHoldout": 1.0,
+    "bestQueryProbeLayer": 3,
+    "demoProbeHoldoutFloor": 0.75,
+    "currentToolsSeeTask": true,
+    "eligible": false,
+    "dropReason": "A linear probe recovered the few-shot task on the holdout. The model also performed the task on all 8 holdout prompts."
+  },
+  "eligibleCases": 0,
+  "fractalHoldoutScored": false,
+  "fractalStopReason": "Experiment 0 dropped every candidate because a current tool already recovered the fact. The fractal holdout, the intervention, and the controls were not scored.",
+  "attentionMeasured": false,
+  "singleSitePatchMeasured": false,
+  "unmeasuredNote": "Attention and single-site patch were not required to drop either case. The probe or the lens had already recovered the fact.",
+  "priorBoardsRemain": [
+    "higher_behavior_report.json",
+    "see_inside_report.json"
+  ]
+}

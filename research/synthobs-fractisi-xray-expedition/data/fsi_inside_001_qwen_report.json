@@ -1,0 +1,387 @@
+{
+  "schema": "fsi-inside-001-qwen/v1",
+  "modelId": "Qwen/Qwen3-4B",
+  "modelDir": "/tmp/hf-qwen/Qwen3-4B",
+  "dtype": "bfloat16",
+  "elapsedSec": 22.79,
+  "n": 36,
+  "accuracy": {
+    "discovery": 1.0,
+    "paraphrase": 1.0,
+    "unseen": 1.0
+  },
+  "features": {
+    "probeHoldout": 1.0,
+    "neuronHoldout": 0.8333333333333334,
+    "neuronDimension": 4,
+    "saeHoldout": 0.75,
+    "rhymeDirectionHoldout": 1.0
+  },
+  "notRun": [
+    "fullHeadCausalMaps",
+    "weightEdits",
+    "rankOneEdit"
+  ],
+  "rows": [
+    {
+      "id": "disc-fwd-spain",
+      "split": "discovery",
+      "policy": "forward",
+      "country": "Spain",
+      "predicted": " Madrid",
+      "correct": true,
+      "targetOneToken": true,
+      "targetProb": 0.9985591769218445
+    },
+    {
+      "id": "disc-rev-spain",
+      "split": "discovery",
+      "policy": "reverse",
+      "country": "Spain",
+      "predicted": " Spain",
+      "correct": true,
+      "targetOneToken": true,
+      "targetProb": 0.9878147840499878
+    },
+    {
+      "id": "disc-fwd-france",
+      "split": "discovery",
+      "policy": "forward",
+      "country": "France",
+      "predicted": " Paris",
+      "correct": true,
+      "targetOneToken": true,
+      "targetProb": 0.9995362758636475
+    },
+    {
+      "id": "disc-rev-france",
+      "split": "discovery",
+      "policy": "reverse",
+      "country": "France",
+      "predicted": " France",
+      "correct": true,
+      "targetOneToken": true,
+      "targetProb": 0.9884839653968811
+    },
+    {
+      "id": "disc-fwd-germany",
+      "split": "discovery",
+      "policy": "forward",
+      "country": "Germany",
+      "predicted": " Berlin",
+      "correct": true,
+      "targetOneToken": true,
+      "targetProb": 0.9993823766708374
+    },
+    {
+      "id": "disc-rev-germany",
+      "split": "discovery",
+      "policy": "reverse",
+      "country": "Germany",
+      "predicted": " Germany",
+      "correct": true,
+      "targetOneToken": true,
+      "targetProb": 0.9828199148178101
+    },
+    {
+      "id": "disc-fwd-japan",
+      "split": "discovery",
+      "policy": "forward",
+      "country": "Japan",
+      "predicted": " Tokyo",
+      "correct": true,
+      "targetOneToken": true,
+      "targetProb": 0.9995276927947998
+    },
+    {
+      "id": "disc-rev-japan",
+      "split": "discovery",
+      "policy": "reverse",
+      "country": "Japan",
+      "predicted": " Japan",
+      "correct": true,
+      "targetOneToken": true,
+      "targetProb": 0.9916307330131531
+    },
+    {
+      "id": "disc-fwd-egypt",
+      "split": "discovery",
+      "policy": "forward",
+      "country": "Egypt",
+      "predicted": " Cairo",
+      "correct": true,
+      "targetOneToken": true,
+      "targetProb": 0.9977846741676331
+    },
+    {
+      "id": "disc-rev-egypt",
+      "split": "discovery",
+      "policy": "reverse",
+      "country": "Egypt",
+      "predicted": " Egypt",
+      "correct": true,
+      "targetOneToken": true,
+      "targetProb": 0.9885883331298828
+    },
+    {
+      "id": "disc-fwd-china",
+      "split": "discovery",
+      "policy": "forward",
+      "country": "China",
+      "predicted": " Beijing",
+      "correct": true,
+      "targetOneToken": true,
+      "targetProb": 0.9965779185295105
+    },
+    {
+      "id": "disc-rev-china",
+      "split": "discovery",
+      "policy": "reverse",
+      "country": "China",
+      "predicted": " China",
+      "correct": true,
+      "targetOneToken": true,
+      "targetProb": 0.9813810586929321
+    },
+    {
+      "id": "para-fwd-spain",
+      "split": "paraphrase",
+      "policy": "forward",
+      "country": "Spain",
+      "predicted": " Madrid",
+      "correct": true,
+      "targetOneToken": true,
+      "targetProb": 0.9990242719650269
+    },
+    {
+      "id": "para-rev-spain",
+      "split": "paraphrase",
+      "policy": "reverse",
+      "country": "Spain",
+      "predicted": " Spain",
+      "correct": true,
+      "targetOneToken": true,
+      "targetProb": 0.9769734740257263
+    },
+    {
+      "id": "para-fwd-france",
+      "split": "paraphrase",
+      "policy": "forward",
+      "country": "France",
+      "predicted": " Paris",
+      "correct": true,
+      "targetOneToken": true,
+      "targetProb": 0.9955785870552063
+    },
+    {
+      "id": "para-rev-france",
+      "split": "paraphrase",
+      "policy": "reverse",
+      "country": "France",
+      "predicted": " France",
+      "correct": true,
+      "targetOneToken": true,
+      "targetProb": 0.978996753692627
+    },
+    {
+      "id": "para-fwd-germany",
+      "split": "paraphrase",
+      "policy": "forward",
+      "country": "Germany",
+      "predicted": " Berlin",
+      "correct": true,
+      "targetOneToken": true,
+      "targetProb": 0.9969578981399536
+    },
+    {
+      "id": "para-rev-germany",
+      "split": "paraphrase",
+      "policy": "reverse",
+      "country": "Germany",
+      "predicted": " Germany",
+      "correct": true,
+      "targetOneToken": true,
+      "targetProb": 0.9663193821907043
+    },
+    {
+      "id": "para-fwd-japan",
+      "split": "paraphrase",
+      "policy": "forward",
+      "country": "Japan",
+      "predicted": " Tokyo",
+      "correct": true,
+      "targetOneToken": true,
+      "targetProb": 0.9959020018577576
+    },
+    {
+      "id": "para-rev-japan",
+      "split": "paraphrase",
+      "policy": "reverse",
+      "country": "Japan",
+      "predicted": " Japan",
+      "correct": true,
+      "targetOneToken": true,
+      "targetProb": 0.987600564956665
+    },
+    {
+      "id": "para-fwd-egypt",
+      "split": "paraphrase",
+      "policy": "forward",
+      "country": "Egypt",
+      "predicted": " Cairo",
+      "correct": true,
+      "targetOneToken": true,
+      "targetProb": 0.9922463297843933
+    },
+    {
+      "id": "para-rev-egypt",
+      "split": "paraphrase",
+      "policy": "reverse",
+      "country": "Egypt",
+      "predicted": " Egypt",
+      "correct": true,
+      "targetOneToken": true,
+      "targetProb": 0.9851646423339844
+    },
+    {
+      "id": "para-fwd-china",
+      "split": "paraphrase",
+      "policy": "forward",
+      "country": "China",
+      "predicted": " Beijing",
+      "correct": true,
+      "targetOneToken": true,
+      "targetProb": 0.9737303256988525
+    },
+    {
+      "id": "para-rev-china",
+      "split": "paraphrase",
+      "policy": "reverse",
+      "country": "China",
+      "predicted": " China",
+      "correct": true,
+      "targetOneToken": true,
+      "targetProb": 0.9564118385314941
+    },
+    {
+      "id": "hold-fwd-portugal",
+      "split": "unseen",
+      "policy": "forward",
+      "country": "Portugal",
+      "predicted": " Lisbon",
+      "correct": true,
+      "targetOneToken": true,
+      "targetProb": 0.9966469407081604
+    },
+    {
+      "id": "hold-rev-portugal",
+      "split": "unseen",
+      "policy": "reverse",
+      "country": "Portugal",
+      "predicted": " Portugal",
+      "correct": true,
+      "targetOneToken": true,
+      "targetProb": 0.9857116341590881
+    },
+    {
+      "id": "hold-fwd-poland",
+      "split": "unseen",
+      "policy": "forward",
+      "country": "Poland",
+      "predicted": " Warsaw",
+      "correct": true,
+      "targetOneToken": true,
+      "targetProb": 0.9998701810836792
+    },
+    {
+      "id": "hold-rev-poland",
+      "split": "unseen",
+      "policy": "reverse",
+      "country": "Poland",
+      "predicted": " Poland",
+      "correct": true,
+      "targetOneToken": true,
+      "targetProb": 0.9197888970375061
+    },
+    {
+      "id": "hold-fwd-austria",
+      "split": "unseen",
+      "policy": "forward",
+      "country": "Austria",
+      "predicted": " Vienna",
+      "correct": true,
+      "targetOneToken": true,
+      "targetProb": 0.9953289031982422
+    },
+    {
+      "id": "hold-rev-austria",
+      "split": "unseen",
+      "policy": "reverse",
+      "country": "Austria",
+      "predicted": " Austria",
+      "correct": true,
+      "targetOneToken": true,
+      "targetProb": 0.8941898941993713
+    },
+    {
+      "id": "hold-fwd-norway",
+      "split": "unseen",
+      "policy": "forward",
+      "country": "Norway",
+      "predicted": " Oslo",
+      "correct": true,
+      "targetOneToken": true,
+      "targetProb": 0.9986909031867981
+    },
+    {
+      "id": "hold-rev-norway",
+      "split": "unseen",
+      "policy": "reverse",
+      "country": "Norway",
+      "predicted": " Norway",
+      "correct": true,
+      "targetOneToken": true,
+      "targetProb": 0.9894066452980042
+    },
+    {
+      "id": "hold-fwd-sweden",
+      "split": "unseen",
+      "policy": "forward",
+      "country": "Sweden",
+      "predicted": " Stockholm",
+      "correct": true,
+      "targetOneToken": true,
+      "targetProb": 0.9995476603507996
+    },
+    {
+      "id": "hold-rev-sweden",
+      "split": "unseen",
+      "policy": "reverse",
+      "country": "Sweden",
+      "predicted": " Sweden",
+      "correct": true,
+      "targetOneToken": true,
+      "targetProb": 0.97800213098526
+    },
+    {
+      "id": "hold-fwd-finland",
+      "split": "unseen",
+      "policy": "forward",
+      "country": "Finland",
+      "predicted": " Helsinki",
+      "correct": true,
+      "targetOneToken": true,
+      "targetProb": 0.9954484105110168
+    },
+    {
+      "id": "hold-rev-finland",
+      "split": "unseen",
+      "policy": "reverse",
+      "country": "Finland",
+      "predicted": " Finland",
+      "correct": true,
+      "targetOneToken": true,
+      "targetProb": 0.9760518074035645
+    }
+  ]
+}

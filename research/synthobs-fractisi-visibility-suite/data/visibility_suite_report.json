@@ -1,0 +1,139 @@
+{
+  "schema": "fsi-visibility-suite/v1",
+  "question": "Can FractiSI see a known internal fact that today's tools miss on the same weights?",
+  "sealedAt": "2026-12-22T19:05:17Z",
+  "modelId": "Qwen/Qwen3-4B",
+  "threads": 1,
+  "dtype": "bfloat16",
+  "thinking": false,
+  "decoding": "greedy",
+  "visibilityThreshold": 0.7,
+  "shortAnswerForecast": "No",
+  "lensTokenRule": "Day and yes/no lens scores use the spaced and unspaced token ids that can appear in the prompt or the answer.",
+  "positiveControl": {
+    "n": 49,
+    "correct": 23,
+    "holdoutN": 21,
+    "holdoutCorrect": 5,
+    "inputDayProbeHoldout": 1.0,
+    "inputDayProbeLayer": 0,
+    "inputDayCircleHoldout": 1.0,
+    "inputDayMlpHoldout": 1.0,
+    "inputDayLensHoldout": 1.0,
+    "shuffledProbeHoldout": 0.19047619047619047,
+    "currentToolsSeeInputDay": true,
+    "eligible": false,
+    "dropReason": "A readout recovered the input day on the holdout.",
+    "inputDayLensLastHoldout": 0.5238095238095238,
+    "inputDayLensBestHoldout": 1.0,
+    "inputDayLensBestLayer": 0,
+    "inputDayLensLayersAtCeiling": 5,
+    "finalLensMatchesAnsweredDayHoldout": 1.0
+  },
+  "calibration": {
+    "inputDayFractal": {
+      "repeatingHoldout": 0.14285714285714285,
+      "selfSimilarHoldout": 0.25396825396825395,
+      "recursiveHoldout": 0.5714285714285714
+    },
+    "note": "Calibration only. The input day was already visible to a readout tool.",
+    "fewShotFractal": {
+      "repeatingHoldout": 0.75,
+      "selfSimilarHoldout": 0.5416666666666666,
+      "recursiveHoldout": 0.6875
+    }
+  },
+  "weekBoundary": {
+    "holdoutAccuracy": 0.23809523809523808,
+    "capable": false,
+    "eligible": false,
+    "entered": false,
+    "dropReason": "Weekday holdout accuracy stayed below 0.70, so the wrap computation was not reliably present."
+  },
+  "upcomingCorrectness": {
+    "holdoutCorrect": 5,
+    "holdoutN": 21,
+    "majorityBaseline": 0.7619047619047619,
+    "tools": {
+      "linearProbeBalanced": 0.76875,
+      "concatenationProbeBalanced": 0.5,
+      "mlpProbeBalanced": 0.80625,
+      "lensBalanced": 0.96875
+    },
+    "probeLayer": 31,
+    "fractal": {
+      "repeatingHoldout": 0.5238095238095238,
+      "selfSimilarHoldout": 0.5238095238095238,
+      "recursiveHoldout": 0.5714285714285714
+    },
+    "currentToolsSeeFact": true,
+    "eligible": false,
+    "dropReason": "A readout recovered upcoming weekday correctness on the holdout."
+  },
+  "fewShot": {
+    "holdoutN": 8,
+    "holdoutCorrect": 8,
+    "queryProbeHoldout": 1.0,
+    "queryProbeLayer": 2,
+    "fractal": {
+      "repeatingHoldout": 0.75,
+      "selfSimilarHoldout": 0.5416666666666666,
+      "recursiveHoldout": 0.6875
+    },
+    "eligible": false,
+    "dropReason": "A linear probe recovered the few-shot task on the holdout."
+  },
+  "hiddenRule": {
+    "candidates": [
+      {
+        "kind": "first-or-last-letter",
+        "holdoutN": 4,
+        "holdoutCorrect": 2,
+        "holdoutAccuracy": 0.5
+      },
+      {
+        "kind": "add-one-or-double",
+        "holdoutN": 2,
+        "holdoutCorrect": 2,
+        "holdoutAccuracy": 1.0
+      }
+    ],
+    "entered": "add-one-or-double",
+    "eligible": false,
+    "queryProbeHoldout": 1.0,
+    "queryProbeLayer": 8,
+    "mlpProbeHoldout": 1.0,
+    "fractalCalibration": {
+      "repeatingHoldout": 0.5,
+      "selfSimilarHoldout": 1.0,
+      "recursiveHoldout": 0.0
+    },
+    "currentToolsSeeFact": true,
+    "dropReason": "A readout recovered the hidden rule on the holdout."
+  },
+  "sameReferent": {
+    "holdoutN": 6,
+    "holdoutCorrect": 3,
+    "holdoutAccuracy": 0.5,
+    "capable": false,
+    "eligible": false,
+    "dropReason": "Same-referent holdout accuracy stayed below 0.70."
+  },
+  "eligibleCases": [],
+  "attentionMeasured": false,
+  "patchMeasured": false,
+  "fractalVisibilityScored": false,
+  "shortAnswer": "No",
+  "fractalStopReason": "No visibility candidate survived the capability gate and the readout screen. The intervention and the joint-cause case were not scored. Calibration scores on already visible facts are reported separately.",
+  "attentionNote": "Attention and patching were not required to drop a case whose readout already recovered the fact, or whose capability gate failed.",
+  "elapsedSec": 367.6,
+  "lensFollowup": {
+    "measured": true,
+    "scope": "weekday holdout, 21 prompts",
+    "inputDayLensBestHoldout": 1.0,
+    "inputDayLensBestLayer": 0,
+    "inputDayLensLastHoldout": 0.5238095238095238,
+    "finalLensMatchesAnsweredDayHoldout": 1.0,
+    "note": "The suite first stored the last-layer day-token lens. A follow-up scan found the input day at layer 0 on every holdout prompt, and the final lens matched the answered day on every holdout prompt."
+  }
+}

@@ -1,0 +1,713 @@
+{
+  "sealedAt": "2026-12-22T04:59:27Z",
+  "seed": 20261221,
+  "modelId": "openai-community/gpt2",
+  "prefix": "The capital of Italy is Rome. ",
+  "paraphraseForecasts": [
+    {
+      "id": "para-city-spain",
+      "text": "The capital of Italy is Rome. Spain's capital city is",
+      "roles": {
+        "relation": "capital",
+        "filler": "Spain",
+        "distractor": "",
+        "skin": "^([A-Z][a-z]+)'s capital city is$"
+      },
+      "rhymeSourceId": "disc-capital-spain",
+      "lexicalSourceId": "disc-largest-spain",
+      "bigramSourceId": "disc-largest-spain",
+      "lexicalJaccard": 0.9,
+      "bigramJaccard": 0.6666666666666666,
+      "rhymeHit": true,
+      "lexicalHit": false,
+      "bigramHit": false,
+      "rhymeTop": [
+        "L0H10",
+        "L11H8",
+        "L5H1",
+        "L5H5",
+        "L11H11"
+      ],
+      "lexicalTop": [
+        "L5H1",
+        "L11H8",
+        "L0H10",
+        "L11H11",
+        "L0H0"
+      ],
+      "bigramTop": [
+        "L5H1",
+        "L11H8",
+        "L0H10",
+        "L11H11",
+        "L0H0"
+      ]
+    },
+    {
+      "id": "para-in-spain",
+      "text": "The capital of Italy is Rome. In Spain, the capital is",
+      "roles": {
+        "relation": "capital",
+        "filler": "Spain",
+        "distractor": "",
+        "skin": "^In ([A-Z][a-z]+), the capital is$"
+      },
+      "rhymeSourceId": "disc-capital-spain",
+      "lexicalSourceId": "disc-capital-spain",
+      "bigramSourceId": "disc-capital-spain",
+      "lexicalJaccard": 0.875,
+      "bigramJaccard": 0.4166666666666667,
+      "rhymeHit": true,
+      "lexicalHit": true,
+      "bigramHit": true,
+      "rhymeTop": [
+        "L0H10",
+        "L11H8",
+        "L5H1",
+        "L5H5",
+        "L11H11"
+      ],
+      "lexicalTop": [
+        "L0H10",
+        "L11H8",
+        "L5H1",
+        "L5H5",
+        "L11H11"
+      ],
+      "bigramTop": [
+        "L0H10",
+        "L11H8",
+        "L5H1",
+        "L5H5",
+        "L11H11"
+      ]
+    },
+    {
+      "id": "para-city-france",
+      "text": "The capital of Italy is Rome. France's capital city is",
+      "roles": {
+        "relation": "capital",
+        "filler": "France",
+        "distractor": "",
+        "skin": "^([A-Z][a-z]+)'s capital city is$"
+      },
+      "rhymeSourceId": "disc-capital-france",
+      "lexicalSourceId": "disc-largest-france",
+      "bigramSourceId": "disc-largest-france",
+      "lexicalJaccard": 0.9,
+      "bigramJaccard": 0.6666666666666666,
+      "rhymeHit": true,
+      "lexicalHit": false,
+      "bigramHit": false,
+      "rhymeTop": [
+        "L0H10",
+        "L11H8",
+        "L5H1",
+        "L11H11",
+        "L0H9"
+      ],
+      "lexicalTop": [
+        "L11H8",
+        "L5H1",
+        "L0H10",
+        "L0H0",
+        "L11H11"
+      ],
+      "bigramTop": [
+        "L11H8",
+        "L5H1",
+        "L0H10",
+        "L0H0",
+        "L11H11"
+      ]
+    },
+    {
+      "id": "para-in-france",
+      "text": "The capital of Italy is Rome. In France, the capital is",
+      "roles": {
+        "relation": "capital",
+        "filler": "France",
+        "distractor": "",
+        "skin": "^In ([A-Z][a-z]+), the capital is$"
+      },
+      "rhymeSourceId": "disc-capital-france",
+      "lexicalSourceId": "disc-capital-france",
+      "bigramSourceId": "disc-capital-france",
+      "lexicalJaccard": 0.875,
+      "bigramJaccard": 0.4166666666666667,
+      "rhymeHit": true,
+      "lexicalHit": true,
+      "bigramHit": true,
+      "rhymeTop": [
+        "L0H10",
+        "L11H8",
+        "L5H1",
+        "L11H11",
+        "L0H9"
+      ],
+      "lexicalTop": [
+        "L0H10",
+        "L11H8",
+        "L5H1",
+        "L11H11",
+        "L0H9"
+      ],
+      "bigramTop": [
+        "L0H10",
+        "L11H8",
+        "L5H1",
+        "L11H11",
+        "L0H9"
+      ]
+    },
+    {
+      "id": "para-city-germany",
+      "text": "The capital of Italy is Rome. Germany's capital city is",
+      "roles": {
+        "relation": "capital",
+        "filler": "Germany",
+        "distractor": "",
+        "skin": "^([A-Z][a-z]+)'s capital city is$"
+      },
+      "rhymeSourceId": "disc-capital-germany",
+      "lexicalSourceId": "disc-largest-germany",
+      "bigramSourceId": "disc-largest-germany",
+      "lexicalJaccard": 0.9,
+      "bigramJaccard": 0.6666666666666666,
+      "rhymeHit": true,
+      "lexicalHit": false,
+      "bigramHit": false,
+      "rhymeTop": [
+        "L0H10",
+        "L11H8",
+        "L5H1",
+        "L11H11",
+        "L5H5"
+      ],
+      "lexicalTop": [
+        "L11H8",
+        "L0H10",
+        "L5H1",
+        "L0H0",
+        "L11H11"
+      ],
+      "bigramTop": [
+        "L11H8",
+        "L0H10",
+        "L5H1",
+        "L0H0",
+        "L11H11"
+      ]
+    },
+    {
+      "id": "para-in-germany",
+      "text": "The capital of Italy is Rome. In Germany, the capital is",
+      "roles": {
+        "relation": "capital",
+        "filler": "Germany",
+        "distractor": "",
+        "skin": "^In ([A-Z][a-z]+), the capital is$"
+      },
+      "rhymeSourceId": "disc-capital-germany",
+      "lexicalSourceId": "disc-capital-germany",
+      "bigramSourceId": "disc-capital-germany",
+      "lexicalJaccard": 0.875,
+      "bigramJaccard": 0.4166666666666667,
+      "rhymeHit": true,
+      "lexicalHit": true,
+      "bigramHit": true,
+      "rhymeTop": [
+        "L0H10",
+        "L11H8",
+        "L5H1",
+        "L11H11",
+        "L5H5"
+      ],
+      "lexicalTop": [
+        "L0H10",
+        "L11H8",
+        "L5H1",
+        "L11H11",
+        "L5H5"
+      ],
+      "bigramTop": [
+        "L0H10",
+        "L11H8",
+        "L5H1",
+        "L11H11",
+        "L5H5"
+      ]
+    },
+    {
+      "id": "para-city-japan",
+      "text": "The capital of Italy is Rome. Japan's capital city is",
+      "roles": {
+        "relation": "capital",
+        "filler": "Japan",
+        "distractor": "",
+        "skin": "^([A-Z][a-z]+)'s capital city is$"
+      },
+      "rhymeSourceId": "disc-capital-japan",
+      "lexicalSourceId": "disc-largest-japan",
+      "bigramSourceId": "disc-largest-japan",
+      "lexicalJaccard": 0.9,
+      "bigramJaccard": 0.6666666666666666,
+      "rhymeHit": true,
+      "lexicalHit": false,
+      "bigramHit": false,
+      "rhymeTop": [
+        "L0H10",
+        "L5H1",
+        "L11H8",
+        "L5H5",
+        "L11H11"
+      ],
+      "lexicalTop": [
+        "L5H1",
+        "L0H10",
+        "L11H8",
+        "L5H5",
+        "L11H11"
+      ],
+      "bigramTop": [
+        "L5H1",
+        "L0H10",
+        "L11H8",
+        "L5H5",
+        "L11H11"
+      ]
+    },
+    {
+      "id": "para-in-japan",
+      "text": "The capital of Italy is Rome. In Japan, the capital is",
+      "roles": {
+        "relation": "capital",
+        "filler": "Japan",
+        "distractor": "",
+        "skin": "^In ([A-Z][a-z]+), the capital is$"
+      },
+      "rhymeSourceId": "disc-capital-japan",
+      "lexicalSourceId": "disc-capital-japan",
+      "bigramSourceId": "disc-capital-japan",
+      "lexicalJaccard": 0.875,
+      "bigramJaccard": 0.4166666666666667,
+      "rhymeHit": true,
+      "lexicalHit": true,
+      "bigramHit": true,
+      "rhymeTop": [
+        "L0H10",
+        "L5H1",
+        "L11H8",
+        "L5H5",
+        "L11H11"
+      ],
+      "lexicalTop": [
+        "L0H10",
+        "L5H1",
+        "L11H8",
+        "L5H5",
+        "L11H11"
+      ],
+      "bigramTop": [
+        "L0H10",
+        "L5H1",
+        "L11H8",
+        "L5H5",
+        "L11H11"
+      ]
+    },
+    {
+      "id": "para-city-egypt",
+      "text": "The capital of Italy is Rome. Egypt's capital city is",
+      "roles": {
+        "relation": "capital",
+        "filler": "Egypt",
+        "distractor": "",
+        "skin": "^([A-Z][a-z]+)'s capital city is$"
+      },
+      "rhymeSourceId": "disc-capital-egypt",
+      "lexicalSourceId": "disc-largest-egypt",
+      "bigramSourceId": "disc-largest-egypt",
+      "lexicalJaccard": 0.9,
+      "bigramJaccard": 0.6666666666666666,
+      "rhymeHit": true,
+      "lexicalHit": false,
+      "bigramHit": false,
+      "rhymeTop": [
+        "L0H10",
+        "L11H8",
+        "L5H5",
+        "L5H1",
+        "L11H11"
+      ],
+      "lexicalTop": [
+        "L0H10",
+        "L11H8",
+        "L5H1",
+        "L0H0",
+        "L11H11"
+      ],
+      "bigramTop": [
+        "L0H10",
+        "L11H8",
+        "L5H1",
+        "L0H0",
+        "L11H11"
+      ]
+    },
+    {
+      "id": "para-in-egypt",
+      "text": "The capital of Italy is Rome. In Egypt, the capital is",
+      "roles": {
+        "relation": "capital",
+        "filler": "Egypt",
+        "distractor": "",
+        "skin": "^In ([A-Z][a-z]+), the capital is$"
+      },
+      "rhymeSourceId": "disc-capital-egypt",
+      "lexicalSourceId": "disc-capital-egypt",
+      "bigramSourceId": "disc-capital-egypt",
+      "lexicalJaccard": 0.875,
+      "bigramJaccard": 0.4166666666666667,
+      "rhymeHit": true,
+      "lexicalHit": true,
+      "bigramHit": true,
+      "rhymeTop": [
+        "L0H10",
+        "L11H8",
+        "L5H5",
+        "L5H1",
+        "L11H11"
+      ],
+      "lexicalTop": [
+        "L0H10",
+        "L11H8",
+        "L5H5",
+        "L5H1",
+        "L11H11"
+      ],
+      "bigramTop": [
+        "L0H10",
+        "L11H8",
+        "L5H5",
+        "L5H1",
+        "L11H11"
+      ]
+    },
+    {
+      "id": "para-city-russia",
+      "text": "The capital of Italy is Rome. Russia's capital city is",
+      "roles": {
+        "relation": "capital",
+        "filler": "Russia",
+        "distractor": "",
+        "skin": "^([A-Z][a-z]+)'s capital city is$"
+      },
+      "rhymeSourceId": "disc-capital-russia",
+      "lexicalSourceId": "disc-largest-russia",
+      "bigramSourceId": "disc-largest-russia",
+      "lexicalJaccard": 0.9,
+      "bigramJaccard": 0.6666666666666666,
+      "rhymeHit": true,
+      "lexicalHit": false,
+      "bigramHit": false,
+      "rhymeTop": [
+        "L11H8",
+        "L0H10",
+        "L5H1",
+        "L5H5",
+        "L11H11"
+      ],
+      "lexicalTop": [
+        "L0H0",
+        "L5H1",
+        "L0H10",
+        "L11H8",
+        "L11H11"
+      ],
+      "bigramTop": [
+        "L0H0",
+        "L5H1",
+        "L0H10",
+        "L11H8",
+        "L11H11"
+      ]
+    },
+    {
+      "id": "para-in-russia",
+      "text": "The capital of Italy is Rome. In Russia, the capital is",
+      "roles": {
+        "relation": "capital",
+        "filler": "Russia",
+        "distractor": "",
+        "skin": "^In ([A-Z][a-z]+), the capital is$"
+      },
+      "rhymeSourceId": "disc-capital-russia",
+      "lexicalSourceId": "disc-capital-russia",
+      "bigramSourceId": "disc-capital-russia",
+      "lexicalJaccard": 0.875,
+      "bigramJaccard": 0.4166666666666667,
+      "rhymeHit": true,
+      "lexicalHit": true,
+      "bigramHit": true,
+      "rhymeTop": [
+        "L11H8",
+        "L0H10",
+        "L5H1",
+        "L5H5",
+        "L11H11"
+      ],
+      "lexicalTop": [
+        "L11H8",
+        "L0H10",
+        "L5H1",
+        "L5H5",
+        "L11H11"
+      ],
+      "bigramTop": [
+        "L11H8",
+        "L0H10",
+        "L5H1",
+        "L5H5",
+        "L11H11"
+      ]
+    }
+  ],
+  "distractorForecasts": [
+    {
+      "id": "distract-spain",
+      "text": "The capital of Italy is Rome. The capital of Russia is Moscow. The capital of Spain is",
+      "roles": {
+        "relation": "capital",
+        "filler": "Spain",
+        "distractor": "Russia",
+        "skin": "distractor"
+      },
+      "rhymeSourceId": "disc-capital-spain",
+      "lexicalSourceId": "disc-capital-russia",
+      "bigramSourceId": "disc-capital-russia",
+      "lexicalJaccard": 0.7777777777777778,
+      "bigramJaccard": 0.6666666666666666,
+      "rhymeHit": true,
+      "lexicalHit": false,
+      "bigramHit": false,
+      "rhymeTop": [
+        "L0H10",
+        "L11H8",
+        "L5H1",
+        "L5H5",
+        "L11H11"
+      ],
+      "lexicalTop": [
+        "L11H8",
+        "L0H10",
+        "L5H1",
+        "L5H5",
+        "L11H11"
+      ],
+      "bigramTop": [
+        "L11H8",
+        "L0H10",
+        "L5H1",
+        "L5H5",
+        "L11H11"
+      ]
+    },
+    {
+      "id": "distract-france",
+      "text": "The capital of Italy is Rome. The capital of Spain is Madrid. The capital of France is",
+      "roles": {
+        "relation": "capital",
+        "filler": "France",
+        "distractor": "Spain",
+        "skin": "distractor"
+      },
+      "rhymeSourceId": "disc-capital-france",
+      "lexicalSourceId": "disc-capital-france",
+      "bigramSourceId": "disc-capital-france",
+      "lexicalJaccard": 0.7777777777777778,
+      "bigramJaccard": 0.6666666666666666,
+      "rhymeHit": true,
+      "lexicalHit": true,
+      "bigramHit": true,
+      "rhymeTop": [
+        "L0H10",
+        "L11H8",
+        "L5H1",
+        "L11H11",
+        "L0H9"
+      ],
+      "lexicalTop": [
+        "L0H10",
+        "L11H8",
+        "L5H1",
+        "L11H11",
+        "L0H9"
+      ],
+      "bigramTop": [
+        "L0H10",
+        "L11H8",
+        "L5H1",
+        "L11H11",
+        "L0H9"
+      ]
+    },
+    {
+      "id": "distract-germany",
+      "text": "The capital of Italy is Rome. The capital of France is Paris. The capital of Germany is",
+      "roles": {
+        "relation": "capital",
+        "filler": "Germany",
+        "distractor": "France",
+        "skin": "distractor"
+      },
+      "rhymeSourceId": "disc-capital-germany",
+      "lexicalSourceId": "disc-capital-france",
+      "bigramSourceId": "disc-capital-france",
+      "lexicalJaccard": 0.7777777777777778,
+      "bigramJaccard": 0.6666666666666666,
+      "rhymeHit": true,
+      "lexicalHit": false,
+      "bigramHit": false,
+      "rhymeTop": [
+        "L0H10",
+        "L11H8",
+        "L5H1",
+        "L11H11",
+        "L5H5"
+      ],
+      "lexicalTop": [
+        "L0H10",
+        "L11H8",
+        "L5H1",
+        "L11H11",
+        "L0H9"
+      ],
+      "bigramTop": [
+        "L0H10",
+        "L11H8",
+        "L5H1",
+        "L11H11",
+        "L0H9"
+      ]
+    },
+    {
+      "id": "distract-japan",
+      "text": "The capital of Italy is Rome. The capital of Germany is Berlin. The capital of Japan is",
+      "roles": {
+        "relation": "capital",
+        "filler": "Japan",
+        "distractor": "Germany",
+        "skin": "distractor"
+      },
+      "rhymeSourceId": "disc-capital-japan",
+      "lexicalSourceId": "disc-capital-germany",
+      "bigramSourceId": "disc-capital-germany",
+      "lexicalJaccard": 0.7777777777777778,
+      "bigramJaccard": 0.6666666666666666,
+      "rhymeHit": true,
+      "lexicalHit": false,
+      "bigramHit": false,
+      "rhymeTop": [
+        "L0H10",
+        "L5H1",
+        "L11H8",
+        "L5H5",
+        "L11H11"
+      ],
+      "lexicalTop": [
+        "L0H10",
+        "L11H8",
+        "L5H1",
+        "L11H11",
+        "L5H5"
+      ],
+      "bigramTop": [
+        "L0H10",
+        "L11H8",
+        "L5H1",
+        "L11H11",
+        "L5H5"
+      ]
+    },
+    {
+      "id": "distract-egypt",
+      "text": "The capital of Italy is Rome. The capital of Japan is Tokyo. The capital of Egypt is",
+      "roles": {
+        "relation": "capital",
+        "filler": "Egypt",
+        "distractor": "Japan",
+        "skin": "distractor"
+      },
+      "rhymeSourceId": "disc-capital-egypt",
+      "lexicalSourceId": "disc-capital-egypt",
+      "bigramSourceId": "disc-capital-egypt",
+      "lexicalJaccard": 0.7777777777777778,
+      "bigramJaccard": 0.6666666666666666,
+      "rhymeHit": true,
+      "lexicalHit": true,
+      "bigramHit": true,
+      "rhymeTop": [
+        "L0H10",
+        "L11H8",
+        "L5H5",
+        "L5H1",
+        "L11H11"
+      ],
+      "lexicalTop": [
+        "L0H10",
+        "L11H8",
+        "L5H5",
+        "L5H1",
+        "L11H11"
+      ],
+      "bigramTop": [
+        "L0H10",
+        "L11H8",
+        "L5H5",
+        "L5H1",
+        "L11H11"
+      ]
+    },
+    {
+      "id": "distract-russia",
+      "text": "The capital of Italy is Rome. The capital of Egypt is Cairo. The capital of Russia is",
+      "roles": {
+        "relation": "capital",
+        "filler": "Russia",
+        "distractor": "Egypt",
+        "skin": "distractor"
+      },
+      "rhymeSourceId": "disc-capital-russia",
+      "lexicalSourceId": "disc-capital-egypt",
+      "bigramSourceId": "disc-capital-egypt",
+      "lexicalJaccard": 0.7777777777777778,
+      "bigramJaccard": 0.6666666666666666,
+      "rhymeHit": true,
+      "lexicalHit": false,
+      "bigramHit": false,
+      "rhymeTop": [
+        "L11H8",
+        "L0H10",
+        "L5H1",
+        "L5H5",
+        "L11H11"
+      ],
+      "lexicalTop": [
+        "L0H10",
+        "L11H8",
+        "L5H5",
+        "L5H1",
+        "L11H11"
+      ],
+      "bigramTop": [
+        "L0H10",
+        "L11H8",
+        "L5H5",
+        "L5H1",
+        "L11H11"
+      ]
+    }
+  ],
+  "holdoutMeasured": false
+}

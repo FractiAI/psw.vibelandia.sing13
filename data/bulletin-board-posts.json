@@ -1,8 +1,21 @@
 {
   "schema": "ss-vibelandia-bulletin-board/v1",
   "boardTitle": "SS Vibelandia Bulletin Board",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "posts": [
+    {
+      "id": "daily-2026-12-27-synthobs-born-again-world-model-2026-12",
+      "posted": "2026-12-27",
+      "featured": true,
+      "title": "Can a Superintelligent Machine Undergo a Born-Again Transition into a More Comprehensive World Model?",
+      "subtitle": "News of the day · Sunday, December 27",
+      "summary": "Yes. The corrected board demonstrated the transition. After the examples were removed, the nested ledger scored 1.000. This is a demonstration, not a proof.",
+      "href": "/ship-blog/born-again-world-model",
+      "pill": "TODAY",
+      "docRef": "synthobs-born-again-world-model-2026-12",
+      "contact": "info@fractiai.com",
+      "steward": "daily-ship-bulletin"
+    },
     {
       "id": "daily-2026-12-26-synthobs-fractisi-lean-rhyming-2026-12",
       "posted": "2026-12-26",

@@ -1,8 +1,22 @@
 {
   "schema": "standalone-suite-manifest/v1",
   "owner": "FractiAI",
-  "updatedAt": "2026-12-25",
+  "updatedAt": "2027-01-01",
   "suites": [
+    {
+      "id": "synthobs-fsi-alignment-expedition",
+      "path": "research/synthobs-fsi-alignment-expedition",
+      "github": "https://github.com/FractiAI/synthobs-fsi-alignment-expedition",
+      "description": "FSI-ALIGNMENT-001 · human and AI alignment-failure patterns · application companion · not a shared-mechanism proof",
+      "paperIds": [
+        "synthobs-fsi-alignment-expedition-2027-01"
+      ],
+      "extraDocs": [
+        "docs/SYNTHOBS_FSI_ALIGNMENT_EXPEDITION_EGS_2027-01.md",
+        "interfaces/blog-fsi-alignment-expedition-2027-01.html",
+        "research/synthobs-fsi-alignment-expedition/README.md"
+      ]
+    },
     {
       "id": "synthobs-born-again-world-model",
       "path": "research/synthobs-born-again-world-model",

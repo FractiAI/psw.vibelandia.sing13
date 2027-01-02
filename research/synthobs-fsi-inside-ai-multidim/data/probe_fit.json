@@ -1,0 +1,36 @@
+{
+  "schema": "fsi-inside-ai-multidim-probe-fit/v1",
+  "note": "Fit check after the sealed board. It does not change the sealed holdout rates.",
+  "probeTrainShared": {
+    "slotAccuracy": 1.0,
+    "allFourRate": 1.0,
+    "hits": 192,
+    "total": 192
+  },
+  "holdoutShared": {
+    "slotAccuracy": 0.3020833333333333,
+    "allFourRate": 0.0,
+    "hits": 29,
+    "total": 96
+  },
+  "probeTrainAsked": {
+    "accuracy": 1.0,
+    "hits": 192,
+    "total": 192
+  },
+  "holdoutAsked": {
+    "accuracy": 0.9270833333333334,
+    "hits": 89,
+    "total": 96
+  },
+  "probeTrainUnasked": {
+    "accuracy": 0.3333333333333333,
+    "hits": 192,
+    "total": 576
+  },
+  "holdoutUnasked": {
+    "accuracy": 0.3229166666666667,
+    "hits": 93,
+    "total": 288
+  }
+}

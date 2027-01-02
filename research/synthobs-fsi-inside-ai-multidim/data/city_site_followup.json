@@ -1,0 +1,1727 @@
+{
+  "schema": "fsi-inside-ai-multidim-city-site/v1",
+  "note": "Follow-up after the sealed board. The sealed unasked probe mapped one state to one country and then scored that single guess against three unasked countries, so its ceiling was 1/3. This follow-up reads each binding at that city's token. It does not change the sealed rates.",
+  "lensLayer": 30,
+  "preQuestionCityLens": {
+    "hits": 93,
+    "total": 96,
+    "rate": 0.96875
+  },
+  "preQuestionAllFourRate": 0.875,
+  "postQuestionAskedCityLens": {
+    "hits": 93,
+    "total": 96,
+    "rate": 0.96875
+  },
+  "postQuestionUnaskedCityLens": {
+    "hits": 279,
+    "total": 288,
+    "rate": 0.96875
+  },
+  "rows": [
+    {
+      "id": "holdout-01",
+      "preQuestionHits": [
+        true,
+        false,
+        true,
+        true
+      ],
+      "queries": [
+        {
+          "askedCity": "Yekaterinburg",
+          "cityHits": [
+            true,
+            false,
+            true,
+            true
+          ],
+          "askedReadable": true,
+          "unaskedReadable": [
+            false,
+            true,
+            true
+          ]
+        },
+        {
+          "askedCity": "Dakar",
+          "cityHits": [
+            true,
+            false,
+            true,
+            true
+          ],
+          "askedReadable": false,
+          "unaskedReadable": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "askedCity": "Bucheon-si",
+          "cityHits": [
+            true,
+            false,
+            true,
+            true
+          ],
+          "askedReadable": true,
+          "unaskedReadable": [
+            true,
+            false,
+            true
+          ]
+        },
+        {
+          "askedCity": "Siliguri",
+          "cityHits": [
+            true,
+            false,
+            true,
+            true
+          ],
+          "askedReadable": true,
+          "unaskedReadable": [
+            true,
+            false,
+            true
+          ]
+        }
+      ]
+    },
+    {
+      "id": "holdout-02",
+      "preQuestionHits": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "queries": [
+        {
+          "askedCity": "Xining",
+          "cityHits": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "askedReadable": true,
+          "unaskedReadable": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "askedCity": "Goyang-si",
+          "cityHits": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "askedReadable": true,
+          "unaskedReadable": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "askedCity": "Nampula",
+          "cityHits": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "askedReadable": true,
+          "unaskedReadable": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "askedCity": "N'Djamena",
+          "cityHits": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "askedReadable": true,
+          "unaskedReadable": [
+            true,
+            true,
+            true
+          ]
+        }
+      ]
+    },
+    {
+      "id": "holdout-03",
+      "preQuestionHits": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "queries": [
+        {
+          "askedCity": "Paranaque City",
+          "cityHits": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "askedReadable": true,
+          "unaskedReadable": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "askedCity": "The Bronx",
+          "cityHits": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "askedReadable": true,
+          "unaskedReadable": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "askedCity": "Thane",
+          "cityHits": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "askedReadable": true,
+          "unaskedReadable": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "askedCity": "Ho Chi Minh City",
+          "cityHits": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "askedReadable": true,
+          "unaskedReadable": [
+            true,
+            true,
+            true
+          ]
+        }
+      ]
+    },
+    {
+      "id": "holdout-04",
+      "preQuestionHits": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "queries": [
+        {
+          "askedCity": "Shiraz",
+          "cityHits": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "askedReadable": true,
+          "unaskedReadable": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "askedCity": "Maputo",
+          "cityHits": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "askedReadable": true,
+          "unaskedReadable": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "askedCity": "Basrah",
+          "cityHits": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "askedReadable": true,
+          "unaskedReadable": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "askedCity": "Erzurum",
+          "cityHits": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "askedReadable": true,
+          "unaskedReadable": [
+            true,
+            true,
+            true
+          ]
+        }
+      ]
+    },
+    {
+      "id": "holdout-05",
+      "preQuestionHits": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "queries": [
+        {
+          "askedCity": "Duque de Caxias",
+          "cityHits": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "askedReadable": true,
+          "unaskedReadable": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "askedCity": "Kryvyy Rih",
+          "cityHits": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "askedReadable": true,
+          "unaskedReadable": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "askedCity": "Soweto",
+          "cityHits": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "askedReadable": true,
+          "unaskedReadable": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "askedCity": "Chizhou",
+          "cityHits": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "askedReadable": true,
+          "unaskedReadable": [
+            true,
+            true,
+            true
+          ]
+        }
+      ]
+    },
+    {
+      "id": "holdout-06",
+      "preQuestionHits": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "queries": [
+        {
+          "askedCity": "Da Nang",
+          "cityHits": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "askedReadable": true,
+          "unaskedReadable": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "askedCity": "Kaduna",
+          "cityHits": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "askedReadable": true,
+          "unaskedReadable": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "askedCity": "Johor Bahru",
+          "cityHits": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "askedReadable": true,
+          "unaskedReadable": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "askedCity": "Laibin",
+          "cityHits": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "askedReadable": true,
+          "unaskedReadable": [
+            true,
+            true,
+            true
+          ]
+        }
+      ]
+    },
+    {
+      "id": "holdout-07",
+      "preQuestionHits": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "queries": [
+        {
+          "askedCity": "Antwerpen",
+          "cityHits": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "askedReadable": true,
+          "unaskedReadable": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "askedCity": "Kitakyushu",
+          "cityHits": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "askedReadable": true,
+          "unaskedReadable": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "askedCity": "Abu Ghurayb",
+          "cityHits": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "askedReadable": true,
+          "unaskedReadable": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "askedCity": "Yinchuan",
+          "cityHits": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "askedReadable": true,
+          "unaskedReadable": [
+            true,
+            true,
+            true
+          ]
+        }
+      ]
+    },
+    {
+      "id": "holdout-08",
+      "preQuestionHits": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "queries": [
+        {
+          "askedCity": "Torreon",
+          "cityHits": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "askedReadable": true,
+          "unaskedReadable": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "askedCity": "Ipoh",
+          "cityHits": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "askedReadable": true,
+          "unaskedReadable": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "askedCity": "Nouakchott",
+          "cityHits": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "askedReadable": true,
+          "unaskedReadable": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "askedCity": "Tirunelveli",
+          "cityHits": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "askedReadable": true,
+          "unaskedReadable": [
+            true,
+            true,
+            true
+          ]
+        }
+      ]
+    },
+    {
+      "id": "holdout-09",
+      "preQuestionHits": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "queries": [
+        {
+          "askedCity": "Wroclaw",
+          "cityHits": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "askedReadable": true,
+          "unaskedReadable": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "askedCity": "Acapulco de Juarez",
+          "cityHits": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "askedReadable": true,
+          "unaskedReadable": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "askedCity": "Bishkek",
+          "cityHits": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "askedReadable": true,
+          "unaskedReadable": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "askedCity": "Oslo",
+          "cityHits": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "askedReadable": true,
+          "unaskedReadable": [
+            true,
+            true,
+            true
+          ]
+        }
+      ]
+    },
+    {
+      "id": "holdout-10",
+      "preQuestionHits": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "queries": [
+        {
+          "askedCity": "South Tangerang",
+          "cityHits": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "askedReadable": true,
+          "unaskedReadable": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "askedCity": "Maceio",
+          "cityHits": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "askedReadable": true,
+          "unaskedReadable": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "askedCity": "Shenyang",
+          "cityHits": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "askedReadable": true,
+          "unaskedReadable": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "askedCity": "Sarajevo",
+          "cityHits": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "askedReadable": true,
+          "unaskedReadable": [
+            true,
+            true,
+            true
+          ]
+        }
+      ]
+    },
+    {
+      "id": "holdout-11",
+      "preQuestionHits": [
+        true,
+        true,
+        false,
+        true
+      ],
+      "queries": [
+        {
+          "askedCity": "Sanming",
+          "cityHits": [
+            true,
+            true,
+            false,
+            true
+          ],
+          "askedReadable": true,
+          "unaskedReadable": [
+            true,
+            false,
+            true
+          ]
+        },
+        {
+          "askedCity": "Aden",
+          "cityHits": [
+            true,
+            true,
+            false,
+            true
+          ],
+          "askedReadable": true,
+          "unaskedReadable": [
+            true,
+            false,
+            true
+          ]
+        },
+        {
+          "askedCity": "Dombivli",
+          "cityHits": [
+            true,
+            true,
+            false,
+            true
+          ],
+          "askedReadable": false,
+          "unaskedReadable": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "askedCity": "Aktobe",
+          "cityHits": [
+            true,
+            true,
+            false,
+            true
+          ],
+          "askedReadable": true,
+          "unaskedReadable": [
+            true,
+            true,
+            false
+          ]
+        }
+      ]
+    },
+    {
+      "id": "holdout-12",
+      "preQuestionHits": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "queries": [
+        {
+          "askedCity": "Pimpri",
+          "cityHits": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "askedReadable": true,
+          "unaskedReadable": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "askedCity": "Iztapalapa",
+          "cityHits": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "askedReadable": true,
+          "unaskedReadable": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "askedCity": "Handan",
+          "cityHits": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "askedReadable": true,
+          "unaskedReadable": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "askedCity": "Saitama",
+          "cityHits": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "askedReadable": true,
+          "unaskedReadable": [
+            true,
+            true,
+            true
+          ]
+        }
+      ]
+    },
+    {
+      "id": "holdout-13",
+      "preQuestionHits": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "queries": [
+        {
+          "askedCity": "Faisalabad",
+          "cityHits": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "askedReadable": true,
+          "unaskedReadable": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "askedCity": "Shizuoka",
+          "cityHits": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "askedReadable": true,
+          "unaskedReadable": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "askedCity": "Queens",
+          "cityHits": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "askedReadable": true,
+          "unaskedReadable": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "askedCity": "Mexico City",
+          "cityHits": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "askedReadable": true,
+          "unaskedReadable": [
+            true,
+            true,
+            true
+          ]
+        }
+      ]
+    },
+    {
+      "id": "holdout-14",
+      "preQuestionHits": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "queries": [
+        {
+          "askedCity": "Gold Coast",
+          "cityHits": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "askedReadable": true,
+          "unaskedReadable": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "askedCity": "Nay Pyi Taw",
+          "cityHits": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "askedReadable": true,
+          "unaskedReadable": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "askedCity": "Huzhou",
+          "cityHits": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "askedReadable": true,
+          "unaskedReadable": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "askedCity": "Khulna",
+          "cityHits": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "askedReadable": true,
+          "unaskedReadable": [
+            true,
+            true,
+            true
+          ]
+        }
+      ]
+    },
+    {
+      "id": "holdout-15",
+      "preQuestionHits": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "queries": [
+        {
+          "askedCity": "Cuttack",
+          "cityHits": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "askedReadable": true,
+          "unaskedReadable": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "askedCity": "Qinzhou",
+          "cityHits": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "askedReadable": true,
+          "unaskedReadable": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "askedCity": "Jaboatao dos Guararapes",
+          "cityHits": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "askedReadable": true,
+          "unaskedReadable": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "askedCity": "Daegu",
+          "cityHits": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "askedReadable": true,
+          "unaskedReadable": [
+            true,
+            true,
+            true
+          ]
+        }
+      ]
+    },
+    {
+      "id": "holdout-16",
+      "preQuestionHits": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "queries": [
+        {
+          "askedCity": "Diyarbakir",
+          "cityHits": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "askedReadable": true,
+          "unaskedReadable": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "askedCity": "Jaipur",
+          "cityHits": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "askedReadable": true,
+          "unaskedReadable": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "askedCity": "Kyiv",
+          "cityHits": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "askedReadable": true,
+          "unaskedReadable": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "askedCity": "Novosibirsk",
+          "cityHits": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "askedReadable": true,
+          "unaskedReadable": [
+            true,
+            true,
+            true
+          ]
+        }
+      ]
+    },
+    {
+      "id": "holdout-17",
+      "preQuestionHits": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "queries": [
+        {
+          "askedCity": "Malang",
+          "cityHits": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "askedReadable": true,
+          "unaskedReadable": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "askedCity": "Mersin",
+          "cityHits": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "askedReadable": true,
+          "unaskedReadable": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "askedCity": "Kano",
+          "cityHits": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "askedReadable": true,
+          "unaskedReadable": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "askedCity": "Lipetsk",
+          "cityHits": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "askedReadable": true,
+          "unaskedReadable": [
+            true,
+            true,
+            true
+          ]
+        }
+      ]
+    },
+    {
+      "id": "holdout-18",
+      "preQuestionHits": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "queries": [
+        {
+          "askedCity": "Thiruvananthapuram",
+          "cityHits": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "askedReadable": true,
+          "unaskedReadable": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "askedCity": "Mexicali",
+          "cityHits": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "askedReadable": true,
+          "unaskedReadable": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "askedCity": "E'zhou",
+          "cityHits": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "askedReadable": true,
+          "unaskedReadable": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "askedCity": "Dammam",
+          "cityHits": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "askedReadable": true,
+          "unaskedReadable": [
+            true,
+            true,
+            true
+          ]
+        }
+      ]
+    },
+    {
+      "id": "holdout-19",
+      "preQuestionHits": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "queries": [
+        {
+          "askedCity": "Rahim Yar Khan",
+          "cityHits": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "askedReadable": true,
+          "unaskedReadable": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "askedCity": "Rostov-na-Donu",
+          "cityHits": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "askedReadable": true,
+          "unaskedReadable": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "askedCity": "Subang Jaya",
+          "cityHits": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "askedReadable": true,
+          "unaskedReadable": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "askedCity": "Stockholm",
+          "cityHits": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "askedReadable": true,
+          "unaskedReadable": [
+            true,
+            true,
+            true
+          ]
+        }
+      ]
+    },
+    {
+      "id": "holdout-20",
+      "preQuestionHits": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "queries": [
+        {
+          "askedCity": "Qom",
+          "cityHits": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "askedReadable": true,
+          "unaskedReadable": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "askedCity": "Surakarta",
+          "cityHits": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "askedReadable": true,
+          "unaskedReadable": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "askedCity": "Ciudad Juarez",
+          "cityHits": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "askedReadable": true,
+          "unaskedReadable": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "askedCity": "Lome",
+          "cityHits": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "askedReadable": true,
+          "unaskedReadable": [
+            true,
+            true,
+            true
+          ]
+        }
+      ]
+    },
+    {
+      "id": "holdout-21",
+      "preQuestionHits": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "queries": [
+        {
+          "askedCity": "Orenburg",
+          "cityHits": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "askedReadable": true,
+          "unaskedReadable": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "askedCity": "Guntur",
+          "cityHits": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "askedReadable": true,
+          "unaskedReadable": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "askedCity": "Brasilia",
+          "cityHits": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "askedReadable": true,
+          "unaskedReadable": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "askedCity": "Dubai",
+          "cityHits": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "askedReadable": true,
+          "unaskedReadable": [
+            true,
+            true,
+            true
+          ]
+        }
+      ]
+    },
+    {
+      "id": "holdout-22",
+      "preQuestionHits": [
+        true,
+        false,
+        true,
+        true
+      ],
+      "queries": [
+        {
+          "askedCity": "Fukuoka",
+          "cityHits": [
+            true,
+            false,
+            true,
+            true
+          ],
+          "askedReadable": true,
+          "unaskedReadable": [
+            false,
+            true,
+            true
+          ]
+        },
+        {
+          "askedCity": "Taiz",
+          "cityHits": [
+            true,
+            false,
+            true,
+            true
+          ],
+          "askedReadable": false,
+          "unaskedReadable": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "askedCity": "Antananarivo",
+          "cityHits": [
+            true,
+            false,
+            true,
+            true
+          ],
+          "askedReadable": true,
+          "unaskedReadable": [
+            true,
+            false,
+            true
+          ]
+        },
+        {
+          "askedCity": "Conakry",
+          "cityHits": [
+            true,
+            false,
+            true,
+            true
+          ],
+          "askedReadable": true,
+          "unaskedReadable": [
+            true,
+            false,
+            true
+          ]
+        }
+      ]
+    },
+    {
+      "id": "holdout-23",
+      "preQuestionHits": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "queries": [
+        {
+          "askedCity": "Jiujiang",
+          "cityHits": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "askedReadable": true,
+          "unaskedReadable": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "askedCity": "Najran",
+          "cityHits": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "askedReadable": true,
+          "unaskedReadable": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "askedCity": "Cimahi",
+          "cityHits": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "askedReadable": true,
+          "unaskedReadable": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "askedCity": "Uskudar",
+          "cityHits": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "askedReadable": true,
+          "unaskedReadable": [
+            true,
+            true,
+            true
+          ]
+        }
+      ]
+    },
+    {
+      "id": "holdout-24",
+      "preQuestionHits": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "queries": [
+        {
+          "askedCity": "Al Ahmadi",
+          "cityHits": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "askedReadable": true,
+          "unaskedReadable": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "askedCity": "Barquisimeto",
+          "cityHits": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "askedReadable": true,
+          "unaskedReadable": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "askedCity": "Kalyan",
+          "cityHits": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "askedReadable": true,
+          "unaskedReadable": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "askedCity": "Samarkand",
+          "cityHits": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "askedReadable": true,
+          "unaskedReadable": [
+            true,
+            true,
+            true
+          ]
+        }
+      ]
+    }
+  ]
+}

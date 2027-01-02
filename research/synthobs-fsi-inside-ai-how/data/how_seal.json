@@ -1,0 +1,47 @@
+{
+  "schema": "fsi-inside-ai-how-seal/v1",
+  "sealedAt": "2026-12-23T03:22:00Z",
+  "question": "Can we show how Qwen3-4B reaches a two-step answer, and can current tools show the same how?",
+  "shortAnswerForecast": "Current tools can show this how. FractiSI is not forecast to add a how that those tools miss.",
+  "modelId": "Qwen/Qwen3-4B",
+  "modelDir": "/tmp/hf-qwen/Qwen3-4B",
+  "dtype": "bfloat16",
+  "threads": 4,
+  "decoding": "greedy",
+  "maxNewTokens": 16,
+  "sourceSubset": "hotpot_bridge_subset.json",
+  "discoveryIds": [
+    "5a75e60e55429976ec32bc88",
+    "5ac11139554299294b219083",
+    "5a7b12a355429927d897bf2a",
+    "5adf33b35542993a75d26420",
+    "5a78d2b955429974737f78c0",
+    "5ac0060f554299012d1db578"
+  ],
+  "holdoutIds": [
+    "5a7d1d825542995ed0d165f5",
+    "5add3ccc5542997545bbbce5",
+    "5abbd34d5542993f40c73bc6",
+    "5ae237ac554299492dc91be1",
+    "5a84973e5542992a431d1a67",
+    "5a7b086a5542992d025e673a",
+    "5ab3c53955429969a97a81b9",
+    "5ae5429355429908b63265c5",
+    "5ab8338155429919ba4e2260",
+    "5a8ef2a75542995a26add583",
+    "5ab9530a55429970cfb8ea62",
+    "5ae47fe255429913cc204482"
+  ],
+  "howDefinition": "A two-step how is shown on an item when the full prompt answer is correct, removing the bridge passage breaks that answer, removing the other passage breaks that answer, and the last-token logit lens has a layer where the bridge title leads the answer before a later layer where the answer leads.",
+  "currentTools": [
+    "greedy answer check",
+    "bridge-passage removal",
+    "other-passage removal",
+    "last-token logit lens across layers for the bridge title and the answer",
+    "last-token attention mass on each passage, if the attention tensor fits in memory"
+  ],
+  "fractisiReader": "Last-token residual trajectory. Handoff is the layer from 8 to 28 with the largest state change. A FractiSI how is a two-phase trajectory whose within-phase delta similarity exceeds cross-phase similarity by the discovery margin.",
+  "visibilityRule": "FractiSI adds visibility only if it shows the ordered how on holdout items where the lens order and the passage-removal checks do not already show that how. A match with a how the current tools already show is calibration.",
+  "holdoutThreshold": 0.7,
+  "note": "Small holdout. Label the rates exploratory. Do not treat a correct answer as seeing inside."
+}

@@ -1,8 +1,21 @@
 {
   "schema": "ss-vibelandia-bulletin-board/v1",
   "boardTitle": "SS Vibelandia Bulletin Board",
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "posts": [
+    {
+      "id": "daily-2027-01-02-synthobs-fsi-alignment-expedition-2027-01",
+      "posted": "2027-01-02",
+      "featured": true,
+      "title": "Do Human and Artificial Intelligence Exhibit the Same Underlying Alignment Failure Patterns?",
+      "subtitle": "News of the day · Saturday, January 2",
+      "summary": "YES there is a research basis for comparing the patterns. A shared mechanism is untested, and the FractiSI intervention has not been run.",
+      "href": "/ship-blog/fsi-alignment-expedition",
+      "pill": "TODAY",
+      "docRef": "synthobs-fsi-alignment-expedition-2027-01",
+      "contact": "info@fractiai.com",
+      "steward": "daily-ship-bulletin"
+    },
     {
       "id": "daily-2027-01-01-synthobs-born-again-world-model-2026-12",
       "posted": "2027-01-01",

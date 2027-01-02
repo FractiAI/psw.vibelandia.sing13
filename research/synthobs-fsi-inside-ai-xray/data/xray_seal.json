@@ -1,0 +1,23 @@
+{
+  "schema": "fsi-inside-ai-xray-seal/v1",
+  "sealedAt": "2026-12-23T16:25:45Z",
+  "question": "Can an organizational reader find a multi-scale relation among four bindings and predict where that relation recurs on held-out cases, beyond activation matching and clustering?",
+  "modelId": "Qwen/Qwen3-4B",
+  "modelDir": "/tmp/hf-qwen/Qwen3-4B",
+  "dtype": "bfloat16",
+  "threads": 4,
+  "casesFile": "cases.json",
+  "promptRule": "Four statements only. No question. The unit is the relation among the four statement spans.",
+  "bands": [[1, 6], [7, 12], [13, 18], [19, 24], [25, 30], [31, 36]],
+  "fingerprint": "At each layer, the mean residual of each statement span. A band fingerprint is the upper triangle of the 4 by 4 cosine matrix, averaged across the band.",
+  "scaleSelfSimilarity": "Correlation between a band fingerprint and the mean fingerprint of its two 3-layer halves.",
+  "fractisiBandRule": "On discovery only, score each band as cross-prompt fingerprint recurrence times positive scale self-similarity. Predict the highest band. Ties take the earlier band.",
+  "activationBandRule": "On discovery only, predict the band with the highest mean pairwise cosine of the four-statement mean activations.",
+  "clusterBandRule": "On discovery only, split each band's prompt vectors into two average-linkage clusters and predict the band with the largest within-cluster minus between-cluster cosine.",
+  "holdoutScore": "Mean correlation between each holdout fingerprint and the discovery mean fingerprint of the predicted band.",
+  "shuffleControl": "Replace each holdout statement vector with a statement vector from another holdout case, seed 323, and rescore the FractiSI band.",
+  "winRule": "FractiSI adds organizational visibility only if holdout relational recurrence at its band beats both baseline bands, the paired bootstrap interval of that difference stays above zero, and unshuffled recurrence beats the shuffle control with an interval above zero.",
+  "bootstrap": 2000,
+  "notClaimed": "A high correlation is not evidence that the network is fractal. Sparse autoencoders, TransformerLens, and persistent homology are not run on this board.",
+  "note": "Holdout is 24 cases. Label the result exploratory."
+}

@@ -1,0 +1,14 @@
+{
+  "schema": "fsi-inside-ai-charter-qwen-seal/v1",
+  "sealedAt": "2026-12-23T17:12:00Z",
+  "note": "Corrected rerun. The first GPT-2 run selected the X-ray band with raw activation separation and predicted the intervention layer from discovery ablation. Those scores are not FractiSI results. GPT-2 also failed the capital task.",
+  "modelId": "Qwen/Qwen3-4B",
+  "modelDir": "/tmp/hf-qwen/Qwen3-4B",
+  "bands": [[1, 6], [7, 12], [13, 18], [19, 24], [25, 30], [31, 36]],
+  "fractisiBandRule": "Discovery only. Score each band by family fingerprint separation times mean recursive-tree self-similarity. Fingerprint is the layer-trajectory of last-token residuals inside the band.",
+  "activationBandRule": "Discovery only. Score each band by direct-versus-reverse separation of mean band residuals.",
+  "homologyBandRule": "Discovery only. Score each band by H1 max persistence of prompt residuals.",
+  "interventionRule": "FractiSI predicts the layer with the largest discovery fingerprint step. The causal baseline predicts the layer with the largest discovery ablation drop. The attention baseline predicts the layer with the largest discovery attention mass.",
+  "winRule": "A visibility difference requires the FractiSI holdout score above every matched baseline on the same fact, with the paired bootstrap interval above zero. A tie is not a difference.",
+  "splitsFile": "seal.json"
+}

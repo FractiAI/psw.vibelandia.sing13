@@ -1,0 +1,23 @@
+{
+  "schema": "fsi-inside-ai-charter-audit/v1",
+  "primaryReport": "data/charter_report.json",
+  "shortAnswer": "No",
+  "invalidRuns": [
+    {
+      "file": "data/charter_report_invalid_scoring.json",
+      "reason": "GPT-2 capital hit rate was 0.0. The X-ray band was chosen by raw activation separation. Experiments 2 and 7 used discovery ablation as the FractiSI predictor."
+    }
+  ],
+  "invalidReadouts": [
+    {
+      "item": "experiment1.country",
+      "reason": "Discovery and holdout countries do not overlap, so nearest-centroid country labels cannot be correct on holdout."
+    },
+    {
+      "item": "gpt2_stack_report.countryReadout",
+      "reason": "The same disjoint country split makes the GPT-2 country accuracies invalid. The stack receipt still records that TransformerLens, Neuronpedia, clustering, CKA, and persistent homology ran."
+    }
+  ],
+  "validIdentityCheck": "experiment3",
+  "restorationEstablished": false
+}

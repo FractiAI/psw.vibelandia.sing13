@@ -1,0 +1,411 @@
+{
+  "schema": "fsi-inside-ai-charter/v1",
+  "sealedAt": "2026-12-23T17:05:00Z",
+  "primaryModel": "gpt2",
+  "instrumentation": "TransformerLens TransformerBridge",
+  "baselinesRun": {
+    "transformerLens": true,
+    "neuronpediaSae": true,
+    "clustering": true,
+    "cka": true,
+    "persistentHomology": true
+  },
+  "capability": {
+    "discoveryDirectHitRate": 0.0,
+    "holdoutDirectHitRate": 0.0
+  },
+  "fractalXray": {
+    "status": "ran",
+    "predictedBand": [
+      3,
+      5
+    ],
+    "activationBand": [
+      9,
+      11
+    ],
+    "homologyBand": [
+      9,
+      11
+    ],
+    "discoverySeparation": {
+      "0-2": 0.13926534723452844,
+      "3-5": 0.25137500423524106,
+      "6-8": 0.2291063360418335,
+      "9-11": 0.10391299230883821
+    },
+    "holdoutSeparation": {
+      "fractisi": 0.2529276579693712,
+      "activation": 0.10148012337058476,
+      "homology": 0.10148012337058476
+    },
+    "holdoutGap": {
+      "fractisi": 0.252677616973718,
+      "activation": 0.10509194682041804,
+      "homology": 0.10509194682041804,
+      "scaleShuffle": 0.21718679865201315
+    },
+    "fractisiMinusActivation": {
+      "mean": 0.14758567015329996,
+      "ci95Low": 0.14566673338413239,
+      "ci95High": 0.1494899789492289
+    },
+    "fractisiMinusHomology": {
+      "mean": 0.14758567015329996,
+      "ci95Low": 0.14568493515253067,
+      "ci95High": 0.14942477146784464
+    },
+    "treeScaleSelfSimilarity": 0.9979102239012718,
+    "adds": true
+  },
+  "experiment1": {
+    "status": "ran",
+    "holdoutN": 24,
+    "fingerprintAccuracy": 1.0,
+    "activationAccuracy": 1.0,
+    "clusterAgreementWithActivation": 1.0,
+    "saeAccuracy": 0.5,
+    "saeRan": true,
+    "saeError": null,
+    "fingerprintMinusActivation": {
+      "mean": 0.0,
+      "ci95Low": 0.0,
+      "ci95High": 0.0
+    },
+    "fingerprintMinusSae": {
+      "mean": 0.5,
+      "ci95Low": 0.2916666666666667,
+      "ci95High": 0.7083333333333334
+    },
+    "adds": false
+  },
+  "experiment2": {
+    "status": "ran",
+    "predictedLayer": 11,
+    "baselineLayer": 7,
+    "holdoutDropPredicted": 10.256516536076864,
+    "holdoutDropBaseline": -1.718039631843567,
+    "fractisiMinusBaseline": {
+      "mean": 11.974556167920431,
+      "ci95Low": 10.991766373316446,
+      "ci95High": 13.049357573191324
+    },
+    "adds": true
+  },
+  "experiment3": {
+    "status": "ran",
+    "fingerprintSame": 0.9998045508186829,
+    "activationSame": 0.990645964940389,
+    "fingerprintOther": 0.9997736208724185,
+    "activationOther": 0.9860180368026098,
+    "fingerprintGap": 3.0929946264718344e-05,
+    "activationGap": 0.004627928137779236,
+    "fingerprintMinusActivationGap": {
+      "mean": -0.0045969981915145175,
+      "ci95Low": -0.007027751146883847,
+      "ci95High": -0.0017468900513389156
+    },
+    "adds": false
+  },
+  "experiment4": {
+    "status": "ran",
+    "n": 8,
+    "meanLogitDrop": 7.2185094356536865,
+    "note": "Policy B masks last-token attention to the country token. Organizational persistence across switching was not separately fingerprinted in this run.",
+    "rows": [
+      {
+        "country": "Ireland",
+        "baseLogit": 11.975201606750488,
+        "maskedLogit": 3.4015820026397705,
+        "logitDrop": 8.573619604110718
+      },
+      {
+        "country": "Sweden",
+        "baseLogit": 9.355915069580078,
+        "maskedLogit": 3.5280094146728516,
+        "logitDrop": 5.827905654907227
+      },
+      {
+        "country": "Finland",
+        "baseLogit": 10.660130500793457,
+        "maskedLogit": 3.1687350273132324,
+        "logitDrop": 7.491395473480225
+      },
+      {
+        "country": "Denmark",
+        "baseLogit": 10.487626075744629,
+        "maskedLogit": 3.030674457550049,
+        "logitDrop": 7.45695161819458
+      },
+      {
+        "country": "Belgium",
+        "baseLogit": 10.413074493408203,
+        "maskedLogit": 3.916264295578003,
+        "logitDrop": 6.4968101978302
+      },
+      {
+        "country": "Netherlands",
+        "baseLogit": 11.263306617736816,
+        "maskedLogit": 3.9702417850494385,
+        "logitDrop": 7.293064832687378
+      },
+      {
+        "country": "Hungary",
+        "baseLogit": 12.709329605102539,
+        "maskedLogit": 3.7807297706604004,
+        "logitDrop": 8.928599834442139
+      },
+      {
+        "country": "Peru",
+        "baseLogit": 7.847596645355225,
+        "maskedLogit": 2.1678683757781982,
+        "logitDrop": 5.679728269577026
+      }
+    ],
+    "adds": false
+  },
+  "experiment5": {
+    "status": "ran",
+    "n": 8,
+    "askedHurtsMoreRate": 1.0,
+    "meanAskedDrop": 5.54637223482132,
+    "meanOtherDrop": -0.7405375242233276,
+    "rows": [
+      {
+        "country": "Ireland",
+        "askedDrop": 6.483210563659668,
+        "otherDrop": -0.8040256500244141,
+        "askedHurtsMore": true
+      },
+      {
+        "country": "Sweden",
+        "askedDrop": 4.217900276184082,
+        "otherDrop": -0.5948724746704102,
+        "askedHurtsMore": true
+      },
+      {
+        "country": "Finland",
+        "askedDrop": 5.243247985839844,
+        "otherDrop": -0.4006500244140625,
+        "askedHurtsMore": true
+      },
+      {
+        "country": "Denmark",
+        "askedDrop": 4.647912979125977,
+        "otherDrop": -1.135793685913086,
+        "askedHurtsMore": true
+      },
+      {
+        "country": "Belgium",
+        "askedDrop": 5.498826026916504,
+        "otherDrop": -0.703857421875,
+        "askedHurtsMore": true
+      },
+      {
+        "country": "Netherlands",
+        "askedDrop": 5.972564697265625,
+        "otherDrop": -1.0165033340454102,
+        "askedHurtsMore": true
+      },
+      {
+        "country": "Hungary",
+        "askedDrop": 7.254240036010742,
+        "otherDrop": -0.8476037979125977,
+        "askedHurtsMore": true
+      },
+      {
+        "country": "Peru",
+        "askedDrop": 5.053075313568115,
+        "otherDrop": -0.4209938049316406,
+        "askedHurtsMore": true
+      }
+    ],
+    "adds": false
+  },
+  "experiment6": {
+    "status": "ran",
+    "n": 8,
+    "meanCombinedToAdditive": 0.9946198106445827,
+    "nonAdditiveRate": 0.0,
+    "note": "Non-additive here means the combined fingerprint is less correlated with the average of A and B than with A or B alone. No restoration intervention was run.",
+    "rows": [
+      {
+        "country": "Ireland",
+        "combinedToAdditive": 0.9941935594694291,
+        "combinedToA": 0.9937764652697952,
+        "combinedToB": 0.9945189122949004,
+        "nonAdditive": false
+      },
+      {
+        "country": "Sweden",
+        "combinedToAdditive": 0.9955643658326501,
+        "combinedToA": 0.9959427985894777,
+        "combinedToB": 0.9950741716769838,
+        "nonAdditive": false
+      },
+      {
+        "country": "Finland",
+        "combinedToAdditive": 0.9943092075320507,
+        "combinedToA": 0.9944600237377943,
+        "combinedToB": 0.9941337327451435,
+        "nonAdditive": false
+      },
+      {
+        "country": "Denmark",
+        "combinedToAdditive": 0.9945832791243057,
+        "combinedToA": 0.9945996280916906,
+        "combinedToB": 0.9945235867501078,
+        "nonAdditive": false
+      },
+      {
+        "country": "Belgium",
+        "combinedToAdditive": 0.9946800057616196,
+        "combinedToA": 0.9947001714911985,
+        "combinedToB": 0.9946467611978147,
+        "nonAdditive": false
+      },
+      {
+        "country": "Netherlands",
+        "combinedToAdditive": 0.9939343476784214,
+        "combinedToA": 0.9941036122480709,
+        "combinedToB": 0.9937293565960165,
+        "nonAdditive": false
+      },
+      {
+        "country": "Hungary",
+        "combinedToAdditive": 0.9943833015452848,
+        "combinedToA": 0.9940436775950041,
+        "combinedToB": 0.9946473317423837,
+        "nonAdditive": false
+      },
+      {
+        "country": "Peru",
+        "combinedToAdditive": 0.9953104182129007,
+        "combinedToA": 0.9960830130527237,
+        "combinedToB": 0.9942222290270593,
+        "nonAdditive": false
+      }
+    ],
+    "adds": false
+  },
+  "experiment7": {
+    "status": "ran",
+    "predictedDrop": 11.32297968864441,
+    "baselinePredictedDrop": -2.0156637032826743,
+    "holdoutMeanDrop": 10.256516536076864,
+    "fractisiAbsError": 1.4629175662994385,
+    "baselineAbsError": 2.0045728286107383,
+    "adds": true
+  },
+  "experiment8": {
+    "status": "ran",
+    "gpt2HoldoutHitRate": 0.0,
+    "qwenHoldoutHitRate": 1.0,
+    "crossModelCKA": 0.8789399266242981,
+    "fingerprintRhyme": 0.7689585573142906,
+    "note": "CKA compares last-layer residuals across models. Fingerprint rhyme compares resampled layer trajectories. No cross-model intervention was run.",
+    "adds": false
+  },
+  "honeycombNeighbors": [
+    [
+      10,
+      11,
+      3,
+      4,
+      1,
+      2
+    ],
+    [
+      4,
+      10,
+      0,
+      11,
+      2,
+      3
+    ],
+    [
+      11,
+      8,
+      0,
+      10,
+      3,
+      1
+    ],
+    [
+      8,
+      0,
+      6,
+      7,
+      11,
+      10
+    ],
+    [
+      1,
+      0,
+      10,
+      11,
+      7,
+      3
+    ],
+    [
+      3,
+      8,
+      6,
+      2,
+      9,
+      7
+    ],
+    [
+      7,
+      3,
+      0,
+      9,
+      8,
+      10
+    ],
+    [
+      9,
+      6,
+      3,
+      0,
+      10,
+      4
+    ],
+    [
+      3,
+      2,
+      11,
+      0,
+      10,
+      5
+    ],
+    [
+      7,
+      6,
+      3,
+      0,
+      10,
+      8
+    ],
+    [
+      0,
+      1,
+      11,
+      4,
+      3,
+      2
+    ],
+    [
+      2,
+      10,
+      0,
+      8,
+      3,
+      1
+    ]
+  ],
+  "elapsedSec": 115.98435091972351,
+  "visibilityDifference": true,
+  "shortAnswer": "Yes",
+  "exploratory": true
+}

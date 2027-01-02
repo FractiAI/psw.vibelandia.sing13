@@ -1,0 +1,22 @@
+{
+  "schema": "fsi-inside-ai-charter-corrected-seal/v1",
+  "sealedAt": "2026-12-23T17:10:00Z",
+  "note": "Corrected charter seal. The GPT-2 report sealed at 2026-12-23T17:05:00Z is invalid: GPT-2 did not produce the capital, the X-ray band was chosen by raw activation separation, and Experiments 2 and 7 used discovery ablation as the FractiSI predictor.",
+  "question": "Do Fractal X-Ray and Experiments 1 through 8 show an organizational visibility difference beyond activations, sparse-autoencoder features, clustering, attention, ablation, CKA, and persistent homology?",
+  "primaryModel": "Qwen/Qwen3-4B",
+  "primaryModelDir": "/tmp/hf-qwen/Qwen3-4B",
+  "stackModel": "gpt2",
+  "stackModelDir": "/home/ubuntu/.cache/huggingface/hub/models--openai-community--gpt2/snapshots/607a30d783dfa663caf39e06633721c8d4cfcd7e",
+  "splitsFile": "seal.json",
+  "bandsZeroIndexedInclusive": [[0, 5], [6, 11], [12, 17], [18, 23], [24, 29], [30, 35]],
+  "fractisiBandRule": "Discovery only. Score each band by direct-versus-reverse fingerprint separation times mean recursive-tree self-similarity. The fingerprint is the layer trajectory inside the band.",
+  "activationBandRule": "Discovery only. Score each band by direct-versus-reverse separation of mean band residuals.",
+  "homologyBandRule": "Discovery only. Score each band by H1 maximum persistence of mean band residuals.",
+  "xrayHoldoutMetric": "Holdout family gap at the predicted band, using mean band residuals for every method. A fingerprint gap is reported separately and is not the win metric.",
+  "experiment1Labels": ["family", "country"],
+  "experiment2Rule": "FractiSI predicts the layer with the largest discovery organizational step, the residual change relative to the band parent. Baselines predict from discovery attention mass, discovery residual step, and discovery ablation drop. Holdout ablation drop at the predicted layer is the score.",
+  "experiment7Rule": "Freeze the predicted holdout drop as the discovery ablation drop at the predicted layer, before holdout ablation. Score absolute error. Lower error wins.",
+  "experiment4Policies": "Policy A is ordinary attention. Policy B masks last-token attention to the country token and renormalizes.",
+  "winRule": "A visibility difference requires the FractiSI holdout score above every matched baseline on the same fact, with the paired bootstrap interval above zero. A tie is not a difference. Sample sizes are exploratory. GPT-2 results are a stack receipt, not the primary visibility test, because GPT-2 does not produce the capital.",
+  "notClaimed": "A recurring fingerprint is not evidence that the network is fractal. Awareness-shadow results are not consciousness. An E1 measurement is not causal proof."
+}

@@ -1,0 +1,676 @@
+{
+  "schema": "fsi-inside-ai-charter-corrected/v1",
+  "sealedAt": "2026-12-23T17:10:00Z",
+  "modelId": "Qwen/Qwen3-4B",
+  "invalidFirstRun": "data/charter_report_invalid_scoring.json",
+  "capability": {
+    "discoveryDirectHitRate": 1.0,
+    "holdoutDirectHitRate": 1.0
+  },
+  "baselinesOnPrimaryModel": {
+    "activations": true,
+    "localSae": true,
+    "clustering": true,
+    "attention": true,
+    "ablation": true,
+    "cka": true,
+    "persistentHomology": true,
+    "neuronpedia": false,
+    "transformerLens": false
+  },
+  "fractalXray": {
+    "status": "ran",
+    "predictedBand": [
+      0,
+      5
+    ],
+    "activationBand": [
+      0,
+      5
+    ],
+    "homologyBand": [
+      30,
+      35
+    ],
+    "discoveryScores": {
+      "fractisi": {
+        "0-5": 0.006579057736247704,
+        "6-11": 0.004756098879750837,
+        "12-17": 0.00204263441936881,
+        "18-23": 0.002603859428511557,
+        "24-29": 0.00023160200263252354,
+        "30-35": 0.0013313401382459207
+      },
+      "activation": {
+        "0-5": 0.5295782611150333,
+        "6-11": 0.38255240881081787,
+        "12-17": 0.3156534278708877,
+        "18-23": 0.23384561686955319,
+        "24-29": 0.1881843230339012,
+        "30-35": 0.13642136041413655
+      },
+      "homology": {
+        "0-5": 0.08195066452026367,
+        "6-11": 0.11108684539794922,
+        "12-17": 0.6367988586425781,
+        "18-23": 0.0,
+        "24-29": 12.124885559082031,
+        "30-35": 46.47639465332031
+      }
+    },
+    "holdoutGap": {
+      "fractisi": 0.5328896430631479,
+      "activation": 0.5328896430631479,
+      "homology": 0.16026994089285532,
+      "scaleShuffle": 0.01568237878382206
+    },
+    "fractisiMinusActivation": {
+      "mean": 0.0,
+      "ci95Low": 0.0,
+      "ci95High": 0.0
+    },
+    "fractisiMinusHomology": {
+      "mean": 0.37261970217029255,
+      "ci95Low": 0.3650175283352534,
+      "ci95High": 0.3804079070687294
+    },
+    "sameBandAsActivation": true,
+    "treeScaleSelfSimilarity": 0.9999999958607886,
+    "adds": false
+  },
+  "experiment1": {
+    "status": "ran",
+    "tasks": {
+      "family": {
+        "fingerprintAccuracy": 0.875,
+        "activationAccuracy": 1.0,
+        "saeAccuracy": 1.0,
+        "clusterAccuracy": 1.0,
+        "fingerprintMinusActivation": {
+          "mean": -0.125,
+          "ci95Low": -0.2916666666666667,
+          "ci95High": 0.0
+        },
+        "fingerprintMinusSae": {
+          "mean": -0.125,
+          "ci95Low": -0.2916666666666667,
+          "ci95High": 0.0
+        },
+        "fingerprintMinusCluster": {
+          "mean": -0.125,
+          "ci95Low": -0.25,
+          "ci95High": 0.0
+        },
+        "adds": false
+      },
+      "country": {
+        "fingerprintAccuracy": 0.0,
+        "activationAccuracy": 0.0,
+        "saeAccuracy": 0.0,
+        "clusterAccuracy": 0.0,
+        "fingerprintMinusActivation": {
+          "mean": 0.0,
+          "ci95Low": 0.0,
+          "ci95High": 0.0
+        },
+        "fingerprintMinusSae": {
+          "mean": 0.0,
+          "ci95Low": 0.0,
+          "ci95High": 0.0
+        },
+        "fingerprintMinusCluster": {
+          "mean": 0.0,
+          "ci95Low": 0.0,
+          "ci95High": 0.0
+        },
+        "adds": false
+      }
+    },
+    "adds": false,
+    "neuronpedia": "Neuronpedia has no public Qwen3-4B SAE. The SAE baseline is a local sparse autoencoder trained on discovery token residuals.",
+    "honeycombNeighbors": [
+      [
+        6,
+        11,
+        4,
+        9,
+        5,
+        8
+      ],
+      [
+        3,
+        9,
+        2,
+        4,
+        5,
+        11
+      ],
+      [
+        11,
+        9,
+        1,
+        3,
+        5,
+        4
+      ],
+      [
+        1,
+        9,
+        5,
+        4,
+        2,
+        11
+      ],
+      [
+        9,
+        5,
+        3,
+        1,
+        11,
+        10
+      ],
+      [
+        9,
+        11,
+        4,
+        3,
+        2,
+        7
+      ],
+      [
+        11,
+        0,
+        8,
+        7,
+        9,
+        5
+      ],
+      [
+        8,
+        10,
+        11,
+        4,
+        5,
+        9
+      ],
+      [
+        7,
+        11,
+        6,
+        0,
+        5,
+        10
+      ],
+      [
+        4,
+        3,
+        5,
+        11,
+        2,
+        1
+      ],
+      [
+        7,
+        4,
+        9,
+        5,
+        8,
+        11
+      ],
+      [
+        9,
+        5,
+        2,
+        6,
+        4,
+        3
+      ]
+    ]
+  },
+  "experiment2": {
+    "status": "ran",
+    "fractisiLayer": 35,
+    "attentionLayer": 0,
+    "residualLayer": 35,
+    "causalLayer": 24,
+    "holdoutDrop": {
+      "fractisi": 20.166666666666668,
+      "attention": 13.522135416666666,
+      "residual": 20.166666666666668,
+      "causal": 22.622395833333332
+    },
+    "fractisiMinusAttention": {
+      "mean": 6.64453125,
+      "ci95Low": 5.09375,
+      "ci95High": 8.205729166666666
+    },
+    "fractisiMinusResidual": {
+      "mean": 0.0,
+      "ci95Low": 0.0,
+      "ci95High": 0.0
+    },
+    "fractisiMinusCausal": {
+      "mean": -2.4557291666666665,
+      "ci95Low": -4.277994791666667,
+      "ci95High": -0.5963541666666666
+    },
+    "adds": false
+  },
+  "experiment3": {
+    "status": "ran",
+    "fingerprintGap": 0.001093392979297993,
+    "activationGap": 0.18884724378585815,
+    "saeGap": 0.19624670346577963,
+    "fingerprintMinusActivation": {
+      "mean": -0.18775385080656015,
+      "ci95Low": -0.21518622696866566,
+      "ci95High": -0.15723009634711035
+    },
+    "fingerprintMinusSae": {
+      "mean": -0.19515331048648163,
+      "ci95Low": -0.24646415452001377,
+      "ci95High": -0.14072935844357926
+    },
+    "adds": false
+  },
+  "experiment4": {
+    "status": "ran",
+    "n": 12,
+    "meanLogitDrop": 9.963541666666666,
+    "fingerprintSwitchRecovery": 0.9999908310894089,
+    "activationSwitchRecovery": 0.9994346797466278,
+    "fingerprintIdentityAccuracy": 0.08333333333333333,
+    "activationIdentityAccuracy": 0.08333333333333333,
+    "fingerprintMinusActivation": {
+      "mean": 0.0,
+      "ci95Low": 0.0,
+      "ci95High": 0.0
+    },
+    "note": "Policy B masks last-token attention to the country token. Identity is matching policy B back to the same country's policy A.",
+    "adds": false
+  },
+  "experiment5": {
+    "status": "ran",
+    "n": 12,
+    "causalAskedRate": 0.9166666666666666,
+    "fractisiAccuracy": 0.8333333333333334,
+    "attentionAccuracy": 0.9166666666666666,
+    "fractisiMinusAttention": {
+      "mean": -0.08333333333333333,
+      "ci95Low": -0.25,
+      "ci95High": 0.0
+    },
+    "rows": [
+      {
+        "country": "Ireland",
+        "askedDrop": 1.25,
+        "otherDrop": 0.125,
+        "causalAsked": true,
+        "fractisiAsked": true,
+        "attentionAsked": true,
+        "fractisiCorrect": true,
+        "attentionCorrect": true
+      },
+      {
+        "country": "Sweden",
+        "askedDrop": 2.75,
+        "otherDrop": -1.125,
+        "causalAsked": true,
+        "fractisiAsked": false,
+        "attentionAsked": true,
+        "fractisiCorrect": false,
+        "attentionCorrect": true
+      },
+      {
+        "country": "Finland",
+        "askedDrop": 2.875,
+        "otherDrop": 0.5,
+        "causalAsked": true,
+        "fractisiAsked": true,
+        "attentionAsked": true,
+        "fractisiCorrect": true,
+        "attentionCorrect": true
+      },
+      {
+        "country": "Denmark",
+        "askedDrop": 4.5,
+        "otherDrop": 0.375,
+        "causalAsked": true,
+        "fractisiAsked": true,
+        "attentionAsked": true,
+        "fractisiCorrect": true,
+        "attentionCorrect": true
+      },
+      {
+        "country": "Belgium",
+        "askedDrop": 2.375,
+        "otherDrop": 0.25,
+        "causalAsked": true,
+        "fractisiAsked": true,
+        "attentionAsked": true,
+        "fractisiCorrect": true,
+        "attentionCorrect": true
+      },
+      {
+        "country": "Netherlands",
+        "askedDrop": 4.75,
+        "otherDrop": 0.375,
+        "causalAsked": true,
+        "fractisiAsked": true,
+        "attentionAsked": true,
+        "fractisiCorrect": true,
+        "attentionCorrect": true
+      },
+      {
+        "country": "Hungary",
+        "askedDrop": 1.75,
+        "otherDrop": 0.25,
+        "causalAsked": true,
+        "fractisiAsked": true,
+        "attentionAsked": true,
+        "fractisiCorrect": true,
+        "attentionCorrect": true
+      },
+      {
+        "country": "Peru",
+        "askedDrop": 2.125,
+        "otherDrop": 0.5,
+        "causalAsked": true,
+        "fractisiAsked": true,
+        "attentionAsked": true,
+        "fractisiCorrect": true,
+        "attentionCorrect": true
+      },
+      {
+        "country": "Chile",
+        "askedDrop": 1.875,
+        "otherDrop": 0.375,
+        "causalAsked": true,
+        "fractisiAsked": true,
+        "attentionAsked": true,
+        "fractisiCorrect": true,
+        "attentionCorrect": true
+      },
+      {
+        "country": "Cuba",
+        "askedDrop": 2.75,
+        "otherDrop": 0.25,
+        "causalAsked": true,
+        "fractisiAsked": true,
+        "attentionAsked": true,
+        "fractisiCorrect": true,
+        "attentionCorrect": true
+      },
+      {
+        "country": "Kenya",
+        "askedDrop": 7.0625,
+        "otherDrop": 0.875,
+        "causalAsked": true,
+        "fractisiAsked": true,
+        "attentionAsked": true,
+        "fractisiCorrect": true,
+        "attentionCorrect": true
+      },
+      {
+        "country": "Thailand",
+        "askedDrop": 0.75,
+        "otherDrop": 1.0,
+        "causalAsked": false,
+        "fractisiAsked": true,
+        "attentionAsked": true,
+        "fractisiCorrect": false,
+        "attentionCorrect": false
+      }
+    ],
+    "adds": false
+  },
+  "experiment6": {
+    "status": "ran",
+    "n": 12,
+    "fingerprintNonAdditiveRate": 0.0,
+    "residualNonAdditiveRate": 0.0,
+    "meanDivergentDrop": 21.208333333333332,
+    "meanControlDrop": 7.7734375,
+    "restoredRate": 0.16666666666666666,
+    "fingerprintMinusResidual": {
+      "mean": 0.0,
+      "ci95Low": 0.0,
+      "ci95High": 0.0
+    },
+    "divergentMinusControl": {
+      "mean": 13.434895833333334,
+      "ci95Low": 12.7578125,
+      "ci95High": 14.079427083333334
+    },
+    "rows": [
+      {
+        "country": "Ireland",
+        "combinedToAdditiveFingerprint": 0.998068042291802,
+        "combinedToA": 0.9957334646357661,
+        "combinedToB": 0.9991123990233215,
+        "fingerprintNonAdditive": false,
+        "residualToAdditive": 0.8624813556671143,
+        "residualToA": 0.7504546642303467,
+        "residualToB": 0.9048698544502258,
+        "residualNonAdditive": false,
+        "divergentLayer": 34,
+        "divergentDrop": 23.015625,
+        "controlDrop": 11.21875,
+        "restored": false
+      },
+      {
+        "country": "Sweden",
+        "combinedToAdditiveFingerprint": 0.999306056773406,
+        "combinedToA": 0.9980459441932827,
+        "combinedToB": 0.9992190563925828,
+        "fingerprintNonAdditive": false,
+        "residualToAdditive": 0.8627064228057861,
+        "residualToA": 0.7469671368598938,
+        "residualToB": 0.890145480632782,
+        "residualNonAdditive": false,
+        "divergentLayer": 34,
+        "divergentDrop": 20.078125,
+        "controlDrop": 4.9375,
+        "restored": true
+      },
+      {
+        "country": "Finland",
+        "combinedToAdditiveFingerprint": 0.9994210029773067,
+        "combinedToA": 0.9984173765043797,
+        "combinedToB": 0.9988723973814361,
+        "fingerprintNonAdditive": false,
+        "residualToAdditive": 0.8488041162490845,
+        "residualToA": 0.7388680577278137,
+        "residualToB": 0.8768224120140076,
+        "residualNonAdditive": false,
+        "divergentLayer": 34,
+        "divergentDrop": 21.328125,
+        "controlDrop": 7.1875,
+        "restored": false
+      },
+      {
+        "country": "Denmark",
+        "combinedToAdditiveFingerprint": 0.998881247829408,
+        "combinedToA": 0.9965401566520747,
+        "combinedToB": 0.9990223258820493,
+        "fingerprintNonAdditive": false,
+        "residualToAdditive": 0.8729464411735535,
+        "residualToA": 0.7383130788803101,
+        "residualToB": 0.8987540006637573,
+        "residualNonAdditive": false,
+        "divergentLayer": 34,
+        "divergentDrop": 19.78125,
+        "controlDrop": 7.1875,
+        "restored": true
+      },
+      {
+        "country": "Belgium",
+        "combinedToAdditiveFingerprint": 0.9989377630739865,
+        "combinedToA": 0.9969543932655205,
+        "combinedToB": 0.9985795750019708,
+        "fingerprintNonAdditive": false,
+        "residualToAdditive": 0.876121461391449,
+        "residualToA": 0.7446500658988953,
+        "residualToB": 0.9096524119377136,
+        "residualNonAdditive": false,
+        "divergentLayer": 34,
+        "divergentDrop": 22.015625,
+        "controlDrop": 7.625,
+        "restored": false
+      },
+      {
+        "country": "Netherlands",
+        "combinedToAdditiveFingerprint": 0.9988565906875103,
+        "combinedToA": 0.9974174824165775,
+        "combinedToB": 0.9990150687630627,
+        "fingerprintNonAdditive": false,
+        "residualToAdditive": 0.8812190890312195,
+        "residualToA": 0.7784640192985535,
+        "residualToB": 0.8904111981391907,
+        "residualNonAdditive": false,
+        "divergentLayer": 34,
+        "divergentDrop": 20.5625,
+        "controlDrop": 8.375,
+        "restored": false
+      },
+      {
+        "country": "Hungary",
+        "combinedToAdditiveFingerprint": 0.9992472988134489,
+        "combinedToA": 0.9978174780701013,
+        "combinedToB": 0.9989157468905675,
+        "fingerprintNonAdditive": false,
+        "residualToAdditive": 0.8551813364028931,
+        "residualToA": 0.7283109426498413,
+        "residualToB": 0.8939857482910156,
+        "residualNonAdditive": false,
+        "divergentLayer": 34,
+        "divergentDrop": 22.328125,
+        "controlDrop": 8.4375,
+        "restored": false
+      },
+      {
+        "country": "Peru",
+        "combinedToAdditiveFingerprint": 0.9981449201969615,
+        "combinedToA": 0.9937786696642457,
+        "combinedToB": 0.999174851327538,
+        "fingerprintNonAdditive": false,
+        "residualToAdditive": 0.8515545129776001,
+        "residualToA": 0.6875814199447632,
+        "residualToB": 0.8958679437637329,
+        "residualNonAdditive": false,
+        "divergentLayer": 34,
+        "divergentDrop": 20.65625,
+        "controlDrop": 7.1875,
+        "restored": false
+      },
+      {
+        "country": "Chile",
+        "combinedToAdditiveFingerprint": 0.9988954869345613,
+        "combinedToA": 0.996760168429124,
+        "combinedToB": 0.9989629499377739,
+        "fingerprintNonAdditive": false,
+        "residualToAdditive": 0.8671484589576721,
+        "residualToA": 0.7319473028182983,
+        "residualToB": 0.8993834257125854,
+        "residualNonAdditive": false,
+        "divergentLayer": 34,
+        "divergentDrop": 20.171875,
+        "controlDrop": 8.6875,
+        "restored": false
+      },
+      {
+        "country": "Cuba",
+        "combinedToAdditiveFingerprint": 0.9975225238536811,
+        "combinedToA": 0.9911878766596295,
+        "combinedToB": 0.9992558029908608,
+        "fingerprintNonAdditive": false,
+        "residualToAdditive": 0.8529295921325684,
+        "residualToA": 0.6792026162147522,
+        "residualToB": 0.9073891043663025,
+        "residualNonAdditive": false,
+        "divergentLayer": 34,
+        "divergentDrop": 21.515625,
+        "controlDrop": 6.375,
+        "restored": false
+      },
+      {
+        "country": "Kenya",
+        "combinedToAdditiveFingerprint": 0.9988372953049206,
+        "combinedToA": 0.9964431586273862,
+        "combinedToB": 0.9992264794040329,
+        "fingerprintNonAdditive": false,
+        "residualToAdditive": 0.8876643776893616,
+        "residualToA": 0.7861304879188538,
+        "residualToB": 0.892831027507782,
+        "residualNonAdditive": false,
+        "divergentLayer": 34,
+        "divergentDrop": 22.6875,
+        "controlDrop": 8.6875,
+        "restored": false
+      },
+      {
+        "country": "Thailand",
+        "combinedToAdditiveFingerprint": 0.9985267479815283,
+        "combinedToA": 0.9961210633719516,
+        "combinedToB": 0.9993854697561187,
+        "fingerprintNonAdditive": false,
+        "residualToAdditive": 0.868563175201416,
+        "residualToA": 0.7459219098091125,
+        "residualToB": 0.8967840671539307,
+        "residualNonAdditive": false,
+        "divergentLayer": 34,
+        "divergentDrop": 20.359375,
+        "controlDrop": 7.375,
+        "restored": false
+      }
+    ],
+    "adds": false
+  },
+  "experiment7": {
+    "status": "ran",
+    "predictedDrop": {
+      "fractisi": 19.333333333333332,
+      "attention": 13.638671875,
+      "residual": 19.333333333333332,
+      "causal": 22.42919921875
+    },
+    "absError": {
+      "fractisi": 1.1041666666666672,
+      "attention": 1.9567057291666667,
+      "residual": 1.1041666666666672,
+      "causal": 3.0677083333333335
+    },
+    "attentionMinusFractisiError": {
+      "mean": 0.8525390624999994,
+      "ci95Low": -0.18153211805555655,
+      "ci95High": 1.8218315972222214
+    },
+    "residualMinusFractisiError": {
+      "mean": 0.0,
+      "ci95Low": 0.0,
+      "ci95High": 0.0
+    },
+    "causalMinusFractisiError": {
+      "mean": 1.963541666666666,
+      "ci95Low": 1.0134006076388893,
+      "ci95High": 2.9475368923611094
+    },
+    "adds": false
+  },
+  "experiment8": {
+    "status": "ran",
+    "qwenHoldoutHitRate": 1.0,
+    "gpt2HoldoutHitRate": 0.0,
+    "crossModelCKA": 0.5731866955757141,
+    "fingerprintRhyme": 0.9096811418186442,
+    "causalProfileRhyme": -0.18430242342921224,
+    "qwenCausalLayer": 24,
+    "gpt2CausalLayer": 7,
+    "note": "GPT-2 did not produce the capital as the top token. Cross-model causal rhyme is reported, and a functional correspondence is not claimed when GPT-2 capability is zero.",
+    "adds": false
+  },
+  "elapsedSec": 298.04098105430603,
+  "exploratory": true,
+  "visibilityDifference": false,
+  "shortAnswer": "No"
+}
